@@ -16,8 +16,16 @@ let cur=null,flip=false,srcEl=null;
 const store={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
 
 // ---------- reading prefs ----------
-let fs=+store.get('wb-fs')||18,wide=store.get('wb-wide')=='1',textPref=store.get('wb-text')=='1';
+const mobile=matchMedia('(max-width:767px), (max-width:959px) and (pointer:coarse)');
+const fontKey=()=>mobile.matches?'wb-fs-mobile':'wb-fs-desktop';
+const minFont=()=>mobile.matches?8:14;
+function readingSize(){
+ const saved=Number(store.get(fontKey())||store.get('wb-fs'));
+ return Math.max(minFont(),Math.min(26,saved||(mobile.matches?12:18)));
+}
+let fs=readingSize(),wide=store.get('wb-wide')=='1',textPref=store.get('wb-text')=='1';
 function applyPrefs(){root.style.setProperty('--fs',fs+'px');document.body.classList.toggle('wide',wide);$('#fsv').textContent=fs;
+ $('#fsm').disabled=fs<=minFont();$('#fsp').disabled=fs>=26;
  document.querySelectorAll('#segw button').forEach(b=>b.setAttribute('aria-pressed',(b.dataset.v=='w')==wide));
  $('#txt').checked=textPref}
 
@@ -175,8 +183,12 @@ $('#jin').addEventListener('keydown',e=>{if(e.key=='Enter')$('#jgo').onclick();i
 // prefs
 $('#prefbtn').onclick=()=>{$('#prefs').classList.toggle('on');$('#jump').classList.remove('on')};
 function keepSpot(fn){const m=markers.find(x=>x.dataset.p==page);fn();if(m)(m.closest('.pgb')||m).scrollIntoView({block:'start'})}
-$('#fsm').onclick=()=>keepSpot(()=>{fs=Math.max(14,fs-1);store.set('wb-fs',fs);applyPrefs()});
-$('#fsp').onclick=()=>keepSpot(()=>{fs=Math.min(26,fs+1);store.set('wb-fs',fs);applyPrefs()});
+function changeFont(step){keepSpot(()=>{
+ fs=Math.max(minFont(),Math.min(26,fs+step));store.set(fontKey(),fs);applyPrefs()
+})}
+$('#fsm').onclick=()=>changeFont(-1);
+$('#fsp').onclick=()=>changeFont(1);
+mobile.addEventListener('change',()=>{fs=readingSize();applyPrefs()});
 $('#segw').onclick=e=>{const b=e.target.closest('button');if(!b)return;keepSpot(()=>{wide=b.dataset.v=='w';store.set('wb-wide',wide?'1':'0');applyPrefs()})};
 $('#txt').onchange=()=>{textPref=$('#txt').checked;store.set('wb-text',textPref?'1':'0');redrawBoards()};
 document.addEventListener('click',e=>{if(!e.target.closest('#prefs,#prefbtn'))$('#prefs').classList.remove('on');if(!e.target.closest('#jump,#pgbtn'))$('#jump').classList.remove('on')});
