@@ -1,0 +1,39 @@
+title = "체스의 상식"
+description = "라스커의 열두 강연을 한국어로. 본문의 수를 누르면 체스판이 열립니다."
+pages = 141
+# 독자의 읽던 위치를 저장하는 이름. 공개한 뒤에는 바꾸지 않는다.
+key = "csc"
+# 문단마다 원서 쪽 번호를 기록하는지 여부
+page_attrs = true
+site = "https://yominx.github.io/chess-webbook/"
+og_image = "og-common-sense-in-chess.png"
+og_alt = "체스의 상식 — 라스커"
+
+# 각 장 끝에 표시하는 원문 출처. page_link 의 {n} 은 원서 쪽 번호 + page_offset 이다.
+[source]
+credit = "Emanuel Lasker, <i>Common Sense in Chess</i> (London: Bellairs &amp; Co., 1896)"
+link = "https://archive.org/details/kpbc.umk.pl.Magazyn_392_POWER_004_07_264926"
+page_link = "https://archive.org/details/kpbc.umk.pl.Magazyn_392_POWER_004_07_264926/page/n{n}/mode/1up"
+page_offset = -3
+label = "원문 스캔"
+show_pages = true
+
+[[output]]
+file = "common-sense-in-chess.html"
+title = "체스의 상식 — 라스커"
+first_page = 1
+last_page = 141
+chapters = [
+  "00-title.md",
+  "01-preface.md",
+  "02-lecture-1.md",
+  "03-lecture-2.md",
+  "04-lecture-3.md",
+  "05-lecture-4.md",
+  "06-lecture-5.md",
+  "07-lecture-6.md",
+  "08-lecture-7-8.md",
+  "09-lecture-9.md",
+  "10-lecture-10-12.md",
+  "11-colophon.md",
+]

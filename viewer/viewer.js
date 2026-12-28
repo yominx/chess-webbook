@@ -1,0 +1,206 @@
+
+(()=>{
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const LINES=JSON.parse(document.getElementById('lines').textContent);
+const OUTLINE=JSON.parse(document.getElementById('outline').textContent);
+const CHAPTERS=JSON.parse(document.getElementById('chapters').textContent);
+const META=JSON.parse(document.getElementById('bookmeta').textContent);
+const NP=META.np,root=document.documentElement,PK=META.key+'-page';
+const FILES=META.files||[{f:'',k:CHAPTERS0(),p0:1,p1:META.np}],ME=META.me||0,NCH=JSON.parse(document.getElementById('chapters').textContent).length;
+function CHAPTERS0(){return JSON.parse(document.getElementById('chapters').textContent).map((c,k)=>k)}
+function fileOfCh(k){return FILES.find(F=>F.k.includes(k))}
+function fileOfPage(n){let t=FILES[0];for(const F of FILES)if(F.p0<=n)t=F;return t}
+function away(F,hash){if(!F||F===FILES[ME])return false;location.href=F.f+(hash?'#'+hash:'');return true}
+let cur=null,flip=false,srcEl=null;
+const store={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
+
+// ---------- reading prefs ----------
+let fs=+store.get('wb-fs')||18,wide=store.get('wb-wide')=='1',textPref=store.get('wb-text')=='1';
+function applyPrefs(){root.style.setProperty('--fs',fs+'px');document.body.classList.toggle('wide',wide);$('#fsv').textContent=fs;
+ document.querySelectorAll('#segw button').forEach(b=>b.setAttribute('aria-pressed',(b.dataset.v=='w')==wide));
+ $('#txt').checked=textMode();$('#txt').disabled=root.classList.contains('tb-site')}
+// Text board when the user asks for it, or when the Text Board extension runs on this page
+// (its universal/CLI mode puts tb-site on <html> and hides every <svg>).
+const textMode=()=>textPref||root.classList.contains('tb-site');
+
+// ---------- chess ----------
+function parseFen(f){const b={};const r=f.split(' ')[0].split('/');for(let y=0;y<8;y++){let x=0;for(const c of r[y]){if(/\d/.test(c))x+=+c;else{b['abcdefgh'[x]+(8-y)]=c;x++}}}return b}
+function apply(b,u){if(u=='0000')return b;b={...b};const f=u.slice(0,2),t=u.slice(2,4),p=b[f];delete b[f];
+ if(p&&/[pP]/.test(p)&&f[0]!=t[0]&&!b[t]){delete b[t[0]+f[1]]}
+ if(p&&/[kK]/.test(p)&&Math.abs(f.charCodeAt(0)-t.charCodeAt(0))==2){const r=t[1];if(t[0]=='g'){b['f'+r]=b['h'+r];delete b['h'+r]}else{b['d'+r]=b['a'+r];delete b['a'+r]}}
+ b[t]=u.length>4?(p==p.toUpperCase()?u[4].toUpperCase():u[4]):p;return b}
+const SYM={K:'pK',Q:'pQ',R:'pR',B:'pB',N:'pN',P:'pP',k:'pk',q:'pq',r:'pr',b:'pb',n:'pn',p:'pp'};
+function svg(b,last,fl,coords,lab,draw){let s='<svg viewBox="0 0 360 360" xmlns="http://www.w3.org/2000/svg" role="img">';
+ for(let y=0;y<8;y++)for(let x=0;x<8;x++){const fx=fl?7-x:x,fy=fl?7-y:y,sq='abcdefgh'[fx]+(8-fy);const dark=(x+y)%2==1;
+  const hl=last&&(last.slice(0,2)==sq||last.slice(2,4)==sq);
+  s+=`<rect x="${x*45}" y="${y*45}" width="45" height="45" fill="${hl?(dark?'var(--hlD)':'var(--hlL)'):(dark?'var(--dk)':'var(--lt)')}"/>`;
+  if(b[sq])s+=`<use href="#${SYM[b[sq]]}" x="${x*45}" y="${y*45}" width="45" height="45"/>`;
+  if(lab&&lab[sq])s+=`<text x="${x*45+22.5}" y="${y*45+31}" text-anchor="middle" font-size="24" font-weight="700" fill="#191d1c" font-family="sans-serif">${esc(lab[sq])}</text>`;
+  if(coords){if(x==0)s+=`<text x="2.5" y="${y*45+11}" font-size="9.5" fill="${dark?'var(--lt)':'#4d6b65'}" font-family="sans-serif">${8-fy}</text>`;
+   if(y==7)s+=`<text x="${x*45+37.5}" y="356.5" font-size="9.5" fill="${dark?'var(--lt)':'#4d6b65'}" font-family="sans-serif">${'abcdefgh'[fx]}</text>`}}
+// marks drawn on otherwise empty teaching diagrams (도해 1 경계선, 도해 2 중앙): line / box / dot
+ if(draw&&draw.includes('line'))s+='<line x1="0" y1="180" x2="360" y2="180" stroke="#191d1c" stroke-width="4"/>';
+ if(draw&&draw.includes('box'))s+='<rect x="135" y="135" width="90" height="90" fill="none" stroke="#191d1c" stroke-width="4"/>';
+ if(draw&&draw.includes('dot'))s+='<circle cx="180" cy="180" r="7" fill="#191d1c"/>';
+ if(draw)s+=marks(draw,fl);
+ return s+'</svg>'}
+// general marks, square to square: l-a1-h8 line, a-d4-h8 arrow, r-c3-f6 outline, h-c3-f6 hatching, o-d4-2 circle (radius in squares)
+function marks(draw,fl){const P=q=>{const x='abcdefgh'.indexOf(q[0]),y=8-q[1];return[(fl?7-x:x)*45+22.5,(fl?7-y:y)*45+22.5]};let s='';
+ for(const d of draw){const [k,a,b]=d.split('-');if(!b)continue;const [x,y]=P(a);
+  if(k=='o'){s+=`<circle cx="${x}" cy="${y}" r="${b*45}" fill="none" stroke="#191d1c" stroke-width="2.5"/>`;continue}
+  const [u,v]=P(b);
+  if(k=='l'||k=='a')s+=`<line x1="${x}" y1="${y}" x2="${u}" y2="${v}" stroke="#191d1c" stroke-width="2.5"/>`;
+  if(k=='a'){const w=Math.atan2(v-y,u-x);s+=`<path d="M${[0,.42,-.42].map(e=>e?`${(u-13*Math.cos(w+e)).toFixed(1)} ${(v-13*Math.sin(w+e)).toFixed(1)}`:`${u} ${v}`).join('L')}Z" fill="#191d1c"/>`}
+  if(k=='r'||k=='h'){const X=Math.min(x,u)-22.5,Y=Math.min(y,v)-22.5,W=Math.abs(x-u)+45,H=Math.abs(y-v)+45;
+   if(k=='h'){let p='';for(let i=9;i<W;i+=9)p+=`M${X+i} ${Y}v${H}`;for(let i=9;i<H;i+=9)p+=`M${X} ${Y+i}h${W}`;s+=`<path d="${p}" stroke="#191d1c" stroke-width=".8" opacity=".55" fill="none"/>`}
+   else s+=`<rect x="${X}" y="${Y}" width="${W}" height="${H}" fill="none" stroke="#191d1c" stroke-width="2.5"/>`}}
+ return s}
+// Same position as a text grid: uppercase = white, lowercase = black (like the extension's board).
+function tboard(b,last,fl,coords,lab,draw){let s='<div class="tb" role="img" aria-label="텍스트 체스판">';
+ for(let y=0;y<8;y++)for(let x=0;x<8;x++){const fx=fl?7-x:x,fy=fl?7-y:y,sq='abcdefgh'[fx]+(8-fy);
+  const hl=last&&(last.slice(0,2)==sq||last.slice(2,4)==sq);const p=b[sq],l=lab&&lab[sq];
+  const cls=[hl?'h':'',p&&p==p.toLowerCase()?'b':'',l&&!p?'lab':'',draw&&draw.includes('line')&&fy==3?'ln':'',draw&&draw.includes('dot')&&sq=='d4'?'dt':''].filter(Boolean).join(' ');
+  // one outline around d4-e5: inset edges on the outer sides of the four squares
+  let st='';if(draw&&draw.includes('box')&&'de'.includes(sq[0])&&'45'.includes(sq[1])){const e=[];if(sq[1]=='5')e.push('inset 0 3px 0 #f3e3a0');if(sq[1]=='4')e.push('inset 0 -3px 0 #f3e3a0');if(sq[0]=='d')e.push('inset 3px 0 0 #f3e3a0');if(sq[0]=='e')e.push('inset -3px 0 0 #f3e3a0');st=` style="box-shadow:${e.join(',')}"`}
+  let c=l&&!p?esc(l):(p||'');
+  if(coords){if(x==0)c+=`<i class="r">${8-fy}</i>`;if(y==7)c+=`<i class="f">${'abcdefgh'[fx]}</i>`}
+  s+=`<span${cls?` class="${cls}"`:''}${st}>${c}</span>`}
+ return s+'</div>'}
+const boardHtml=(...a)=>textMode()?tboard(...a):svg(...a);
+function pos(L,i){if(!L.p)L.p=[parseFen(L.f)];while(L.p.length<=i)L.p.push(apply(L.p[L.p.length-1],L.m[L.p.length-1]));return L.p[i]}
+function numFor(L,k){const ply=L.n+k,mn=Math.floor(ply/2)+1;return ply%2?mn+'...':mn+'.'}
+
+// ---------- page of any element: the last page marker before it ----------
+const markers=[...document.querySelectorAll('.pg')];
+function pageOf(el){if(!el)return null;let lo=0,hi=markers.length-1,ans=null;
+ while(lo<=hi){const mid=(lo+hi)>>1,m=markers[mid];
+  if(m===el||m.compareDocumentPosition(el)&Node.DOCUMENT_POSITION_FOLLOWING){ans=+m.dataset.p;lo=mid+1}else hi=mid-1}
+ return ans}
+
+// ---------- board popup ----------
+const HB=52;
+let cw=+store.get('wb-cw')||0;
+function defaultCw(){return Math.round(Math.max(220,Math.min(320,innerHeight*.34)))}
+function fitCw(){// keep the whole card on screen: board + ~230px of header, buttons and move list
+ const maxW=Math.min(innerWidth,Math.max(220,innerHeight-HB-230+24));
+ const w=Math.max(200,Math.min(cw||defaultCw(),maxW,640));
+ root.style.setProperty('--cw',w+'px');document.body.classList.toggle('small-card',w<250);return w}
+function showBoard(li,i,el){const L=LINES[li];if(!L)return;i=Math.max(0,Math.min(i,L.m.length));cur={li,i};if(el)srcEl=el;
+ fitCw();
+ $('#board').innerHTML=boardHtml(pos(L,i),i?L.m[i-1]:null,flip,true);
+ $('#pmove').firstChild.textContent=i?numFor(L,i-1)+L.s[i-1]:'시작 국면';
+ const t=$('#pturn');const w=(L.n+i)%2==0;t.textContent=w?'백 차례':'흑 차례';t.className=w?'':'b';
+ $('#psub').textContent=L.t||'';
+ $('#b0').disabled=$('#b1').disabled=i==0;$('#b2').disabled=$('#b3').disabled=i==L.m.length;
+ $('#up').classList.toggle('show',L.u!=null);
+ let h='<span class="lab">수순</span>';for(let k=0;k<L.m.length;k++){const ply=L.n+k;if(ply%2==0||k==0)h+=` <i>${numFor(L,k)}</i>`;const ins=L.x&&L.x.includes(k);
+  h+=`<b data-k="${k+1}" class="${k+1==i?'on':''}${ins?' ins':''}"${ins?' title="본문에 적히지 않았지만 앞뒤 수순에 맞는 수가 이것뿐이라 넣었어요"':(L.m[k]=='0000'?' title="본문이 이 수를 건너뛰고 다음 수로 넘어가요"':'')}>${esc(L.s[k])}</b> `}
+ $('#list').innerHTML=L.m.length?h:'<span class="note">이 국면에서 이어지는 수가 본문에 없어요.</span>';
+ const on=$('#list b.on');if(on)on.scrollIntoView({block:'nearest'});
+ document.querySelectorAll('.mv.on').forEach(e=>e.classList.remove('on'));
+ const m=document.querySelector(`.mv[data-l="${li}"][data-i="${i}"]`)||null;if(m)m.classList.add('on');
+ const anchor=m||srcEl;const pg=pageOf(anchor);
+ $('#back').disabled=!anchor;$('#backp').textContent=pg?`본문 ${pg}쪽`:'';
+ const fx=$('#fxn');if(m&&m.dataset.fx){fx.textContent=`본문의 ${m.textContent}는 이 국면에서 둘 수 없어서 ${m.dataset.fx}로 읽었어요.`;fx.classList.add('show')}else fx.classList.remove('show');
+ $('#pop').classList.add('open')}
+function closePop(){$('#pop').classList.remove('open');document.querySelectorAll('.mv.on').forEach(e=>e.classList.remove('on'))}
+function resizeCard(w){cw=Math.round(w);store.set('wb-cw',cw);if(cur)showBoard(cur.li,cur.i);else fitCw()}
+$('#list').addEventListener('click',e=>{const k=e.target.dataset.k;if(k)showBoard(cur.li,+k)});
+$('#b0').onclick=()=>showBoard(cur.li,0);$('#b1').onclick=()=>showBoard(cur.li,cur.i-1);$('#b2').onclick=()=>showBoard(cur.li,cur.i+1);$('#b3').onclick=()=>showBoard(cur.li,1e9);
+$('#back').onclick=()=>{const m=document.querySelector('.mv.on')||srcEl;if(m)reveal(m)};
+$('#up').onclick=()=>{const L=LINES[cur.li];if(L.u!=null)showBoard(L.u[0],L.u[1])};
+$('#flip').onclick=()=>{flip=!flip;showBoard(cur.li,cur.i)};
+$('#zm').onclick=()=>resizeCard(fitCw()-40);$('#zp').onclick=()=>resizeCard(fitCw()+40);
+$('#x').onclick=closePop;
+// Drag the top-left grip. The card sits at the bottom right on wide screens (grows by the full
+// drag) and centered at the bottom on narrow ones (grows by twice the drag, once per side).
+(()=>{const g=$('#grip');let sx=0,sy=0,sw=0;
+ g.addEventListener('pointerdown',e=>{e.preventDefault();g.setPointerCapture(e.pointerId);sx=e.clientX;sy=e.clientY;sw=$('#card').offsetWidth});
+ g.addEventListener('pointermove',e=>{if(!g.hasPointerCapture(e.pointerId))return;const k=innerWidth>=960?1:2;
+  const d=Math.max((sx-e.clientX)*k,(sy-e.clientY));cw=Math.round(sw+d);fitCw()});
+ g.addEventListener('pointerup',e=>{if(g.hasPointerCapture(e.pointerId)){g.releasePointerCapture(e.pointerId);resizeCard(cw)}});
+})();
+
+// ---------- chapters ----------
+const chs={};document.querySelectorAll('.ch').forEach(c=>chs[+c.dataset.k]=c);
+let ci=-1,page=1;
+function drawFig(f){const lab={};(f.dataset.x||'').split(',').forEach(p=>{const [q,v]=p.split(':');if(v)lab[q]=v});
+ let bd=f.querySelector(':scope>.bd');if(!bd){bd=document.createElement('div');f.prepend(bd)}
+ bd.className='bd';bd.innerHTML=boardHtml(parseFen(f.dataset.f),null,false,true,lab,(f.dataset.draw||'').split(','));f.dataset.mode=textMode()?'t':'s'}
+function drawFigs(ch){const mode=textMode()?'t':'s';ch.querySelectorAll('figure.dg').forEach(f=>{if(f.dataset.mode!=mode)drawFig(f)})}
+document.querySelectorAll('figure.dg').forEach(f=>{const ph=document.createElement('div');ph.className='bd ph';f.prepend(ph)});
+function chNav(k){const nav=chs[k].querySelector('.chnav');if(nav.dataset.done)return;nav.dataset.done=1;
+ const b=(j,cls,lab)=>j<0||j>=NCH?'':`<button class="${cls}" data-go="${j}"><small>${lab}</small><b>${esc(CHAPTERS[j].t)}</b></button>`;
+ nav.innerHTML=b(k-1,'pv','◀ 이전 장')+b(k+1,'nx','다음 장 ▶')}
+function showCh(k,top){k=Math.max(0,Math.min(NCH-1,k));if(!chs[k]){away(fileOfCh(k),'ch'+k);return}if(k!=ci){
+ Object.entries(chs).forEach(([j,c])=>c.classList.toggle('on',+j==k));ci=k;drawFigs(chs[k]);chNav(k);
+ $('#chtitle').textContent=CHAPTERS[k].t;document.title=CHAPTERS[k].t+' — '+META.title;
+ $('#prev').disabled=k==0;$('#next').disabled=k==NCH-1}
+ if(top){scrollTo(0,0);setPage(CHAPTERS[k].p)}}
+function setPage(p){if(!p||p==page)return;page=p;$('#pgn').textContent=p;store.set(PK,p);history.replaceState(null,'','#p'+p)}
+function trackPage(){const ch=chs[ci];if(!ch)return;let p=+ch.dataset.p0;
+ for(const m of ch.querySelectorAll('.pg')){if(m.getBoundingClientRect().top<HB+80)p=+m.dataset.p;else break}
+ if(innerHeight+scrollY>=document.documentElement.scrollHeight-4){const all=ch.querySelectorAll('.pg');if(all.length)p=+all[all.length-1].dataset.p}
+ setPage(p)}
+let sq=false;addEventListener('scroll',()=>{if(sq)return;sq=true;requestAnimationFrame(()=>{sq=false;trackPage()})},{passive:true});
+function flash(el){el.classList.remove('flash');void el.offsetWidth;el.classList.add('flash')}
+function go(id,center){let el=document.getElementById(id);
+ if(!el){const mp=/^p(\d+)$/.exec(id),mc=/^ch(\d+)$/.exec(id);
+  if(mp){const n=+mp[1],F=fileOfPage(n);if(away(F,id))return true;let t=null;for(const m of markers){if(+m.dataset.p<=n)t=m}el=t}
+  else if(mc){if(away(fileOfCh(+mc[1]),id))return true}
+  else{const x=(META.xref||{})[id];if(x!=null&&away(FILES[x],id))return true;const o=OUTLINE.find(o=>o.h==id);if(o&&o.f!=null&&away(FILES[o.f],id))return true}}
+ if(!el)return false;if(/^ch\d+$/.test(id)&&el.classList.contains('ch')){showCh(+id.slice(2),true);return true}
+ const ch=el.closest('.ch');if(!ch)return false;
+ showCh(+ch.dataset.k,false);
+ if(/^p\d+$/.test(id)&&el.classList.contains('pg')){(el.closest('.pgb')||el).scrollIntoView({block:'start'});setPage(+id.slice(1))}
+ else{el.scrollIntoView({block:center?'center':'start'});flash(el);trackPage()}
+ return true}
+function reveal(el){const ch=el.closest('.ch');if(ch)showCh(+ch.dataset.k,false);el.scrollIntoView({block:'center'});flash(el)}
+
+// ---------- input ----------
+$('#prev').onclick=()=>showCh(ci-1,true);$('#next').onclick=()=>showCh(ci+1,true);
+$('#book').addEventListener('click',e=>{
+ const nb=e.target.closest('.chnav button');if(nb){showCh(+nb.dataset.go,true);return}
+ const mv=e.target.closest('.mv:not(.bad)');if(mv){e.preventDefault();showBoard(+mv.dataset.l,+mv.dataset.i,mv);return}
+ const a=e.target.closest('a[href^="#"]');if(a){e.preventDefault();go(a.getAttribute('href').slice(1),true);return}
+ const f=e.target.closest('figure.dg[data-l]');if(f){showBoard(+f.dataset.l,+f.dataset.i,f);return}});
+document.addEventListener('keydown',e=>{
+ if(e.target.matches('input')||e.altKey||e.ctrlKey||e.metaKey)return;
+ if($('#pop').classList.contains('open')){if(e.key=='ArrowRight'){showBoard(cur.li,cur.i+1);e.preventDefault();return}if(e.key=='ArrowLeft'){showBoard(cur.li,cur.i-1);e.preventDefault();return}if(e.key=='Escape'){closePop();return}}
+ if(e.key=='Escape'){closeToc();$('#jump').classList.remove('on');$('#prefs').classList.remove('on');return}
+ if(e.key=='ArrowRight'&&ci<NCH-1){showCh(ci+1,true);e.preventDefault()}
+ else if(e.key=='ArrowLeft'&&ci>0){showCh(ci-1,true);e.preventDefault()}});
+// jump
+$('#pgbtn').onclick=()=>{$('#prefs').classList.remove('on');const j=$('#jump');j.classList.toggle('on');if(j.classList.contains('on')){const i=$('#jin');i.value=page;i.select();i.focus()}};
+$('#jgo').onclick=()=>{const n=Math.max(1,Math.min(NP,+$('#jin').value|0));go('p'+n);$('#jump').classList.remove('on')};
+$('#jin').addEventListener('keydown',e=>{if(e.key=='Enter')$('#jgo').onclick();if(e.key=='Escape')$('#jump').classList.remove('on')});
+// prefs
+$('#prefbtn').onclick=()=>{$('#prefs').classList.toggle('on');$('#jump').classList.remove('on')};
+function keepSpot(fn){const m=markers.find(x=>x.dataset.p==page);fn();if(m)(m.closest('.pgb')||m).scrollIntoView({block:'start'})}
+$('#fsm').onclick=()=>keepSpot(()=>{fs=Math.max(14,fs-1);store.set('wb-fs',fs);applyPrefs()});
+$('#fsp').onclick=()=>keepSpot(()=>{fs=Math.min(26,fs+1);store.set('wb-fs',fs);applyPrefs()});
+$('#segw').onclick=e=>{const b=e.target.closest('button');if(!b)return;keepSpot(()=>{wide=b.dataset.v=='w';store.set('wb-wide',wide?'1':'0');applyPrefs()})};
+$('#txt').onchange=()=>{textPref=$('#txt').checked;store.set('wb-text',textPref?'1':'0');redrawBoards()};
+document.addEventListener('click',e=>{if(!e.target.closest('#prefs,#prefbtn'))$('#prefs').classList.remove('on');if(!e.target.closest('#jump,#pgbtn'))$('#jump').classList.remove('on')});
+addEventListener('resize',()=>{if($('#pop').classList.contains('open'))showBoard(cur.li,cur.i)});
+function redrawBoards(){applyPrefs();if(chs[ci])drawFigs(chs[ci]);if(cur&&$('#pop').classList.contains('open'))showBoard(cur.li,cur.i)}
+// The extension toggles its classes on <html> live (universal mode on/off without reload).
+let lastSite=root.classList.contains('tb-site');
+new MutationObserver(()=>{const s=root.classList.contains('tb-site');if(s!=lastSite){lastSite=s;redrawBoards()}}).observe(root,{attributes:true,attributeFilter:['class']});
+// toc
+const tl=$('#toc ol');tl.innerHTML=OUTLINE.map((o,k)=>`<li class="l${Math.min(o.l,2)}"><a href="#${o.h}" data-k="${k}"><span>${esc(o.t)}</span><i>${o.p}</i></a></li>`).join('');
+function openToc(){$('#toc').classList.add('on');$('#scrim').classList.add('on');let k=0;OUTLINE.forEach((o,i)=>{if(o.p<=page)k=i});
+ tl.querySelectorAll('a.cur').forEach(a=>a.classList.remove('cur'));const a=tl.querySelector(`a[data-k="${k}"]`);if(a){a.classList.add('cur');a.scrollIntoView({block:'center'})}}
+function closeToc(){$('#toc').classList.remove('on');$('#scrim').classList.remove('on')}
+$('#tocbtn').onclick=openToc;$('#tocx').onclick=closeToc;$('#scrim').onclick=closeToc;
+tl.addEventListener('click',e=>{const a=e.target.closest('a');if(!a)return;e.preventDefault();closeToc();go(a.getAttribute('href').slice(1))});
+addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(h&&h!='p'+page)go(h,true)});
+// start
+applyPrefs();
+const h=location.hash.slice(1);
+const F0=FILES[ME],first=Math.min(...F0.k);
+if(!(h&&go(h,true))){const p=+store.get(PK);if(!(p>=F0.p0&&p<=F0.p1&&go('p'+p)))showCh(first,true)}
+window.__book={go,showCh,get page(){return page},get chapter(){return ci}};
+})();
+

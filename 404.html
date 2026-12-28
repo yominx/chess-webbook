@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<title>페이지를 찾을 수 없습니다</title>
+<script>
+  // GitHub Pages에서 이전 판의 책갈피와 페이지 번호를 유지한다.
+  const match = location.pathname.match(/^\/(?:chess-webbook\/)?(my-system(?:-[23])?|chess-fundamentals)\.html$/);
+  if (match) {
+    location.replace("pages/" + match[1] + ".html" + location.search + location.hash);
+  }
+</script>
+<p>페이지를 찾을 수 없습니다. <a href="/chess-webbook/">책 목록으로 돌아가기</a></p>
+</html>

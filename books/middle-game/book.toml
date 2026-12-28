@@ -1,0 +1,45 @@
+title = "체스의 미들게임"
+description = "즈노스코보롭스키의 고전 The Middle Game in Chess를 한국어로. 본문의 수를 누르면 체스판이 열립니다."
+pages = 224
+# 독자의 읽던 위치를 저장하는 이름. 공개한 뒤에는 바꾸지 않는다.
+key = "mgc"
+# 문단마다 원서 쪽 번호를 기록하는지 여부
+page_attrs = true
+site = "https://yominx.github.io/chess-webbook/"
+og_image = "og-middle-game.png"
+og_alt = "체스의 미들게임 — 즈노스코보롭스키"
+
+# 각 장 끝에 표시하는 원문 출처
+[source]
+credit = "E. Znosko-Borovsky, <i>The Middle Game in Chess</i>, trans. J. du Mont, rev. P. W. Sergeant (London: G. Bell and Sons, 1922; 1930년 쇄)"
+link = "https://archive.org/details/middlegameinches00znos"
+page_link = "https://archive.org/details/middlegameinches00znos/page/n{n}/mode/1up"
+page_offset = 15
+label = "원서 스캔"
+show_pages = true
+
+[[output]]
+file = "middle-game.html"
+title = "체스의 미들게임 — 즈노스코보롭스키"
+first_page = 1
+last_page = 224
+chapters = [
+  "00-title.md",
+  "01-preface.md",
+  "02-elements.md",
+  "03-pieces.md",
+  "04-essentials.md",
+  "05-opening.md",
+  "06-general.md",
+  "07-plan.md",
+  "08-superior.md",
+  "09-inferior.md",
+  "10-equal.md",
+  "11-examples.md",
+  "12-manoeuvres.md",
+  "13-attack.md",
+  "14-defence.md",
+  "15-counter-battle.md",
+  "16-conclusion.md",
+  "17-colophon.md",
+]

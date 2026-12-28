@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>체스 고전 웹북</title>
-<meta name="description" content="『나의 시스템』과 『체스의 기초』를 한국어로. 수를 누르면 체스판이 열립니다.">
+<meta name="description" content="『나의 시스템』, 『체스의 기초』, 『체스의 상식』, 『나의 체스 인생』, 『체스의 미들게임』을 한국어로. 수를 누르면 체스판이 열립니다.">
 <style>
 :root{color-scheme:light dark;
 --bg:#f4f1ea;--paper:#fffefb;--ink:#191d1c;--mute:#5f6b67;--acc:#214f49;--line:#dfe3df;--chip:#edf3f1;
@@ -31,6 +31,10 @@ a.book:hover,a.book:focus-visible{border-color:var(--acc);transform:translateY(-
 .lvl b{display:inline-block;padding:3px 10px;border-radius:999px;background:var(--chip);color:var(--acc);font-weight:700;font-variant-numeric:tabular-nums}
 .lvl span{color:var(--mute)}
 .note{font-size:.82rem;color:var(--mute);margin:1.4em 0 0}
+.item{display:flex;flex-direction:column}
+.item .book{flex:1}
+.more{display:block;padding:12px 20px;font-size:.92rem;font-weight:600;color:var(--acc);text-decoration:none}
+.more:hover,.more:focus-visible{text-decoration:underline}
 .book .go{font-weight:600;font-size:.92rem;color:var(--acc)}
 footer{margin-top:2.5em;font-size:.85rem;color:var(--mute)}
 </style>
@@ -43,15 +47,15 @@ footer{margin-top:2.5em;font-size:.85rem;color:var(--mute)}
 <meta property="og:site_name" content="체스 고전 웹북">
 <meta property="og:url" content="https://yominx.github.io/chess-webbook/">
 <meta property="og:title" content="체스 고전 웹북">
-<meta property="og:description" content="『나의 시스템』과 『체스의 기초』를 한국어로. 수를 누르면 체스판이 열립니다.">
-<meta property="og:image" content="https://yominx.github.io/chess-webbook/og-index.png">
+<meta property="og:description" content="『나의 시스템』, 『체스의 기초』, 『체스의 상식』, 『나의 체스 인생』, 『체스의 미들게임』을 한국어로. 수를 누르면 체스판이 열립니다.">
+<meta property="og:image" content="https://yominx.github.io/chess-webbook/assets/og-index.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="체스 고전 웹북">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="체스 고전 웹북">
-<meta name="twitter:description" content="『나의 시스템』과 『체스의 기초』를 한국어로. 수를 누르면 체스판이 열립니다.">
-<meta name="twitter:image" content="https://yominx.github.io/chess-webbook/og-index.png">
+<meta name="twitter:description" content="『나의 시스템』, 『체스의 기초』, 『체스의 상식』, 『나의 체스 인생』, 『체스의 미들게임』을 한국어로. 수를 누르면 체스판이 열립니다.">
+<meta name="twitter:image" content="https://yominx.github.io/chess-webbook/assets/og-index.png">
 <!--/head-meta-->
 </head>
 <body>
@@ -61,25 +65,64 @@ footer{margin-top:2.5em;font-size:.85rem;color:var(--mute)}
 <p>퍼블릭 도메인 체스 고전을 한국어로 옮겼습니다. 본문의 수를 누르면 그 국면이 체스판으로 열립니다.</p>
 </header>
 <div class="books">
-<a class="book" href="my-system.html">
-<img class="mini" src="icon-512.png" alt="" aria-hidden="true">
+<div class="item">
+<a class="book" href="pages/my-system.html">
+<img class="mini" src="assets/icon-512.png" alt="" aria-hidden="true">
 <div><h2>나의 시스템</h2><p class="en">Mein System</p></div>
 <p class="by">아론 님조비치</p>
 <p class="desc">포지셔널 체스의 고전. 중앙, 오픈 파일, 7랭크, 통과한 폰, 봉쇄, 예방 수 등 요소와 포지셔널 플레이를 다룬다.</p>
 <p class="lvl"><span>권장 chess.com 래피드</span><b>1500 이상</b><span>중급 이상 · 전술 기본기를 갖춘 뒤</span></p>
 <span class="go">읽기 →</span>
 </a>
-<a class="book" href="chess-fundamentals.html">
-<img class="mini" src="icon-512.png" alt="" aria-hidden="true">
+<a class="more" href="pages/about-my-system.html">책 소개와 평가 →</a>
+</div>
+<div class="item">
+<a class="book" href="pages/chess-fundamentals.html">
+<img class="mini" src="assets/icon-512.png" alt="" aria-hidden="true">
 <div><h2>체스의 기초</h2><p class="en">Chess Fundamentals</p></div>
 <p class="by">호세 라울 카파블랑카</p>
 <p class="desc">엔드게임에서 출발해 미들게임과 오프닝의 원리를 익히는 입문서. 해설이 붙은 저자의 실전 14국을 함께 싣는다.</p>
 <p class="lvl"><span>권장 chess.com 래피드</span><b>800–1500</b><span>규칙을 알고 기본 메이트를 익힌 단계부터</span></p>
 <span class="go">읽기 →</span>
 </a>
+<a class="more" href="pages/about-chess-fundamentals.html">책 소개와 평가 →</a>
 </div>
-<p class="note">레이팅은 대략적인 기준입니다. 『체스의 기초』를 먼저 읽고 『나의 시스템』으로 넘어가는 순서를 권합니다.</p>
-<footer>원서는 모두 퍼블릭 도메인입니다. 기보는 대수 기보법으로 옮겼습니다.</footer>
+<div class="item">
+<a class="book" href="pages/common-sense-in-chess.html">
+<img class="mini" src="assets/icon-512.png" alt="" aria-hidden="true">
+<div><h2>체스의 상식</h2><p class="en">Common Sense in Chess</p></div>
+<p class="by">엠마누엘 라스커</p>
+<p class="desc">세계 챔피언의 열두 강연. 전개, 공격, 수비, 엔드게임을 몇 가지 규칙으로 줄이고 이름난 대국으로 확인한다.</p>
+<p class="lvl"><span>권장 chess.com 래피드</span><b>1000–1600</b><span>기본 메이트와 간단한 전술을 익힌 단계부터</span></p>
+<span class="go">읽기 →</span>
+</a>
+<a class="more" href="pages/about-common-sense-in-chess.html">책 소개와 평가 →</a>
+</div>
+<div class="item">
+<a class="book" href="pages/my-chess-career.html">
+<img class="mini" src="assets/icon-512.png" alt="" aria-hidden="true">
+<div><h2>나의 체스 인생</h2><p class="en">My Chess Career</p></div>
+<p class="by">호세 라울 카파블랑카</p>
+<p class="desc">네 살에 체스를 깨친 소년이 세계 최강의 도전자가 되기까지. 저자가 직접 고르고 해설한 대국 35판을 싣는다.</p>
+<p class="lvl"><span>권장 chess.com 래피드</span><b>1200 이상</b><span>대국을 따라가며 배우고 싶은 단계부터</span></p>
+<span class="go">읽기 →</span>
+</a>
+<a class="more" href="pages/about-my-chess-career.html">책 소개와 평가 →</a>
+</div>
+<div class="item">
+<a class="book" href="pages/middle-game.html">
+<img class="mini" src="assets/icon-512.png" alt="" aria-hidden="true">
+<div><h2>체스의 미들게임</h2><p class="en">The Middle Game in Chess</p></div>
+<p class="by">예브게니 즈노스코보롭스키</p>
+<p class="desc">힘, 공간, 시간으로 국면을 평가하고 계획을 세우는 법. 우세할 때, 불리할 때, 대등할 때를 나누어 실전 국면으로 따져 본다.</p>
+<p class="lvl"><span>권장 chess.com 래피드</span><b>1300 이상</b><span>오프닝 다음이 막막한 단계부터</span></p>
+<span class="go">읽기 →</span>
+</a>
+<a class="more" href="pages/about-middle-game.html">책 소개와 평가 →</a>
+</div>
+</div>
+<p class="note">레이팅은 대략적인 기준입니다. 『체스의 기초』, 『체스의 상식』, 『체스의 미들게임』, 『나의 시스템』 순서로 읽기를 권합니다. 『나의 체스 인생』은 그 사이 언제든 곁들여 읽기 좋습니다.</p>
+<footer>원문 출처는 각 장의 끝과 책 소개에 적었습니다. 기보는 대수 기보법으로 옮겼습니다.</footer>
 </main>
 </body>
 </html>

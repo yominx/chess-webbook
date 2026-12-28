@@ -1,0 +1,6 @@
+/* ---------- 나의 체스 인생: 성적표 ---------- */
+#book table.rec{border-collapse:collapse;margin:.6em auto 1.2em;font:.92em/1.6 var(--sans);font-variant-numeric:tabular-nums}
+#book table.rec th,#book table.rec td{padding:.25em .7em;border-bottom:1px solid var(--line);text-align:right}
+#book table.rec th:first-child,#book table.rec td:first-child{text-align:left}
+#book table.rec th{color:var(--mute);font-weight:500}
+@media (max-width:420px){#book table.rec th,#book table.rec td{padding:.25em .4em}}

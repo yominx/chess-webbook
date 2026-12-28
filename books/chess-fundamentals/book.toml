@@ -1,0 +1,46 @@
+title = "체스의 기초"
+description = "체스 입문의 고전을 한국어로. 본문의 수를 누르면 체스판이 열립니다."
+pages = 246
+# 독자의 읽던 위치를 저장하는 이름. 공개한 뒤에는 바꾸지 않는다.
+key = "cf"
+# 문단마다 원서 쪽 번호를 기록하는지 여부
+page_attrs = false
+site = "https://yominx.github.io/chess-webbook/"
+og_image = "og-chess-fundamentals.png"
+og_alt = "체스의 기초 — 카파블랑카"
+
+# 각 장 끝에 표시하는 원문 출처
+[source]
+credit = "José Raúl Capablanca, <i>Chess Fundamentals</i> (New York: Harcourt, Brace, 1921; 1934년 머리말 수록판)"
+link = "https://www.gutenberg.org/ebooks/33870"
+label = "영어 원문(Project Gutenberg)"
+show_pages = true
+
+[[output]]
+file = "chess-fundamentals.html"
+title = "체스의 기초 — 카파블랑카"
+first_page = 1
+last_page = 246
+chapters = [
+  "00-preface.md",  # 서문
+  "01-ch1.md",  # 제1장 — 기본 원리: 엔드게임, 미들게임, 오프닝
+  "02-ch2.md",  # 제2장 — 엔드게임의 원리 더 살펴보기
+  "03-ch3.md",  # 제3장 — 미들게임에서 승리 계획 세우기
+  "04-ch4.md",  # 제4장 — 일반 이론
+  "05-ch5.md",  # 제5장 — 엔드게임 전략
+  "06-ch6.md",  # 제6장 — 오프닝과 미들게임 더 보기
+  "07-game-01.md",  # 제1국 · 퀸스 갬빗 거절
+  "08-game-02.md",  # 제2국 · 퀸스 갬빗 거절
+  "09-game-03.md",  # 제3국 · 변칙 수비
+  "10-game-04.md",  # 제4국 · 프렌치 디펜스
+  "11-game-05.md",  # 제5국 · 루이 로페즈
+  "12-game-06.md",  # 제6국 · 프렌치 디펜스
+  "13-game-07.md",  # 제7국 · 루이 로페즈
+  "14-game-08.md",  # 제8국 · 센터 게임
+  "15-game-09.md",  # 제9국 · 퀸스 갬빗 거절
+  "16-game-10.md",  # 제10국 · 페트로프 디펜스
+  "17-game-11.md",  # 제11국 · 루이 로페즈
+  "18-game-12.md",  # 제12국 · 프렌치 디펜스
+  "19-game-13.md",  # 제13국 · 루이 로페즈
+  "20-game-14.md",  # 제14국 · 퀸스 갬빗 거절
+]

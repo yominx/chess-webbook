@@ -1,0 +1,68 @@
+title = "나의 시스템"
+description = "포지셔널 체스의 고전을 한국어로. 본문의 수를 누르면 체스판이 열립니다."
+pages = 496
+# 독자의 읽던 위치를 저장하는 이름. 공개한 뒤에는 바꾸지 않는다.
+key = "wb"
+# 문단마다 원서 쪽 번호를 기록하는지 여부
+page_attrs = true
+site = "https://yominx.github.io/chess-webbook/"
+og_image = "og-my-system.png"
+og_alt = "나의 시스템 — 님조비치"
+
+# 각 장 끝에 표시하는 원문 출처
+[source]
+credit = "Aaron Nimzowitsch, <i>Mein System</i> (Berlin: Bernhard Kagan, 1925–1927)"
+link = "https://nimzowitsch.net/mein-system.html"
+label = "독일어 전사본(nimzowitsch.net)"
+show_pages = false
+
+[[output]]
+file = "my-system.html"
+title = "나의 시스템 — 님조비치 (1/3)"
+first_page = 1
+last_page = 171
+chapters = [
+  "00-cover.md",  # 표지
+  "01-contents.md",  # 목차
+  "02-notes.md",  # 일러두기
+  "03-preface.md",  # 머리말
+  "04-part1.md",  # 제1부 기본 요소
+  "05-part1-ch1.md",  # 제1장 중앙과 전개
+  "06-part1-ch2.md",  # 제2장 룩의 오픈 파일
+  "07-part1-ch3.md",  # 제3장 7랭크와 8랭크
+  "08-part1-games.md",  # 처음 세 장의 예시 대국
+  "09-part1-ch4.md",  # 제4장 통과한 폰
+]
+
+[[output]]
+file = "my-system-2.html"
+title = "나의 시스템 — 님조비치 (2/3)"
+first_page = 172
+last_page = 341
+chapters = [
+  "10-part1-ch5.md",  # 제5장 교환
+  "11-part1-ch6.md",  # 제6장 엔드게임 전략의 요소
+  "12-part1-ch7.md",  # 제7장 핀에 걸린 말
+  "13-part1-ch8.md",  # 제8장 디스커버드 체크
+  "14-part1-ch9.md",  # 제9장 폰 사슬
+  "15-part2-ch1.md",  # 제2부 포지셔널 플레이
+]
+
+[[output]]
+file = "my-system-3.html"
+title = "나의 시스템 — 님조비치 (3/3)"
+first_page = 342
+last_page = 496
+chapters = [
+  "16-part2-ch2.md",  # 제2장 더블 폰과 억제
+  "17-part2-ch3.md",  # 제3장 고립 퀸 폰과 그 자손들
+  "18-part2-ch4.md",  # 제4장 강한 지점을 체계적으로 과잉보호하는 법과 약한 폰이나 지점을 없애는 법
+  "19-part2-ch5.md",  # 제5장 적의 약점을 겨냥한 기동. 양 날개에서의 합동 공격
+  "20-appendix-1.md",  # 추록 1911~1914년 체스 혁명의 역사에 관하여
+  "21-appendix-2.md",  # 2. 혁명적 명제들
+  "22-appendix-3.md",  # 3. 혁명적 이론이 혁명적 실전으로 옮겨지다. 관념적 퀸스 갬빗의 시조가 되는 대국
+  "23-appendix-4.md",  # 4. 그 밖의 역사적 싸움들
+  "24-appendix-5.md",  # 5. 1914년부터 1926년까지 체스 혁명의 확충과 발전
+  "25-diagram-index.md",  # 도해 찾아보기
+  "26-colophon.md",  # 판본과 출처
+]

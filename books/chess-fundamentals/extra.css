@@ -1,0 +1,17 @@
+/* ---------- Chess Fundamentals additions ---------- */
+.sp.title img.fr{width:min(62%,300px);border-radius:4px;box-shadow:0 6px 30px rgba(0,0,0,.18);margin-bottom:1em;filter:grayscale(1)}
+.sp.title p.sub{font:italic 1.05em var(--serif);color:var(--mute);margin:-.2em 0 .6em!important}
+.sp.note{margin:2em 0;padding:1em 1.2em;border:1px solid var(--line);border-radius:12px;background:var(--paper);font-size:.92em}
+.sp.note h3{margin-top:0!important}.sp.note p{text-indent:0!important;margin:.4em 0!important}
+#book p{margin:.15em 0}
+#book p.mvl{text-indent:0;margin:.5em 0 .5em 1em;font-family:var(--sans);font-size:.95em;line-height:1.9}
+table.sc{border-collapse:collapse;margin:.7em auto .9em;font:.98em/1.65 var(--sans);min-width:min(100%,17em)}
+table.sc caption{font:600 .85em var(--sans);color:var(--acc);text-align:left;padding-bottom:.2em}
+table.sc th{font-weight:500;color:var(--mute);text-align:right;padding:0 .7em 0 0;font-variant-numeric:tabular-nums;width:2.6em}
+table.sc td{padding:.05em .9em .05em 0;white-space:nowrap}
+table.sc td small{color:var(--mute);font-size:.82em}
+table.sc .cm{color:var(--mute)}
+table.sc tr:nth-child(even) td,table.sc tr:nth-child(even) th{background:color-mix(in srgb,var(--chip) 55%,transparent)}
+figure.dg{--w:19em}
+figure.dg figcaption .turn{font-size:.92em;margin-left:.2em}
+

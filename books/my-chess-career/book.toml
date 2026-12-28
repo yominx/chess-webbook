@@ -1,0 +1,40 @@
+title = "나의 체스 인생"
+description = "카파블랑카가 직접 쓴 성장기와 해설 대국 35판을 한국어로. 본문의 수를 누르면 체스판이 열립니다."
+pages = 188
+# 독자의 읽던 위치를 저장하는 이름. 공개한 뒤에는 바꾸지 않는다.
+key = "mcc"
+# 문단마다 원서 쪽 번호를 기록하는지 여부
+page_attrs = true
+site = "https://yominx.github.io/chess-webbook/"
+og_image = "og-my-chess-career.png"
+og_alt = "나의 체스 인생 — 카파블랑카"
+
+# 각 장 끝에 표시하는 원문 출처
+[source]
+credit = "J. R. Capablanca, <i>My Chess Career</i> (London: G. Bell and Sons; New York: Macmillan, 1920)"
+link = "https://archive.org/details/chessage-my-chess-career"
+label = "영어 원문(Chessage 공개판)"
+show_pages = true
+
+[[output]]
+file = "my-chess-career.html"
+title = "나의 체스 인생 — 카파블랑카"
+first_page = 1
+last_page = 188
+chapters = [
+  "00-title.md",
+  "01-preface.md",
+  "02-author-note.md",
+  "03-chapter-1.md",
+  "04-chapter-2.md",
+  "05-chapter-3.md",
+  "06-chapter-4.md",
+  "07-chapter-5.md",
+  "08-chapter-6.md",
+  "09-chapter-7.md",
+  "10-chapter-8.md",
+  "11-chapter-9.md",
+  "12-chapter-10.md",
+  "13-conclusion.md",
+  "14-colophon.md",
+]

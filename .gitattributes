@@ -1,0 +1,10 @@
+# 생성된 HTML은 줄바꿈을 바꾸지 않는다
+*.html -text
+viewer/template.html text eol=lf
+*.md text eol=lf
+*.json text eol=lf
+*.toml text eol=lf
+*.css text eol=lf
+*.js text eol=lf
+*.svg text eol=lf
+*.py text eol=lf
