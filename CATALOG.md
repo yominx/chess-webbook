@@ -14,6 +14,10 @@ chessage.com 사이트맵(2026년 12월 28일)에 나온 책 34종의 저작권 
 | My Chess Career | 카파블랑카(1942년 사망), 머리말 J. 뒤 몽(1956년 사망) | 1920년판 본문(1966년 도버판에 다시 실린 것). 체르네프의 새 글은 제외 |
 | The Middle Game in Chess | 즈노스코보롭스키(1954년 사망), 번역 J. 뒤 몽(1956년 사망), 교정 P. W. 서전트(1952년 사망) | 1922년 초판의 1930년 쇄 스캔. 1938년 이후 개정판은 쓰지 않음 |
 
+## 번역 중
+
+- 요한 베르거(1845–1933), 『엔드게임의 이론과 실제』. [1890년 독일어 초판 표제지](https://books.google.com/books?id=h1tAAAAAYAAJ&pg=PP11) · [하버드대 소장본](https://babel.hathitrust.org/cgi/pt?id=hvd.hn51ya) · [HathiTrust 권리 기록](https://catalog.hathitrust.org/api/volumes/full/oclc/4524921.json) (hvd.hn51ya, pd). 본문 416쪽 중 서론 일부(1–6쪽)와 제1부 개관과 §1–2(9–13쪽) 발췌. 서론 뒷부분과 §3 이후는 미수록.
+
 ## 다음 차례 (저자 기준으로 문제가 적어 보임)
 
 작업 순서대로입니다. 시작할 때 원본 스캔의 판본과 번역자를 확인합니다.

@@ -1,0 +1,23 @@
+title = "엔드게임의 이론과 실제"
+description = "요한 베르거의 1890년 독일어 초판 발췌. 서론의 일곱 국면과 퀸과 룩의 기본 메이트를 체스판에서 따라갑니다."
+pages = 13
+key = "berger1890"
+page_attrs = true
+site = "https://yominx.github.io/chess-webbook/"
+og_image = "og-index.png"
+og_alt = "체스 고전 웹북"
+
+[source]
+credit = "J. Berger, <i>Theorie und Praxis der Endspiele</i> (Leipzig: Veit &amp; Comp., 1890)"
+link = "https://books.google.com/books?id=h1tAAAAAYAAJ&pg=PP11"
+page_link = "https://books.google.com/books?id=h1tAAAAAYAAJ&pg=PA{n}"
+page_offset = 0
+label = "독일어 원문"
+show_pages = true
+
+[[output]]
+file = "endgames.html"
+title = "엔드게임의 이론과 실제 — 베르거 (발췌)"
+first_page = 1
+last_page = 13
+chapters = ["00-intro.md", "01-queen.md", "02-rook.md"]
