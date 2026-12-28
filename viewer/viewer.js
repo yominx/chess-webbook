@@ -118,13 +118,44 @@ $('#up').onclick=()=>{const L=LINES[cur.li];if(L.u!=null)showBoard(L.u[0],L.u[1]
 $('#flip').onclick=()=>{flip=!flip;showBoard(cur.li,cur.i)};
 $('#zm').onclick=()=>resizeCard(fitCw()-40);$('#zp').onclick=()=>resizeCard(fitCw()+40);
 $('#x').onclick=closePop;
-// Drag the top-left grip. The card sits at the bottom right on wide screens (grows by the full
-// drag) and centered at the bottom on narrow ones (grows by twice the drag, once per side).
-(()=>{const g=$('#grip');let sx=0,sy=0,sw=0;
- g.addEventListener('pointerdown',e=>{e.preventDefault();g.setPointerCapture(e.pointerId);sx=e.clientX;sy=e.clientY;sw=$('#card').offsetWidth});
- g.addEventListener('pointermove',e=>{if(!g.hasPointerCapture(e.pointerId))return;const k=innerWidth>=960?1:2;
-  const d=Math.max((sx-e.clientX)*k,(sy-e.clientY));cw=Math.round(sw+d);fitCw()});
- g.addEventListener('pointerup',e=>{if(g.hasPointerCapture(e.pointerId)){g.releasePointerCapture(e.pointerId);resizeCard(cw)}});
+// The board and title move the popup. Only the corner grip changes its size.
+(()=>{
+ const pop=$('#pop'),card=$('#card'),grip=$('#grip');
+ let drag=null;
+ function position(x,y){
+  pop.style.setProperty('--px',x+'px');
+  pop.style.setProperty('--py',y+'px');
+  pop.classList.add('floating');
+ }
+ card.addEventListener('pointerdown',e=>{
+  if(drag||!e.isPrimary||e.button!==0||!e.target.closest('#grip,#ptitle,#board'))return;
+  e.preventDefault();
+  const rect=card.getBoundingClientRect();
+  drag={id:e.pointerId,x:e.clientX,y:e.clientY,rect,resize:e.target===grip};
+  card.setPointerCapture(e.pointerId);
+  if(!drag.resize)card.classList.add('dragging');
+ });
+ card.addEventListener('pointermove',e=>{
+  if(drag?.id!==e.pointerId)return;
+  const dx=e.clientX-drag.x,dy=e.clientY-drag.y,r=drag.rect;
+  if(!drag.resize){
+   position(r.left+dx,r.top+dy);
+   return;
+  }
+  // A centered popup grows on both sides. A floating one keeps its opposite corner.
+  const floating=pop.classList.contains('floating');
+  const horizontal=-dx*(floating||innerWidth>=960?1:2);
+  cw=Math.round(r.width+(Math.abs(horizontal)>Math.abs(dy)?horizontal:-dy));
+  cw=fitCw();
+  if(floating)position(r.right-card.offsetWidth,r.bottom-card.offsetHeight);
+ });
+ card.addEventListener('lostpointercapture',e=>{
+  if(drag?.id!==e.pointerId)return;
+  const resize=drag.resize;
+  drag=null;
+  card.classList.remove('dragging');
+  if(resize)resizeCard(cw);
+ });
 })();
 
 // ---------- chapters ----------
