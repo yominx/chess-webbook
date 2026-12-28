@@ -45,14 +45,6 @@ footer{margin-top:2.5em;font-size:.85rem;color:var(--mute)}
 .support-links a:hover{border-color:var(--acc)}
 .support-links a:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
 .support[hidden],.support-links a[hidden]{display:none!important}
-.support-wallet{margin-top:14px;padding-top:12px;border-top:1px solid var(--line);font-size:.9rem}
-.support-wallet summary{cursor:pointer;font-weight:600;color:var(--acc)}
-.support-wallet summary:focus-visible,.support-wallet button:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
-.support-wallet p{margin:.65em 0 .45em}
-.support-address{display:block;padding:9px 11px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);font-size:.85rem;overflow-wrap:anywhere;user-select:all}
-.support-wallet button{padding:8px 12px;margin-top:8px;min-height:44px;border:1px solid var(--line);border-radius:8px;background:var(--chip);color:var(--acc);font:600 .85rem var(--sans);cursor:pointer}
-.support-wallet button:hover{border-color:var(--acc)}
-.support-copy-status{display:inline-block;margin-left:.5em;color:var(--mute);font-size:.82rem}
 </style>
 <!--head-meta-->
 <link rel="icon" type="image/png" sizes="32x32" href="data:image/png;base64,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">
@@ -168,33 +160,7 @@ footer{margin-top:2.5em;font-size:.85rem;color:var(--mute)}
 <a id="support-toonation" href="https://toon.at/donate/chessbook" target="_blank" rel="noopener noreferrer">투네이션으로 후원</a>
 <a id="support-github" href="https://github.com/sponsors/yominx" target="_blank" rel="noopener noreferrer">GitHub Sponsors로 후원</a>
 </div>
-<details class="support-wallet">
-<summary>테더(USDT)로 후원</summary>
-<p><strong>네트워크: Aptos (APT) 전용</strong><br>다른 네트워크로 전송하면 자금을 잃을 수 있으니 반드시 확인해 주세요.</p>
-<code id="support-usdt-address" class="support-address">0x966513b34a4fabc0e0ed04713facc089785add94b5c2bb767675559c5086dea9</code>
-<button type="button" id="copy-usdt" hidden>주소 복사</button><span id="copy-usdt-status" class="support-copy-status" role="status" aria-live="polite"></span>
-</details>
 </section>
-<script>
-(() => {
-  const address = document.getElementById("support-usdt-address");
-  const button = document.getElementById("copy-usdt");
-  const status = document.getElementById("copy-usdt-status");
-  button.hidden = false;
-  button.addEventListener("click", async () => {
-    try {
-      await navigator.clipboard.writeText(address.textContent.trim());
-      status.textContent = "주소를 복사했습니다.";
-    } catch {
-      const range = document.createRange();
-      range.selectNodeContents(address);
-      const selection = window.getSelection();
-      if (selection) { selection.removeAllRanges(); selection.addRange(range); }
-      status.textContent = "주소가 선택되었습니다. 직접 복사해 주세요.";
-    }
-  });
-})();
-</script>
 <footer>원문 출처는 각 장의 끝과 책 소개에 적었습니다. 기보는 대수 기보법으로 옮겼습니다.</footer>
 </main>
 </body>
