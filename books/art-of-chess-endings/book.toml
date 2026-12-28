@@ -1,0 +1,23 @@
+title = "체스의 기술: 엔드게임 편"
+description = "제임스 메이슨의 『체스의 기술』 제1부 1–165쪽. 오포지션과 폰부터 비숍, 나이트, 룩, 퀸까지 다양한 엔드게임을 체스판에서 따라갑니다."
+pages = 165
+key = "ace"
+page_attrs = true
+site = "https://yominx.github.io/chess-webbook/"
+og_image = "og-index.png"
+og_alt = "체스 고전 웹북"
+
+[source]
+credit = "James Mason, <i>The Art of Chess</i>, 4th ed., rev. (Philadelphia: David McKay, 1913), Book I"
+link = "https://archive.org/details/artofchess00maso"
+page_link = "https://archive.org/details/artofchess00maso/page/n{n}/mode/1up"
+page_offset = 19
+label = "원서 스캔"
+show_pages = true
+
+[[output]]
+file = "art-of-chess-endings.html"
+title = "체스의 기술: 엔드게임 편 — 메이슨"
+first_page = 1
+last_page = 165
+chapters = ["00-title.md", "01-opposition.md", "02-pawns.md", "03-minor-pieces.md", "04-rook-pawns.md", "05-rook-others.md", "06-queen.md"]
