@@ -19,10 +19,7 @@ const store={get(k){try{return localStorage.getItem(k)}catch(e){return null}},se
 let fs=+store.get('wb-fs')||18,wide=store.get('wb-wide')=='1',textPref=store.get('wb-text')=='1';
 function applyPrefs(){root.style.setProperty('--fs',fs+'px');document.body.classList.toggle('wide',wide);$('#fsv').textContent=fs;
  document.querySelectorAll('#segw button').forEach(b=>b.setAttribute('aria-pressed',(b.dataset.v=='w')==wide));
- $('#txt').checked=textMode();$('#txt').disabled=root.classList.contains('tb-site')}
-// Text board when the user asks for it, or when the Text Board extension runs on this page
-// (its universal/CLI mode puts tb-site on <html> and hides every <svg>).
-const textMode=()=>textPref||root.classList.contains('tb-site');
+ $('#txt').checked=textPref}
 
 // ---------- chess ----------
 function parseFen(f){const b={};const r=f.split(' ')[0].split('/');for(let y=0;y<8;y++){let x=0;for(const c of r[y]){if(/\d/.test(c))x+=+c;else{b['abcdefgh'[x]+(8-y)]=c;x++}}}return b}
@@ -56,7 +53,7 @@ function marks(draw,fl){const P=q=>{const x='abcdefgh'.indexOf(q[0]),y=8-q[1];re
    if(k=='h'){let p='';for(let i=9;i<W;i+=9)p+=`M${X+i} ${Y}v${H}`;for(let i=9;i<H;i+=9)p+=`M${X} ${Y+i}h${W}`;s+=`<path d="${p}" stroke="#191d1c" stroke-width=".8" opacity=".55" fill="none"/>`}
    else s+=`<rect x="${X}" y="${Y}" width="${W}" height="${H}" fill="none" stroke="#191d1c" stroke-width="2.5"/>`}}
  return s}
-// Same position as a text grid: uppercase = white, lowercase = black (like the extension's board).
+// Same position as a text grid: uppercase = white, lowercase = black.
 function tboard(b,last,fl,coords,lab,draw){let s='<div class="tb" role="img" aria-label="텍스트 체스판">';
  for(let y=0;y<8;y++)for(let x=0;x<8;x++){const fx=fl?7-x:x,fy=fl?7-y:y,sq='abcdefgh'[fx]+(8-fy);
   const hl=last&&(last.slice(0,2)==sq||last.slice(2,4)==sq);const p=b[sq],l=lab&&lab[sq];
@@ -67,7 +64,7 @@ function tboard(b,last,fl,coords,lab,draw){let s='<div class="tb" role="img" ari
   if(coords){if(x==0)c+=`<i class="r">${8-fy}</i>`;if(y==7)c+=`<i class="f">${'abcdefgh'[fx]}</i>`}
   s+=`<span${cls?` class="${cls}"`:''}${st}>${c}</span>`}
  return s+'</div>'}
-const boardHtml=(...a)=>textMode()?tboard(...a):svg(...a);
+const boardHtml=(...a)=>textPref?tboard(...a):svg(...a);
 function pos(L,i){if(!L.p)L.p=[parseFen(L.f)];while(L.p.length<=i)L.p.push(apply(L.p[L.p.length-1],L.m[L.p.length-1]));return L.p[i]}
 function numFor(L,k){const ply=L.n+k,mn=Math.floor(ply/2)+1;return ply%2?mn+'...':mn+'.'}
 
@@ -127,8 +124,8 @@ const chs={};document.querySelectorAll('.ch').forEach(c=>chs[+c.dataset.k]=c);
 let ci=-1,page=1;
 function drawFig(f){const lab={};(f.dataset.x||'').split(',').forEach(p=>{const [q,v]=p.split(':');if(v)lab[q]=v});
  let bd=f.querySelector(':scope>.bd');if(!bd){bd=document.createElement('div');f.prepend(bd)}
- bd.className='bd';bd.innerHTML=boardHtml(parseFen(f.dataset.f),null,false,true,lab,(f.dataset.draw||'').split(','));f.dataset.mode=textMode()?'t':'s'}
-function drawFigs(ch){const mode=textMode()?'t':'s';ch.querySelectorAll('figure.dg').forEach(f=>{if(f.dataset.mode!=mode)drawFig(f)})}
+ bd.className='bd';bd.innerHTML=boardHtml(parseFen(f.dataset.f),null,false,true,lab,(f.dataset.draw||'').split(','));f.dataset.mode=textPref?'t':'s'}
+function drawFigs(ch){const mode=textPref?'t':'s';ch.querySelectorAll('figure.dg').forEach(f=>{if(f.dataset.mode!=mode)drawFig(f)})}
 document.querySelectorAll('figure.dg').forEach(f=>{const ph=document.createElement('div');ph.className='bd ph';f.prepend(ph)});
 function chNav(k){const nav=chs[k].querySelector('.chnav');if(nav.dataset.done)return;nav.dataset.done=1;
  const b=(j,cls,lab)=>j<0||j>=NCH?'':`<button class="${cls}" data-go="${j}"><small>${lab}</small><b>${esc(CHAPTERS[j].t)}</b></button>`;
@@ -185,9 +182,6 @@ $('#txt').onchange=()=>{textPref=$('#txt').checked;store.set('wb-text',textPref?
 document.addEventListener('click',e=>{if(!e.target.closest('#prefs,#prefbtn'))$('#prefs').classList.remove('on');if(!e.target.closest('#jump,#pgbtn'))$('#jump').classList.remove('on')});
 addEventListener('resize',()=>{if($('#pop').classList.contains('open'))showBoard(cur.li,cur.i)});
 function redrawBoards(){applyPrefs();if(chs[ci])drawFigs(chs[ci]);if(cur&&$('#pop').classList.contains('open'))showBoard(cur.li,cur.i)}
-// The extension toggles its classes on <html> live (universal mode on/off without reload).
-let lastSite=root.classList.contains('tb-site');
-new MutationObserver(()=>{const s=root.classList.contains('tb-site');if(s!=lastSite){lastSite=s;redrawBoards()}}).observe(root,{attributes:true,attributeFilter:['class']});
 // toc
 const tl=$('#toc ol');tl.innerHTML=OUTLINE.map((o,k)=>`<li class="l${Math.min(o.l,2)}"><a href="#${o.h}" data-k="${k}"><span>${esc(o.t)}</span><i>${o.p}</i></a></li>`).join('');
 function openToc(){$('#toc').classList.add('on');$('#scrim').classList.add('on');let k=0;OUTLINE.forEach((o,i)=>{if(o.p<=page)k=i});

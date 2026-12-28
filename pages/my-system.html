@@ -85,7 +85,7 @@ figure.side>.bd{width:var(--w);flex:none}
 figure.side figcaption{text-align:left;margin:0;flex:1}
 @media (max-width:560px){figure.pair.first{margin-right:0}figure.pair{display:block;margin:.8em auto}figure.side{flex-direction:column}figure.side>.bd{width:min(100%,var(--w))}figure.side figcaption{text-align:center}}
 
-/* text board (Text Board extension look) */
+/* TextBoard */
 .tb{display:grid;grid-template-columns:repeat(8,1fr);grid-template-rows:repeat(8,1fr);aspect-ratio:1;background:#000;border-left:1px solid #4a4a4a;border-top:1px solid #4a4a4a;font-family:var(--mono);container-type:inline-size;width:100%}
 .tb>span{display:flex;align-items:center;justify-content:center;border-right:1px solid #4a4a4a;border-bottom:1px solid #4a4a4a;color:#fff;font-size:7cqw;line-height:1;position:relative}
 .tb>span.b{color:#9aa0a6}
@@ -189,10 +189,6 @@ body.small-card #list{display:none}
 @media (max-width:440px){#top h1{font-size:15px}#top button{min-width:38px}.tot{display:none}}
 @media print{#top,#pop,#toc,#scrim,#jump,#prefs,.chnav{display:none!important}.ch{display:block!important}#book{padding-top:0}}
 
-/* ---------- under the Text Board extension's universal / CLI mode (html.tb-site) ---------- */
-html.tb-site .mv.on{outline:2px solid #8ab4f8!important}
-html.tb-site .pgb::before,html.tb-site .pgb::after{border-color:#3a3a3a!important}
-
 #top a#home{min-width:44px;min-height:44px;border-radius:10px;font-size:20px;display:inline-flex;align-items:center;justify-content:center;color:inherit;text-decoration:none}
 #top a#home:hover,#top a#home:focus-visible{background:rgba(255,255,255,.14)}
 /* ---------- 장 끝의 원문 출처 ---------- */
@@ -234,7 +230,7 @@ html.tb-site .pgb::before,html.tb-site .pgb::after{border-color:#3a3a3a!importan
 <div id="prefs" role="dialog" aria-label="보기 설정">
 <div class="prow"><span>글자 크기</span><div class="step"><button id="fsm" aria-label="글자 작게">−</button><b id="fsv">18</b><button id="fsp" aria-label="글자 크게">+</button></div></div>
 <div class="prow"><span>본문 폭</span><div class="seg" id="segw"><button data-v="n">보통</button><button data-v="w">넓게</button></div></div>
-<label class="prow"><span>텍스트 보드<small>Text Board 확장의 universal mode 가 켜져 있으면 자동으로 켜져요</small></span><input type="checkbox" id="txt"></label>
+<label class="prow"><span>TextBoard · 보드 기물을 문자로 표시<small>백의 기물은 알파벳 대문자로, 흑의 기물은 소문자로 표시합니다.<br>그림 로딩이 부담될 때 사용하세요.</small></span><input type="checkbox" id="txt"></label>
 </div>
 <main id="book">
 <section class="ch" id="ch0" data-k="0" data-p0="1">
@@ -2108,10 +2104,7 @@ const store={get(k){try{return localStorage.getItem(k)}catch(e){return null}},se
 let fs=+store.get('wb-fs')||18,wide=store.get('wb-wide')=='1',textPref=store.get('wb-text')=='1';
 function applyPrefs(){root.style.setProperty('--fs',fs+'px');document.body.classList.toggle('wide',wide);$('#fsv').textContent=fs;
  document.querySelectorAll('#segw button').forEach(b=>b.setAttribute('aria-pressed',(b.dataset.v=='w')==wide));
- $('#txt').checked=textMode();$('#txt').disabled=root.classList.contains('tb-site')}
-// Text board when the user asks for it, or when the Text Board extension runs on this page
-// (its universal/CLI mode puts tb-site on <html> and hides every <svg>).
-const textMode=()=>textPref||root.classList.contains('tb-site');
+ $('#txt').checked=textPref}
 
 // ---------- chess ----------
 function parseFen(f){const b={};const r=f.split(' ')[0].split('/');for(let y=0;y<8;y++){let x=0;for(const c of r[y]){if(/\d/.test(c))x+=+c;else{b['abcdefgh'[x]+(8-y)]=c;x++}}}return b}
@@ -2145,7 +2138,7 @@ function marks(draw,fl){const P=q=>{const x='abcdefgh'.indexOf(q[0]),y=8-q[1];re
    if(k=='h'){let p='';for(let i=9;i<W;i+=9)p+=`M${X+i} ${Y}v${H}`;for(let i=9;i<H;i+=9)p+=`M${X} ${Y+i}h${W}`;s+=`<path d="${p}" stroke="#191d1c" stroke-width=".8" opacity=".55" fill="none"/>`}
    else s+=`<rect x="${X}" y="${Y}" width="${W}" height="${H}" fill="none" stroke="#191d1c" stroke-width="2.5"/>`}}
  return s}
-// Same position as a text grid: uppercase = white, lowercase = black (like the extension's board).
+// Same position as a text grid: uppercase = white, lowercase = black.
 function tboard(b,last,fl,coords,lab,draw){let s='<div class="tb" role="img" aria-label="텍스트 체스판">';
  for(let y=0;y<8;y++)for(let x=0;x<8;x++){const fx=fl?7-x:x,fy=fl?7-y:y,sq='abcdefgh'[fx]+(8-fy);
   const hl=last&&(last.slice(0,2)==sq||last.slice(2,4)==sq);const p=b[sq],l=lab&&lab[sq];
@@ -2156,7 +2149,7 @@ function tboard(b,last,fl,coords,lab,draw){let s='<div class="tb" role="img" ari
   if(coords){if(x==0)c+=`<i class="r">${8-fy}</i>`;if(y==7)c+=`<i class="f">${'abcdefgh'[fx]}</i>`}
   s+=`<span${cls?` class="${cls}"`:''}${st}>${c}</span>`}
  return s+'</div>'}
-const boardHtml=(...a)=>textMode()?tboard(...a):svg(...a);
+const boardHtml=(...a)=>textPref?tboard(...a):svg(...a);
 function pos(L,i){if(!L.p)L.p=[parseFen(L.f)];while(L.p.length<=i)L.p.push(apply(L.p[L.p.length-1],L.m[L.p.length-1]));return L.p[i]}
 function numFor(L,k){const ply=L.n+k,mn=Math.floor(ply/2)+1;return ply%2?mn+'...':mn+'.'}
 
@@ -2216,8 +2209,8 @@ const chs={};document.querySelectorAll('.ch').forEach(c=>chs[+c.dataset.k]=c);
 let ci=-1,page=1;
 function drawFig(f){const lab={};(f.dataset.x||'').split(',').forEach(p=>{const [q,v]=p.split(':');if(v)lab[q]=v});
  let bd=f.querySelector(':scope>.bd');if(!bd){bd=document.createElement('div');f.prepend(bd)}
- bd.className='bd';bd.innerHTML=boardHtml(parseFen(f.dataset.f),null,false,true,lab,(f.dataset.draw||'').split(','));f.dataset.mode=textMode()?'t':'s'}
-function drawFigs(ch){const mode=textMode()?'t':'s';ch.querySelectorAll('figure.dg').forEach(f=>{if(f.dataset.mode!=mode)drawFig(f)})}
+ bd.className='bd';bd.innerHTML=boardHtml(parseFen(f.dataset.f),null,false,true,lab,(f.dataset.draw||'').split(','));f.dataset.mode=textPref?'t':'s'}
+function drawFigs(ch){const mode=textPref?'t':'s';ch.querySelectorAll('figure.dg').forEach(f=>{if(f.dataset.mode!=mode)drawFig(f)})}
 document.querySelectorAll('figure.dg').forEach(f=>{const ph=document.createElement('div');ph.className='bd ph';f.prepend(ph)});
 function chNav(k){const nav=chs[k].querySelector('.chnav');if(nav.dataset.done)return;nav.dataset.done=1;
  const b=(j,cls,lab)=>j<0||j>=NCH?'':`<button class="${cls}" data-go="${j}"><small>${lab}</small><b>${esc(CHAPTERS[j].t)}</b></button>`;
@@ -2274,9 +2267,6 @@ $('#txt').onchange=()=>{textPref=$('#txt').checked;store.set('wb-text',textPref?
 document.addEventListener('click',e=>{if(!e.target.closest('#prefs,#prefbtn'))$('#prefs').classList.remove('on');if(!e.target.closest('#jump,#pgbtn'))$('#jump').classList.remove('on')});
 addEventListener('resize',()=>{if($('#pop').classList.contains('open'))showBoard(cur.li,cur.i)});
 function redrawBoards(){applyPrefs();if(chs[ci])drawFigs(chs[ci]);if(cur&&$('#pop').classList.contains('open'))showBoard(cur.li,cur.i)}
-// The extension toggles its classes on <html> live (universal mode on/off without reload).
-let lastSite=root.classList.contains('tb-site');
-new MutationObserver(()=>{const s=root.classList.contains('tb-site');if(s!=lastSite){lastSite=s;redrawBoards()}}).observe(root,{attributes:true,attributeFilter:['class']});
 // toc
 const tl=$('#toc ol');tl.innerHTML=OUTLINE.map((o,k)=>`<li class="l${Math.min(o.l,2)}"><a href="#${o.h}" data-k="${k}"><span>${esc(o.t)}</span><i>${o.p}</i></a></li>`).join('');
 function openToc(){$('#toc').classList.add('on');$('#scrim').classList.add('on');let k=0;OUTLINE.forEach((o,i)=>{if(o.p<=page)k=i});

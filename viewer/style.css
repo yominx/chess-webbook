@@ -74,7 +74,7 @@ figure.side>.bd{width:var(--w);flex:none}
 figure.side figcaption{text-align:left;margin:0;flex:1}
 @media (max-width:560px){figure.pair.first{margin-right:0}figure.pair{display:block;margin:.8em auto}figure.side{flex-direction:column}figure.side>.bd{width:min(100%,var(--w))}figure.side figcaption{text-align:center}}
 
-/* text board (Text Board extension look) */
+/* TextBoard */
 .tb{display:grid;grid-template-columns:repeat(8,1fr);grid-template-rows:repeat(8,1fr);aspect-ratio:1;background:#000;border-left:1px solid #4a4a4a;border-top:1px solid #4a4a4a;font-family:var(--mono);container-type:inline-size;width:100%}
 .tb>span{display:flex;align-items:center;justify-content:center;border-right:1px solid #4a4a4a;border-bottom:1px solid #4a4a4a;color:#fff;font-size:7cqw;line-height:1;position:relative}
 .tb>span.b{color:#9aa0a6}
@@ -177,10 +177,6 @@ a.toc:hover span{text-decoration:underline;text-decoration-color:var(--rule)}
 body.small-card #list{display:none}
 @media (max-width:440px){#top h1{font-size:15px}#top button{min-width:38px}.tot{display:none}}
 @media print{#top,#pop,#toc,#scrim,#jump,#prefs,.chnav{display:none!important}.ch{display:block!important}#book{padding-top:0}}
-
-/* ---------- under the Text Board extension's universal / CLI mode (html.tb-site) ---------- */
-html.tb-site .mv.on{outline:2px solid #8ab4f8!important}
-html.tb-site .pgb::before,html.tb-site .pgb::after{border-color:#3a3a3a!important}
 
 /* @book-css: books/책이름/extra.css 가 들어가는 자리 */
 #top a#home{min-width:44px;min-height:44px;border-radius:10px;font-size:20px;display:inline-flex;align-items:center;justify-content:center;color:inherit;text-decoration:none}
