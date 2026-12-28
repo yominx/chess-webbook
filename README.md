@@ -3,6 +3,12 @@
 체스 고전을 한국어로 읽는 웹북입니다. 본문의 수를 누르면 체스판이 열립니다.
 <https://yominx.github.io/chess-webbook/>
 
+## 체스 고전 번역 이어가기
+
+Codex에서 `$chess-translate 베르거 서론의 미수록 부분부터 순서대로 번역해 줘`처럼 요청합니다. 다른 에이전트는 [번역 스킬](.agents/skills/chess-translate/SKILL.md)을 열고 같은 절차를 따르면 됩니다.
+
+[문체·기보 안내](.agents/skills/chess-translate/references/style.md)에 용어집과 기보 생성 예시가 있습니다. 책별로 [인계 양식](.agents/skills/chess-translate/references/progress.md)을 복사해 [베르거 진행 기록](books/endgames/progress.md)처럼 미수록 구간과 검사 결과를 남깁니다.
+
 ## 고치는 방법
 
 1. `books/책이름/chapters/` 의 Markdown 파일을 고칩니다.
