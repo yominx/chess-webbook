@@ -2289,7 +2289,18 @@ let ci=-1,page=1;
 // 원문이 있는 장만 전환한다. 쪽과 도해 ID가 문서에 한 번만 나타나도록 본문을 교체한다.
 const editions=JSON.parse($('#editions').textContent);
 const language=$('#language'),langKey=META.key+'-language';
-let preferred=store.get(langKey)||'ko';
+// 위치 권한이나 외부 요청 없이 기기의 언어·지역과 시간대로 첫 표시 언어를 추정한다.
+function defaultLanguage(){
+ try{
+  const locale=new Intl.Locale(navigator.language);
+  if(locale.language==='ko'||locale.region==='KR')return 'ko';
+  if(Intl.DateTimeFormat().resolvedOptions().timeZone==='Asia/Seoul')return 'ko'
+ }catch{
+  if(/^ko(?:-|$)/i.test(navigator.language))return 'ko'
+ }
+ return 'en'
+}
+let preferred=store.get(langKey)||defaultLanguage();
 const languages=$('#languages'),options=[...languages.children];
 function highlightLanguage(option){
  for(const o of options)o.classList.toggle('active',o===option);
@@ -2365,12 +2376,14 @@ function applyLanguage(){
 function chooseLanguage(option){
  if(!option||option.getAttribute('aria-disabled')==='true')return;
  toggleLanguages(false);language.focus({preventScroll:true});
- if(option.dataset.value===language.value)return;
+ store.set(langKey,option.dataset.value);
+ if(preferred===option.dataset.value)return;
+ preferred=option.dataset.value;
  const ch=chs[ci],pos=page;
  const near=Array.from(ch.querySelectorAll('figure.dg')).find(f=>{
   const r=f.getBoundingClientRect();return r.top>=HB&&r.top<innerHeight/2
  });
- preferred=option.dataset.value;store.set(langKey,preferred);closePop();
+ closePop();
  applyLanguage();updateLanguage(ci);drawFigs(ch);
  const m=near&&document.getElementById(near.id)||ch.querySelector('#p'+pos);
  if(m)(m.closest('.pgb')||m).scrollIntoView({block:'start'});
