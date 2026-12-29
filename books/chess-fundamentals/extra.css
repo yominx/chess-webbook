@@ -8,7 +8,8 @@
 table.sc{border-collapse:collapse;margin:.7em auto .9em;font:.98em/1.65 var(--sans);min-width:min(100%,17em)}
 table.sc caption{font:600 .85em var(--sans);color:var(--acc);text-align:left;padding-bottom:.2em}
 table.sc th{font-weight:500;color:var(--mute);text-align:right;padding:0 .7em 0 0;font-variant-numeric:tabular-nums;width:2.6em}
-table.sc td{padding:.05em .9em .05em 0;white-space:nowrap}
+table.sc td{padding:.05em .9em .05em 0;white-space:normal}
+table.sc .mv{white-space:nowrap}
 table.sc td small{color:var(--mute);font-size:.82em}
 table.sc .cm{color:var(--mute)}
 table.sc tr:nth-child(even) td,table.sc tr:nth-child(even) th{background:color-mix(in srgb,var(--chip) 55%,transparent)}

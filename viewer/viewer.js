@@ -18,14 +18,15 @@ const store={get(k){try{return localStorage.getItem(k)}catch(e){return null}},se
 // ---------- reading prefs ----------
 const mobile=matchMedia('(max-width:767px), (max-width:959px) and (pointer:coarse)');
 const fontKey=()=>mobile.matches?'wb-fs-mobile':'wb-fs-desktop';
-const minFont=()=>mobile.matches?8:14;
+const MIN_FONT=8,MAX_FONT=40;
+const clampFont=value=>Math.max(MIN_FONT,Math.min(MAX_FONT,value));
 function readingSize(){
  const saved=Number(store.get(fontKey())||store.get('wb-fs'));
- return Math.max(minFont(),Math.min(26,saved||(mobile.matches?12:18)));
+ return clampFont(saved||(mobile.matches?12:18));
 }
 let fs=readingSize(),wide=store.get('wb-wide')=='1',textPref=store.get('wb-text')=='1';
 function applyPrefs(){root.style.setProperty('--fs',fs+'px');document.body.classList.toggle('wide',wide);$('#fsv').textContent=fs;
- $('#fsm').disabled=fs<=minFont();$('#fsp').disabled=fs>=26;
+ $('#fsm').disabled=fs<=MIN_FONT;$('#fsp').disabled=fs>=MAX_FONT;
  document.querySelectorAll('#segw button').forEach(b=>b.setAttribute('aria-pressed',(b.dataset.v=='w')==wide));
  $('#txt').checked=textPref}
 
@@ -215,7 +216,7 @@ $('#jin').addEventListener('keydown',e=>{if(e.key=='Enter')$('#jgo').onclick();i
 $('#prefbtn').onclick=()=>{$('#prefs').classList.toggle('on');$('#jump').classList.remove('on')};
 function keepSpot(fn){const m=markers.find(x=>x.dataset.p==page);fn();if(m)(m.closest('.pgb')||m).scrollIntoView({block:'start'})}
 function changeFont(step){keepSpot(()=>{
- fs=Math.max(minFont(),Math.min(26,fs+step));store.set(fontKey(),fs);applyPrefs()
+ fs=clampFont(fs+step);store.set(fontKey(),fs);applyPrefs()
 })}
 $('#fsm').onclick=()=>changeFont(-1);
 $('#fsp').onclick=()=>changeFont(1);

@@ -5,85 +5,89 @@ page = 122
 
 [[page 122]]
 
-## THIRD BOOK {#h13}
+## 제3부 {#h13}
 
-## THE COMBINATION {#h14}
+## 콤비네이션 {#h14}
 
-AFTER these researches which have been enriched by the work of many generations and varied minds and which, therefore, cannot be, as yet, homogeneous, we now turn to systematic investigation. This must not be a mosaic, heterogeneously composed though in every detail beautiful; it has to be a unit, made so by reason, the business of which is not beauty but truth. To this end we begin by illuminating a concept which has to throw light upon the modern period of Chess evolution.
+지금까지 살펴본 연구는 여러 세대에 걸쳐 저마다 생각이 다른 이들이 힘을 보태 풍성해졌다. 바로 그 때문에 아직 하나로 통일되지는 못했다. 이제는 체계적인 탐구로 넘어가자. 아무리 세부가 하나하나 아름다워도 서로 이질적인 조각을 모아 만든 모자이크여서는 안 된다. 이성의 힘으로 하나가 되어야 한다. 이성이 추구하는 바는 진리다. 이를 위해 먼저 체스가 근대에 들어 어떻게 발전했는지 밝혀 줄 개념 하나를 살펴보자.
 
-In every situation one easily discovers moves of violent, forceful and immediate effect. Their purpose is to produce a change in valuation, so as to humiliate that which is strong and to put into the foreground that which had been but slightly esteemed. Such moves are a Checkmate, the capture of a piece, the promotion of a Pawn, simultaneous attacks, Checks to King or Queen—in short, all moves which contain a menace sudden and brutal.
+어떤 국면에서든 격렬하고 강제력이 있으며 당장 효과가 나타나는 수는 쉽게 눈에 띈다. 그런 수의 목적은 가치 평가를 뒤집는 데 있다. 위세를 떨치던 것을 끌어내리고 대수롭지 않게 여기던 것을 전면에 내세운다. 체크메이트, 기물을 잡는 수, 폰의 승격, 동시 공격, 킹에 대한 체크나 퀸을 공격하는 수가 그렇다. 한마디로 느닷없이 사나운 위협을 가하는 모든 수다.
 
-Such violent moves are opposed by moves equally violent. Attack and parry and counter-attack form therefore a chain. If in this chain link joins link in simple sequence, it is called a “variation” or a “variant.” But the chain has often branches, connecting in points where two or more threats or parries continue the sequence. In that case, one speaks in the plural—“variations,” and usually of a “net” of variations.
+이런 격렬한 수에는 그에 못지않게 격렬한 수로 맞선다. 그리하여 공격과 방어와 반격이 사슬을 이룬다. 이 사슬에서 고리와 고리가 한 줄로 이어질 때 이를 ‘변형’이라 한다. 그러나 두 가지 이상의 위협이나 방어로 이어지는 지점에서 사슬이 여러 갈래로 나뉘는 일이 흔하다. 그러면 복수로 ‘변형들’이라 하고, 대개는 변형들이 이루는 ‘그물’이라고 한다.
 
-In his analysis of the position the Chess-player has to see through the nets of variants in order to ascertain whether or [[p123]] not by forceful moves the game may be brought at once to a conclusion. He makes these investigations often, he makes them always when the hostile forces have approached each other for mortal combat. Otherwise, he might let slip a favourable opportunity or fail in vigilance and lose thereby in a moment of inattention what he has gained in an hour of concentration. Nevertheless, ordinarily his work is merely prophylactic. Ordinarily, his labour remains a mere attempt, his investigation is ordinarily not made visible by his deed. The move that he chooses reflects none of his preparatory work because it is seldom that the net of variants contains a satisfactory solution.
+체스 플레이어는 국면을 분석할 때 강제력 있는 수로 당장 승부를 [[p123]]결정지을 수 있을지 알아내기 위해 이 변형의 그물을 꿰뚫어 보아야 한다. 이런 조사는 자주 해 보아야 하고, 양쪽 병력이 생사를 걸고 맞붙을 만큼 가까워졌을 때는 반드시 해야 한다. 자칫하면 좋은 기회를 놓치거나 경계를 게을리해 한 시간 동안 정신을 집중하여 얻은 것을 한순간의 부주의로 잃을 수 있다. 그래도 대개는 예방에 그친다. 들인 수고는 그저 시도로 끝나기 일쑤이고, 조사한 내용은 대개 실제로 둔 수에 드러나지 않는다. 변형의 그물 속에서 만족스러운 해답을 찾는 일이 드물어 막상 선택한 수에는 그 모든 준비의 흔적조차 남지 않는다.
 
-In the rare instances that the player can detect a variation or net of them which leads to a desirable issue by force, the totality of these variations and their logical connections, their structure, are named a “combination.” And he who follows in his play such a chain of moves is said to “make a combination.”
+드물게도 원하는 결과를 강제로 이끌어 내는 변형 하나나 변형의 그물을 발견할 때가 있다. 그때 이 변형들 전체와 그 논리적 연결, 곧 그 구조를 일컬어 **콤비네이션**이라 한다. 실전에서 이런 일련의 수를 두는 사람을 두고 ‘콤비네이션을 구사한다’고 한다.
 
-Let us elucidate this concept by a variety of examples.
+여러 가지 예로 이 개념을 밝혀 보자.
 
-::: board #n18
+::: board #n18 line=2001.0
 fen: 5rk1/3q1ppp/3p4/5PQ1/8/7P/6PK/8
-White to play.
+**도해 123** 백이 둘 차례
 :::
 
-White makes a combination consisting of but one variation. It starts with P—B6 threatening Mate. Only one parry is possible, P—Kt3. Hereupon Q—R6, a new threat of Mate which cannot be guarded, because neither Queen nor Rook can cover the point KKt2. Black has only the useless Q×RP ch to delay the Mate and is lost.
+백은 변형이 단 하나뿐인 콤비네이션을 구사한다. [1.f6](m:2001.1)으로 메이트를 위협하면서 시작한다. 막는 수는 [1...g6](m:2001.2)뿐이다. 그러자 [2.Qh6](m:2001.3)으로 새롭게 메이트를 위협한다. 흑은 퀸으로도 룩으로도 g7을 지킬 수 없어 이를 막지 못한다. 부질없이 [2...Qxh3+](m:2001.4)로 메이트를 늦출 수 있을 뿐 흑이 졌다.
 
-White, though the exchange behind, can force a win by a combination which has two variants. It begins with 1. [Kt—K7 ch](m:97.1). If Knight is captured Queen recaptures and White wins by superiority. And if 1. ———, K [[p124]] K—R; 2. [Q×RP ch](m:97.3), [K×Q](m:97.4); 3. [R—R3](m:97.5) Mate. This second variant embodies the “idea” of the combination, the sacrifice the Queen.
+백은 교환에서 손해를 본 상태지만 두 갈래 변형으로 이루어진 콤비네이션으로 승리를 강제할 수 있다. [1.Ne7+](m:97.1)로 시작한다. [나이트를 잡으면](m:2002.1) 백이 [퀸으로 되잡아](m:2002.2) 기물의 우세로 이긴다. 한편 흑이 킹을 [[p124]]피하면 다음과 같다.
 
 ::: board #n19 line=97.0
 fen: r2q1rk1/ppp2ppp/3p4/3N4/3PQ3/4R3/PPP2PPP/6K1
-White to play.
+**도해 124** 백이 둘 차례
 :::
+
+[1...Kh8](m:97.2) [2.Qxh7+](m:97.3) [Kxh7](m:97.4) [3.Rh3#](m:97.5) {.m}
+
+이 둘째 변형에 콤비네이션의 ‘착상’이 담겨 있다. 바로 퀸 희생이다.
 
 ::: board #n20 line=98.0
 fen: 5r1k/5rpp/4Q3/1q6/p7/P6P/1P2R1PK/4R3
-White to play.
+**도해 125** 백이 둘 차례
 :::
 
-White would here calculate the sequence of moves beginning with 1. [Q×R](m:98.1). If then 1. [R×Q](m:98.2); 2. [R—K8](m:98.3) forcing a Checkmate shortly. This is one variant, but there are others to be taken into consideration. Perhaps Black replies with a counter-thrust? 1. [Q—Kt ch](m:99.1); 2. K moves or P—Kt3. Thereupon 2. [R×Q](m:99.3). Now 3. [R—K8 ch](m:99.4). Here again the variation splits into two variants, either Q×R—which would be bad—and finally R—B, whereupon the calculation soon comes to an end. Shall White enter upon this course? The combination forces exchange of Rook and Queen. It depends upon his judgment whether he considers the combination worth making or not.
+여기서 백은 [1.Qxf7](m:98.1)로 시작하는 수순을 계산할 것이다. [1...Rxf7](m:98.2)이라면 [2.Re8+](m:98.3)로 곧 체크메이트를 강제한다. 이것이 한 갈래다. 그러나 따져 볼 다른 갈래도 있다. 흑이 혹시 반격으로 응수하지 않을까?
+
+[1...Qb8+](m:99.1)에 백은 킹을 움직이거나 [2.g3](m:99.2)로 둔다. 이어서 [2...Rxf7](m:99.3)에 [3.Re8+](m:99.4). 여기서 변형은 다시 두 갈래로 나뉜다. [3...Qxe8](m:2003.1)은 나쁘고, 마지막으로 [3...Rf8](m:2004.1)이 있는데 이쯤이면 계산은 곧 끝난다. 백은 이 길로 들어서야 할까? 이 콤비네이션은 룩과 퀸의 교환을 강제한다. 그럴 가치가 있다고 보느냐는 백의 판단에 달렸다.
 
 ::: board #n21 line=100.0
 fen: 8/3b2kp/4p1p1/pr1n4/N1N4P/1P4P1/1K3P2/3R4
-Yates. Capablanca to play.
+**도해 126** 카파블랑카(백)와 예이츠(흑). 백이 둘 차례
 :::
 
-White makes a combination by which he gains an important Pawn. 
+백은 콤비네이션으로 중요한 폰 하나를 따낸다.
 
 [[page 125]]
 
-::: moves
-1. | [Kt—B3](m:100.1) | [R—B4](m:100.2)
-2. | [Kt—K4](m:100.3) | [R—Kt4](m:100.4)
-3. | [Kt—Q6](m:100.5) | [R—B4](m:100.6)
-4. | [Kt—Kt7](m:100.7) | [R—Kt4](m:100.8)
-5. | [Kt(Kt7)×P](m:100.9) | 
-:::
+[1.Nc3](m:100.1) [Rc5](m:100.2) [2.Ne4](m:100.3) [Rb5](m:100.4) [3.Ned6](m:100.5) [Rc5](m:100.6) [4.Nb7](m:100.7) [Rb5](m:100.8) [5.Nbxa5](m:100.9) {.m}
 
 ::: board #n22 line=101.0
 fen: 7k/6p1/6P1/5n2/4q3/2B1R3/1P4P1/3Q3K
-Black to play.
+**도해 127** 흑이 둘 차례
 :::
 
-Black saves this apparently hopeless position by a combination
+흑은 가망 없어 보이는 이 국면을 콤비네이션으로 구해 낸다.[^05-1]
 
-::: moves
-1. | … | [Q×KtP ch](m:101.1)
-2. | [K×Q](m:101.2) | [Kt×R ch](m:101.3)
-3. | [K moves](m:101.4) | [Kt×Q](m:101.5)
-4. | [B—Q4](m:101.6) | [Kt×P](m:101.7)
-5. | [B×Kt](m:101.8) | 
-:::
+[1...Qxg2+](m:101.1) [2.Kxg2](m:101.2) [Nxe3+](m:101.3) [3.Kf3](m:101.4) [Nxd1](m:101.5) [4.Bd4](m:101.6) [Nxb2](m:101.7) [5.Bxb2](m:101.8) {.m}
 
-and White cannot drive the King out of the corner. The game ends in a Stalemate or a Draw.
+백은 킹을 구석에서 몰아낼 수 없다. 스테일메이트가 되거나 그 밖의 방식으로 무승부가 된다.
 
-Already these few instances prove that a combination must always have a “point,’ an “idea.” One may recognize this idea by the surprise which it causes the spectator and by the feeling of freedom which its conception gives to the player. The idea solves a riddle at one stroke.
+이 몇 가지 예만으로도 콤비네이션에는 언제나 ‘핵심’, 곧 ‘착상’이 있어야 한다는 사실이 드러난다. 구경하는 사람이 느끼는 놀라움과 그 수를 떠올린 사람이 맛보는 해방감으로 이 착상을 알아볼 수 있다. 착상 하나가 수수께끼를 단번에 풀어 버린다.
 
 ::: board #n23 line=102.0
 fen: 1q3r1k/6pp/8/4N3/8/1Q5P/6P1/7K
-White to play.
+**도해 128** 백이 둘 차례
 :::
 
-White sees easily that after 1. [Kt—B7 ch](m:102.1) the Rook must not capture the Knight and therefore the King is driven into the diagonal of the Queen. By moving the Knight the Queen Discovers Check, but since the Queen is attacked by the hostile Queen no Check of discovery would avail except a Double Check. 2. [Kt—R6](m:102.3), whereupon again K—R. So far so good, but how can White win? Certainly, after 3. [Kt—B7 ch](m:102.5) King must again move to Kt; this, however, leads only to a Draw by Perpetual Check—or no? Suddenly White grasps an idea and, delivered [[p126]] from the pain of laborious search, he jubilantly announces a Checkmate in four moves. The idea is to block the only square where the Black King could escape by offering a surprising sacrifice. 1. [Kt—B7 ch](m:102.1), [K—Kt](m:102.2); 2. [Kt—R6 ch](m:102.3), [K—R](m:102.4); 3. [Q—Kt8 ch](m:103.1), [R×Q](m:103.2) (forced); 4. [Kt—B7](m:103.3) Mates.
+[1.Nf7+](m:102.1)에 흑 룩이 나이트를 잡아서는 안 되므로 흑 킹이 백 퀸의 대각선으로 내몰린다는 것은 백도 쉽게 알아차린다. 나이트를 움직이면 퀸이 디스커버드 체크를 한다. 그러나 상대 퀸이 이쪽 퀸을 공격하고 있어서 더블 체크가 아니면 디스커버드 체크도 소용없다. [2.Nh6+](m:102.3)에 흑 킹은 다시 [2...Kh8](m:102.4)로 간다. 여기까지는 좋다. 그러나 어떻게 이길까? [3.Nf7+](m:102.5)라면 틀림없이 킹은 다시 g8로 가야 한다. 그래 봐야 퍼페추얼 체크로 무승부일 뿐이다. 정말 그럴까?
+
+문득 백의 머릿속에 착상이 떠오른다. 힘겨운 탐색의 고통에서 [[p126]]벗어난 백은 기쁨에 차서 네 수 만에 체크메이트라고 선언한다. 놀라운 희생을 제안해 흑 킹이 빠져나갈 단 하나의 칸을 틀어막는 것이 그 착상이다.
+
+[1.Nf7+](m:102.1) [Kg8](m:102.2) [2.Nh6+](m:102.3) [Kh8](m:102.4) [3.Qg8+](m:103.1) [Rxg8](m:103.2) (강제) [4.Nf7#](m:103.3) {.m}
+
+<a href="https://archive.org/details/bwb_S0-CIH-670/page/n151/mode/1up">원문 122–126쪽</a> {.sm}
+
+::: notes
+[^05-1]: 역주. 원서는 백의 셋째 수로 킹을 움직인다고만 했다. 재생 기보에서는 3.Kf3를 예로 들었다.
+:::
 
 ::: board #n24 line=104.0
 fen: 4r1k1/p1pb1ppp/Qbp1r3/8/1P6/2Pq1B2/3P1PPP/R1B2RK1

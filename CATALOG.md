@@ -18,7 +18,7 @@ chessage.com 사이트맵(2026년 12월 28일)에 나온 책 34종의 저작권 
 ## 번역 중
 
 - 제임스 메이슨(1849–1905), 『체스의 기술』 제2부 미들게임. 개정 레오폴트 호퍼(1913년 사망). [1913년 제4판](https://archive.org/details/artofchess00maso) 167–346쪽 중 167–194쪽 완료. 195쪽 이후는 미수록.
-- 엠마누엘 라스커(1868–1941), 『라스커의 체스 교본』. [1927년 뉴욕 더턴판](https://archive.org/details/bwb_S0-CIH-670). 95–374쪽은 영어 원문과 기보만 수록하고 번역은 미착수. 1–94쪽은 자리만 마련. 375쪽 색인 서문(H. R. 비글로)은 제외.
+- 엠마누엘 라스커(1868–1941), 『라스커의 체스 교본』. [1927년 뉴욕 더턴판](https://archive.org/details/bwb_S0-CIH-670). 두 서문과 1–126쪽 나이트의 네 수 메이트까지 한국어 번역. 이후 영어 원문과 재생 기보 수록. 375쪽 색인 서문(H. R. 비글로)은 제외.
 - 요한 베르거(1845–1933), 『엔드게임의 이론과 실제』. [1890년 독일어 초판 표제지](https://books.google.com/books?id=h1tAAAAAYAAJ&pg=PP11) · [하버드대 소장본](https://babel.hathitrust.org/cgi/pt?id=hvd.hn51ya) · [HathiTrust 권리 기록](https://catalog.hathitrust.org/api/volumes/full/oclc/4524921.json) (hvd.hn51ya, pd). 본문 416쪽 중 서론 일부(1–6쪽)와 제1부 개관과 §1–2(9–13쪽) 발췌. 서론 뒷부분과 §3 이후는 미수록.
 
 ## 다음 차례 (저자 기준으로 문제가 적어 보임)
