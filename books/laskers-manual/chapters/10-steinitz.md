@@ -37,11 +37,11 @@ Now let us turn back to Steinitz and let us demonstrate his revolutionary achiev
 
 Steinitz lived his youth in an age greatly impressed by two great personalities: Anderssen and Morphy. At that time everybody thought that victory in Chess was gained by ingenuity. Often had the Chess-world seen Anderssen produce an unexpected combination as if by magic and Morphy equally undertake a successful attack. Thereby the Chess-world had come to believe that these combinations, these formidable attacks had been created out of nothing by sudden, inexplicable intuitions. Also Steinitz, unquestionably, harboured the same belief for many years. The style he displayed in his youth makes this fact manifest. He usually played Gambits and had often to torture himself with very bad positions on that account, obviously under the illusion that such situations were the necessary accompaniment of an attack and that one was obliged to attack in order to wait and to hope for the sudden and inexplicable inspiration, no matter how great the cost. In this style he continued to play for a number of years, no different, by the way, from all of his contemporaries.
 
-The style with which Steinitz began his career was strange and narrow, [[p215]] but it was the style predominating in his time. To place one’s King in safety, to prepare an attack by slow degrees, to decline a proffered sacrifice were stratagems not well understood and even less esteemed. The play was wholly dominated by the feverish desire to make a rush against the hostile King and to this end furiously to assail the obstructions, regardless of the sacrifices required. An instance of many is the following game played by Steinitz, 1859, against the strongest Viennese master. White: C. Hampe. 1. [P—K4](m:2006.1), [P—K4](m:2006.2); 2. [Kt—QB3](m:2006.3), [Kt—KB3](m:2006.4); 3. [P—B4](m:2006.5). The KP is an obstruction, it has to be got out of the centre; hence, it is assailed from the wing. 3. [P—Q4](m:2006.6); 4. [KP×P](m:2006.7), [Kt×P](m:2006.8). Of course, [KP×P](m:2007.1) would have been simpler, but the Queen must at once get an outlet for a Check on R5. 5. [P×P](m:2006.9). Not 5. [Kt×Kt](m:2008.1), [Q×Kt](m:2008.2); 6. [P×P](m:2008.3); that would have been considered “dull.” 5. [Kt×Kt](m:2006.10); 6. [KtP×Kt](m:2006.11), [Q—R5 ch](m:2006.12); 7. [K—K2](m:2006.13). White won a Pawn, hence he could not resist——matter of honour—though the King have to wander. 7. [B—Kt5 ch](m:2006.14); 8. [Kt—B3](m:2006.15), [Kt—B3](m:2006.16); 9. [P—Q4](m:2006.17), [O—O—O](m:2006.18); 10. [B—Q2](m:2006.19), [B×Kt ch](m:2006.20); 11. [P×B](m:2006.21). If [K×B](m:2009.1) surely [R×QP](m:2009.2) had followed. 11.: [Kt×KP](m:2006.22); 12. [P×Kt](m:2006.23). The idea 12. [Q—K](m:2010.1) was repressed; such a move would have been considered shameful. 12. [B—B4](m:2006.24); 13. [Q—K](m:2006.25), [Q—B5 ch](m:2006.26); 14. [K—Q](m:2006.27), [Q×P](m:2006.28); 15. [R—QKt](m:2006.29), [Q×KBP ch](m:2006.30); 16. [Q—K2](m:2006.31), [R×B ch](m:2006.32). Embarras de richesse! 17. [K×R](m:2006.33), [R—Q ch](m:2006.34); 18. [K—B](m:2006.35), [B—R6 ch](m:2006.36); 19. [R—Kt2](m:2006.37), [Q—QB6](m:2006.38); 20. [B—R3 ch](m:2006.39). Hope springs eternally. 20. [K—Kt](m:2006.40); 21. [Q—Kt5](m:2006.41), [Q—Q7 ch](m:2006.42); 22. [K—Kt](m:2006.43), [Q—Q8 ch](m:2006.44); 23. [R×Q](m:2006.45), [R×R](m:2006.46) Mates. At that time Steinitz’s age was twenty-three years and it was natural and also beneficial that he learned from his environment and shared its prejudices.
+The style with which Steinitz began his career was strange and narrow, [[p215]] but it was the style predominating in his time. To place one’s King in safety, to prepare an attack by slow degrees, to decline a proffered sacrifice were stratagems not well understood and even less esteemed. The play was wholly dominated by the feverish desire to make a rush against the hostile King and to this end furiously to assail the obstructions, regardless of the sacrifices required. An instance of many is the following game played by Steinitz, 1859, against the strongest Viennese master. White: C. Hampe. 1. [e4](m:2006.1), [e5](m:2006.2); 2. [Nc3](m:2006.3), [Nf6](m:2006.4); 3. [f4](m:2006.5). The KP is an obstruction, it has to be got out of the centre; hence, it is assailed from the wing. 3. [d5](m:2006.6); 4. [exd5](m:2006.7), [Nxd5](m:2006.8). Of course, [exf4](m:2007.1) would have been simpler, but the Queen must at once get an outlet for a Check on R5. 5. [fxe5](m:2006.9). Not 5. [Nxd5](m:2008.1), [Qxd5](m:2008.2); 6. [fxe5](m:2008.3); that would have been considered “dull.” 5. [Nxc3](m:2006.10); 6. [bxc3](m:2006.11), [Qh4+](m:2006.12); 7. [Ke2](m:2006.13). White won a Pawn, hence he could not resist——matter of honour—though the King have to wander. 7. [Bg4+](m:2006.14); 8. [Nf3](m:2006.15), [Nc6](m:2006.16); 9. [d4](m:2006.17), [O-O-O](m:2006.18); 10. [Bd2](m:2006.19), [Bxf3+](m:2006.20); 11. [gxf3](m:2006.21). If [Kxf3](m:2009.1) surely [Rxd4](m:2009.2) had followed. 11.: [Nxe5](m:2006.22); 12. [dxe5](m:2006.23). The idea 12. [Qe1](m:2010.1) was repressed; such a move would have been considered shameful. 12. [Bc5](m:2006.24); 13. [Qe1](m:2006.25), [Qc4+](m:2006.26); 14. [Kd1](m:2006.27), [Qxc3](m:2006.28); 15. [Rb1](m:2006.29), [Qxf3+](m:2006.30); 16. [Qe2](m:2006.31), [Rxd2+](m:2006.32). Embarras de richesse! 17. [Kxd2](m:2006.33), [Rd8+](m:2006.34); 18. [Kc1](m:2006.35), [Ba3+](m:2006.36); 19. [Rb2](m:2006.37), [Qc3](m:2006.38); 20. [Bh3+](m:2006.39). Hope springs eternally. 20. [Kb8](m:2006.40); 21. [Qb5](m:2006.41), [Qd2+](m:2006.42); 22. [Kb1](m:2006.43), [Qd1+](m:2006.44); 23. [Rxd1](m:2006.45), [Rxd1#](m:2006.46) Mates. At that time Steinitz’s age was twenty-three years and it was natural and also beneficial that he learned from his environment and shared its prejudices.
 
-Three years after Steinitz is in London. In the tournament he meets Anderssen who counts forty-four years. White: Anderssen. 1. [P—K4](m:338.1), [P—K4](m:338.2); 2. [Kt—KB3](m:338.3), [Kt—QB3](m:338.4); 3. [B—Kt5](m:338.5). The mature master chooses a firm opening. 3. [Kt—B3](m:338.6); [[p216]] 4. [O—O](m:338.7), [Kt×P](m:338.8); 5. [P—Q4](m:338.9), [B—K2](m:338.10); 6. [P—Q5](m:338.11). The attack starts on its way. 6. [Kt—Kt](m:338.12). Better the counter-thrust Kt—Q3; to be followed up with P—K5. 7. [Kt×P](m:338.13), Castles; 8. [R—K](m:338.15), [Kt—KB3](m:338.16); 9. [Kt—QB3](m:338.17), [P—Q3](m:338.18); 10. [Kt—B3](m:338.19), [P—B3](m:338.20); 11. [B—R4](m:338.21), [B—Kt5](m:338.22); 12. [Q—K2](m:338.23), [B×Kt](m:338.24); 13. [P×B](m:338.25). One of the Kings is exposed. 13. [R—K](m:338.26); 14. [B—KKt5](m:338.27), [P—QKt4](m:338.28); 15. [B×Kt](m:338.29), [P×B](m:338.30). Now the other one also. 16. [P×P](m:338.31), [P×B](m:338.32); 17. [P—B7](m:338.33), [Q—Q2](m:338.34). White has been able to make a pretty, pointed combination. Black should not have rushed out with the QB pursuing an illusory attack against the King but should have played P—QR3 to threaten P—QKt4 and thus to free his cramped position. 18. [P×Kt](m:338.35) Queens, QR×Q; 19. [Kt—Q5](m:338.37), [K—B](m:338.38); 20. [Q—K3](m:338.39), [K—Kt2](m:338.40). Now White could have won with ease by 21. [K—R](m:338.41) and occupying the KKt file —all would have been over—but there is a piece to be captured and no combination in sight—or should there be one? 21. [Kt×B](m:339.1), [R—Kt4!](m:339.2) There is! Black threatens R—K4. 22. [Kt—B5 ch?](m:339.3) A bad move of violence! With 22. [P—KB4](m:340.1), [K—B](m:340.2); 23. [P—QB4](m:340.3), [R×P?](m:340.4); 24. P—B5 or 23. [R—KR4](m:341.1); 24. [Q—KB3](m:341.2), [R—R6](m:341.3); 25. [Q—Kt2](m:341.4) White could have retained his advantage, but the last move of Steinitz excited his adversary. 22. ——— [R×Kt](m:339.4). Now the Rook cannot be captured because of R—Kt4 ch followed by Q—R6. 23. [Q—Q3](m:339.5), [R(K)—K4](m:339.6); 24. [K—R](m:339.7), [R—B5](m:339.8); 25. [R—Kt ch](m:339.9), [R—Kt4](m:339.10); 26. [R—Kt3](m:339.11), [Q—B4?](m:339.12) Why Black here should have proposed to exchange Queens is explicable only from the supposition that he looked out for some violent, some forcing move. The natural move was Q—B3; 27. [Q×Q](m:339.13). Now White has obviously the best of it, all of the Black Pawns being weak. Moreover, Steinitz did not defend patiently and thus failed to make use of the slender opportunities he had. White won the Ending with ease.
+Three years after Steinitz is in London. In the tournament he meets Anderssen who counts forty-four years. White: Anderssen. 1. [e4](m:338.1), [e5](m:338.2); 2. [Nf3](m:338.3), [Nc6](m:338.4); 3. [Bb5](m:338.5). The mature master chooses a firm opening. 3. [Nf6](m:338.6); [[p216]] 4. [O-O](m:338.7), [Nxe4](m:338.8); 5. [d4](m:338.9), [Be7](m:338.10); 6. [d5](m:338.11). The attack starts on its way. 6. [Nb8](m:338.12). Better the counter-thrust Kt—Q3; to be followed up with P—K5. 7. [Nxe5](m:338.13), Castles; 8. [Re1](m:338.15), [Nf6](m:338.16); 9. [Nc3](m:338.17), [d6](m:338.18); 10. [Nf3](m:338.19), [c6](m:338.20); 11. [Ba4](m:338.21), [Bg4](m:338.22); 12. [Qe2](m:338.23), [Bxf3](m:338.24); 13. [gxf3](m:338.25). One of the Kings is exposed. 13. [Re8](m:338.26); 14. [Bg5](m:338.27), [b5](m:338.28); 15. [Bxf6](m:338.29), [gxf6](m:338.30). Now the other one also. 16. [dxc6](m:338.31), [bxa4](m:338.32); 17. [c7](m:338.33), [Qd7](m:338.34). White has been able to make a pretty, pointed combination. Black should not have rushed out with the QB pursuing an illusory attack against the King but should have played P—QR3 to threaten P—QKt4 and thus to free his cramped position. 18. [cxb8=Q](m:338.35) Queens, QR×Q; 19. [Nd5](m:338.37), [Kf8](m:338.38); 20. [Qe3](m:338.39), [Kg7](m:338.40). Now White could have won with ease by 21. [Kh1](m:338.41) and occupying the KKt file —all would have been over—but there is a piece to be captured and no combination in sight—or should there be one? 21. [Nxe7](m:339.1), [Rb5!](m:339.2) There is! Black threatens R—K4. 22. [Nf5+?](m:339.3) A bad move of violence! With 22. [f4](m:340.1), [Kf8](m:340.2); 23. [c4](m:340.3), [Rxb2?](m:340.4); 24. P—B5 or 23. [Rh5](m:341.1); 24. [Qf3](m:341.2), [Rh3](m:341.3); 25. [Qg2](m:341.4) White could have retained his advantage, but the last move of Steinitz excited his adversary. 22. ——— [Rxf5](m:339.4). Now the Rook cannot be captured because of R—Kt4 ch followed by Q—R6. 23. [Qd3](m:339.5), [Ree5](m:339.6); 24. [Kh1](m:339.7), [Rf4](m:339.8); 25. [Rg1+](m:339.9), [Rg5](m:339.10); 26. [Rg3](m:339.11), [Qf5?](m:339.12) Why Black here should have proposed to exchange Queens is explicable only from the supposition that he looked out for some violent, some forcing move. The natural move was Q—B3; 27. [Qxf5](m:339.13). Now White has obviously the best of it, all of the Black Pawns being weak. Moreover, Steinitz did not defend patiently and thus failed to make use of the slender opportunities he had. White won the Ending with ease.
 
-In London Steinitz acquired a knowledge of the Closed Openings: French, Sicilian, QP, the Scandinavian game, etc. The school of Gambits in [[p217]] Vienna had taught him games of the following type. White: Steinitz; Black: Green. 1. [P—K4](m:343.1), [P—K4](m:343.2); 2. [P—KB4](m:343.3), [P×P](m:343.4); 3. [Kt—KB3](m:343.5), [P—KKt4](m:343.6); 4. [P—KR4](m:343.7), [P—Kt5](m:343.8); 5. [Kt—K5](m:343.9), [Kt—KB3](m:343.10); 6. [B—B4](m:343.11), [P—Q4](m:343.12); 7. [P×P](m:343.13), [B—Q3](m:343.14); 8. [P—Q4](m:343.15), [Q—K2](m:343.16); 9. [O—O](m:343.17), [Kt—R4](m:343.18); 10. [R—K](m:343.19), [O—O](m:343.20); 11. [Kt—Kt6](m:343.21), [Q—B3](m:343.22); 12. [Kt×R](m:343.23), [K×Kt](m:343.24); 13. [P—B3](m:343.25), [Q×P](m:343.26). Now, after only thirteen moves, the White King, clothed with one White Pawn, faces a whole army. 14. [Kt—Q2](m:343.27), [P—B6](m:343.28); 15. [Kt×P](m:343.29), [P×Kt](m:343.30); 16. [B—R6 ch](m:343.31), [Kt—Kt2](m:343.32); 17. [B×Kt ch](m:343.33), [K×B](m:343.34); 18. [Q×P](m:343.35), [B—KKt5](m:343.36); 19. [Q—K3](m:343.37), [B—Kt6](m:343.38). In the heat of the fight Black entirely forgets to get his QKt out, though he would then win in a canter. The eyes of the contestants seem tyrannically attracted by the opposing King. 20. [B—K2](m:343.39), [Q—R7 ch](m:343.40); 21. [K—B](m:343.41), [Q—R8 ch](m:343.42); 22. [Q—Kt](m:343.43), [Q×Q ch](m:343.44); 23. [K×Q](m:343.45). White breathes again. 23. ——— [B×R](m:343.46); 24. [B×B](m:343.47), [B—Kt6](m:343.48); 25. [B—B8](m:343.49), [Kt—R3](m:343.50). A blunder! The QRP should have moved, White would then have had no more than two Pawns for the piece 26. [B×P](m:343.51), [R—QKt](m:343.52); 27. [B×Kt](m:343.53), [R×P](m:343.54); 28. [B—B4](m:343.55). Black has still a strong position and should attempt R—QB7 but gave the game up as Drawn, presumably because the continuation would have been “dull.” Had he chosen a firm Opening, Steinitz would have annihilated such opponents. Compare with the above his fine game against Mongredien. White: Steinitz. 1. [P—K4](m:344.1), [P—Q4](m:344.2); 2. [P×P](m:344.3), [Q×P](m:344.4). Fortunately, White now can attack without jeopardizing his King. 3. [Kt—QB3](m:344.5), [Q—Q](m:344.6); 4. [P—Q4](m:344.7), [P—K3](m:344.8); 5. [Kt—B3](m:344.9), [Kt—KB3](m:344.10); 6. [B—Q3](m:344.11), [B—K2](m:344.12); 7. [O—O](m:344.13), [O—O](m:344.14); 8. [B—K3](m:344.15), [P—QKt3](m:344.16); 9. [Kt—K5](m:344.17), [B—Kt2](m:344.18); 10. [P—B4](m:344.19), [QKt—Q2](m:344.20); 11. [Q—K2](m:344.21), [Kt—Q4](m:344.22); 12. [Kt×Kt](m:344.23), [P×Kt](m:344.24); 13. [R—B3](m:344.25), [P—KB4](m:344.26); 14. [R—R3](m:344.27), [P—Kt3](m:344.28); 15. [P—KKt4](m:344.29). That is vigorous and enterprising play. 15. ——— [P×P](m:344.30); 16. [R×P](m:344.31). Also, thus combinations arise. 16. [Kt×Kt](m:344.32); 17. [BP×Kt](m:344.33), [K×R](m:344.34); 18. [Q×P](m:344.35), [R—KKt](m:344.36); 19. [Q—R5 ch](m:344.37), [K—Kt2](m:344.38); 20. [Q—R6 ch](m:344.39), [K—B2](m:344.40); 21. [Q—R7 ch](m:344.41), [K—K3](m:344.42); 22. [Q—R3 ch](m:344.43), [[p218]] K—B2; 23. [R—B ch](m:344.45), [K—K](m:344.46); 24. [Q—K6](m:344.47), [R—Kt2](m:344.48); 25. [B—Kt5](m:344.49), [Q—Q2](m:344.50); 26. [B×P ch](m:344.51), [R×B](m:344.52); 27. [Q×B ch](m:344.53), [K—Q](m:344.54); 28. [R—B8 ch](m:344.55), [Q—K](m:344.56); 29. [Q×Q](m:344.57) Mates.
+In London Steinitz acquired a knowledge of the Closed Openings: French, Sicilian, QP, the Scandinavian game, etc. The school of Gambits in [[p217]] Vienna had taught him games of the following type. White: Steinitz; Black: Green. 1. [e4](m:343.1), [e5](m:343.2); 2. [f4](m:343.3), [exf4](m:343.4); 3. [Nf3](m:343.5), [g5](m:343.6); 4. [h4](m:343.7), [g4](m:343.8); 5. [Ne5](m:343.9), [Nf6](m:343.10); 6. [Bc4](m:343.11), [d5](m:343.12); 7. [exd5](m:343.13), [Bd6](m:343.14); 8. [d4](m:343.15), [Qe7](m:343.16); 9. [O-O](m:343.17), [Nh5](m:343.18); 10. [Re1](m:343.19), [O-O](m:343.20); 11. [Ng6](m:343.21), [Qf6](m:343.22); 12. [Nxf8](m:343.23), [Kxf8](m:343.24); 13. [c3](m:343.25), [Qxh4](m:343.26). Now, after only thirteen moves, the White King, clothed with one White Pawn, faces a whole army. 14. [Nd2](m:343.27), [f3](m:343.28); 15. [Nxf3](m:343.29), [gxf3](m:343.30); 16. [Bh6+](m:343.31), [Ng7](m:343.32); 17. [Bxg7+](m:343.33), [Kxg7](m:343.34); 18. [Qxf3](m:343.35), [Bg4](m:343.36); 19. [Qe3](m:343.37), [Bg3](m:343.38). In the heat of the fight Black entirely forgets to get his QKt out, though he would then win in a canter. The eyes of the contestants seem tyrannically attracted by the opposing King. 20. [Be2](m:343.39), [Qh2+](m:343.40); 21. [Kf1](m:343.41), [Qh1+](m:343.42); 22. [Qg1](m:343.43), [Qxg1+](m:343.44); 23. [Kxg1](m:343.45). White breathes again. 23. ——— [Bxe1](m:343.46); 24. [Bxg4](m:343.47), [Bg3](m:343.48); 25. [Bc8](m:343.49), [Na6](m:343.50). A blunder! The QRP should have moved, White would then have had no more than two Pawns for the piece 26. [Bxb7](m:343.51), [Rb8](m:343.52); 27. [Bxa6](m:343.53), [Rxb2](m:343.54); 28. [Bc4](m:343.55). Black has still a strong position and should attempt R—QB7 but gave the game up as Drawn, presumably because the continuation would have been “dull.” Had he chosen a firm Opening, Steinitz would have annihilated such opponents. Compare with the above his fine game against Mongredien. White: Steinitz. 1. [e4](m:344.1), [d5](m:344.2); 2. [exd5](m:344.3), [Qxd5](m:344.4). Fortunately, White now can attack without jeopardizing his King. 3. [Nc3](m:344.5), [Qd8](m:344.6); 4. [d4](m:344.7), [e6](m:344.8); 5. [Nf3](m:344.9), [Nf6](m:344.10); 6. [Bd3](m:344.11), [Be7](m:344.12); 7. [O-O](m:344.13), [O-O](m:344.14); 8. [Be3](m:344.15), [b6](m:344.16); 9. [Ne5](m:344.17), [Bb7](m:344.18); 10. [f4](m:344.19), [Nbd7](m:344.20); 11. [Qe2](m:344.21), [Nd5](m:344.22); 12. [Nxd5](m:344.23), [exd5](m:344.24); 13. [Rf3](m:344.25), [f5](m:344.26); 14. [Rh3](m:344.27), [g6](m:344.28); 15. [g4](m:344.29). That is vigorous and enterprising play. 15. ——— [fxg4](m:344.30); 16. [Rxh7](m:344.31). Also, thus combinations arise. 16. [Nxe5](m:344.32); 17. [fxe5](m:344.33), [Kxh7](m:344.34); 18. [Qxg4](m:344.35), [Rg8](m:344.36); 19. [Qh5+](m:344.37), [Kg7](m:344.38); 20. [Qh6+](m:344.39), [Kf7](m:344.40); 21. [Qh7+](m:344.41), [Ke6](m:344.42); 22. [Qh3+](m:344.43), [[p218]] K—B2; 23. [Rf1+](m:344.45), [Ke8](m:344.46); 24. [Qe6](m:344.47), [Rg7](m:344.48); 25. [Bg5](m:344.49), [Qd7](m:344.50); 26. [Bxg6+](m:344.51), [Rxg6](m:344.52); 27. [Qxg6+](m:344.53), [Kd8](m:344.54); 28. [Rf8+](m:344.55), [Qe8](m:344.56); 29. [Qxe8#](m:344.57) Mates.
 
 ## The Evolution of the Theory of Steinitz {#h24}
 
@@ -61,15 +61,15 @@ Black, Boden, to play. Mac Donnell.
 :::
 
 ::: moves
-1. | [Q×Kt](m:345.1) | [P×Q](m:345.2)
-2. | [B—R6 ch](m:345.3) | [K—Kt](m:345.4)
-3. | [R—K3](m:345.5) | [Q—B2](m:345.6)
+1. | [Qxf3](m:345.1) | [gxf3](m:345.2)
+2. | [Bh3+](m:345.3) | [Kg1](m:345.4)
+3. | [Re6](m:345.5) | [Qc2](m:345.6)
 :::
 
 [[page 220]]
 
 ::: moves
-4. | [R×P](m:345.7) | [B×R](m:345.8)
+4. | [Rxd4](m:345.7) | [Bxd4](m:345.8)
 :::
 
 5. Kt×R and soon Mates.
@@ -90,27 +90,27 @@ I heard in London, that a London master, Mr. Potter, who loved unusual and stran
 
 When Steinitz, in 1866, won a match against Anderssen, the germs of his theory were already discernible in his play. This is one of the games of that match:
 
-**White—Anderssen.**<br>**Black—Steinitz.**  
+**White—Anderssen.**<br>**Black—Steinitz.**
 
 ::: moves
-1. | [P—K4](m:346.1) | [P—K4](m:346.2)
-2. | [Kt—KB3](m:346.3) | [Kt—QB3](m:346.4)
-3. | [B—Kt5](m:346.5) | [Kt—B3](m:346.6)
-4. | [P—Q3](m:346.7) | [P—Q3](m:346.8)
-5. | [B×Kt ch](m:346.9) | …
+1. | [e4](m:346.1) | [e5](m:346.2)
+2. | [Nf3](m:346.3) | [Nc6](m:346.4)
+3. | [Bb5](m:346.5) | [Nf6](m:346.6)
+4. | [d3](m:346.7) | [d6](m:346.8)
+5. | [Bxc6+](m:346.9) | …
 :::
 
 White here without necessity abandons a small advantage: the pinning of a Knight by a mobile Bishop. By the exchange QB and QR of Black gain in mobility, presenting Black with another small advantage.
 
 ::: moves
-5. | … | [P×B](m:346.10)
-6. | [P—KR3](m:346.11) | 
+5. | … | [bxc6](m:346.10)
+6. | [h3](m:346.11) |
 :::
 
 Loss of time incurred in order to prevent B—Kt5. Anderssen seems to have considered the Knight stronger than the Bishop, a valuation for which no motive can be adduced. The Pawn move weakens the phalanx of the White King’s side Pawns as will be explained shortly. Perhaps this game was the historical event which caused Steinitz to conceive his theory of the phalanx.
 
 ::: moves
-6. | … | [P—KKt3](m:346.12)
+6. | … | [g6](m:346.12)
 :::
 
 Preparation for an assault by a mass of Pawns as taught by Philidor. For this purpose it is essential to maintain many obstructions in the centre. The Bishop which aids the centre from Kt2 is there well placed.
@@ -118,72 +118,72 @@ Preparation for an assault by a mass of Pawns as taught by Philidor. For this pu
 [[page 223]]
 
 ::: moves
-7. | [Kt—B3](m:346.13) | [B—Kt2](m:346.14)
-8. | [O—O](m:346.15) | [O—O](m:346.16)
-9. | [B—Kt5](m:346.17) | [P—KR3](m:346.18)
-10. | [B—K3](m:346.19) | [P—QB4](m:346.20)
+7. | [Nc3](m:346.13) | [Bg7](m:346.14)
+8. | [O-O](m:346.15) | [O-O](m:346.16)
+9. | [Bg5](m:346.17) | [h6](m:346.18)
+10. | [Be3](m:346.19) | [c5](m:346.20)
 :::
 
 To prevent P—Q4 which would open the centre and give White a fighting chance.
 
 ::: moves
-11. | [QR—Kt](m:346.21) | …
+11. | [Rb1](m:346.21) | …
 :::
 
 White has certainly no advantage on any part of the board, yet he resolves upon an attack. That was the style of the time. Anderssen should have tried to anticipate Black’s attack and to take up a firm position, to retire the somewhat exposed Knight B3 to KR2 and possibly to KB and to await developments. His play otherwise was in the centre, say by Kt—K2, P—QB3 and, after preparations, P—Q4, not with the intent of attacking but of gaining some mobility. Black disregards the attack of White and proceeds with his business.
 
 ::: moves
-11. | … | [Kt—K](m:346.22)
-12. | [P—QKt4](m:346.23) | [P×P](m:346.24)
-13. | [R×P](m:346.25) | [P—QB4!](m:346.26)
-14. | [R—QR4](m:346.27) | …
+11. | … | [Ne8](m:346.22)
+12. | [b4](m:346.23) | [cxb4](m:346.24)
+13. | [Rxb4](m:346.25) | [c5!](m:346.26)
+14. | [Ra4](m:346.27) | …
 :::
 
 White is hypnotized by the idea of attack, so he selects a random target, the QRP. Of course, R—Kt was by all odds superior.
 
 ::: moves
-14. | … | [B—Q2](m:346.28)
-15. | [R—R3](m:346.29) | [P—KB4](m:346.30)
+14. | … | [Bd7](m:346.28)
+15. | [Ra3](m:346.29) | [f5](m:346.30)
 :::
 
 The phalanx marches.
 
 ::: moves
-16. | [Q—Kt](m:346.31) | [K—R](m:346.32)
-17. | [Q—Kt7](m:346.33) | [P—QR4](m:346.34)
+16. | [Qb1](m:346.31) | [Kh8](m:346.32)
+17. | [Qb7](m:346.33) | [a5](m:346.34)
 :::
 
 The attack was easily met.
 
 ::: moves
-18. | [R—Kt](m:346.35) | [P—R5](m:346.36)
+18. | [Rb1](m:346.35) | [a4](m:346.36)
 :::
 
 There are no more targets in sight. The White troop is wholly disarranged.
 
 ::: moves
-19. | [Q—Q5](m:346.37) | [Q—B](m:346.38)
-20. | [R—Kt6](m:346.39) | [R—R2](m:346.40)
+19. | [Qd5](m:346.37) | [Qc8](m:346.38)
+20. | [Rb6](m:346.39) | [Ra7](m:346.40)
 :::
 
 Now Black is opening the attack in earnest. He threatens P×P followed by B×P.
 
 ::: moves
-21. | [K—R2](m:346.41) | [P—B5](m:346.42)
-22. | [B—Q2](m:346.43) | [P—Kt4](m:346.44)
-23. | [Q—B4](m:346.45) | [Q—Q](m:346.46)
-24. | [R—Kt](m:346.47) | [Kt—B3](m:346.48)
-25. | [K—Kt](m:346.49) | [Kt—R2](m:346.50)
+21. | [Kh2](m:346.41) | [f4](m:346.42)
+22. | [Bd2](m:346.43) | [g5](m:346.44)
+23. | [Qc4](m:346.45) | [Qd8](m:346.46)
+24. | [Rb1](m:346.47) | [Nf6](m:346.48)
+25. | [Kg1](m:346.49) | [Nh7](m:346.50)
 :::
 
 The KtP having been protected, the phalanx can set itself again into motion.
 
 ::: moves
-26. | [K—B](m:346.51) | [P—R4](m:346.52)
-27. | [Kt—Kt](m:346.53) | [P—Kt5](m:346.54)
-28. | [P×P](m:346.55) | [P×P](m:346.56)
-29. | [P—B3](m:346.57) | [Q—R5](m:346.58)
-30. | [Kt—Q](m:346.59) | [Kt—Kt4](m:346.60)
+26. | [Kf1](m:346.51) | [h5](m:346.52)
+27. | [Ng1](m:346.53) | [g4](m:346.54)
+28. | [hxg4](m:346.55) | [hxg4](m:346.56)
+29. | [f3](m:346.57) | [Qh4](m:346.58)
+30. | [Nd1](m:346.59) | [Ng5](m:346.60)
 :::
 
 [[page 224]]
@@ -191,24 +191,24 @@ The KtP having been protected, the phalanx can set itself again into motion.
 The officers post themselves behind the phalanx menacingly. Soon the lines will be opened, which will allow the major officers to approach the White King.
 
 ::: moves
-31. | [B—K](m:346.61) | [Q—R7](m:346.62)
-32. | [P—Q4](m:346.63) | …
+31. | [Be1](m:346.61) | [Qh2](m:346.62)
+32. | [d4](m:346.63) | …
 :::
 
 Desperation! The Rook on R3 shall be thrown into the fight even at the expense of an important Pawn. But it is too late. He cannot conciliate the furor of the aroused enemy.
 
 ::: moves
-32. | … | [P×P](m:346.64)
-33. | [P×P](m:346.65) | [Kt—R6](m:346.66)
-34. | [B—B2](m:346.67) | [Kt×Kt](m:346.68)
+32. | … | [gxf3](m:346.64)
+33. | [gxf3](m:346.65) | [Nh3](m:346.66)
+34. | [Bf2](m:346.67) | [Nxg1](m:346.68)
 :::
 
 Black has won a piece.
 
 ::: moves
-35. | [P×P](m:346.69) | [Q—R6 ch](m:346.70)
-36. | [K—K](m:346.71) | [Kt×P ch](m:346.72)
-37. | [R×Kt](m:346.73) | [Q×R](m:346.74)
+35. | [dxc5](m:346.69) | [Qh3+](m:346.70)
+36. | [Ke1](m:346.71) | [Nxf3+](m:346.72)
+37. | [Rxf3](m:346.73) | [Qxf3](m:346.74)
 :::
 
 and Black won easily.

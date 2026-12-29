@@ -23,134 +23,134 @@ This method is not followed nowadays, either in the act of discovery or in that 
 
 ## Examples of the Principle of Proportion {#h45}
 
-**White—Te Kolste**<br>**Black—Torre**  
+**White—Te Kolste**<br>**Black—Torre**
 
 ::: moves
-1. | [P—K4](m:449.1) | [P—K3](m:449.2)
-2. | [P—Q4](m:449.3) | [P—Q4](m:449.4)
-3. | [Kt—QB3](m:449.5) | [Kt—KB3](m:449.6)
-4. | [B—Kt5](m:449.7) | [B—Kt5](m:449.8)
-5. | [Kt—K2](m:449.9) | [P×P](m:449.10)
-6. | [P—QR3](m:449.11) | [B—K2](m:449.12)
-7. | [B×Kt](m:449.13) | [P×B](m:449.14)
-8. | [Kt×P](m:449.15) | [P—Kt3](m:449.16)
-9. | [Kt(K2)—B3](m:449.17) | [B—Kt2](m:449.18)
-10. | [Q—B3](m:449.19) | …
+1. | [e4](m:449.1) | [e6](m:449.2)
+2. | [d4](m:449.3) | [d5](m:449.4)
+3. | [Nc3](m:449.5) | [Nf6](m:449.6)
+4. | [Bg5](m:449.7) | [Bb4](m:449.8)
+5. | [Ne2](m:449.9) | [dxe4](m:449.10)
+6. | [a3](m:449.11) | [Be7](m:449.12)
+7. | [Bxf6](m:449.13) | [gxf6](m:449.14)
+8. | [Nxe4](m:449.15) | [b6](m:449.16)
+9. | [N2c3](m:449.17) | [Bb7](m:449.18)
+10. | [Qf3](m:449.19) | …
 :::
 
 Though Kt—B6 ch is threatened, the intent is not aggressive but merely the protection of the KKtP.
 
 ::: moves
-10. | … | [P—QB3](m:449.20)
-11. | [O—O—O](m:449.21) | [P—KB4](m:449.22)
-12. | [Kt—Kt3](m:449.23) | [Kt—Q2](m:449.24)
-13. | [B—B4](m:449.25) | …
+10. | … | [c6](m:449.20)
+11. | [O-O-O](m:449.21) | [f5](m:449.22)
+12. | [Ng3](m:449.23) | [Nd7](m:449.24)
+13. | [Bc4](m:449.25) | …
 :::
 
-But here White begins to be aggressive and thereby he puts himself in the wrong, for his aim is not even remotely warranted by his advantage. Again he should strive to safeguard his KKtP by 13. [Kt—R5](m:450.1); 14. R—KKt, to be followed possibly by 15. P—KR3 and P—KKt4 with some little pressure on the centre and the KRP proportionate to his advantage in mobility. As he plays White begins to slide, first very slowly; afterward, ever faster.
+But here White begins to be aggressive and thereby he puts himself in the wrong, for his aim is not even remotely warranted by his advantage. Again he should strive to safeguard his KKtP by 13. [Nh5](m:450.1); 14. R—KKt, to be followed possibly by 15. P—KR3 and P—KKt4 with some little pressure on the centre and the KRP proportionate to his advantage in mobility. As he plays White begins to slide, first very slowly; afterward, ever faster.
 
 ::: moves
-13. | … | [Q—B2](m:449.26)
-14. | [KR—K](m:449.27) | [Kt—B3](m:449.28)
-15. | [Q—K2](m:449.29) | [O—O—O](m:449.30)
+13. | … | [Qc7](m:449.26)
+14. | [Rhe1](m:449.27) | [Nf6](m:449.28)
+15. | [Qe2](m:449.29) | [O-O-O](m:449.30)
 :::
 
-Black has defended conscientiously. If White now continues 16. [Kt×P](m:451.1), [Q—B5 ch](m:451.2); 17. [Kt—K3](m:451.3), [R×P](m:451.4); 18. [B—R6](m:451.5) he can still obtain an equality. But here is the parting of the ways:
+Black has defended conscientiously. If White now continues 16. [Nxf5](m:451.1), [Qf4+](m:451.2); 17. [Ne3](m:451.3), [Rxd4](m:451.4); 18. [Ba6](m:451.5) he can still obtain an equality. But here is the parting of the ways:
 
 ::: moves
-16. | [B×P ch](m:449.31) | …
+16. | [Bxe6+](m:449.31) | …
 :::
 
 White fancies that he holds an advantage and [[p281]] attempts to win. The punishment is immediate.
 
 ::: moves
-16. | … | [P×B](m:449.32)
-17. | [Q×P ch](m:449.33) | [R—Q2](m:449.34)
-18. | [Kt×P](m:449.35) | [B—Q](m:449.36)
-19. | [Kt—K4](m:449.37) | [Kt×Kt](m:449.38)
-20. | [R×Kt](m:449.39) | [K—Kt](m:449.40)
-21. | [P—KKt3](m:449.41) | [B—B](m:449.42)
-22. | [Q—R6](m:449.43) | [R—B2](m:449.44)
-23. | [Kt—K3](m:449.45) | [R×P](m:449.46)
+16. | … | [fxe6](m:449.32)
+17. | [Qxe6+](m:449.33) | [Rd7](m:449.34)
+18. | [Nxf5](m:449.35) | [Bd8](m:449.36)
+19. | [Ne4](m:449.37) | [Nxe4](m:449.38)
+20. | [Rxe4](m:449.39) | [Kb8](m:449.40)
+21. | [g3](m:449.41) | [Bc8](m:449.42)
+22. | [Qh6](m:449.43) | [Rf7](m:449.44)
+23. | [Ne3](m:449.45) | [Rxf2](m:449.46)
 :::
 
 and White resigned after four more moves.
 
 In the following game both opponents overrate their position and Reti is thereby caused to commit a downright blunder.
 
-**White—Reti**<br>**Black—Colle**  
+**White—Reti**<br>**Black—Colle**
 
 ::: moves
-1. | [P—KKt3](m:452.1) | [P—Q4](m:452.2)
-2. | [B—Kt2](m:452.3) | [P—QB3](m:452.4)
-3. | [P—QB4](m:452.5) | [P×P](m:452.6)
-4. | [Kt—QR3](m:452.7) | [B—K3](m:452.8)
-5. | [Q—B2](m:452.9) | [P—KKt3](m:452.10)
-6. | [Kt×P](m:452.11) | [B—Kt2](m:452.12)
-7. | [Kt—B3](m:452.13) | [Kt—Q2](m:452.14)
-8. | [O—O](m:452.15) | [Kt—Kt3](m:452.16)
-9. | [Kt×Kt](m:452.17) | [P×Kt](m:452.18)
-10. | [P—Q3](m:452.19) | [P—R3](m:452.20)
-11. | [B—Q2](m:452.21) | [Q—B](m:452.22)
-12. | [B—B3](m:452.23) | [Kt—B3](m:452.24)
+1. | [g3](m:452.1) | [d5](m:452.2)
+2. | [Bg2](m:452.3) | [c6](m:452.4)
+3. | [c4](m:452.5) | [dxc4](m:452.6)
+4. | [Na3](m:452.7) | [Be6](m:452.8)
+5. | [Qc2](m:452.9) | [g6](m:452.10)
+6. | [Nxc4](m:452.11) | [Bg7](m:452.12)
+7. | [Nf3](m:452.13) | [Nd7](m:452.14)
+8. | [O-O](m:452.15) | [Nb6](m:452.16)
+9. | [Nxb6](m:452.17) | [axb6](m:452.18)
+10. | [d3](m:452.19) | [h6](m:452.20)
+11. | [Bd2](m:452.21) | [Qc8](m:452.22)
+12. | [Bc3](m:452.23) | [Nf6](m:452.24)
 :::
 
 White has a fair position. He might now continue with R—K, safeguard P—QR3, contend for central points such as Q4; in brief, aim for small gains. But he now conceives the ambitious plan of gaining a decisive advantage on QKt6. He succeeds, but in justice his opponent obtains counter, action on the other wing.
 
 ::: moves
-13. | [Kt—Q2](m:452.25) | [B—R6](m:452.26)
+13. | [Nd2](m:452.25) | [Bh3](m:452.26)
 :::
 
-True, this is careless. Why not 13. [P—QKt4](m:453.1) to start with?
+True, this is careless. Why not 13. [b4](m:453.1) to start with?
 
 ::: moves
-14. | [Kt—B4](m:452.27) | [R—R3](m:452.28)
-15. | [P—QR4](m:452.29) | [P—KR4](m:452.30)
-16. | [Q—Q2](m:452.31) | [P—R5](m:452.32)
+14. | [Nc4](m:452.27) | [Ra6](m:452.28)
+15. | [a4](m:452.29) | [h5](m:452.30)
+16. | [Qd2](m:452.31) | [h4](m:452.32)
 :::
 
-But now Black wants to annihilate his opponent outright. With 16. [B×B](m:454.1); 17. [K×B](m:454.2) the Queen was free, then 17. [P—R5](m:454.3); 18. [Q—K3](m:454.4), [Q—Q](m:454.5), and Black has a favourable position.
+But now Black wants to annihilate his opponent outright. With 16. [Bxg2](m:454.1); 17. [Kxg2](m:454.2) the Queen was free, then 17. [h4](m:454.3); 18. [Qe3](m:454.4), [Qd8](m:454.5), and Black has a favourable position.
 
 ::: moves
-17. | [Q—K3](m:452.33) | [K—B](m:452.34)
-18. | [Kt×P](m:452.35) | [R×Kt](m:452.36)
-19. | [Q×R](m:452.37) | [P×P!](m:452.38)
-20. | [BP×P](m:452.39) | [B×B](m:452.40)
-21. | [K×B](m:452.41) | [Q—R6 ch](m:452.42)
-22. | [K—B2](m:452.43) | [Kt—Kt5 ch](m:452.44)
-23. | [K—K](m:452.45) | [B×B ch](m:452.46)
-24. | [P×B](m:452.47) | [Kt×P](m:452.48)
-25. | [R—Kt](m:452.49) | [Q—K3](m:452.50)
+17. | [Qe3](m:452.33) | [Kf8](m:452.34)
+18. | [Nxb6](m:452.35) | [Rxb6](m:452.36)
+19. | [Qxb6](m:452.37) | [hxg3!](m:452.38)
+20. | [fxg3](m:452.39) | [Bxg2](m:452.40)
+21. | [Kxg2](m:452.41) | [Qh3+](m:452.42)
+22. | [Kf2](m:452.43) | [Ng4+](m:452.44)
+23. | [Ke1](m:452.45) | [Bxc3+](m:452.46)
+24. | [bxc3](m:452.47) | [Nxh2](m:452.48)
+25. | [Rg1](m:452.49) | [Qe6](m:452.50)
 :::
 
 Impossible to find a safe retreat for the White King and therefore as long as the Queens stay on the board Black has a good fighting chance.
 
-The normal, patient, suitable continuation for [[p282]] White would have been 26. [R—Kt2](m:455.1), [Kt—B6 ch](m:455.2); 27. [K—B2](m:455.3), [Kt—K4](m:455.4); and perhaps 28. [Q—Q4](m:455.5), [R—R6](m:455.6) with a difficult game for either party. But White judges that he has a big advantage, looks for a winning combination and too easily persuades himself that he has discovered it.
+The normal, patient, suitable continuation for [[p282]] White would have been 26. [Rg2](m:455.1), [Nf3+](m:455.2); 27. [Kf2](m:455.3), [Ne5](m:455.4); and perhaps 28. [Qd4](m:455.5), [Rh3](m:455.6) with a difficult game for either party. But White judges that he has a big advantage, looks for a winning combination and too easily persuades himself that he has discovered it.
 
 ::: moves
-26. | [Q—Q8 ch](m:452.51) | [K—Kt2](m:452.52)
-27. | [Q—Q4 ch](m:452.53) | [K—Kt](m:452.54)
-28. | [K—Q2??](m:452.55) | …
+26. | [Qd8+](m:452.51) | [Kg7](m:452.52)
+27. | [Qd4+](m:452.53) | [Kg8](m:452.54)
+28. | [Kd2??](m:452.55) | …
 :::
 
 At least Q—K4 should now have been played, although Q—Kt6 would have been a disagreeable retort.
 
 ::: moves
-28. | … | [Kt—B6 ch](m:452.56)
+28. | … | [Nf3+](m:452.56)
 :::
 
 White resigns, because the Black Castle comes down to its seventh row.
 
-As an instance of the kind of induction above objected to, I cite some notes of Reti concerning the game he played against Te Kolste at Baden-Baden, 1925. Reti had Black. The game started. 1. [P—K4](m:456.1), [Kt—KB3](m:456.2); 2. [P—K5](m:456.3), [Kt—Q4](m:456.4); 3. [Kt—QB3](m:456.5), [Kt×Kt](m:456.6); 4. [QP×Kt](m:456.7). In Kagan’s Neuesten Schachnachrichtene Reti calls this move a “Positionsfehler,” a strategic error. That is at least debatable. But what he then says (page 333) runs contrary to all proportion. “The game shall only show how by the Chess technique which is endorsed nowadays a minute but clear positional disadvantage incurred in the Opening can be easily converted into a win.” Into a win? No, this proportion is not the right one. Into initiative, into a promising game; such an assertion would have to be conceded, but no more, unless the opponent errs again. Reti’s plan in the above game was to make use of White’s doubled Pawn by getting the superiority of Pawns on the King’s side. First rate! He succeeded in this too. But for all that he was very far from having a winning game. The combination by which he wanted to force the win leaves White with no disadvantage whatever. This combination refers to the following position:
+As an instance of the kind of induction above objected to, I cite some notes of Reti concerning the game he played against Te Kolste at Baden-Baden, 1925. Reti had Black. The game started. 1. [e4](m:456.1), [Nf6](m:456.2); 2. [e5](m:456.3), [Nd5](m:456.4); 3. [Nc3](m:456.5), [Nxc3](m:456.6); 4. [dxc3](m:456.7). In Kagan’s Neuesten Schachnachrichtene Reti calls this move a “Positionsfehler,” a strategic error. That is at least debatable. But what he then says (page 333) runs contrary to all proportion. “The game shall only show how by the Chess technique which is endorsed nowadays a minute but clear positional disadvantage incurred in the Opening can be easily converted into a win.” Into a win? No, this proportion is not the right one. Into initiative, into a promising game; such an assertion would have to be conceded, but no more, unless the opponent errs again. Reti’s plan in the above game was to make use of White’s doubled Pawn by getting the superiority of Pawns on the King’s side. First rate! He succeeded in this too. But for all that he was very far from having a winning game. The combination by which he wanted to force the win leaves White with no disadvantage whatever. This combination refers to the following position:
 
-Te Kolste here made the mistake of offering the exchange of Castles, which loses, because the White QRP is backwards [[p283]] and Black gets a Passed Pawn, White none. Reti remarks, that the right move 1. [P—QR3](m:457.1) would have lost equally, but his analysis contains an oversight. 1. [P×P](m:457.2); 2. [P—Kt4](m:457.3), [P—R7](m:457.4); 3. [R—R3](m:457.5), [P—Q4](m:457.6). Reti makes White here play 4. [P×P](m:457.7), whereupon the QKtP is untenable, but it was easy to see that 4. [R—R6 ch](m:458.1), King moves; 5. [R×P](m:458.3), P
+Te Kolste here made the mistake of offering the exchange of Castles, which loses, because the White QRP is backwards [[p283]] and Black gets a Passed Pawn, White none. Reti remarks, that the right move 1. [a3](m:457.1) would have lost equally, but his analysis contains an oversight. 1. [bxa3](m:457.2); 2. [b4](m:457.3), [a2](m:457.4); 3. [Ra3](m:457.5), [d5](m:457.6). Reti makes White here play 4. [cxd5+](m:457.7), whereupon the QKtP is untenable, but it was easy to see that 4. [Ra6+](m:458.1), King moves; 5. [Rxa2](m:458.3), P
 
 ::: board #n151 line=457.0
 fen: 8/4pp1p/2kp2p1/4r3/1pP5/1P1R1KP1/P4P1P/8
 White to play.
 :::
 
-6. [R—B2](m:458.5) would make White secure and eliminate all advantage. And this combination should be the culminating point of a strategy setting in with White’s fourth move and bringing about an inexorable win! I admit that after 1. [P—QR3](m:457.1), [K—B4!](m:459.1) 2. [P—QR4](m:459.2) Black still exerts slight pressure; to say aught beyond that would be an exaggeration.
+6. [Rc2](m:458.5) would make White secure and eliminate all advantage. And this combination should be the culminating point of a strategy setting in with White’s fourth move and bringing about an inexorable win! I admit that after 1. [a3](m:457.1), [Kc5!](m:459.1) 2. [a4](m:459.2) Black still exerts slight pressure; to say aught beyond that would be an exaggeration.
 
 Wide-visioned strategical plans must not have so frail a basis. On a motif such as was indicated by Reti, one cannot build the plan of a whole well-contested game; it is too meagre, too thin, too puny for such an end. Reti’s explanations, wherever they are concerned with an analysis which proceeds a few moves are correct and praiseworthy. As yet nobody has been able to do much more than that except to conceive plans as the game proceeded. The reader of Reti’s remarks is led to think that an altogether new and profound strategy has recently arisen and is probably tempted to cast very deep strategical plans of the same order. He is in danger of losing his sound judgment, and neither he nor Chess is well served thereby. An Enquiry into the
 

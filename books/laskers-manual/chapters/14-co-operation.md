@@ -14,14 +14,14 @@ fen: 8/4qk2/8/8/4NB2/5K2/8/8
 Black to play.
 :::
 
-Knight and Bishop do not complete each other here, they double their effectiveness unnecessarily. The Knight belongs on Kt3 so as to form with the Bishop a phalanx, to keep out the Black King. At present, White is in peril. 1. [Q—Kt2](m:419.1), [K—K3](m:419.2); 2. [Q—B3](m:419.3), [Kt—Kt3](m:419.4); 3. [Q—KKt7](m:419.5). The White King has been somewhat separated from his pieces; the Black King may approach and get White into difficulties.
+Knight and Bishop do not complete each other here, they double their effectiveness unnecessarily. The Knight belongs on Kt3 so as to form with the Bishop a phalanx, to keep out the Black King. At present, White is in peril. 1. [Qb7](m:419.1), [Ke3](m:419.2); 2. [Qc6](m:419.3), [Ng3](m:419.4); 3. [Qg2](m:419.5). The White King has been somewhat separated from his pieces; the Black King may approach and get White into difficulties.
 
 ::: board #n142 line=420.0
 fen: 8/8/8/7b/2p1k3/3p4/8/2K1B3
 Black to play.
 :::
 
-Black cannot win, since he is unable to advance any one of his Pawns. For instance, 1. [K—Q5](m:420.1), [K—Kt2](m:420.2); 2. [K—K6](m:420.3), [K—B](m:420.4); 3. [K—K5](m:420.5), [B—R5](m:420.6); 4. [K—Q4](m:420.7), [K—Kt2](m:420.8); 5. [K—B4](m:420.9), [K—R3](m:420.10). The Bishop on KR4 is wholly inactive, the Pawns have deprived it of all useful work. The Bishop is dead, the position rigid.
+Black cannot win, since he is unable to advance any one of his Pawns. For instance, 1. [Kd4](m:420.1), [Kb2](m:420.2); 2. [Ke3](m:420.3), [Kc1](m:420.4); 3. [Ke4](m:420.5), [Ba5](m:420.6); 4. [Kd5](m:420.7), [Kb2](m:420.8); 5. [Kc5](m:420.9), [Ka3](m:420.10). The Bishop on KR4 is wholly inactive, the Pawns have deprived it of all useful work. The Bishop is dead, the position rigid.
 
 [[page 259]]
 
@@ -30,7 +30,7 @@ fen: 8/8/8/5b2/2kp4/2p5/8/2K1B3
 White to play.
 :::
 
-What difference between this and the preceding position! The Black Bishop and Pawns complete each other, they work in harmony. Black wins with ease. Say 1. [K—Q](m:421.1), [B—Kt5 ch](m:421.2); 2. [K—B](m:421.3), [P—Q6](m:421.4). White loses by Zugzwang.
+What difference between this and the preceding position! The Black Bishop and Pawns complete each other, they work in harmony. Black wins with ease. Say 1. [Kd1](m:421.1), [Bg4+](m:421.2); 2. [Kc1](m:421.3), [d3](m:421.4). White loses by Zugzwang.
 
 ::: board #n144
 fen: 8/1k6/8/1q6/1NN5/1K6/8/8
@@ -44,7 +44,7 @@ fen: 8/3q4/8/8/1N6/1K6/2Nk4/8
 Black to play.
 :::
 
-The Knights are in difficulties. Black drives the White King away and Stalemates it, then one of the Knights must move and both are lost, viz., 1. [Q—KB2 ch](m:422.1), [K—Kt2](m:422.2); 2. [Q—B5](m:422.3), [K—R3](m:422.4); 3. [K—B6](m:422.5), [K—R5](m:422.6); 4. [Q—B4](m:422.7), and White faces the catastrophe.
+The Knights are in difficulties. Black drives the White King away and Stalemates it, then one of the Knights must move and both are lost, viz., 1. [Qf7+](m:422.1), [Kb2](m:422.2); 2. [Qc4](m:422.3), [Ka3](m:422.4); 3. [Kc3](m:422.5), [Ka4](m:422.6); 4. [Qc5](m:422.7), and White faces the catastrophe.
 
 ## The Principle of Justice {#h35}
 
@@ -68,7 +68,7 @@ But let us return to our task. Though we have to look at it occasionally from a 
 
 Since the more valuable piece has to enjoy the greater safety, the less valuable pieces must advance and draw the attack upon themselves; of course, not advance to be mere spectators. A good instance is Rook and Passed Pawn; the Pawn in front, the Rook, supporting it at its back. The Passed Pawn thus forces the opponent to pay attention to it. A weak Pawn, however, must be protected by the Castle sideways so as to leave the Castle free for counter-attack. The Rook would rather abandon the Pawn than the chance to attack.
 
-The strongest force is in the QRP, because the hostile King is too far [[p263]] away. Much weaker is the QBP which the White King can stop at his convenience. Hence 1. [P—QR4](m:423.1), [R—R](m:423.2); 2. [R—R](m:423.3), [R—R4](m:423.4). The Pawn would advance further, unless stopped at once. 3. [K—B](m:423.5), [K—B2](m:423.6); 4. [K—K2](m:423.7), [K—K3](m:423.8); 5. [K—Q3](m:423.9), [K—Q4](m:423.10); 6. [K—B3](m:423.11), [K—B4](m:423.12). Now the KBP has to speak 7. [P—KB4](m:423.13), [K—Kt3](m:423.14); 8. [K—Q4](m:423.15), [R—KB4](m:423.16); 9. [K—K4](m:423.17), [R—B](m:423.18); 10. [P—R5 ch](m:423.19), [K—R3](m:423.20); 11. [P—B5](m:423.21). The cooperation of King and Pawn versus Rook is perfect here. White wins quite easily.
+The strongest force is in the QRP, because the hostile King is too far [[p263]] away. Much weaker is the QBP which the White King can stop at his convenience. Hence 1. [a4](m:423.1), [Ra8](m:423.2); 2. [Ra1](m:423.3), [Ra5](m:423.4). The Pawn would advance further, unless stopped at once. 3. [Kf1](m:423.5), [Kf7](m:423.6); 4. [Ke2](m:423.7), [Ke6](m:423.8); 5. [Kd3](m:423.9), [Kd5](m:423.10); 6. [Kc3](m:423.11), [Kc5](m:423.12). Now the KBP has to speak 7. [f4](m:423.13), [Kb6](m:423.14); 8. [Kd4](m:423.15), [Rf5](m:423.16); 9. [Ke4](m:423.17), [Rf8](m:423.18); 10. [a5+](m:423.19), [Ka6](m:423.20); 11. [f5](m:423.21). The cooperation of King and Pawn versus Rook is perfect here. White wins quite easily.
 
 ::: board #n146 line=423.0
 fen: 2r3k1/2p5/8/8/8/8/P4P2/2R3K1

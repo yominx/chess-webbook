@@ -8,6 +8,7 @@ og_image = "og-index.png"
 og_alt = "체스 고전 웹북"
 
 [source]
+language = "de"
 credit = "J. Berger, <i>Theorie und Praxis der Endspiele</i> (Leipzig: Veit &amp; Comp., 1890)"
 link = "https://books.google.com/books?id=h1tAAAAAYAAJ&pg=PP11"
 page_link = "https://books.google.com/books?id=h1tAAAAAYAAJ&pg=PA{n}"

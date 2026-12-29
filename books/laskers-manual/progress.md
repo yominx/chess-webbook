@@ -49,6 +49,6 @@
 
 ## 다음 작업
 
-- [130쪽](https://archive.org/details/bwb_S0-CIH-670/page/n159/mode/1up) 동시 공격과 방어부터 계속한다. 번역 경계 안내와 쪽 표시를 함께 옮긴다. 다음 도해 n25(도해 130), 기보 112부터. 추가 기보는 2006부터 쓴다.
+- [130쪽](https://archive.org/details/bwb_S0-CIH-670/page/n159/mode/1up) 동시 공격과 방어부터 계속한다. 번역 경계 안내와 쪽 표시를 함께 옮긴다. 다음 도해 n25(도해 130), 기보 112부터. 추가 기보는 2013부터 쓴다.
 - python3 build.py, python3 build.py --check, python3 tools/check_original.py, python3 tools/check_moves.py로 검증한다.
 - 통합 후 Chromium 320·375·1280px에서 1–374쪽 및 목차 대상, 세 파일 사이 이동, 8·40px 표 너비, 도해와 변형 복귀를 검사했다.

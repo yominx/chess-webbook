@@ -43,25 +43,25 @@ White sees the Black King kept from QR8. A [[p189]] move of the QKtP, he thinks,
 Out of this web of plans the following play logically results
 
 ::: moves
-1. | [K—Q4](m:305.1) | …
+1. | [Kd4](m:305.1) | …
 :::
 
 The QKtP must not be allowed to advance Checking, since the reply to that advance is to be P—R6.
 
 ::: moves
-1. | … | [K—B3](m:305.2)
-2. | [B—Kt6](m:305.3) | [K—Q3](m:305.4)
+1. | … | [Kc6](m:305.2)
+2. | [Bb6](m:305.3) | [Kd6](m:305.4)
 :::
 
-Of course, if K—Kt4; 3. [K—Q5](m:306.2) and conquers QKt7.
+Of course, if K—Kt4; 3. [Kd5](m:306.2) and conquers QKt7.
 
 ::: moves
-3. | [K—B4](m:305.5) | [K—B3](m:305.6)
-4. | [K—Kt4](m:305.7) | [K—Q3](m:305.8)
-5. | [K—Kt5](m:305.9) | [K—Q2](m:305.10)
-6. | [B—Kt](m:305.11) | [K—B2](m:305.12)
-7. | [B—R2](m:305.13) | [K moves](m:305.14)
-8. | [K—Kt6](m:305.15) | and wins.
+3. | [Kc4](m:305.5) | [Kc6](m:305.6)
+4. | [Kb4](m:305.7) | [Kd6](m:305.8)
+5. | [Kb5](m:305.9) | [Kd7](m:305.10)
+6. | [Bg1](m:305.11) | [Kc7](m:305.12)
+7. | [Bh2+](m:305.13) | [Kc8](m:305.14)
+8. | [Kb6](m:305.15) | and wins.
 :::
 
 A somewhat more complicated example follows:
@@ -69,7 +69,7 @@ A somewhat more complicated example follows:
 White conceives the plan of forcing the Black King away from the square K4 and thus of dominating the important points Q4 and Q5 with King and Rook.
 
 ::: moves
-1. | [R—KR8](m:307.1) | …
+1. | [Rh8](m:307.1) | …
 :::
 
 Black resists. He wants to get his King to K5 or K6.
@@ -80,27 +80,27 @@ White to play.
 :::
 
 ::: moves
-1. | … | [B—B4](m:307.2)
-2. | [R—R4 ch](m:307.3) | [B—Kt5](m:307.4)
-3. | [K—Kt2](m:307.5) | …
+1. | … | [Bf5](m:307.2)
+2. | [Rh4+](m:307.3) | [Bg4](m:307.4)
+3. | [Kg2](m:307.5) | …
 :::
 
 White forces the Black King by Zugzwang.
 
 ::: moves
-3. | … | [K—Kt4](m:307.6)
-4. | [K—Kt3](m:307.7) | [B—B4](m:307.8)
-5. | [R—KR8](m:307.9) | [B—Kt3](m:307.10)
-6. | [R—KB8](m:307.11) | [B—K5](m:307.12)
-7. | [R—K8](m:307.13) | …
+3. | … | [Kg5](m:307.6)
+4. | [Kg3](m:307.7) | [Bf5](m:307.8)
+5. | [Rh8](m:307.9) | [Bg6](m:307.10)
+6. | [Rf8](m:307.11) | [Be4](m:307.12)
+7. | [Re8](m:307.13) | …
 :::
 
 The Black King is now driven off the fifth row.
 
 ::: moves
-7. | … | [K—B3](m:307.14)
-8. | [K—B4](m:307.15) | [B—Kt7](m:307.16)
-9. | [R—QR8](m:307.17) | [K—B2](m:307.18)
+7. | … | [Kf6](m:307.14)
+8. | [Kf4](m:307.15) | [Bg2](m:307.16)
+9. | [Ra8](m:307.17) | [Kf7](m:307.18)
 :::
 
 Here White is unable to take the Opposition owing to its King on B5 being exposed to Check of Bishop.
@@ -108,21 +108,21 @@ Here White is unable to take the Opposition owing to its King on B5 being expose
 [[page 190]]
 
 ::: moves
-10. | [K—K5](m:307.19) | …
+10. | [Ke5](m:307.19) | …
 :::
 
 White dominates the important points. He has achieved what he set out to do. His plan now includes the capture of the QP with Rook in a position where the single Pawn would win, where Black therefore has his King not in the immediate vicinity of Q7.
 
 ::: moves
-10. | … | [B—K5](m:307.20)
-11. | [R—R7 ch](m:307.21) | [K—K](m:307.22)
-12. | [K—K6](m:307.23) | [K—Q](m:307.24)
-13. | [K—Q6](m:307.25) | [K—B](m:307.26)
-14. | [R—R8 ch](m:307.27) | [K—Kt7](m:307.28)
-15. | [R—KKt8](m:307.29) | [B—B6](m:307.30)
-16. | [R—Kt3](m:307.31) | [B—K5](m:307.32)
-17. | [R—QB3](m:307.33) | [B—Kt7](m:307.34)
-18. | [R—B5](m:307.35) | …
+10. | … | [Be4](m:307.20)
+11. | [Ra7+](m:307.21) | [Ke8](m:307.22)
+12. | [Ke6](m:307.23) | [Kd8](m:307.24)
+13. | [Kd6](m:307.25) | [Kc8](m:307.26)
+14. | [Ra8+](m:307.27) | [Kb7](m:307.28)
+15. | [Rg8](m:307.29) | [Bf3](m:307.30)
+16. | [Rg3](m:307.31) | [Be4](m:307.32)
+17. | [Rc3](m:307.33) | [Bg2](m:307.34)
+18. | [Rc5](m:307.35) | …
 :::
 
 Now the King has been forced away from the vicinity of Q7 and R×P can follow decisively.
@@ -137,71 +137,71 @@ Philidor. · 백 차례
 :::
 
 ::: moves
-1. | [Q—R7 ch](m:308.1) | [K—K3](m:308.2)
+1. | [Qh7+](m:308.1) | [Ke6](m:308.2)
 :::
 
-Or 1. [K—Q](m:309.1); 2. [Q—B7](m:309.2), [K—B](m:309.3); 3. [Q—QR7](m:309.4). The Rook had to guard the square K2, where the Queen would be powerful; hence 3. [K—Q](m:309.5); 4. [[p191]] Q—Kt8 ch, K—Q2; 5. [Q—Kt7 ch](m:309.8), [K—Q](m:309.9); 6. [Q—B6](m:309.10), [K—K2](m:309.11); 7. [Q—B7](m:309.12), [K—K3](m:309.13); 8. [Q—Q8](m:309.14).
+Or 1. [Kd8](m:309.1); 2. [Qf7](m:309.2), [Kc8](m:309.3); 3. [Qa7](m:309.4). The Rook had to guard the square K2, where the Queen would be powerful; hence 3. [Kd8](m:309.5); 4. [[p191]] Q—Kt8 ch, K—Q2; 5. [Qb7+](m:309.8), [Kd8](m:309.9); 6. [Qc6](m:309.10), [Ke7](m:309.11); 7. [Qc7+](m:309.12), [Ke6](m:309.13); 8. [Qd8](m:309.14).
 
 ::: moves
-2. | [Q—QB7](m:308.3) | [R—QB4](m:308.4)
-3. | [Q—Q8](m:308.5) | [R—K4](m:308.6)
-4. | [Q—K8](m:308.7) | [K—Q4](m:308.8)
-5. | [Q—QB8](m:308.9) | [R—K5 ch](m:308.10)
+2. | [Qc7](m:308.3) | [Rc5](m:308.4)
+3. | [Qd8](m:308.5) | [Re5](m:308.6)
+4. | [Qe8+](m:308.7) | [Kd5](m:308.8)
+5. | [Qc8](m:308.9) | [Re4+](m:308.10)
 :::
 
 There is no help for it. If King moves, Q—B6 follows. To move the Rook away from King would permit fatal simultaneous attacks.
 
 ::: moves
-6. | [K—B5](m:308.11) | [R—K4](m:308.12)
-7. | [K—B6](m:308.13) | …
+6. | [Kf5](m:308.11) | [Re5+](m:308.12)
+7. | [Kf6](m:308.13) | …
 :::
 
 The fifth row has been forced by the King, but not yet the King’s line.
 
 ::: moves
-7. | … | [R—K5](m:308.14)
+7. | … | [Re4](m:308.14)
 :::
 
 Now to force the Rook from the K line.
 
 ::: moves
-8. | [Q—Kt7 ch](m:308.15) | [K—Q5](m:308.16)
-9. | [Q—Kt4 ch](m:308.17) | [K—Q4](m:308.18)
-10. | [Q—Q2 ch](m:308.19) | [K—B3](m:308.20)
-11. | [Q—B2 ch](m:308.21) | [K—Q4](m:308.22)
-12. | [Q—Q3 ch](m:308.23) | [R—Q5](m:308.24)
+8. | [Qb7+](m:308.15) | [Kd4](m:308.16)
+9. | [Qb4+](m:308.17) | [Kd5](m:308.18)
+10. | [Qd2+](m:308.19) | [Kc6](m:308.20)
+11. | [Qc2+](m:308.21) | [Kd5](m:308.22)
+12. | [Qd3+](m:308.23) | [Rd4](m:308.24)
 :::
 
 At last! Now the King to the vicinity of the Pawn.
 
 ::: moves
-13. | [Q—Kt5 ch](m:308.25) | [K—K5](m:308.26)
-14. | [K—K6](m:308.27) | [K—K6](m:308.28)
-15. | [Q—Kt6](m:308.29) | [K—Q6](m:308.30)
-16. | [Q—Kt3 ch](m:308.31) | [K—K5](m:308.32)
-17. | [Q—QB3](m:308.33) | [R—Q6](m:308.34)
-18. | [Q—K ch](m:308.35) | [K—B6](m:308.36)
+13. | [Qb5+](m:308.25) | [Ke4](m:308.26)
+14. | [Ke6](m:308.27) | [Ke3](m:308.28)
+15. | [Qb6](m:308.29) | [Kd3](m:308.30)
+16. | [Qb3+](m:308.31) | [Ke4](m:308.32)
+17. | [Qc3](m:308.33) | [Rd3](m:308.34)
+18. | [Qe1+](m:308.35) | [Kf3](m:308.36)
 :::
 
 The Black King and Rook are separated. Now to keep them so and let Zugzwang do its work.
 
 ::: moves
-19. | [K—Q7](m:308.37) | [R—Q5](m:308.38)
-20. | [K—B6](m:308.39) | [R—Q6](m:308.40)
-21. | [K—Kt5](m:308.41) | [P—Q4](m:308.42)
-22. | [K—B5](m:308.43) | [K—B5](m:308.44)
+19. | [Kd7](m:308.37) | [Rd4](m:308.38)
+20. | [Kc6](m:308.39) | [Rd3](m:308.40)
+21. | [Kb5](m:308.41) | [d5](m:308.42)
+22. | [Kc5](m:308.43) | [Kf4](m:308.44)
 :::
 
-23. [Q—K2](m:308.45), and the struggle is over.
+23. [Qe2](m:308.45), and the struggle is over.
 
 In paying attention to the large space required by the Queen for the execution of the plan, we see that Black would have lost neither if the Pawn had been on Black’s second row, nor if it had stood on the Kt line. Of course, a Pawn on the seventh row would be so threatening as to make a sure Draw. If the Pawn is on the border, wholly different motifs enter. Obviously, the resources of the defence would thereby be further limited.
 
 White plans to get out of the way the Pawns which obstruct his pieces and to enter the Black camp with his heavy artillery.
 
 ::: moves
-1. | [P—B4](m:310.1) | [B—Q2](m:310.2)
-2. | [P—B5](m:310.3) | [P×P](m:310.4)
-3. | [B×P](m:310.5) | …
+1. | [f4](m:310.1) | [Bd7](m:310.2)
+2. | [f5](m:310.3) | [exf5](m:310.4)
+3. | [Bxc4](m:310.5) | …
 :::
 
 [[page 192]]
@@ -211,27 +211,27 @@ fen: r1b3r1/pp2kq2/4pp1R/3p4/2pP3Q/2P3P1/P1P1BP2/2KR4
 Spielmann. Forgacz. · 백 차례
 :::
 
-If P×B, 4. [R—K ch](m:311.2); and if the King moves, R×P; if the Bishop interposes, P—Q5. The plan is realized. Now follows a brief struggle.
+If P×B, 4. [Re1+](m:311.2); and if the King moves, R×P; if the Bishop interposes, P—Q5. The plan is realized. Now follows a brief struggle.
 
 ::: moves
-3. | … | [R—Kt5](m:310.6)
-4. | [R—K ch](m:310.7) | [B—K3](m:310.8)
+3. | … | [Rg4](m:310.6)
+4. | [Re1+](m:310.7) | [Be6](m:310.8)
 :::
 
-If the K moves, 5. [R×P](m:312.1) wins.
+If the K moves, 5. [Rxf6](m:312.1) wins.
 
 ::: moves
-5. | [Q—R](m:310.9) | [K—Q3](m:310.10)
-6. | [R—R7](m:310.11) | [Q—Kt8](m:310.12)
+5. | [Qh1](m:310.9) | [Kd6](m:310.10)
+6. | [Rh7](m:310.11) | [Qg8](m:310.12)
 :::
 
 The Queen has to keep the Bishop protected, else R×B ch.
 
 ::: moves
-7. | [B—Kt3](m:310.13) | [R—K5](m:310.14)
-8. | [R×P](m:310.15) | [R—QB](m:310.16)
-9. | [Q—B](m:310.17) | [R—B3](m:310.18)
-10. | [R×R](m:310.19) | Resigns.
+7. | [Bb3](m:310.13) | [Re4](m:310.14)
+8. | [Rxb7](m:310.15) | [Rc8](m:310.16)
+9. | [Qf1](m:310.17) | [Rc6](m:310.18)
+10. | [Rxe4](m:310.19) | Resigns.
 :::
 
 White plans to throw a mass of pieces against the Black King’s side and to throttle the resistance of the few Black pieces which could be collected in that narrow quarter. Black plans to make an advance in the centre, but he needs much time for the preparations necessary to put such a plan with so little developed force into execution.
@@ -242,38 +242,38 @@ E. Cohn. Forgacz. · 백 차례
 :::
 
 ::: moves
-1. | [Q—Kt4](m:313.1) | [P—QKt3](m:313.2)
-2. | [Q—R5](m:313.3) | [B—Kt2](m:313.4)
-3. | [R—K4](m:313.5) | [B—Kt5](m:313.6)
-4. | [R—Kt4](m:313.7) | …
+1. | [Qg4](m:313.1) | [b6](m:313.2)
+2. | [Qh5](m:313.3) | [Bb7](m:313.4)
+3. | [Re4](m:313.5) | [Bb4](m:313.6)
+4. | [Rg4](m:313.7) | …
 :::
 
 The march of the Castle to the King’s side, a difficult enterprise, has been accomplished.
 
 ::: moves
-4. | … | [B×Kt](m:313.8)
+4. | … | [Bxc3](m:313.8)
 :::
 
 One enemy less.
 
 ::: moves
-5. | [P×B](m:313.9) | [K—R](m:313.10)
-6. | [Kt—Kt5](m:313.11) | [R—K2](m:313.12)
+5. | [bxc3](m:313.9) | [Kh8](m:313.10)
+6. | [Ng5](m:313.11) | [Re7](m:313.12)
 :::
 
 [[page 193]]
 
 ::: moves
-7. | [Kt—K4](m:313.13) | [R—Q](m:313.14)
-8. | [R—Q3](m:313.15) | [P—QB4](m:313.16)
-9. | [Kt—B6](m:313.17) | …
+7. | [Ne4](m:313.13) | [Rd8](m:313.14)
+8. | [Rd3](m:313.15) | [c5](m:313.16)
+9. | [Nf6](m:313.17) | …
 :::
 
 White threatens Q×P ch.
 
 ::: moves
-9. | … | [Kt—Kt3](m:313.18)
-10. | [R—R3](m:313.19) | …
+9. | … | [Ng6](m:313.18)
+10. | [Rh3](m:313.19) | …
 :::
 
 White menaces Q—Kt5 followed by R×P. Black has no defence and resigns.
@@ -286,14 +286,14 @@ Salwe. Dr. Perlis. · 백 차례
 White, who on the Queen’s side is hopelessly inferior, resolves to abandon his Queen’s side to its fate and to concentrate all his efforts upon the King’s side. Therefore, he lets even the KP go and advances his BP so as to narrow down the space available to Black.
 
 ::: moves
-1. | [P—B5](m:314.1) | [R—B3](m:314.2)
+1. | [f5](m:314.1) | [Rf6](m:314.2)
 :::
 
 Black must block the Pawn which would otherwise advance impetuously under constant threats.
 
 ::: moves
-2. | [QR—K](m:314.3) | [K—R](m:314.4)
-3. | [P—Kt4](m:314.5) | [B—Q2](m:314.6)
+2. | [Rae1](m:314.3) | [Kh8](m:314.4)
+3. | [g4](m:314.5) | [Bd7](m:314.6)
 :::
 
 ::: board #n111 line=315.0
@@ -302,51 +302,51 @@ Black, Spielmann, to play. Vidmar.
 :::
 
 ::: moves
-4. | [Kt—Kt6 ch](m:314.7) | [Kt×Kt](m:314.8)
-5. | [P×Kt](m:314.9) | [R×P](m:314.10)
-6. | [R—B7](m:314.11) | [Q—Kt3 ch](m:314.12)
-7. | [K—R](m:314.13) | [R—Kt2](m:314.14)
-8. | [Q×KP](m:314.15) | [R—KKt](m:314.16)
-9. | [QR—B](m:314.17) | [Q—Kt4](m:314.18)
-10. | [R(B)—B2](m:314.19) | [Q—B4](m:314.20)
-11. | [R×R](m:314.21) | Resigns.
+4. | [Ng6+](m:314.7) | [Nxg6](m:314.8)
+5. | [fxg6](m:314.9) | [Rxg6](m:314.10)
+6. | [Rf7](m:314.11) | [Qb6+](m:314.12)
+7. | [Kh1](m:314.13) | [Rg7](m:314.14)
+8. | [Qxe5](m:314.15) | [Rg8](m:314.16)
+9. | [Ref1](m:314.17) | [Qb5](m:314.18)
+10. | [R1f2](m:314.19) | [Qc5](m:314.20)
+11. | [Rxg7](m:314.21) | Resigns.
 :::
 
 Black, having a Passed Pawn on the Queen’s side which will occupy at least one of the White officers, plans to attack on the King’s side with superior force and to keep a remote Pawn there on a [[p194]] weak, unprotected spot, so as to have a target for his attack.
 
 ::: moves
-1. | [B—R6!](m:315.1) | …
+1. | [Bh3!](m:315.1) | …
 :::
 
 Thus selecting as a target the White KRP which must not be allowed to march to safety.
 
 ::: moves
-1. | … | [B—R3](m:315.2)
-2. | [P—Kt4](m:315.3) | [B—Kt4](m:315.4)
-3. | [K—Kt3](m:315.5) | [P—B4](m:315.6)
-4. | [K—R4](m:315.7) | [B—R3](m:315.8)
-5. | [K—Kt5](m:315.9) | [B—Q6](m:315.10)
-6. | [B—Kt7](m:315.11) | [K—B6](m:315.12)
-7. | [B—B8](m:315.13) | [K—Kt7](m:315.14)
+1. | … | [Ba3](m:315.2)
+2. | [g5](m:315.3) | [Bb4](m:315.4)
+3. | [Kg6](m:315.5) | [c4](m:315.6)
+4. | [Kh5](m:315.7) | [Ba3](m:315.8)
+5. | [Kg4](m:315.9) | [Bd6](m:315.10)
+6. | [Bg2](m:315.11) | [Kf6](m:315.12)
+7. | [Bf1](m:315.13) | [Kg7](m:315.14)
 :::
 
 By the pressure on the KRP Black has driven White from the centre. Thence he can threaten attacks on either wing.
 
 ::: moves
-8. | [K—B4](m:315.15) | …
+8. | [Kf5](m:315.15) | …
 :::
 
-If 8. [K×P](m:316.1); 9. [B×P](m:316.2) and wins with his two Passed Pawns of which one will cost the Bishop while the other Queens.
+If 8. [Kxh7](m:316.1); 9. [Bxc4](m:316.2) and wins with his two Passed Pawns of which one will cost the Bishop while the other Queens.
 
 ::: moves
-8. | … | [P—B5](m:315.16)
-9. | [P—R6](m:315.17) | [P—B6](m:315.18)
-10. | [P—R7](m:315.19) | [P—Kt4 ch](m:315.20)
-11. | [K—K5](m:315.21) | [B—K5](m:315.22)
-12. | [P×P](m:315.23) | [K×P](m:315.24)
-13. | [P—B5](m:315.25) | [K—Kt6](m:315.26)
-14. | [K—Q6](m:315.27) | [K×P](m:315.28)
-15. | [P—B6](m:315.29) | Resigns.
+8. | … | [c5](m:315.16)
+9. | [a3](m:315.17) | [c6](m:315.18)
+10. | [a2](m:315.19) | [g4+](m:315.20)
+11. | [Ke4](m:315.21) | [Be5](m:315.22)
+12. | [bxc6](m:315.23) | [Kxh7](m:315.24)
+13. | [c5](m:315.25) | [Kg6](m:315.26)
+14. | [Kd3](m:315.27) | [Kxg5](m:315.28)
+15. | [c4](m:315.29) | Resigns.
 :::
 
 White, who has a Pawn plus on the King’s side whereas by the pin of the Rook Black is hampered in mobility and action, plans to maintain the pin while his King’s side Pawns advance. Thus the game proceeds
@@ -357,46 +357,46 @@ Lewis. White, Mac Donnell, to play.
 :::
 
 ::: moves
-1. | [P—QB4](m:317.1) | …
+1. | [c4](m:317.1) | …
 :::
 
 to make difficult the liberation of the Rook by P—Q4, K—Q3.
 
 ::: moves
-1. | … | [P—B3](m:317.2)
-2. | [P—KKt4?](m:317.3) | …
+1. | … | [c6](m:317.2)
+2. | [g4?](m:317.3) | …
 :::
 
 Too soon! First P—QKt4 was indicated.
 
 ::: moves
-2. | … | [P—Q4?](m:317.4)
+2. | … | [d5?](m:317.4)
 :::
 
-Black does not grasp the opportunity. First 2. [P—QR4](m:318.1), then (eventually after the interlude 3. [P—QR3](m:318.2), [P—R5](m:318.3)); 3. [P—QKt3](m:317.6) and at last P—Q4.
+Black does not grasp the opportunity. First 2. [a5](m:318.1), then (eventually after the interlude 3. [a3](m:318.2), [a4](m:318.3)); 3. [b6](m:317.6) and at last P—Q4.
 
 [[page 195]]
 
 ::: moves
-3. | [P—B5](m:317.5) | …
+3. | [c5](m:317.5) | …
 :::
 
 That maintains the pin indefinitely.
 
 ::: moves
-3. | … | [P—Kt3](m:317.6)
-4. | [P—Kt4](m:317.7) | [P—Q5](m:317.8)
-5. | [R—K5](m:317.9) | [P×P](m:317.10)
-6. | [P×P](m:317.11) | [P—KR3](m:317.12)
+3. | … | [b6](m:317.6)
+4. | [b4](m:317.7) | [d4](m:317.8)
+5. | [Re5](m:317.9) | [bxc5](m:317.10)
+6. | [bxc5](m:317.11) | [h6](m:317.12)
 :::
 
 Useless to advance the QP which White would stop with his inactive piece, the King.
 
 ::: moves
-7. | [K—B2](m:317.13) | [R—K2](m:317.14)
+7. | [Kf2](m:317.13) | [Re7](m:317.14)
 :::
 
-8. [K—K2](m:317.15) wins the QP and the game easily.
+8. [Ke2](m:317.15) wins the QP and the game easily.
 
 ::: board #n113 line=319.0
 fen: r4rk1/pp2qppp/4b3/2p5/8/4PQP1/PP3PBP/R4RK1
@@ -408,15 +408,15 @@ In his Die Moderne Schachpartie, p. 207, Dr. Tarrasch very pertinently makes the
 The game proceeded as follows:
 
 ::: moves
-1. | [KR—B](m:319.1) | [QR—Kt](m:319.2)
-2. | [Q—K4](m:319.3) | [Q—B2](m:319.4)
-3. | [R—B3](m:319.5) | …
+1. | [Rfc1](m:319.1) | [Rab8](m:319.2)
+2. | [Qe4](m:319.3) | [Qc7](m:319.4)
+3. | [Rc3](m:319.5) | …
 :::
 
 Already for tactical reasons, White should have taken the open file.
 
 ::: moves
-3. | … | [P—QKt4](m:319.6)
+3. | … | [b5](m:319.6)
 :::
 
 “Capablanca on his part conceives the appropriate plan, namely, to make his majority of Pawns on the Queen’s side tell, and conducts the plan to its logical conclusion.”? (Dr. Tarrasch.)
@@ -424,35 +424,35 @@ Already for tactical reasons, White should have taken the open file.
 [[page 196]]
 
 ::: moves
-4. | [P—QR3](m:319.7) | [P—B5](m:319.8)
-5. | [B—B3](m:319.9) | [KR—Q](m:319.10)
+4. | [a3](m:319.7) | [c4](m:319.8)
+5. | [Bf3](m:319.9) | [Rfd8](m:319.10)
 :::
 
 “Capablanca demonstrates to his opponent all his omissions.” (Dr. Tarrasch.)
 
 ::: moves
-6. | [R—Q](m:319.11) | [R×R](m:319.12)
-7. | [B×Q](m:319.13) | [R—Q](m:319.14)
-8. | [B—B3](m:319.15) | [P—Kt3](m:319.16)
-9. | [Q—B6](m:319.17) | [Q—K4](m:319.18)
-10. | [Q—K4](m:319.19) | [Q×Q](m:319.20)
-11. | [B×Q](m:319.21) | [R—Q8 ch](m:319.22)
-12. | [K—Kt2](m:319.23) | [P—QR4](m:319.24)
-13. | [R—B2](m:319.25) | [P—Kt5](m:319.26)
-14. | [P×P](m:319.27) | [P×P](m:319.28)
-15. | [B—B3](m:319.29) | [R—Kt8](m:319.30)
-16. | [B—K2](m:319.31) | [P—Kt6](m:319.32)
-17. | [R—Q2](m:319.33) | [R—QB8](m:319.34)
-18. | [B—Q](m:319.35) | [P—B6](m:319.36)
-19. | [P×P](m:319.37) | [P—Kt7](m:319.38)
-20. | [R×P](m:319.39) | [R×B](m:319.40)
-21. | [R—B2](m:319.41) | [B—B4](m:319.42)
-22. | [R—Kt2](m:319.43) | [R—QB8](m:319.44)
-23. | [R—Kt3](m:319.45) | [B—K5 ch](m:319.46)
-24. | [K—R3](m:319.47) | [R—B7](m:319.48)
-25. | [P—KB4](m:319.49) | [P—KR4](m:319.50)
-26. | [P—Kt4](m:319.51) | [P×P ch](m:319.52)
-27. | [K×P](m:319.53) | [R×P](m:319.54)
+6. | [Rd1](m:319.11) | [Rxd1+](m:319.12)
+7. | [Bxd1](m:319.13) | [Rd8](m:319.14)
+8. | [Bf3](m:319.15) | [g6](m:319.16)
+9. | [Qc6](m:319.17) | [Qe5](m:319.18)
+10. | [Qe4](m:319.19) | [Qxe4](m:319.20)
+11. | [Bxe4](m:319.21) | [Rd1+](m:319.22)
+12. | [Kg2](m:319.23) | [a5](m:319.24)
+13. | [Rc2](m:319.25) | [b4](m:319.26)
+14. | [axb4](m:319.27) | [axb4](m:319.28)
+15. | [Bf3](m:319.29) | [Rb1](m:319.30)
+16. | [Be2](m:319.31) | [b3](m:319.32)
+17. | [Rd2](m:319.33) | [Rc1](m:319.34)
+18. | [Bd1](m:319.35) | [c3](m:319.36)
+19. | [bxc3](m:319.37) | [b2](m:319.38)
+20. | [Rxb2](m:319.39) | [Rxd1](m:319.40)
+21. | [Rc2](m:319.41) | [Bf5](m:319.42)
+22. | [Rb2](m:319.43) | [Rc1](m:319.44)
+23. | [Rb3](m:319.45) | [Be4+](m:319.46)
+24. | [Kh3](m:319.47) | [Rc2](m:319.48)
+25. | [f4](m:319.49) | [h5](m:319.50)
+26. | [g4](m:319.51) | [hxg4+](m:319.52)
+27. | [Kxg4](m:319.53) | [Rxh2](m:319.54)
 :::
 
 and White soon resigned.
@@ -465,23 +465,23 @@ Black, Capablanca, to play. Niemzowitch.
 :::
 
 ::: moves
-1. | [Q—K3](m:320.1) | [P—B3](m:320.2)
-2. | [Kt—Q2](m:320.3) | [B—Q2](m:320.4)
-3. | [Kt—K4](m:320.5) | [Q—K2](m:320.6)
-4. | [Kt—B5](m:320.7) | [QR—Kt](m:320.8)
-5. | [R—R](m:320.9) | …
+1. | [Qe6](m:320.1) | [f3](m:320.2)
+2. | [Nd7](m:320.3) | [Bd2](m:320.4)
+3. | [Ne5](m:320.5) | [Qe2](m:320.6)
+4. | [Nc4](m:320.7) | [Rab1](m:320.8)
+5. | [Ra8](m:320.9) | …
 :::
 
 The real attack begins. Black is bound to regain the Pawn without thereby losing ground. If [[p197]] White now plays P—QKt3, then Kt×B; Q×Kt, R—R6; and the QRP must go. White, however, having nothing better, should have adopted this line.”
 
 ::: moves
-5. | … | [P—QR4](m:320.10)
-6. | [Kt×B](m:320.11) | [Q×Kt](m:320.12)
-7. | [Q—B5](m:320.13) | [KR—Q](m:320.14)
-8. | [R(K)—Kt](m:320.15) | [Q—K3](m:320.16)
-9. | [R—Kt](m:320.17) | [Q—Kt5](m:320.18)
-10. | [B—Q5 ch](m:320.19) | [K—R](m:320.20)
-11. | [R(R)—Kt](m:320.21) | 
+5. | … | [a4](m:320.10)
+6. | [Nxd2](m:320.11) | [Qxd2](m:320.12)
+7. | [Qc4](m:320.13) | [Rfd1](m:320.14)
+8. | [Reb8](m:320.15) | [Qe3](m:320.16)
+9. | [Rb4](m:320.17) | [Qg5](m:320.18)
+10. | [Bd4+](m:320.19) | [Kh1](m:320.20)
+11. | [Rab8](m:320.21) |
 :::
 
 The rest of the game requires no comment. White, threatened by B×Kt, tried the sacrifice of the exchange and lost.
@@ -494,66 +494,66 @@ Black, Capablanca, to play. Dr. Kaufmann and Fähndrich.
 From Capablanca’s My Chess Career, p. 116, we cite
 
 ::: moves
-1. | … | [R—QKt3](m:321.1)
+1. | … | [Rb6](m:321.1)
 :::
 
 “The beginning of a very elaborate plan, the first object is to force the advance of one of White’s Queen’s side Pawns, so that the White Rooks cannot be free to manœuvre and attack Black’s Queen’s side Pawns.”
 
 ::: moves
-2. | [P—Kt3](m:321.2) | …
+2. | [b3](m:321.2) | …
 :::
 
-In citing above Capablanca’s and Dr. Tarrasch’s remarks, our main object, of course, is to show in which manner great masters plan and how they judge plans. Here, as a matter of detail, I should have liked to know Capablanca’s opinion of 2. [R—Kt3](m:322.1), which obviously would have given the game a different turn. Capablanca attaches no comment to the above move. Suppose the reply would have been 2. [R×R](m:322.2); 3. [RP×R](m:322.3), [P—QR4](m:322.4), whereby Black would keep the Doubled Pawn hampered.
+In citing above Capablanca’s and Dr. Tarrasch’s remarks, our main object, of course, is to show in which manner great masters plan and how they judge plans. Here, as a matter of detail, I should have liked to know Capablanca’s opinion of 2. [Rb3](m:322.1), which obviously would have given the game a different turn. Capablanca attaches no comment to the above move. Suppose the reply would have been 2. [Rxb3](m:322.2); 3. [axb3](m:322.3), [a5](m:322.4), whereby Black would keep the Doubled Pawn hampered.
 
 ::: moves
-2. | … | [R—QB](m:321.3)
-3. | [Kt—Q4](m:321.4) | [R—KB3](m:321.5)
-4. | [R—B4](m:321.6) | [K—Kt3](m:321.7)
+2. | … | [Rc8](m:321.3)
+3. | [Nd4](m:321.4) | [Rf6](m:321.5)
+4. | [Rf4](m:321.6) | [Kg6](m:321.7)
 :::
 
 “Forcing the BP to advance, which is part of Black’s plan. If R—B2 [[p198]] the KBP will soon advance and the Black Rook go to B6.”
 
 ::: moves
-5. | [P—B3](m:321.8) | [K—Kt4](m:321.9)
-6. | [Kt—K2](m:321.10) | [R—R3](m:321.11)
+5. | [c3](m:321.8) | [Kg5](m:321.9)
+6. | [Ne2](m:321.10) | [Ra6](m:321.11)
 :::
 
 “The plan is maturing
 
 ::: moves
-7. | [P—R4 ch](m:321.12) | [K—B3](m:321.13)
-8. | [P—R4](m:321.14) | [P—Kt4!](m:321.15)
-9. | [P×P](m:321.16) | [R—R8 ch](m:321.17)
-10. | [R—B](m:321.18) | …
+7. | [h4+](m:321.12) | [Kf6](m:321.13)
+8. | [a4](m:321.14) | [b5!](m:321.15)
+9. | [axb5](m:321.16) | [Ra1+](m:321.17)
+10. | [Rf1](m:321.18) | …
 :::
 
-“If 10. [K—B2](m:323.1), [K—K4](m:323.2) followed by R—R7 threatening R×Kt and K×R.”
+“If 10. [Kf2](m:323.1), [Ke5](m:323.2) followed by R—R7 threatening R×Kt and K×R.”
 
 ::: moves
-10. | … | [R×R ch](m:321.19)
-11. | [K×R](m:321.20) | [K—K4](m:321.21)
-12. | [Kt—Q4](m:321.22) | [P—B5](m:321.23)
-13. | [R—R3](m:321.24) | [R—KKt](m:321.25)
-14. | [K—K](m:321.26) | [R—Kt8 ch](m:321.27)
-15. | [K—K2](m:321.28) | [R—Kt7 ch](m:321.29)
-16. | [K—B](m:321.30) | [R—Kt7](m:321.31)
-17. | [K—K](m:321.32) | [P—KR4](m:321.33)
+10. | … | [Rxf1+](m:321.19)
+11. | [Kxf1](m:321.20) | [Ke5](m:321.21)
+12. | [Nd4](m:321.22) | [f4](m:321.23)
+13. | [Rh3](m:321.24) | [Rg8](m:321.25)
+14. | [Ke1](m:321.26) | [Rg1+](m:321.27)
+15. | [Ke2](m:321.28) | [Rg2+](m:321.29)
+16. | [Kf1](m:321.30) | [Rb2](m:321.31)
+17. | [Ke1](m:321.32) | [h5](m:321.33)
 :::
 
 “Now the King must move to Q and after forcing the exchange of the Knight for the Bishop the Passed Pawn cannot be stopped.
 
 ::: moves
-18. | [K—Q](m:321.34) | [B—B4](m:321.35)
-19. | [Kt×B](m:321.36) | [K×Kt](m:321.37)
-20. | [P—B4](m:321.38) | …
+18. | [Kd1](m:321.34) | [Bf5](m:321.35)
+19. | [Nxf5](m:321.36) | [Kxf5](m:321.37)
+20. | [c4](m:321.38) | …
 :::
 
-“If 20. [R—Q3](m:324.1), [K—K5](m:324.2); 21. [R—Q4 ch](m:324.3), [K—K6](m:324.4); 22. [R×P](m:324.5), [P—B6](m:324.6); 23. [R—K5 ch](m:324.7), [K—B5](m:324.8); 24. [R—K7](m:324.9), [P—B7](m:324.10); 25. [R—B7 ch](m:324.11), [K—K6](m:324.12); and White must, finally give up his Rook for the BP.”
+“If 20. [Rd3](m:324.1), [Ke4](m:324.2); 21. [Rd4+](m:324.3), [Ke3](m:324.4); 22. [Rxd5](m:324.5), [f3](m:324.6); 23. [Re5+](m:324.7), [Kf4](m:324.8); 24. [Re7](m:324.9), [f2](m:324.10); 25. [Rf7+](m:324.11), [Ke3](m:324.12); and White must, finally give up his Rook for the BP.”
 
 ::: moves
-20. | … | [K—K5](m:321.39)
-21. | [R—QB3](m:321.40) | [P—B6](m:321.41)
-22. | [K—K](m:321.42) | [P—Q5](m:321.43)
+20. | … | [Ke4](m:321.39)
+21. | [Rc3](m:321.40) | [f3](m:321.41)
+22. | [Ke1](m:321.42) | [d4](m:321.43)
 :::
 
 Resigns.
@@ -566,7 +566,7 @@ Black, Capablanca, to play. Janowski.
 From Capablanca’s My Chess Career, p. 153.
 
 ::: moves
-1. | … | [B—Q2!](m:325.1)
+1. | … | [Bd7!](m:325.1)
 :::
 
 “Black’s plan consists in advancing the QKtP in due time and posting a Knight at QB5. White will then be compelled to take it off, and Black will retake with QKtP, undoubling his Pawns and increasing the pressure against White’s QRP and QKtP. . . .”
@@ -574,61 +574,61 @@ From Capablanca’s My Chess Career, p. 153.
 [[page 199]]
 
 ::: moves
-2. | [B—K2](m:325.2) | …
+2. | [Be2](m:325.2) | …
 :::
 
 “B—Kt5 is better since it would hinder Black’s plan.”
 
 ::: moves
-2. | … | [P—K3](m:325.3)
-3. | [O—O](m:325.4) | [B—Q3](m:325.5)
-4. | [KR—B](m:325.6) | [K—K2](m:325.7)
-5. | [B—B3](m:325.8) | [KR—QB](m:325.9)
-6. | [P—QR3](m:325.10) | [Kt—R4](m:325.11)
-7. | [Kt—Q2](m:325.12) | [P—KB4](m:325.13)
+2. | … | [e6](m:325.3)
+3. | [O-O](m:325.4) | [Bd6](m:325.5)
+4. | [Rfc1](m:325.6) | [Ke7](m:325.7)
+5. | [Bc3](m:325.8) | [Rhc8](m:325.9)
+6. | [a3](m:325.10) | [Na5](m:325.11)
+7. | [Nd2](m:325.12) | [f5](m:325.13)
 :::
 
 To delay the advance of White’s KP.”
 
 ::: moves
-8. | [P—KKt3](m:325.14) | [P—QKt4](m:325.15)
-9. | [P—B3](m:325.16) | [Kt—B5](m:325.17)
+8. | [g3](m:325.14) | [b5](m:325.15)
+9. | [f3](m:325.16) | [Nc4](m:325.17)
 :::
 
 “Black’s first plan is completed. . . . Now for two or three moves Black will devote his time to improving the general strategic position of his pieces before evolving a new plan... .7”
 
 ::: moves
-10. | [B×Kt](m:325.18) | [KtP×B](m:325.19)
-11. | [P—K4](m:325.20) | [K—B2](m:325.21)
-12. | [P—K5](m:325.22) | [B—K2](m:325.23)
-13. | [P—B4](m:325.24) | [P—QKt4](m:325.25)
+10. | [Bxc4](m:325.18) | [bxc4](m:325.19)
+11. | [e4](m:325.20) | [Kf7](m:325.21)
+12. | [e5](m:325.22) | [Be7](m:325.23)
+13. | [f4](m:325.24) | [b5](m:325.25)
 :::
 
 “Black has already established his position... It is, therefore, time to evolve a plan of attack, which in this case will be to fix as many White pieces as possible on the Queen’s side by threatening P—QKt5, then somewhat to break up the King’s side through P—KKt4 and then through the greater mobility of the Rooks to occupy the KKt file.”
 
 ::: moves
-14. | [K—B2](m:325.26) | [R—R5](m:325.27)
-15. | [K—K3](m:325.28) | [KR—QR](m:325.29)
-16. | [QR—Kt](m:325.30) | [P—R3](m:325.31)
-17. | [Kt—B3](m:325.32) | [P—Kt4](m:325.33)
-18. | [Kt—K](m:325.34) | [R—KKt](m:325.35)
-19. | [K—B3](m:325.36) | [P×P](m:325.37)
-20. | [P×P](m:325.38) | [R(R5)—R](m:325.39)
-21. | [Kt—Kt2](m:325.40) | [R—Kt5](m:325.41)
-22. | [R—Kt](m:325.42) | [QR—KKt](m:325.43)
-23. | [B—K](m:325.44) | [P—Kt5!](m:325.45)
-24. | [P×P](m:325.46) | [B—R5](m:325.47)
-25. | [R—QR](m:325.48) | …
+14. | [Kf2](m:325.26) | [Ra4](m:325.27)
+15. | [Ke3](m:325.28) | [Rca8](m:325.29)
+16. | [Rab1](m:325.30) | [h6](m:325.31)
+17. | [Nf3](m:325.32) | [g5](m:325.33)
+18. | [Ne1](m:325.34) | [Rg8](m:325.35)
+19. | [Kf3](m:325.36) | [gxf4](m:325.37)
+20. | [gxf4](m:325.38) | [Raa8](m:325.39)
+21. | [Ng2](m:325.40) | [Rg4](m:325.41)
+22. | [Rg1](m:325.42) | [Rag8](m:325.43)
+23. | [Be1](m:325.44) | [b4!](m:325.45)
+24. | [axb4](m:325.46) | [Ba4](m:325.47)
+25. | [Ra1](m:325.48) | …
 :::
 
 “This makes matters easy for Black. He should have played QR—QB.”
 
 ::: moves
-25. | … | [B—B7](m:325.49)
-26. | [B—Kt3](m:325.50) | [B—K5 ch](m:325.51)
-27. | [K—B2](m:325.52) | [P—R4](m:325.53)
-28. | [R—R7](m:325.54) | [B×Kt](m:325.55)
-29. | [R×B](m:325.56) | [P—R5](m:325.57)
+25. | … | [Bc2](m:325.49)
+26. | [Bg3](m:325.50) | [Be4+](m:325.51)
+27. | [Kf2](m:325.52) | [h5](m:325.53)
+28. | [Ra7](m:325.54) | [Bxg2](m:325.55)
+29. | [Rxg2](m:325.56) | [h4](m:325.57)
 :::
 
 and Black won within another eight moves.

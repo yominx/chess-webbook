@@ -12,8 +12,8 @@ ROOT = Path(__file__).resolve().parent
 VIEWER = ROOT / "viewer"
 RAW = re.compile(r"</?(p|div|section|aside|figure|table|nav|h\d|img|ul|ol|hr)\b|<!--")
 OCR_NOTE = ('<p class="ocr-note">교정 전 원문입니다. 스캔을 자동으로 읽은 글이라 오자와 잘못 읽은 기보가 있습니다. '
-            '정확한 글은 장 끝의 원서 스캔에서 확인하세요.<br><span lang="en">Uncorrected OCR text: expect errors, '
-            'especially in the moves. See the scan linked at the end of the chapter.</span></p>')
+            '본문과 대조하지 못한 수순은 쪽별 SAN 목록에서 볼 수 있습니다. 정확한 글은 장 끝의 원서 스캔에서 확인하세요.<br><span lang="en">Uncorrected OCR text: expect errors, '
+            'especially in the moves. Unmatched replay moves are listed by page in SAN. See the scan linked at the end of the chapter.</span></p>')
 MIME = {".jpg": "jpeg", ".jpeg": "jpeg", ".png": "png", ".webp": "webp", ".svg": "svg+xml"}
 
 
@@ -260,7 +260,10 @@ def source_edition(folder, name, cfg, rows, translated, lines):
         body, _ = body.split(boundary, 1)
         translated, tail = translated.split(f"[[page {last + 1}]]", 1)
         tail = f"\n\n[[page {last + 1}]]" + tail
-    body = notation.annotate(body, folder, lines, name) + tail
+    if info.get("ocr"):
+        body = notation.ocr_moves(body, translated, lines, info["page"], cfg["source"].get("language") == "en")
+    else:
+        body = notation.annotate(body, folder, lines, name) + tail
     links = {}
     for row in rows:
         match = re.search(r'<figure [^>]*id="([^"]+)"[^>]*data-l="(\d+)" data-i="(\d+)"', row)
@@ -274,6 +277,10 @@ def source_edition(folder, name, cfg, rows, translated, lines):
         ids = iter(headings)
         body = re.sub(r"^#{2,3} .+$", lambda m: m[0] + " {#" + next(ids) + "}", body, flags=re.M)
     source = render(body, str(info["page"]) if cfg["page_attrs"] else None, folder)
+    source = notation.include_replays(source, rows, lines, info["page"])
+    missing = set(notation.REPLAY.findall("".join(rows))) - set(notation.REPLAY.findall("".join(source)))
+    if missing:
+        raise SourceError(f"{name}: 원문 기보 누락 {sorted(missing)}")
     if info.get("ocr"):  # 교정 전 문자 인식본임을 독자에게 알린다
         source.insert(1 if source[0].startswith('<div class="pgb"') else 0, OCR_NOTE)
     return {"title": info["title"], "html": "\n".join(source)}
@@ -292,8 +299,7 @@ def build_book(folder):
             try:
                 meta, body = front_matter(path)
                 k = len(chapters)
-                if cfg["source"].get("language") == "en":
-                    body = notation.modernize(body, o["lines"])
+                body = notation.modernize(body, o["lines"])
                 rows = render(body, str(meta["page"]) if cfg["page_attrs"] else None, folder)
                 edition = source_edition(folder, name, cfg, rows, body, o["lines"])
                 if edition:

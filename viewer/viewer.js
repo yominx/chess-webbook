@@ -210,7 +210,7 @@ function languageFor(k){
  const edition=editions[k];
  if(!edition)return 'ko';
  if(preferred==='original')return 'original';
- if(!edition.translated||preferred==='en')return 'en';
+ if(!edition.translated||preferred==='en'&&META.sourceLanguage==='en')return 'en';
  return 'ko'
 }
 function updateLanguage(k){
@@ -301,7 +301,7 @@ function go(id,center){
  const ch=el.closest('.ch');if(!ch)return false;
  showCh(+ch.dataset.k,false);
  if(/^p\d+$/.test(id)&&el.classList.contains('pg')){(el.closest('.pgb')||el).scrollIntoView({block:'start'});setPage(+id.slice(1))}
- else{el.scrollIntoView({block:center?'center':'start'});flash(el);trackPage()}
+ else{el.scrollIntoView({block:center&&!hit?'center':'start'});flash(el);trackPage()}
  return true}
 function reveal(el){const ch=el.closest('.ch');if(ch)showCh(+ch.dataset.k,false);el.scrollIntoView({block:'center'});flash(el)}
 
@@ -426,7 +426,7 @@ async function searchVolume(file){
    const doc=new DOMParser().parseFromString(await response.text(),'text/html');
    const sources=JSON.parse(doc.getElementById('editions').textContent);
    for(const [k,ed] of Object.entries(sources)){
-    if(preferred!=='ko'&&ed.translated)
+    if((preferred==='original'||preferred==='en'&&META.sourceLanguage==='en')&&ed.translated)
      doc.getElementById('ch'+k).innerHTML=ed.html
    }
    return {root:doc,editions:sources}
@@ -534,10 +534,10 @@ const h=location.hash.slice(1);
 const first=Math.min(...FILES[ME].k);
 const saved=+store.get(PK);
 if(history.state&&chs[history.state.k])restore(history.state);
-else if(!h&&saved>0&&saved<=NP&&fileOfPage(saved)!==FILES[ME]){
+else if(ME===0&&!h&&saved>0&&saved<=NP&&fileOfPage(saved)!==FILES[ME]){
  location.replace(fileOfPage(saved).f+'#p'+saved)
 }else{
- if(!(h&&go(h,true))&&!(!h&&saved>0&&saved<=NP&&go('p'+saved)))showCh(first,true);
+ if(!(h&&go(h,true))&&!(!h&&saved>0&&saved<=NP&&fileOfPage(saved)===FILES[ME]&&go('p'+saved)))showCh(first,true);
  recordPosition();markSection(true)
 }
 window.__book={go,showCh,get page(){return page},get chapter(){return ci}};
