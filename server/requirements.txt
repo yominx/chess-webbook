@@ -1,3 +1,4 @@
 Django==5.2.20
-django-axes==8.3.1
+Authlib==1.10.0
+requests==2.34.2
 gunicorn==27.0.1

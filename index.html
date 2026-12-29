@@ -112,12 +112,10 @@ details summary,.credits a{cursor:pointer;color:var(--acc)}
 <div class="mast">
 <h1>체스 고전 웹북</h1>
 <nav class="account" aria-label="계정">
-{% if user.is_authenticated %}
-<span title="{{ user.username }}">{{ user.username }}님</span>
-<a href="/password/">비밀번호 변경</a>
+{% if provider %}
+<span>{{ provider }} 로그인 중</span>
 <form action="/logout/" method="post">{% csrf_token %}<button>로그아웃</button></form>
 {% else %}
-<a href="/signup/">회원가입</a>
 <a class="signin" href="/login/">로그인</a>
 {% endif %}
 </nav>
