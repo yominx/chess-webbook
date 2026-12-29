@@ -350,6 +350,7 @@ fen: r1b1k2r/pp3ppp/2np4/8/8/5N2/PPP2PPP/RN3RK1
 
 ::: board #g178 line=1059.6 w=20.29
 fen: r1bqk2r/pp1n1ppp/2n1p3/2ppP3/5B2/2P1PN1P/PP3PP1/R2QKB1R
+흑 차례. 중앙 지점을 둘러싼 싸움의 예. 여기서는 백의 e5다.
 :::
 
 포지셔널 플레이어가 되려는 사람에게 이런 중앙 싸움으로 연습하기를 강하게 권한다. 이 포지션에서 좋은 계획은 [10...a6!](m:1059.7) [11.Bd3](m:1059.8) [f6!](m:1059.9)일 것이다. [12.exf6](m:1059.10) [Qxf6](m:1059.11) 뒤에 뜨겁게 다투던 지점을 {#t3169 .sm}
@@ -368,6 +369,7 @@ fen: r1bqk2r/pp1n1ppp/2n1p3/2ppP3/5B2/2P1PN1P/PP3PP1/R2QKB1R
 
 ::: board #g179 line=1065.0 w=17.39
 fen: r1bqknr1/p4ppp/1pn1p3/2ppP3/5BQ1/2PBPN2/PP3PPP/R3K2R
+백 차례. e5 지점은 다툴 여지 없이 그의 것이다. 그러나 공격은 어디로 향해야 하는가? 오른쪽인가, 왼쪽인가, 중앙인가?
 :::
 
 [12.Ng5](m:1057.23) {#t3176 .m}
@@ -384,6 +386,7 @@ fen: r1bqknr1/p4ppp/1pn1p3/2ppP3/5BQ1/2PBPN2/PP3PPP/R3K2R
 
 ::: board #g180 line=1068.0 w=19.27
 fen: r1b1kn1r/p1q2pp1/1pn1p3/2ppP1N1/5BQ1/2P1P3/PPB2PPP/R3K2R
+흑 차례. 상대가 마지막 수들에서 중앙(e5)의 감시를 소홀히 한 것을 어떻게 가장 잘 벌하는가?
 :::
 
 [14...Bb7?](m:1057.28) {#t3182 .m}
@@ -410,6 +413,7 @@ fen: r1b1kn1r/p1q2pp1/1pn1p3/2ppP1N1/5BQ1/2P1P3/PPB2PPP/R3K2R
 
 ::: board #g181 line=1074.0 w=21.27
 fen: r3kn1r/pb3p2/1p2p1p1/2ppq1B1/6Q1/2P1P3/PPB2PPP/R3K2R
+e5 지점을 되찾아라. 어떻게?
 :::
 
 [18.h4](m:1057.35) {#t3193 .m}
@@ -647,12 +651,12 @@ fen: rn2rbk1/pp3ppp/2pp1q2/4p3/2PPPn2/1P3NPb/PBQ1BP1P/1N1RR1K1
 
 ::: board #g187 line=1131.7 w=14.40 .pair.first
 fen: rnbqkbnr/ppp2ppp/4p3/8/3PN3/8/PPP2PPP/R1BQKBNR
-**도해 I**
+**도해 I** 도해 I
 :::
 
 ::: board #g188 line=1174.0 w=14.40 .pair.second
 fen: rn1qk2r/p1pbbppp/2pp1n2/8/3NP3/8/PPP2PPP/RNBQR1K1
-**도해 II**
+**도해 II** 도해 II
 :::
 
 전투에서 다툼이 있는 땅 한 조각을 병사 몇 명으로 차지하고서, 적의 포격을 막기 위해 아무 일도 하지 않았다면, 내가 그 땅을 정복했다고 말할 생각이 들겠는가? 분명히 아니다. 그렇다면 체스에서는 왜 그렇게 말해야 하는가? [[p329]]{#t3304} {#t3303}
@@ -677,12 +681,12 @@ fen: rn1qk2r/p1pbbppp/2pp1n2/8/3NP3/8/PPP2PPP/RNBQR1K1
 
 ::: board #g189 line=1175.0 w=14.40 .pair.first
 fen: 3rr1k1/p2b3p/2p1pqp1/2bpN3/8/2P5/PP1NQPPP/4RR1K
-**도해 III**
+**도해 III** 도해 III
 :::
 
 ::: board #g190 line=1127.0 w=14.40 .pair.second
 fen: 1r4k1/p2bqpp1/1rp2n1p/2Np4/3R4/1PQBP3/P4PPP/2R3K1
-**도해 IV**
+**도해 IV** 도해 IV
 :::
 
 두 경우는 봉쇄를 보여 준다. 그러나 봉쇄는 탄력 있는 개념이며, 성가신 룩이 일으킨 가벼운 억제(그 룩의 본래 임무는 적 중앙의 전진을 막는 것이었다)가 완전한 마비의 서곡이 되고 기계적인 저지로 절정에 이르는 일도 많다. {#t3316}
@@ -929,6 +933,7 @@ d5 지점을 훌륭하게 이용한다. {#t3405}
 
 ::: board #g191 line=1157.0 w=21.38
 fen: r1b1r1k1/pp3p2/2p2qn1/4p1p1/4P2p/2PBNPPn/PPQ4P/R3NR1K
+흑 h3 나이트의 퇴로가 끊겼다. 킹사이드 폰들의 무모한 전진으로 구출을 시도하면, 이런 포지션에서 자주 그렇듯 중앙 침입(여기서는 22.Nf5)으로 결정적인 반격을 할 기회가 생긴다.
 :::
 
 [22.g4??](m:1152.43) {#t3434 .m}
