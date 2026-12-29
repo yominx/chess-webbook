@@ -1,6 +1,6 @@
 title = "엔드게임의 이론과 실제"
-description = "요한 베르거의 1890년 독일어 초판. 서론과 제1부에서 기본 메이트와 폰 엔드게임, 오포지션을 체스판에서 따라갑니다."
-pages = 42
+description = "요한 베르거의 1890년 독일어 초판. 기본 메이트와 폰 엔드게임, 오포지션, 퀸이 싸우는 엔드게임을 체스판에서 따라갑니다."
+pages = 78
 key = "berger1890"
 page_attrs = true
 site = "https://yominx.github.io/chess-webbook/"
@@ -19,5 +19,5 @@ show_pages = true
 file = "endgames.html"
 title = "엔드게임의 이론과 실제 — 베르거 (번역 중)"
 first_page = 1
-last_page = 42
-chapters = ["00-intro.md", "01-queen.md", "02-rook.md", "03-bishops.md", "04-bishop-knight.md", "05-knights.md", "06-free-pawn.md", "07-king-pawn.md", "08-two-pawns.md", "09-pawn-and-piece.md"]
+last_page = 78
+chapters = ["00-intro.md", "01-queen.md", "02-rook.md", "03-bishops.md", "04-bishop-knight.md", "05-knights.md", "06-free-pawn.md", "07-king-pawn.md", "08-two-pawns.md", "09-pawn-and-piece.md", "10-queen-and-piece.md", "11-queen-and-pawns.md", "12-queen-vs-pieces.md"]
