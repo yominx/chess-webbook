@@ -22,22 +22,33 @@ header p{color:var(--mute);font-size:.9rem;margin:0 0 18px}
 @media(min-width:880px){.books{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .item{position:relative;display:flex;background:var(--paper);border:1px solid var(--line);border-radius:10px;transition:border-color .15s}
 .item:hover,.item:focus-within{border-color:var(--acc)}
-.book{flex:1;display:grid;grid-template-columns:72px 1fr auto;grid-template-rows:auto auto 1fr auto;gap:4px 14px;padding:14px 16px 0;color:inherit;text-decoration:none;border-radius:inherit}
-.portrait{grid-row:1/4;display:block;width:100%;aspect-ratio:3/4;border-radius:6px;overflow:hidden;background:var(--chip)}
-.portrait img{width:100%;height:100%;object-fit:cover;object-position:50% 22%;filter:grayscale(1) sepia(.15)}
-.portrait img[src$="1915.webp"]{transform:scale(1.9);transform-origin:57% 10%}
-.title h2{font:700 1.15rem/1.35 var(--serif);margin:0}
+.item[hidden]{display:none}
+.filter{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}
+.filter[hidden]{display:none}
+.filter button{font:600 .88rem/1 var(--sans);min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:22px;background:var(--paper);color:var(--ink);cursor:pointer}
+.filter button:hover{border-color:var(--acc)}
+.filter button[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:var(--paper)}
+.filter small{font-size:.8em;font-weight:400;opacity:.8}
+.book{flex:1;display:grid;grid-template-columns:1fr auto;grid-template-rows:auto auto 1fr auto auto auto;gap:8px 12px;padding:16px 16px 0;color:inherit;text-decoration:none;border-radius:inherit}
+.book h2{font:700 1.2rem/1.35 var(--serif);margin:0}
 .book p{margin:0}
-.en{font:italic .86rem/1.4 var(--serif);color:var(--mute)}
-.by{grid-column:2/-1;font-size:.84rem;font-weight:600;color:var(--acc)}
-.desc{grid-column:2/-1;color:var(--mute);font-size:.87rem;line-height:1.55}
-.lvl{grid-column:3;grid-row:1;align-self:start;font-size:.78rem;font-variant-numeric:tabular-nums;color:var(--acc);padding:2px 8px;background:var(--chip);border-radius:5px}
+.tags{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:5px;list-style:none;margin:0;padding:0}
+.tags li{font-size:.78rem;font-weight:600;line-height:1.5;padding:1px 9px;border-radius:12px;background:var(--chip);color:var(--acc)}
+.desc{grid-column:1/-1;font-size:.9rem;line-height:1.6}
+.stat{grid-column:1/-1;display:flex;flex-wrap:wrap;font-size:.86rem;font-variant-numeric:tabular-nums}
+.stat span+span::before{content:"·";margin:0 .45em;color:var(--mute);font-weight:400}
+.by{grid-column:1/-1;display:flex;align-items:center;gap:8px;font-size:.8rem;line-height:1.4;color:var(--mute)}
+.by i{font-family:var(--serif)}
+.portrait{flex:none;width:28px;height:28px;border-radius:50%;overflow:hidden;background:var(--chip)}
+.portrait img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 12%;filter:grayscale(1) sepia(.15)}
+.portrait img[src$="1915.webp"]{transform:scale(1.9);transform-origin:57% 10%}
+.lvl{align-self:start;font-size:.78rem;white-space:nowrap;font-variant-numeric:tabular-nums;color:var(--mute);padding:4px 0}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 .go,.more{color:var(--acc);font-size:.84rem;font-weight:600;display:flex;align-items:center;min-height:40px}
-.go{grid-column:3;justify-self:end}
-.more{position:absolute;bottom:0;left:102px;text-decoration:none}
+.go{grid-column:1/-1;justify-self:end}
+.more{position:absolute;bottom:0;left:16px;text-decoration:none}
 .more:hover,.book:hover .go{text-decoration:underline}
-a:focus-visible,summary:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+a:focus-visible,summary:focus-visible,button:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
 .levels,.note,footer{font-size:.82rem;color:var(--mute);margin:16px 0 0}
 .credits,.levels{margin-top:6px}
 details summary,.credits a{cursor:pointer;color:var(--acc)}
@@ -47,14 +58,11 @@ details summary,.credits a{cursor:pointer;color:var(--acc)}
  header h1{font-size:1.4rem}
  header p{margin-bottom:12px;font-size:.85rem}
  .books{gap:9px}
- .book{grid-template-columns:54px 1fr auto;gap:4px 10px;padding:12px 12px 0}
- .portrait{grid-row:1/3}
- .title{grid-column:2/-1}
- .title h2{font-size:1.05rem}
- .by{grid-column:2;align-self:center;font-size:.8rem}
- .lvl{grid-row:2;font-size:.75rem;padding:1px 5px;white-space:nowrap}
- .desc{grid-column:1/-1;margin-top:3px;font-size:.84rem}
- .more{left:12px}
+ .book{padding:14px 14px 0}
+ .book h2{font-size:1.1rem}
+ .filter{gap:6px}
+ .filter button{padding:0 12px;font-size:.84rem}
+ .more{left:14px}
 }
 .support{margin-top:1.25em;padding:16px;border:1px solid var(--line);border-radius:10px;background:var(--paper)}
 .support h2{font:700 1.12rem/1.4 var(--serif);margin:0 0 .45em}
@@ -91,108 +99,128 @@ details summary,.credits a{cursor:pointer;color:var(--acc)}
 <h1>체스 고전 웹북</h1>
 <p>퍼블릭 도메인 체스 고전을 한국어로 옮겼습니다. 본문의 수를 누르면 그 국면이 체스판으로 열립니다.</p>
 </header>
-<div class="books">
-<div class="item">
-<a class="book" href="pages/my-system.html">
-<span class="portrait"><img src="assets/authors/nimzowitsch.webp" alt=""></span>
-<div class="title"><h2>나의 시스템</h2><p class="en">Mein System</p></div>
-<p class="by">아론 님조비치</p>
-<p class="desc">포지셔널 체스의 고전. 중앙, 오픈 파일, 7랭크, 통과한 폰, 봉쇄, 예방 수 등 요소와 포지셔널 플레이를 다룬다.</p>
-<p class="lvl"><span class="sr">권장 chess.com </span>래피드 <b>1500 이상</b></p>
-<span class="go">읽기 →</span>
-</a>
-<a class="more" href="pages/about-my-system.html" aria-label="나의 시스템 책 소개와 평가">책 소개와 평가</a>
+<div id="filter" class="filter" role="group" aria-label="주제로 고르기" hidden>
+<button type="button" data-tag="" aria-pressed="true">전체 <small>9</small></button>
+<button type="button" data-tag="intro" aria-pressed="false">입문 <small>2</small></button>
+<button type="button" data-tag="opening" aria-pressed="false">오프닝 <small>3</small></button>
+<button type="button" data-tag="tactics" aria-pressed="false">전술 <small>2</small></button>
+<button type="button" data-tag="middlegame" aria-pressed="false">미들게임 <small>5</small></button>
+<button type="button" data-tag="strategy" aria-pressed="false">전략 <small>3</small></button>
+<button type="button" data-tag="endgame" aria-pressed="false">엔드게임 <small>4</small></button>
+<button type="button" data-tag="games" aria-pressed="false">실전 대국 <small>4</small></button>
 </div>
-<div class="item">
+<div class="books">
+<div class="item" data-tags="intro opening middlegame endgame games">
 <a class="book" href="pages/chess-fundamentals.html">
-<span class="portrait"><img src="assets/authors/capablanca-1920.webp" alt=""></span>
-<div class="title"><h2>체스의 기초</h2><p class="en">Chess Fundamentals</p></div>
-<p class="by">호세 라울 카파블랑카</p>
-<p class="desc">엔드게임에서 출발해 미들게임과 오프닝의 원리를 익히는 입문서. 해설이 붙은 저자의 실전 14국을 함께 싣는다.</p>
+<h2>체스의 기초</h2>
 <p class="lvl"><span class="sr">권장 chess.com </span>래피드 <b>800–1500</b></p>
+<ul class="tags" aria-label="주제"><li>입문</li><li>오프닝</li><li>미들게임</li><li>엔드게임</li><li>실전 대국</li></ul>
+<p class="desc">엔드게임에서 출발해 미들게임과 오프닝의 원리를 익히는 입문서. 해설이 붙은 저자의 실전 14국을 함께 싣는다.</p>
+<p class="stat" data-book="chess-fundamentals"><span>246쪽</span><span>체스판 150개</span><span><b>약 8시간</b></span></p>
+<p class="by"><span class="portrait"><img src="assets/authors/capablanca-1920.webp" alt=""></span><span>호세 라울 카파블랑카 · <i>Chess Fundamentals</i></span></p>
 <span class="go">읽기 →</span>
 </a>
 <a class="more" href="pages/about-chess-fundamentals.html" aria-label="체스의 기초 책 소개와 평가">책 소개와 평가</a>
 </div>
-<div class="item">
-<a class="book" href="pages/common-sense-in-chess.html">
-<span class="portrait"><img src="assets/authors/lasker.webp" alt=""></span>
-<div class="title"><h2>체스의 상식</h2><p class="en">Common Sense in Chess</p></div>
-<p class="by">엠마누엘 라스커</p>
-<p class="desc">세계 챔피언의 열두 강연. 전개, 공격, 수비, 엔드게임을 몇 가지 규칙으로 줄이고 이름난 대국으로 확인한다.</p>
-<p class="lvl"><span class="sr">권장 chess.com </span>래피드 <b>1000–1600</b></p>
-<span class="go">읽기 →</span>
-</a>
-<a class="more" href="pages/about-common-sense-in-chess.html" aria-label="체스의 상식 책 소개와 평가">책 소개와 평가</a>
-</div>
-<div class="item">
-<a class="book" href="pages/my-chess-career.html">
-<span class="portrait"><img src="assets/authors/capablanca-1915.webp" alt=""></span>
-<div class="title"><h2>나의 체스 인생</h2><p class="en">My Chess Career</p></div>
-<p class="by">호세 라울 카파블랑카</p>
-<p class="desc">네 살에 체스를 깨친 소년이 세계 최강의 도전자가 되기까지. 저자가 직접 고르고 해설한 대국 35판을 싣는다.</p>
-<p class="lvl"><span class="sr">권장 chess.com </span>래피드 <b>1200 이상</b></p>
-<span class="go">읽기 →</span>
-</a>
-<a class="more" href="pages/about-my-chess-career.html" aria-label="나의 체스 인생 책 소개와 평가">책 소개와 평가</a>
-</div>
-<div class="item">
-<a class="book" href="pages/middle-game.html">
-<span class="portrait"><img src="assets/authors/znosko-borovsky.webp" alt=""></span>
-<div class="title"><h2>체스의 미들게임</h2><p class="en">The Middle Game in Chess</p></div>
-<p class="by">예브게니 즈노스코보롭스키</p>
-<p class="desc">힘, 공간, 시간으로 국면을 평가하고 계획을 세우는 법. 우세할 때, 불리할 때, 대등할 때를 나누어 실전 국면으로 따져 본다.</p>
-<p class="lvl"><span class="sr">권장 chess.com </span>래피드 <b>1300 이상</b></p>
-<span class="go">읽기 →</span>
-</a>
-<a class="more" href="pages/about-middle-game.html" aria-label="체스의 미들게임 책 소개와 평가">책 소개와 평가</a>
-</div>
-<div class="item">
+<div class="item" data-tags="intro endgame">
 <a class="book" href="pages/endgames.html">
-<span class="portrait"><img src="assets/authors/berger.webp" alt=""></span>
-<div class="title"><h2>엔드게임의 이론과 실제</h2><p class="en">Theorie und Praxis der Endspiele</p></div>
-<p class="by">요한 베르거</p>
-<p class="desc">엔드게임은 언제 시작될까? 스테일메이트로 패배를 피하는 법부터 퀸과 룩의 기본 메이트까지. 1890년 초판 서론과 제1부 발췌.</p>
+<h2>엔드게임의 이론과 실제</h2>
 <p class="lvl"><span class="sr">권장 chess.com </span>래피드 <b>800 이상</b></p>
+<ul class="tags" aria-label="주제"><li>입문</li><li>엔드게임</li></ul>
+<p class="desc">엔드게임은 언제 시작될까? 스테일메이트로 패배를 피하는 법부터 퀸과 룩의 기본 메이트까지. 1890년 초판 서론과 제1부 발췌.</p>
+<p class="stat" data-book="endgames"><span>13쪽</span><span>체스판 11개</span><span><b>약 40분</b></span></p>
+<p class="by"><span class="portrait"><img src="assets/authors/berger.webp" alt=""></span><span>요한 베르거 · <i>Theorie und Praxis der Endspiele</i></span></p>
 <span class="go">읽기 →</span>
 </a>
 <a class="more" href="pages/about-endgames.html" aria-label="엔드게임의 이론과 실제 책 소개와 평가">책 소개와 평가</a>
 </div>
-<div class="item">
+<div class="item" data-tags="opening middlegame endgame">
+<a class="book" href="pages/common-sense-in-chess.html">
+<h2>체스의 상식</h2>
+<p class="lvl"><span class="sr">권장 chess.com </span>래피드 <b>1000–1600</b></p>
+<ul class="tags" aria-label="주제"><li>오프닝</li><li>미들게임</li><li>엔드게임</li></ul>
+<p class="desc">세계 챔피언의 열두 강연. 전개, 공격, 수비, 엔드게임을 몇 가지 규칙으로 줄이고 이름난 대국으로 확인한다.</p>
+<p class="stat" data-book="common-sense-in-chess"><span>141쪽</span><span>체스판 35개</span><span><b>약 5시간</b></span></p>
+<p class="by"><span class="portrait"><img src="assets/authors/lasker.webp" alt=""></span><span>엠마누엘 라스커 · <i>Common Sense in Chess</i></span></p>
+<span class="go">읽기 →</span>
+</a>
+<a class="more" href="pages/about-common-sense-in-chess.html" aria-label="체스의 상식 책 소개와 평가">책 소개와 평가</a>
+</div>
+<div class="item" data-tags="endgame">
 <a class="book" href="pages/art-of-chess-endings.html">
-<span class="portrait"><img src="assets/authors/mason.webp" alt=""></span>
-<div class="title"><h2>체스의 기술: 엔드게임 편</h2><p class="en">The Art of Chess, Book I: Endings</p></div>
-<p class="by">제임스 메이슨</p>
-<p class="desc">같은 국면에서 둘 차례만 바뀌면 왜 승패가 갈릴까? 폰 한 수를 아끼는 법부터 퀸으로 룩을 잡는 법까지 살펴본다. 제1부 1–165쪽.</p>
+<h2>체스의 기술: 엔드게임 편</h2>
 <p class="lvl"><span class="sr">권장 chess.com </span>래피드 <b>1000 이상</b></p>
+<ul class="tags" aria-label="주제"><li>엔드게임</li></ul>
+<p class="desc">같은 국면에서 둘 차례만 바뀌면 왜 승패가 갈릴까? 폰 한 수를 아끼는 법부터 퀸으로 룩을 잡는 법까지 살펴본다. 제1부 1–165쪽.</p>
+<p class="stat" data-book="art-of-chess-endings"><span>165쪽</span><span>체스판 155개</span><span><b>약 7시간</b></span></p>
+<p class="by"><span class="portrait"><img src="assets/authors/mason.webp" alt=""></span><span>제임스 메이슨 · <i>The Art of Chess, Book I: Endings</i></span></p>
 <span class="go">읽기 →</span>
 </a>
 <a class="more" href="pages/about-art-of-chess-endings.html" aria-label="체스의 기술: 엔드게임 편 책 소개와 평가">책 소개와 평가</a>
 </div>
-<div class="item">
-<a class="book" href="pages/art-of-chess-middlegame.html">
-<span class="portrait"><img src="assets/authors/mason.webp" alt=""></span>
-<div class="title"><h2>체스의 기술: 미들게임 편</h2><p class="en">The Art of Chess, Book II: The Middle Game</p></div>
-<p class="by">제임스 메이슨</p>
-<p class="desc">우세한 국면을 어떻게 끝낼까? 모피, 콜리슈, 필즈베리의 대국을 비롯한 실전 콤비네이션 26가지. 제2부 167–194쪽, 번역 중.</p>
+<div class="item" data-tags="games">
+<a class="book" href="pages/my-chess-career.html">
+<h2>나의 체스 인생</h2>
 <p class="lvl"><span class="sr">권장 chess.com </span>래피드 <b>1200 이상</b></p>
+<ul class="tags" aria-label="주제"><li>실전 대국</li></ul>
+<p class="desc">네 살에 체스를 깨친 소년이 세계 최강의 도전자가 되기까지. 저자가 직접 고르고 해설한 대국 35판을 싣는다.</p>
+<p class="stat" data-book="my-chess-career"><span>188쪽</span><span>체스판 93개</span><span><b>약 7시간</b></span></p>
+<p class="by"><span class="portrait"><img src="assets/authors/capablanca-1915.webp" alt=""></span><span>호세 라울 카파블랑카 · <i>My Chess Career</i></span></p>
+<span class="go">읽기 →</span>
+</a>
+<a class="more" href="pages/about-my-chess-career.html" aria-label="나의 체스 인생 책 소개와 평가">책 소개와 평가</a>
+</div>
+<div class="item" data-tags="tactics middlegame">
+<a class="book" href="pages/art-of-chess-middlegame.html">
+<h2>체스의 기술: 미들게임 편</h2>
+<p class="lvl"><span class="sr">권장 chess.com </span>래피드 <b>1200 이상</b></p>
+<ul class="tags" aria-label="주제"><li>전술</li><li>미들게임</li></ul>
+<p class="desc">우세한 국면을 어떻게 끝낼까? 모피, 콜리슈, 필즈베리의 대국을 비롯한 실전 콤비네이션 26가지. 제2부 167–194쪽, 번역 중.</p>
+<p class="stat" data-book="art-of-chess-middlegame"><span>28쪽</span><span>체스판 26개</span><span><b>약 1시간</b></span></p>
+<p class="by"><span class="portrait"><img src="assets/authors/mason.webp" alt=""></span><span>제임스 메이슨 · <i>The Art of Chess, Book II: The Middle Game</i></span></p>
 <span class="go">읽기 →</span>
 </a>
 <a class="more" href="pages/about-art-of-chess-middlegame.html" aria-label="체스의 기술: 미들게임 편 책 소개와 평가">책 소개와 평가</a>
 </div>
-<div class="item">
-<a class="book" href="pages/laskers-manual.html">
-<span class="portrait"><img src="assets/authors/lasker.webp" alt=""></span>
-<div class="title"><h2>라스커의 체스 교본</h2><p class="en">Lasker's Manual of Chess</p></div>
-<p class="by">엠마누엘 라스커</p>
-<p class="desc">콤비네이션에서 포지션 플레이까지, 세계 챔피언이 한 권에 정리한 체스. 두 서문과 1–129쪽은 한국어로, 이후는 영어로 읽을 수 있다.</p>
+<div class="item" data-tags="middlegame strategy">
+<a class="book" href="pages/middle-game.html">
+<h2>체스의 미들게임</h2>
 <p class="lvl"><span class="sr">권장 chess.com </span>래피드 <b>1300 이상</b></p>
+<ul class="tags" aria-label="주제"><li>미들게임</li><li>전략</li></ul>
+<p class="desc">힘, 공간, 시간으로 국면을 평가하고 계획을 세우는 법. 우세할 때, 불리할 때, 대등할 때를 나누어 실전 국면으로 따져 본다.</p>
+<p class="stat" data-book="middle-game"><span>224쪽</span><span>체스판 100개</span><span><b>약 7시간</b></span></p>
+<p class="by"><span class="portrait"><img src="assets/authors/znosko-borovsky.webp" alt=""></span><span>예브게니 즈노스코보롭스키 · <i>The Middle Game in Chess</i></span></p>
+<span class="go">읽기 →</span>
+</a>
+<a class="more" href="pages/about-middle-game.html" aria-label="체스의 미들게임 책 소개와 평가">책 소개와 평가</a>
+</div>
+<div class="item" data-tags="opening tactics strategy games">
+<a class="book" href="pages/laskers-manual.html">
+<h2>라스커의 체스 교본</h2>
+<p class="lvl"><span class="sr">권장 chess.com </span>래피드 <b>1300 이상</b></p>
+<ul class="tags" aria-label="주제"><li>오프닝</li><li>전술</li><li>전략</li><li>실전 대국</li></ul>
+<p class="desc">콤비네이션에서 포지션 플레이까지, 세계 챔피언이 한 권에 정리한 체스. 두 서문과 1–129쪽은 한국어로, 이후는 영어로 읽을 수 있다.</p>
+<p class="stat" data-book="laskers-manual"><span>374쪽</span><span>체스판 302개</span><span><b>약 22시간</b></span></p>
+<p class="by"><span class="portrait"><img src="assets/authors/lasker.webp" alt=""></span><span>엠마누엘 라스커 · <i>Lasker's Manual of Chess</i></span></p>
 <span class="go">읽기 →</span>
 </a>
 <a class="more" href="pages/about-laskers-manual.html" aria-label="라스커의 체스 교본 책 소개와 평가">책 소개와 평가</a>
 </div>
+<div class="item" data-tags="middlegame strategy games">
+<a class="book" href="pages/my-system.html">
+<h2>나의 시스템</h2>
+<p class="lvl"><span class="sr">권장 chess.com </span>래피드 <b>1500 이상</b></p>
+<ul class="tags" aria-label="주제"><li>미들게임</li><li>전략</li><li>실전 대국</li></ul>
+<p class="desc">포지셔널 체스의 고전. 중앙, 오픈 파일, 7랭크, 통과한 폰, 봉쇄, 예방 수 등 요소와 포지셔널 플레이를 다룬다.</p>
+<p class="stat" data-book="my-system"><span>496쪽</span><span>체스판 260개</span><span><b>약 23시간</b></span></p>
+<p class="by"><span class="portrait"><img src="assets/authors/nimzowitsch.webp" alt=""></span><span>아론 님조비치 · <i>Mein System</i></span></p>
+<span class="go">읽기 →</span>
+</a>
+<a class="more" href="pages/about-my-system.html" aria-label="나의 시스템 책 소개와 평가">책 소개와 평가</a>
 </div>
-<p class="note">권장 레이팅은 chess.com 래피드 기준이며 참고용입니다. 『체스의 기초』, 『체스의 상식』, 『체스의 미들게임』, 『나의 시스템』 순서로 읽기를 권합니다. 『나의 체스 인생』은 그 사이 언제든 곁들여 읽기 좋습니다.</p>
+</div>
+<p class="note">권장 수준이 낮은 책부터 놓았습니다. 레이팅은 chess.com 래피드 기준이며 참고용입니다. 『체스의 기초』, 『체스의 상식』, 『체스의 미들게임』, 『나의 시스템』 순서로 읽기를 권합니다. 『나의 체스 인생』은 그 사이 언제든 곁들여 읽기 좋습니다.</p>
+<p class="note">예상 시간은 본문의 수를 체스판으로 따라가며 읽을 때를 어림한 값입니다. 한국어는 1분에 500자, 영어는 200단어, 수는 하나에 5초, 체스판은 하나에 30초로 셌습니다. 쪽수는 이 사이트에 실린 분량만 센 것입니다.</p>
 <details class="levels">
 <summary>책별 권장 수준 자세히 보기</summary>
 <ul>
@@ -232,5 +260,17 @@ details summary,.credits a{cursor:pointer;color:var(--acc)}
 </details>
 </footer>
 </main>
+<script>
+// 주제 태그로 책 고르기. 주소 끝의 #endgame 처럼 고른 주제를 남겨 그대로 공유할 수 있게 한다.
+const bar=document.getElementById('filter'),buttons=[...bar.querySelectorAll('button')],items=[...document.querySelectorAll('.item')];
+function pick(){
+ const tag=buttons.some(b=>b.dataset.tag===location.hash.slice(1))?location.hash.slice(1):'';
+ buttons.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.tag===tag)));
+ items.forEach(i=>{i.hidden=!!tag&&!i.dataset.tags.split(' ').includes(tag)})
+}
+bar.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+ history.replaceState(null,'',b.dataset.tag?'#'+b.dataset.tag:location.pathname+location.search);pick()});
+addEventListener('hashchange',pick);bar.hidden=false;pick();
+</script>
 </body>
 </html>
