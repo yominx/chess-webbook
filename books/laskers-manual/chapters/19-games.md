@@ -665,7 +665,9 @@ Black cannot play 5. [R×B](m:557.1), because White simply recaptures and the Pa
 
 The mistake made by Black on his second move cost him the game which otherwise would have led to an Ending rather in his favour.
 
-### White—Dus Chotimirski · Black—Capablanca (Played at St. Petersburg (Leningrad), 1914.) · [p. 330] {#h59}
+### White—Dus Chotimirski · Black—Capablanca (Played at St. Petersburg (Leningrad), 1914.) {#h59}
+
+[[page 330]]
 
 ::: moves
 1. | [P—Q4](m:558.1) | [P—Q4](m:558.2)
