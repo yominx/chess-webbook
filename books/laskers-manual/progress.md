@@ -44,10 +44,11 @@
 | 106–113 시실리안, 프렌치, 백이 먼저 두는 시실리안 | 03-half-open-games | 초역 | 스캔·전사본 | 47–80 합법 | 미실시 | — |
 | 113–121 클로즈드 오프닝과 오프닝 요약 | 04-closed-openings | 초역 | 스캔·전사본 | 81–96 합법 | 미실시 | — |
 | 122–126 콤비네이션의 정의와 첫 여섯 예 | 05-combination | 초역 | 스캔·전사본 | 97–103, 2001–2004 합법 | 미실시 | 도해 n18 재생 추가 |
-| 126–374 | 05-combination – 20-final-reflections | 영어 원문 | OCR 두 벌 대조, 일부 스캔 | 합법성 통과 | 미실시 | — |
+| 126–129 모피와 파울센, 포위와 기하학적 동기 | 05-combination | 초역 | 스캔·전사본 | 104–111, 2005 합법 | 미실시 | 128쪽 조판 오류 역주 |
+| 130–374 | 05-combination – 20-final-reflections | 영어 원문 | OCR 두 벌 대조, 일부 스캔 | 합법성 통과 | 미실시 | — |
 
 ## 다음 작업
 
-- [126쪽](https://archive.org/details/bwb_S0-CIH-670/page/n155/mode/1up) 모피와 파울센 대국부터 이어서 번역한다. 126쪽 표시는 이미 있다. 다음 도해 n24(도해 129), 기보 104부터. 추가 기보는 2005부터 쓴다. 제3·4부는 lines/laskers-manual-2.json을 쓴다.
+- [130쪽](https://archive.org/details/bwb_S0-CIH-670/page/n159/mode/1up) 동시 공격과 방어부터 계속한다. 번역 경계 안내와 쪽 표시를 함께 옮긴다. 다음 도해 n25(도해 130), 기보 112부터. 추가 기보는 2006부터 쓴다.
 - python3 build.py, python3 build.py --check, python3 tools/check_original.py, python3 tools/check_moves.py로 검증한다.
 - 통합 후 Chromium 320·375·1280px에서 1–374쪽 및 목차 대상, 세 파일 사이 이동, 8·40px 표 너비, 도해와 변형 복귀를 검사했다.

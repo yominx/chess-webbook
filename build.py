@@ -240,18 +240,45 @@ def about_page(folder, cfg):
     return {f"about-{folder.name}.html": re.sub(r"\{\{(\w+)\}\}", lambda m: values[m[1]], read(VIEWER / "about.html"))}
 
 
+def source_edition(folder, name, cfg, rows):
+    """같은 장의 원문에 번역본과 동일한 도해 재생 위치를 연결한다."""
+    path = folder / "original" / name
+    if not path.exists():
+        return None
+    info, body = front_matter(path)
+    links = {}
+    for row in rows:
+        match = re.search(r'<figure [^>]*id="([^"]+)"[^>]*data-l="(\d+)" data-i="(\d+)"', row)
+        if match:
+            links[match[1]] = f" line={match[2]}.{match[3]}"
+    body = re.sub(r"^::: board #([\w-]+)(?![\w-])(?!.* line=)",
+                  lambda m: m[0] + links.get(m[1], ""), body, flags=re.M)
+    # 원서 목차에 대응하는 번호 제목만 연결한다. 한국어판에서 추가한 소제목은 제외한다.
+    headings = re.findall(r'<h[23] [^>]*id="(h\d+)"', "\n".join(rows))
+    if headings and len(headings) == len(re.findall(r"^#{2,3} .+$", body, re.M)):
+        ids = iter(headings)
+        body = re.sub(r"^#{2,3} .+$", lambda m: m[0] + " {#" + next(ids) + "}", body, flags=re.M)
+    source = render(body, str(info["page"]) if cfg["page_attrs"] else None, folder)
+    return {"title": info["title"], "html": "\n".join(source)}
+
+
 def build_book(folder):
     """{출력 파일명: HTML} 을 돌려준다."""
     cfg = tomllib.loads(read(folder / "book.toml"))
     outs, chapters, files = cfg["output"], [], []
+    translated_through = cfg["source"].get("translated_through")
     for fi, o in enumerate(outs):
-        o["sections"], ks = [], []
+        o["sections"], ks, o["editions"] = [], [], {}
         for name in o["chapters"]:
             path = folder / "chapters" / name
             try:
                 meta, body = front_matter(path)
                 k = len(chapters)
                 rows = render(body, str(meta["page"]) if cfg["page_attrs"] else None, folder)
+                edition = source_edition(folder, name, cfg, rows)
+                if edition:
+                    edition["translated"] = translated_through is None or meta["page"] <= translated_through
+                    o["editions"][k] = edition
             except (SourceError, OSError, KeyError, ValueError) as e:
                 raise SourceError(f"{path.relative_to(ROOT)}: {e}") from None
             ks.append(k)
@@ -293,12 +320,15 @@ def build_book(folder):
     result = {}
     for fi, o in enumerate(outs):
         meta = {"title": cfg["title"], "np": cfg["pages"], "key": cfg["key"], "files": files, "me": fi, "xref": xref}
+        meta["translatedThrough"] = translated_through
+        meta["sourceLanguage"] = cfg["source"].get("language")
         esc = lambda s: html.escape(str(s))
         values = {
             "page_title": esc(o["title"]), "title": esc(cfg["title"]), "description": esc(cfg["description"]),
             "url": cfg["site"] + "pages/" + o["file"], "og_image": cfg["site"] + "assets/" + cfg["og_image"], "og_alt": esc(cfg["og_alt"]),
             "pages": str(cfg["pages"]), "css": css, "pieces": read(VIEWER / "pieces.svg"),
             "favicon": data_uri(VIEWER / "favicon-32.png"), "touch_icon": data_uri(VIEWER / "apple-touch-icon.png"),
+            "editions": dump(o["editions"]).replace("<", "\\u003c"),
             "body": o["body"], "bookmeta": dump(meta), "outline": dump(outline), "chapters": dump(chapters),
             "lines": json.dumps(o["lines"], ensure_ascii=False, separators=(",", ":")), "js": read(VIEWER / "viewer.js"),
         }

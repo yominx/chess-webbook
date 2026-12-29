@@ -35,6 +35,27 @@ button:disabled{cursor:default}
 #top button:disabled{opacity:.35}
 #pgbtn{font:600 15px var(--sans)!important;padding:0 10px!important;background:rgba(255,255,255,.12)!important;font-variant-numeric:tabular-nums}
 
+.language{position:relative;display:flex;align-items:center;flex:none;height:44px}
+.language::after{content:"";position:absolute;right:11px;width:6px;height:6px;border:solid currentColor;border-width:0 1.6px 1.6px 0;transform:translateY(-2px) rotate(45deg);pointer-events:none}
+#language{appearance:none;width:88px;height:36px;padding:0 22px 0 9px;border-radius:18px;border:1px solid #ffffff42;background:#ffffff14;color:inherit;font:600 14px var(--sans);letter-spacing:.02em;cursor:pointer}
+#language:hover{background:#ffffff25}
+#language:focus-visible{outline:2px solid #f3e3a0;outline-offset:2px}
+#language option{background:var(--paper);color:var(--ink)}
+#language option:disabled{color:var(--mute)}
+#book .ch[lang="en"]{word-break:normal}
+@media(max-width:480px){
+ #top{padding-inline:4px;gap:1px}
+ #top h1{margin-inline:1px}
+ #language{width:79px;padding-inline:7px 17px;font-size:13px}
+ .language::after{right:9px}
+}
+@media(max-width:375px){
+ #top h1{display:none}
+ #top{justify-content:space-between}
+ #top button,#top a#home{min-width:34px!important}
+ #pgbtn{padding-inline:5px!important}
+}
+
 /* ---------- reading column ---------- */
 #book{word-break:keep-all;overflow-wrap:anywhere;position:relative;max-width:calc(var(--measure) + 32px);margin:0 auto;padding:calc(var(--hb) + 28px) 16px 40px;font-size:var(--fs);line-height:1.8}
 body.wide{--measure:46em}
@@ -252,6 +273,13 @@ body.small-card #list{display:none}
 <button id="prev" aria-label="이전 장" title="이전 장">◀</button>
 <button id="pgbtn" aria-label="쪽 이동" title="쪽 이동"><span id="pgn">1</span><span class="tot"> / 194</span></button>
 <button id="next" aria-label="다음 장" title="다음 장">▶</button>
+<label class="language">
+<select id="language" aria-label="본문 언어" title="본문 언어">
+<option value="original">📖 원문</option>
+<option value="en">🇺🇸 EN</option>
+<option value="ko" selected>🇰🇷 KO</option>
+</select>
+</label>
 <button id="prefbtn" aria-label="보기 설정" title="보기 설정">⚙</button>
 </header>
 <div id="jump" role="dialog" aria-label="쪽 이동"><input id="jin" type="number" min="1" max="194" inputmode="numeric" aria-label="쪽 번호"><button id="jgo">이동</button></div>
@@ -480,7 +508,8 @@ body.small-card #list{display:none}
 <button id="back">↩ 본문으로<small id="backp"></small></button>
 <div id="list"></div>
 </div></div>
-<script type="application/json" id="bookmeta">{"title": "체스의 기술: 미들게임 편", "np": 194, "key": "acm", "files": [{"f": "art-of-chess-middlegame.html", "k": [0, 1, 2], "p0": 167, "p1": 194}], "me": 0, "xref": {}}</script>
+<script type="application/json" id="editions">{}</script>
+<script type="application/json" id="bookmeta">{"title": "체스의 기술: 미들게임 편", "np": 194, "key": "acm", "files": [{"f": "art-of-chess-middlegame.html", "k": [0, 1, 2], "p0": 167, "p1": 194}], "me": 0, "xref": {}, "translatedThrough": null, "sourceLanguage": null}</script>
 <script type="application/json" id="lines">{"1":{"f":"1r6/R2bk1pp/1pp5/3pPp2/1P1P4/2N1P3/6PP/6K1 w - - 0 1","n":0,"m":["b4b5","c6b5","c3d5","e7d8","d5f4","b8c8","d4d5","c8c4","d5d6","c4f4","a7a8","d7c8","e5e6","f4c4","d6d7","b5b4","d7c8q","c4c8","e6e7"],"s":["b5","cxb5","Nxd5+","Kd8","Nf4","Rc8","d5","Rc4","d6","Rxf4","Ra8+","Bc8","e6","Rc4","d7","b4","dxc8=Q+","Rxc8","e7+"],"t":"퀸 폰 오프닝: 1.b5!"},"2":{"f":"7k/ppp3rp/3r4/3n1p2/3P1p2/P4P2/1P3B1P/4RR1K w - - 0 1","n":0,"m":["e1e5","d5e3","d4d5","h8g8","f1e1","d6d5","e5e8","g8f7","f2e3","f7e8","e3f4","g7e7","e1c1","c7c5","c1c2","d5d4","f4b8","b7b6","h1g2","f5f4"],"s":["Re5","Ne3","d5","Kg8","Re1","Rxd5","Re8+","Kf7","Bxe3","Kxe8","Bxf4+","Re7","Rc1","c5","Rc2","Rd4","Bb8","b6","Kg2","f4"],"t":"스카치 게임: 2.d5?"},"3":{"f":"4rk2/r3n1p1/1p3n1p/pP2Np2/2P5/1B3P2/6PP/R2R2K1 w - - 0 1","n":0,"m":["c4c5","b6c5","d1d6","e8b8","a1d1","a7a8","b5b6","a5a4","b3a4","f8g8","e5c6","e7c6","a4c6","f6e8","b6b7","a8a7","d6d8"],"s":["c5","bxc5","Rd6","Rb8","Rad1","Raa8","b6","a4","Bxa4","Kg8","Nc6","Nxc6","Bxc6","Ne8","b7","Ra7","Rd8"],"t":"루이 로페즈: 1.c5!"},"4":{"f":"3rr3/2b1n3/p1b3k1/1p1p2Pp/3B4/2P1NBP1/PP3K2/3RR3 w - - 0 1","n":0,"m":["e1h1","g6g5","h1h5","g5g6","d1h1","e7g8","h5h7","e8e7","h1h6","g8h6","h7e7"],"s":["Rh1","Kxg5","Rxh5+","Kg6","Rdh1","Ng8","Rh7","Re7","R1h6+","Nxh6","Rxe7"],"t":"h파일로 쳐들어가기"},"5":{"f":"r5r1/1ppb1k2/1p1p2Np/5n1P/6p1/8/P4PP1/1RB1R1K1 w - - 0 1","n":0,"m":["c1h6","d7c6","b1b4","f5h6","b4f4","f7g7","e1e7","h6f7","e7f7","g7h6","g6e7","g8e8","f4f6","h6g5","f6g6","g5h4","e7f5","h4h5","f7g7"],"s":["Bxh6","Bc6","Rb4","Nxh6","Rf4+","Kg7","Re7+","Nf7","Rexf7+","Kh6","Ne7","Rge8","R4f6+","Kg5","Rg6+","Kh4","Nf5+","Kxh5","Rfg7"],"t":"에번스 갬빗: 1.Bxh6!"},"6":{"f":"r3kb1N/4n1p1/p1p1b2p/1p2P3/4p3/1P6/1PP2PPP/R1B1R1K1 w - - 0 1","n":0,"m":["e1d1","g7g5","d1d6","e6f5","g2g4","f5h7","h2h4","f8g7","h4h5","e7c8","d6c6","g7h8","c6h6","a8a7","c1e3","a7d7","a1a6","e8f8","a6a8","d7c7","h6h7","c7h7","a8c8"],"s":["Rd1","g5","Rd6","Bf5","g4","Bh7","h4","Bg7","h5","Nc8","Rxc6","Bxh8","Rxh6","Ra7","Be3","Rd7","Raxa6","Kf8","Ra8","Rc7","Rxh7","Rxh7","Rxc8+"],"t":"구석의 나이트"},"7":{"f":"1R1N4/3bk1p1/r2p4/2pP1p2/4pP1p/P3P3/6PP/6K1 b - - 0 1","n":1,"m":["c5c4","g1f2","c4c3","f2e2","a6a3","d8c6","d7c6","d5c6","c3c2","e2d2","a3c3","d2c1","c3c6","b8b3","e7f6","b3a3","g7g5","g2g3","h4g3","h2g3","g5f4","g3f4","f6g6","a3a5","c6c5","a5a6","c5c3","a6d6","g6h5","d6d2","h5g4","d2g2","g4f3","g2g5","c3c5","g5h5","f3e3","h5h4","e3f3"],"s":["c4","Kf2","c3","Ke2","Rxa3","Nc6+","Bxc6","dxc6","c2","Kd2","Rc3","Kc1","Rxc6","Rb3","Kf6","Ra3","g5","g3","hxg3","hxg3","gxf4","gxf4","Kg6","Ra5","Rc5","Ra6","Rc3","Rxd6+","Kh5","Rd2","Kg4","Rg2+","Kf3","Rg5","Rc5","Rh5","Kxe3","Rh4","Kf3"],"t":"하르비츠 – 모피, 파리 1858"},"8":{"f":"5rk1/p5pp/1pbNp3/4P3/1r3P2/1P2p1P1/P6P/R2R2K1 b - - 0 1","n":1,"m":["g7g5","a1c1","e3e2","d1e1","c6f3","c1c3","f3g4","c3d3","g5f4","a2a3","f4g3","a3b4","f8f1","e1f1","g3h2","g1g2","e2f1q"],"s":["g5","Rac1","e2","Re1","Bf3","Rc3","Bg4","Rd3","gxf4","a3","fxg3","axb4","Rf1+","Rxf1","gxh2+","Kg2","exf1=Q+"],"t":"프렌치 디펜스: 룩을 미끼로"},"9":{"f":"2kr3r/pp4p1/2q1p3/2ppP2p/3P4/2P1Q3/P1P3PP/1R3RK1 w - - 0 1","n":0,"m":["f1f7","d8d7","b1f1","h8d8","e3g5","c5d4","c3d4","d7f7","f1f7","c6c2","f7f1","c2h7","g5e7","h7h6","h2h3","h5h4","g1h2","h6e3","e7e6","d8d7","f1f3","e3e1","e6f5","c8c7","f5c2","c7d8","c2c5"],"s":["Rf7","Rd7","Rbf1","Rhd8","Qg5","cxd4","cxd4","Rxf7","Rxf7","Qxc2","Rf1","Qh7","Qe7","Qh6","h3","h4","Kh2","Qe3","Qxe6+","Rd7","Rf3","Qe1","Qf5","Kc7","Qc2+","Kd8","Qc5"],"t":"비엔나 게임: 열린 파일"},"10":{"f":"5rk1/pp3p2/4pP2/2bpN2p/4qB1P/P5PK/8/3Q4 b - - 0 1","n":1,"m":["e4f5","h3h2","f8c8","d1c1","c5g1"],"s":["Qf5+","Kh2","Rc8","Qc1","Bg1+"],"t":"프렌치 디펜스: 3...Bg1+!"},"11":{"f":"4r3/k2r4/1p3p2/pRpPpNp1/P1P1PnPp/5R1P/1P6/5K2 w - - 0 1","n":0,"m":["b2b4","a5b4","a4a5","e8b8","f3b3","d7c7","b3b1","c7d7","b1a1","b8b7","a5b6","a7b8","a1a6","d7d8","b5c5","f4h3","c5a5","b8c8","c4c5","b4b3","c5c6","b3b2"],"s":["b4","axb4","a5","Rb8","Rb3","Rc7","Rb1","Rd7","Ra1","Rbb7","axb6+","Kb8","Ra6","Rd8","Rxc5","Nxh3","Rca5","Kc8","c5","b3","c6","b2"],"t":"막힌 국면: 1.b4!"},"12":{"f":"7k/1r1bq2p/4p3/3pPp2/p1pN1P2/P1P1Q2P/1P4R1/6K1 w - - 0 1","n":0,"m":["d4f5","e7f8","f5d6","b7b8","e3a7","b8e8","a7d7"],"s":["Nxf5","Qf8","Nd6","Rb8","Qa7","Re8","Qxd7"],"t":"프렌치 디펜스: 1.Nxf5!"},"13":{"f":"6k1/2p4q/Q1p1r3/3pP1p1/5rp1/5p1P/PPP2P2/3RR1K1 w - - 0 1","n":0,"m":["d1d5","f4f8","d5d4","h7h3","a6f1","h3h5","f1c4","g4g3"],"s":["Rxd5","Rf8","Rd4","Qxh3","Qf1","Qh5","Qc4","g3"],"t":"주오코 피아노: 막을 수 없는 공격"},"14":{"f":"8/p4ppk/7p/8/P1PQbPPb/1P5P/3BK3/4N2q b - - 0 1","n":1,"m":["f7f5","g4f5","h1h2","e2d1","h4e1","d1e1","h2h1","e1e2","h1f3","e2e1","e4d3"],"s":["f5","gxf5","Qh2+","Kd1","Bxe1","Kxe1","Qh1+","Ke2","Qf3+","Ke1","Bd3"],"t":"노이만 – 콜리슈, 파리 1867"},"15":{"f":"5b1k/7p/6p1/1p1b1p2/1PpPpP1B/2P1P2P/3Q3K/q2N4 w - - 0 1","n":0,"m":["d1f2","f8b4","c3b4","c4c3","d2e2","d5c4"],"s":["Nf2","Bxb4","cxb4","c3","Qe2","Bc4"],"t":"비정규 오프닝: 1...Bxb4!"},"16":{"f":"2rq2k1/5ppp/3p4/p1pN4/2QnP3/1P3P2/P5PP/3R3K w - - 0 1","n":0,"m":["d1d4","c5d4","d5e7","d8e7","c4c8","e7f8","c8f8","g8f8","h1g1","f8e7","g1f2","d6d5","e4e5","e7e6","f2e2","e6e5","e2d3"],"s":["Rxd4","cxd4","Ne7+","Qxe7","Qxc8+","Qf8","Qxf8+","Kxf8","Kg1","Ke7","Kf2","d5","e5","Ke6","Ke2","Kxe5","Kd3"],"t":"루이 로페즈: 1.Rxd4!"},"17":{"f":"6k1/1pp3p1/1p1p2r1/4pq2/2P1Nn1Q/P1P2P2/1P5P/6RK b - - 0 1","n":1,"m":["f4h3","g1g3","f5f3","g3g2","f3g2"],"s":["Nh3","Rg3","Qxf3+","Rg2","Qxg2#"],"t":"f4의 나이트"},"18":{"f":"8/p1Q1b3/6nk/5B1p/1p3p2/1P2r1P1/5K2/8 b - - 0 1","n":1,"m":["e3c3","c7b7","f4g3","f2e1","g3g2","b7g2","c3c1","e1d2","e7g5"],"s":["Rc3","Qb7","fxg3+","Ke1","g2","Qxg2","Rc1+","Kd2","Bg5+"],"t":"1...Rc3!"},"19":{"f":"r7/3q1k1p/2p2p2/p1Pp2p1/Pp1P2P1/1P2RN1P/5PK1/4R3 w - - 0 1","n":0,"m":["f3h2","h7h5","g4h5","a8f8","h2g4","d7d8","g4h6","f7g7","h6f5","g7h8","e3e7","f8g8","e7a7"],"s":["Nh2","h5","gxh5","Rf8","Ng4","Qd8","Nh6+","Kg7","Nf5+","Kh8","Re7","Rg8","Ra7"],"t":"프렌치 디펜스: f5로 가는 나이트"},"20":{"f":"5r1k/1pp3pB/1p2b2p/4q3/8/2P4P/PPQ3P1/3R2K1 b - - 0 1","n":1,"m":["e6h3","g2h3","e5g3","g1h1","g3h3","h1g1","h3g4","g1h1","g4h5","h1g2","h5g5","g2h2","f8f4","d1d4","f4f3","c2g2","g5e5","h2g1","e5e1","g1h2","f3f2","h7e4","f2g2","h2g2","g7g5","g2f3","h8g7","d4d7","g7f6","d7h7","h6h5"],"s":["Bxh3","gxh3","Qg3+","Kh1","Qxh3+","Kg1","Qg4+","Kh1","Qh5+","Kg2","Qg5+","Kh2","Rf4","Rd4","Rf3","Qg2","Qe5+","Kg1","Qe1+","Kh2","Rf2","Be4","Rxg2+","Kxg2","g5","Kf3","Kg7","Rd7+","Kf6","Rh7","h5"],"t":"추케르토르트 – 괴링, 라이프치히 1877"},"21":{"f":"4rrk1/pppq1pp1/5P1p/4P3/3p4/2PB1Q2/PP4PP/4bRK1 w - - 0 1","n":0,"m":["d3f5","e8e6","f3g4","g7g6","f5g6","f7g6","g4g6","g8h8","g6h6","h8g8","h6g6","g8h8","f1f5","e6e5","f5e5","f8f7","e5h5","f7h7","f6f7"],"s":["Bf5","Re6","Qg4","g6","Bxg6","fxg6","Qxg6+","Kh8","Qxh6+","Kg8","Qg6+","Kh8","Rf5","Rxe5","Rxe5","Rf7","Rh5+","Rh7","f7"],"t":"1.Bf5!"},"22":{"f":"2kr3r/5ppp/p1PR4/1p6/q7/1n2B1P1/5PBP/4Q1K1 w - - 0 1","n":0,"m":["g2h3","c8c7","e3f4","d8d6","e1e7","c7b6","f4d6","a4a1","h3f1","b6c6","d6e5","a1c1","e7c7","c6d5","c7d6","d5e4","f2f3","e4f5","g3g4","f5g5","h2h4","g5h4","e5g3","h4g5","d6e5","g5g6","e5f5"],"s":["Bh3+","Kc7","Bf4","Rxd6","Qe7+","Kb6","Bxd6","Qa1+","Bf1","Kxc6","Be5","Qc1","Qc7+","Kd5","Qd6+","Ke4","f3+","Kf5","g4+","Kg5","h4+","Kxh4","Bg3+","Kg5","Qe5+","Kg6","Qf5+"],"t":"끌려 나온 킹"},"23":{"f":"5rk1/1pr1qnp1/p2p1p1p/2pPpP1Q/4N1PP/1P2P3/1PP3R1/5RK1 w - - 0 1","n":0,"m":["g1h1","c5c4","f1g1","c4b3","c2b3","f8c8","g4g5","h6g5","h4g5","f7g5","g2g5","f6g5","e4g5","g7g6","h5g6","e7g7","g6e6","g8h8","g1g3","c7c1","h1g2","c8c2","g2f3","c1f1","f3e4","f1h1","e6e8"],"s":["Kh1","c4","Rfg1","cxb3","cxb3","Rfc8","g5","hxg5","hxg5","Nxg5","Rxg5","fxg5","Nxg5","g6","Qxg6+","Qg7","Qe6+","Kh8","Rg3","Rc1+","Kg2","R8c2+","Kf3","Rf1+","Ke4","Rh1","Qe8+"],"t":"필즈베리 – 쇼월터, 뉴욕 1897"},"24":{"f":"4r1k1/pp4pp/4q1b1/6P1/1Pp4P/2P1p1Q1/PB3rP1/2RR2K1 w - - 0 1","n":0,"m":["b2a3","f2a2","d1d6","e6f7","c1f1","f7f1","g1f1","e3e2","f1e1","a2a1","a3c1","a1c1"],"s":["Ba3","Rxa2","Rd6","Qf7","Rf1","Qxf1+","Kxf1","e2+","Ke1","Ra1+","Bc1","Rxc1+"],"t":"1.Ba3?의 결과"},"25":{"f":"4R3/1pp2p1n/1p4qk/4QR1p/1P2P1rP/1BP3P1/P2r4/5K2 w - - 0 1","n":0,"m":["e8g8","g6g8","f5h5","h6g6","e5f5","g6g7","f5g4","g7h8","g4f4","g8d8","b3d5","d2b2","f4f7"],"s":["Rg8","Qxg8","Rxh5+","Kg6","Qf5+","Kg7","Qxg4+","Kh8","Qf4","Qd8","Bd5","Rb2","Qxf7"],"t":"주오코 피아노: 1.Rg8!"},"26":{"f":"2k4r/pbp5/4n3/2p1Ppp1/2Pp1PpP/1P3qP1/PR5K/2B2QR1 b - - 0 1","n":1,"m":["h8h4","g3h4","g4g3","g1g3","f3f1"],"s":["Rxh4+","gxh4","g3+","Rxg3","Qxf1"],"t":"투 나이츠 디펜스: 1...Rxh4+!"},"27":{"f":"1r6/R2bk1pp/1pp5/3pPp2/1P1P4/2N1P3/6PP/6K1 w - - 0 1","n":0,"m":["c3a4"],"s":["Na4"],"t":"퀸 폰 오프닝: 1.b5!","u":[1,0]},"28":{"f":"7k/ppp3rp/3r4/3PRp2/5p2/P3nP2/1P3B1P/5R1K b - - 0 2","n":3,"m":["e3f1"],"s":["Nxf1"],"t":"스카치 게임: 2.d5?","u":[2,3]},"29":{"f":"7k/ppp3rp/3r4/3PRp2/5p2/P3nP2/1P3B1P/5R1K b - - 0 2","n":3,"m":["d6d5"],"s":["Rxd5"],"t":"스카치 게임: 2.d5?","u":[2,3]},"30":{"f":"7k/ppp3rp/3r4/4Rp2/3P1p2/P3nP2/1P3B1P/5R1K w - - 2 2","n":2,"m":["f2e3","f4e3","e5e3"],"s":["Bxe3","fxe3","Rxe3"],"t":"스카치 게임: 2.d5?","u":[2,2]},"31":{"f":"6k1/ppp3rp/8/3rRp2/5p2/P3nP2/1P3B1P/4R2K w - - 0 4","n":6,"m":["e1e3"],"s":["R1xe3"],"t":"스카치 게임: 2.d5?","u":[2,6]},"32":{"f":"6k1/ppp3rp/8/3rRp2/5p2/P3RP2/1P3B1P/7K b - - 0 4","n":7,"m":["f4e3","e5d5","e3f2"],"s":["fxe3","Rxd5","exf2"],"t":"스카치 게임: 2.d5?","u":[31,1]},"33":{"f":"rr3k2/4n1p1/1P1R1n1p/2p1Np2/p7/1B3P2/6PP/3R2K1 w - - 0 5","n":8,"m":["b3c4"],"s":["Bc4"],"t":"루이 로페즈: 1.c5!","u":[3,8]},"34":{"f":"r5r1/1pp2k2/1pbp2NB/5n1P/1R4p1/8/P4PP1/4R1K1 b - - 2 2","n":3,"m":["a8a4"],"s":["Ra4"],"t":"에번스 갬빗: 1.Bxh6!","u":[5,3]},"35":{"f":"r3r3/1pp1NR2/1pbp1R1k/7P/6p1/8/P4PP1/6K1 b - - 4 7","n":13,"m":["h6h5"],"s":["Kxh5"],"t":"에번스 갬빗: 1.Bxh6!","u":[5,13]},"36":{"f":"5rk1/p6p/1p1Np3/4P3/1r4b1/PP1R2p1/4p2P/4R1K1 w - - 0 7","n":12,"m":["d3g3","b4d4","e1e2"],"s":["Rxg3","Rd4","Rxe2"],"t":"프렌치 디펜스: 룩을 미끼로","u":[8,11]},"37":{"f":"5rk1/p6p/1p1Np3/4P3/1r4b1/PP1R2p1/4p2P/4R1K1 w - - 0 7","n":12,"m":["h2g3","f8f1","e1f1","e2f1q","g1f1","g4h3","f1f2","b4g4","d6e8"],"s":["hxg3","Rf1+","Rxf1","exf1=Q+","Kxf1","Bh3+","Kf2","Rg4","Ne8"],"t":"프렌치 디펜스: 룩을 미끼로","u":[8,11]},"38":{"f":"2r3k1/pp3p2/4pP2/2bpNq1p/5B1P/P5P1/7K/2Q5 b - - 4 3","n":5,"m":["c5g1","c1g1"],"s":["Bg1+","Qxg1"],"t":"프렌치 디펜스: 3...Bg1+!","u":[10,4]},"39":{"f":"2r3k1/pp3p2/4pP2/3pNq1p/5B1P/P5P1/7K/6Q1 b - - 0 4","n":7,"m":["c8c2"],"s":["Rc2+"],"t":"프렌치 디펜스: 3...Bg1+!","u":[38,2]},"40":{"f":"1r6/k1r5/1p3p2/PRpPpNp1/1pP1PnPp/7P/8/1R3K2 b - - 4 4","n":7,"m":["b6a5"],"s":["bxa5"],"t":"막힌 국면: 1.b4!","u":[11,7]},"41":{"f":"7k/1r1bq2p/4p3/3pPN2/p1p2P2/P1P1Q2P/1P4R1/6K1 b - - 0 1","n":1,"m":["e6f5","e5e6"],"s":["exf5","e6"],"t":"프렌치 디펜스: 1.Nxf5!","u":[12,1]},"42":{"f":"1r3q1k/Q2b3p/3Np3/3pP3/p1p2P2/P1P4P/1P4R1/6K1 b - - 4 3","n":5,"m":["b8d8"],"s":["Rd8"],"t":"프렌치 디펜스: 1.Nxf5!","u":[12,5]},"43":{"f":"3r1q1k/Q2b3p/3Np3/3pP3/p1p2P2/P1P4P/1P4R1/6K1 w - - 5 4","n":6,"m":["a7c7"],"s":["Qc7"],"t":"프렌치 디펜스: 1.Nxf5!","u":[42,1]},"44":{"f":"6k1/2p4q/Q1p1r3/3RP1p1/5rp1/5p1P/PPP2P2/4R1K1 b - - 0 1","n":1,"m":["c6d5"],"s":["cxd5"],"t":"주오코 피아노: 막을 수 없는 공격","u":[13,1]},"45":{"f":"5rk1/2p5/2p1r3/4P1pq/2QR2p1/5p2/PPP2P2/4R1K1 b - - 3 4","n":7,"m":["g4g3","c4e6","g8h8"],"s":["g3","Qxe6+","Kh8"],"t":"주오코 피아노: 막을 수 없는 공격","u":[13,7]},"46":{"f":"8/p5pk/7p/5p2/P1PQbPPb/1P5P/3BK3/4N2q w - - 0 2","n":2,"m":["d4e3"],"s":["Qe3"],"t":"노이만 – 콜리슈, 파리 1867","u":[14,1]},"47":{"f":"7k/7p/6p1/1p1b1p2/1P1PpP1B/2p1P2P/4QN1K/q7 b - - 1 3","n":5,"m":["d5c4","e2c2"],"s":["Bc4","Qc2"],"t":"비정규 오프닝: 1...Bxb4!","u":[15,5]},"48":{"f":"7k/7p/6p1/1p3p2/1PbPpP1B/2p1P2P/2Q2N1K/q7 b - - 3 4","n":7,"m":["a1b2"],"s":["Qb2"],"t":"비정규 오프닝: 1...Bxb4!","u":[47,2]},"49":{"f":"2rq2k1/5ppp/3p4/p2N4/2QpP3/1P3P2/P5PP/7K w - - 0 2","n":2,"m":["c4c8"],"s":["Qxc8"],"t":"루이 로페즈: 1.Rxd4!","u":[16,2]},"50":{"f":"6k1/1pp3p1/1p1p2r1/4pq2/2P1N2Q/P1P2P1n/1P5P/6RK w - - 1 2","n":2,"m":["g1g6"],"s":["Rxg6"],"t":"f4의 나이트","u":[17,1]},"51":{"f":"6k1/1pp3p1/1p1p2r1/4pq2/2P1N2Q/P1P2P1n/1P5P/6RK w - - 1 2","n":2,"m":["g1f1"],"s":["Rf1"],"t":"f4의 나이트","u":[17,1]},"52":{"f":"6k1/1pp3p1/1p1p2r1/4pq2/2P1N2Q/P1P2P1n/1P5P/6RK w - - 1 2","n":2,"m":["h4d8"],"s":["Qd8+"],"t":"f4의 나이트","u":[17,1]},"53":{"f":"3Q2k1/1pp3p1/1p1p2r1/4pq2/2P1N3/P1P2P1n/1P5P/6RK b - - 2 2","n":3,"m":["g8h7","d8h4","g6h6","h4g4"],"s":["Kh7","Qh4+","Rh6","Qg4"],"t":"f4의 나이트","u":[52,1]},"54":{"f":"6k1/1pp3p1/1p1p2r1/4pq2/2P1N2Q/P1P2P1n/1P5P/6RK w - - 1 2","n":2,"m":["h4d8","g8f7"],"s":["Qd8+","Kf7"],"t":"f4의 나이트","u":[17,1]},"55":{"f":"4rrk1/pppq1pp1/5P1p/4PB2/3p4/2P2Q2/PP4PP/4bRK1 b - - 1 1","n":1,"m":["d7c6"],"s":["Qc6"],"t":"1.Bf5!","u":[21,1]},"56":{"f":"4rrk1/ppp2pp1/2q2P1p/4PB2/3p4/2P2Q2/PP4PP/4bRK1 w - - 2 2","n":2,"m":["f3g4","g7g6","f5g6","g8h8","g6e4","f8g8","g4f5"],"s":["Qg4","g6","Bxg6","Kh8","Be4","Rg8","Qf5"],"t":"1.Bf5!","u":[55,1]},"57":{"f":"4rrk1/pppq1pp1/5P1p/4PB2/3p4/2P2Q2/PP4PP/4bRK1 b - - 1 1","n":1,"m":["d7c6","f3g4","g7g5","g4h5"],"s":["Qc6","Qg4","g5","Qh5"],"t":"1.Bf5!","u":[21,1]},"58":{"f":"7r/5ppp/p2Q4/1p2B3/4k3/1n3PP1/7P/2q2BK1 b - - 0 9","n":17,"m":["e4f3"],"s":["Kxf3"],"t":"끌려 나온 킹","u":[22,17]},"59":{"f":"7r/5ppp/p2Q4/1p2B3/8/1n3kP1/7P/2q2BK1 w - - 0 10","n":18,"m":["d6d5","f3g4","h2h3"],"s":["Qd5+","Kg4","h3+"],"t":"끌려 나온 킹","u":[58,1]},"60":{"f":"4r1k1/pp4pp/4q1b1/6P1/1Pp4P/B1P1p1Q1/r5P1/2RR2K1 w - - 0 2","n":2,"m":["c1a1","e3e2","d1e1","a2a1"],"s":["Ra1","e2","Re1","Rxa1"],"t":"1.Ba3?의 결과","u":[24,2]},"61":{"f":"4r1k1/pp4pp/4q1b1/6P1/1Pp4P/2P1p1Q1/PB3rP1/2RR2K1 w - - 0 1","n":0,"m":["b2a1"],"s":["Ba1"],"t":"1.Ba3?의 결과","u":[24,0]},"62":{"f":"4r1k1/pp4pp/4q1b1/6P1/1Pp4P/2P1p1Q1/P4rP1/B1RR2K1 b - - 1 1","n":1,"m":["g6e4"],"s":["Be4"],"t":"1.Ba3?의 결과","u":[61,1]},"63":{"f":"4R3/1pp2p1n/1p4qk/4QR1p/1P2P1rP/1BP3P1/P2r4/5K2 w - - 0 1","n":0,"m":["e8h8"],"s":["Rh8"],"t":"주오코 피아노: 1.Rg8!","u":[25,0]},"64":{"f":"2k4r/pbp5/4n3/2p1Ppp1/2Pp1PpP/1P3qP1/PR5K/2B2QR1 b - - 0 1","n":1,"m":["g5h4","f1f3","h4g3"],"s":["gxh4","Qxf3","hxg3+"],"t":"투 나이츠 디펜스: 1...Rxh4+!","u":[26,0]}}</script>
 <script type="application/json" id="outline">[{"t": "표지", "p": 167, "l": 0, "h": "ch0", "f": 0}, {"t": "미들게임", "p": 167, "l": 0, "h": "t1", "f": 0}, {"t": "콤비네이션 1", "p": 169, "l": 0, "h": "t5", "f": 0}, {"t": "먼저 폰을 깨뜨리기", "p": 169, "l": 1, "h": "t6", "f": 0}, {"t": "함정이 되돌아오다", "p": 170, "l": 1, "h": "t11", "f": 0}, {"t": "갇힌 킹을 이용하기", "p": 171, "l": 1, "h": "t16", "f": 0}, {"t": "h파일의 두 룩", "p": 172, "l": 1, "h": "t21", "f": 0}, {"t": "에번스 갬빗의 킹 사냥", "p": 173, "l": 1, "h": "t26", "f": 0}, {"t": "갇힌 나이트", "p": 174, "l": 1, "h": "t31", "f": 0}, {"t": "모피의 끝내기 돌파", "p": 175, "l": 1, "h": "t36", "f": 0}, {"t": "룩을 잡지 않았어야 했다", "p": 176, "l": 1, "h": "t41", "f": 0}, {"t": "열린 파일", "p": 177, "l": 1, "h": "t46", "f": 0}, {"t": "뜻밖의 비숍 체크", "p": 178, "l": 1, "h": "t51", "f": 0}, {"t": "막힌 국면을 뚫기", "p": 179, "l": 1, "h": "t56", "f": 0}, {"t": "대각선의 위험", "p": 180, "l": 1, "h": "t61", "f": 0}, {"t": "잡지 않는 룩", "p": 181, "l": 1, "h": "t65", "f": 0}, {"t": "콜리슈의 조용한 수", "p": 182, "l": 1, "h": "t70", "f": 0}, {"t": "비숍을 버려 폰을 달리게 하기", "p": 183, "l": 1, "h": "t75", "f": 0}, {"t": "기물을 얻으면 지는 국면", "p": 184, "l": 1, "h": "t80", "f": 0}, {"t": "잘 자리 잡은 나이트", "p": 185, "l": 1, "h": "t85", "f": 0}, {"t": "조용한 룩의 수", "p": 186, "l": 1, "h": "t89", "f": 0}, {"t": "룩 둘과 나이트 대 퀸과 룩", "p": 187, "l": 1, "h": "t94", "f": 0}, {"t": "추케르토르트를 무너뜨린 공격", "p": 188, "l": 1, "h": "t99", "f": 0}, {"t": "킹 앞의 폰을 부수기", "p": 189, "l": 1, "h": "t104", "f": 0}, {"t": "퀸사이드 캐슬링의 대가", "p": 190, "l": 1, "h": "t109", "f": 0}, {"t": "필즈베리가 파일을 열다", "p": 191, "l": 1, "h": "t114", "f": 0}, {"t": "쓸모없는 비숍", "p": 192, "l": 1, "h": "t119", "f": 0}, {"t": "퀸을 꾀어내기", "p": 193, "l": 1, "h": "t124", "f": 0}, {"t": "룩을 버려 퀸을 얻기", "p": 194, "l": 1, "h": "t129", "f": 0}]</script>
 <script type="application/json" id="chapters">[{"t": "표지", "p": 167}, {"t": "미들게임", "p": 167}, {"t": "콤비네이션 1", "p": 169}]</script>
@@ -564,7 +593,7 @@ function pos(L,i){if(!L.p)L.p=[parseFen(L.f)];while(L.p.length<=i)L.p.push(apply
 function numFor(L,k){const ply=L.n+k,mn=Math.floor(ply/2)+1;return ply%2?mn+'...':mn+'.'}
 
 // ---------- page of any element: the last page marker before it ----------
-const markers=[...document.querySelectorAll('.pg')];
+let markers;
 function pageOf(el){if(!el)return null;let lo=0,hi=markers.length-1,ans=null;
  while(lo<=hi){const mid=(lo+hi)>>1,m=markers[mid];
   if(m===el||m.compareDocumentPosition(el)&Node.DOCUMENT_POSITION_FOLLOWING){ans=+m.dataset.p;lo=mid+1}else hi=mid-1}
@@ -648,6 +677,60 @@ $('#x').onclick=closePop;
 // ---------- chapters ----------
 const chs={};document.querySelectorAll('.ch').forEach(c=>chs[+c.dataset.k]=c);
 let ci=-1,page=1;
+// 원문이 있는 장만 전환한다. 쪽과 도해 ID가 문서에 한 번만 나타나도록 본문을 교체한다.
+const editions=JSON.parse($('#editions').textContent);
+const language=$('#language'),langKey=META.key+'-language';
+let preferred=store.get(langKey)||'ko';
+const langLabels=Array.from(language.options,o=>o.textContent);
+function languageFor(k){
+ const edition=editions[k];
+ if(!edition)return 'ko';
+ if(preferred==='original')return 'original';
+ if(!edition.translated||preferred==='en')return 'en';
+ return 'ko'
+}
+function updateLanguage(k){
+ const edition=editions[k];
+ const translated=!edition||edition.translated&&(META.translatedThrough==null||page<=META.translatedThrough);
+ const enabled=[!!edition,!!edition&&META.sourceLanguage==='en',translated];
+ Array.from(language.options).forEach((o,i)=>{
+  o.disabled=!enabled[i];o.textContent=langLabels[i]+(enabled[i]?'':' · 준비 중')
+ });
+ language.value=!translated&&preferred!=='original'?'en':languageFor(k);
+ language.title=!translated?'한국어 번역 준비 중 · 영어 원문 표시':'본문 언어';
+ const title=language.value==='ko'?CHAPTERS[k].t:edition.title;
+ $('#chtitle').textContent=title;document.title=title+' — '+META.title
+}
+function applyLanguage(){
+ for(const [k,edition] of Object.entries(editions)){
+  const ch=chs[k],useSource=languageFor(k)!=='ko'&&(edition.translated||preferred==='original');
+  ch.lang=languageFor(k)==='ko'?'ko':META.sourceLanguage;
+  if(useSource===!!edition.active)continue;
+  const footer=ch.querySelector(':scope > .src'),nav=ch.querySelector(':scope > .chnav');
+  if(useSource){
+   edition.saved=document.createDocumentFragment();
+   while(ch.firstChild&&ch.firstChild!==footer)edition.saved.append(ch.firstChild);
+   footer.insertAdjacentHTML('beforebegin',edition.html);
+  }else{
+   ch.replaceChildren(edition.saved,footer,nav);
+   edition.saved=null
+  }
+  edition.active=useSource
+ }
+ markers=[...document.querySelectorAll('.pg')]
+}
+language.addEventListener('change',()=>{
+ const ch=chs[ci],pos=page;
+ const near=Array.from(ch.querySelectorAll('figure.dg')).find(f=>{
+  const r=f.getBoundingClientRect();return r.top>=HB&&r.top<innerHeight/2
+ });
+ preferred=language.value;store.set(langKey,preferred);closePop();
+ applyLanguage();updateLanguage(ci);drawFigs(ch);
+ const m=near&&document.getElementById(near.id)||ch.querySelector('#p'+pos);
+ if(m)(m.closest('.pgb')||m).scrollIntoView({block:'start'});
+ else scrollTo(0,0)
+});
+
 function drawFig(f){const lab={};(f.dataset.x||'').split(',').forEach(p=>{const [q,v]=p.split(':');if(v)lab[q]=v});
  let bd=f.querySelector(':scope>.bd');if(!bd){bd=document.createElement('div');f.prepend(bd)}
  bd.className='bd';bd.innerHTML=boardHtml(parseFen(f.dataset.f),null,false,true,lab,(f.dataset.draw||'').split(','));f.dataset.mode=textPref?'t':'s'}
@@ -658,10 +741,10 @@ function chNav(k){const nav=chs[k].querySelector('.chnav');if(nav.dataset.done)r
  nav.innerHTML=b(k-1,'pv','◀ 이전 장')+b(k+1,'nx','다음 장 ▶')}
 function showCh(k,top){k=Math.max(0,Math.min(NCH-1,k));if(!chs[k]){away(fileOfCh(k),'ch'+k);return}if(k!=ci){
  Object.entries(chs).forEach(([j,c])=>c.classList.toggle('on',+j==k));ci=k;drawFigs(chs[k]);chNav(k);
- $('#chtitle').textContent=CHAPTERS[k].t;document.title=CHAPTERS[k].t+' — '+META.title;
+ updateLanguage(k);
  $('#prev').disabled=k==0;$('#next').disabled=k==NCH-1}
  if(top){scrollTo(0,0);setPage(CHAPTERS[k].p)}}
-function setPage(p){if(!p||p==page)return;page=p;$('#pgn').textContent=p;store.set(PK,p);history.replaceState(null,'','#p'+p)}
+function setPage(p){if(!p||p==page)return;page=p;if(META.translatedThrough!=null&&ci>=0)updateLanguage(ci);$('#pgn').textContent=p;store.set(PK,p);history.replaceState(null,'','#p'+p)}
 function trackPage(){const ch=chs[ci];if(!ch)return;let p=+ch.dataset.p0;
  for(const m of ch.querySelectorAll('.pg')){if(m.getBoundingClientRect().top<HB+80)p=+m.dataset.p;else break}
  if(innerHeight+scrollY>=document.documentElement.scrollHeight-4){const all=ch.querySelectorAll('.pg');if(all.length)p=+all[all.length-1].dataset.p}
@@ -672,7 +755,10 @@ function go(id,center){let el=document.getElementById(id);
  if(!el){const mp=/^p(\d+)$/.exec(id),mc=/^ch(\d+)$/.exec(id);
   if(mp){const n=+mp[1],F=fileOfPage(n);if(away(F,id))return true;let t=null;for(const m of markers){if(+m.dataset.p<=n)t=m}el=t}
   else if(mc){if(away(fileOfCh(+mc[1]),id))return true}
-  else{const x=(META.xref||{})[id];if(x!=null&&away(FILES[x],id))return true;const o=OUTLINE.find(o=>o.h==id);if(o&&o.f!=null&&away(FILES[o.f],id))return true}}
+  else{const x=(META.xref||{})[id];if(x!=null&&away(FILES[x],id))return true;const o=OUTLINE.find(o=>o.h==id);if(o&&o.f!=null&&away(FILES[o.f],id))return true;if(o&&preferred!=='ko'){
+   const entry=Object.entries(editions).find(([,e])=>e.saved?.getElementById(id));
+   if(entry){const ch=chs[entry[0]];return go(ch.querySelector('#p'+o.p)?'p'+o.p:ch.id,center)}
+  }}}
  if(!el)return false;if(/^ch\d+$/.test(id)&&el.classList.contains('ch')){showCh(+id.slice(2),true);return true}
  const ch=el.closest('.ch');if(!ch)return false;
  showCh(+ch.dataset.k,false);
@@ -689,7 +775,7 @@ $('#book').addEventListener('click',e=>{
  const a=e.target.closest('a[href^="#"]');if(a){e.preventDefault();go(a.getAttribute('href').slice(1),true);return}
  const f=e.target.closest('figure.dg[data-l]');if(f){showBoard(+f.dataset.l,+f.dataset.i,f);return}});
 document.addEventListener('keydown',e=>{
- if(e.target.matches('input')||e.altKey||e.ctrlKey||e.metaKey)return;
+ if(e.target.matches('input,select')||e.altKey||e.ctrlKey||e.metaKey)return;
  if($('#pop').classList.contains('open')){if(e.key=='ArrowRight'){showBoard(cur.li,cur.i+1);e.preventDefault();return}if(e.key=='ArrowLeft'){showBoard(cur.li,cur.i-1);e.preventDefault();return}if(e.key=='Escape'){closePop();return}}
  if(e.key=='Escape'){closeToc();$('#jump').classList.remove('on');$('#prefs').classList.remove('on');return}
  if(e.key=='ArrowRight'&&ci<NCH-1){showCh(ci+1,true);e.preventDefault()}
@@ -721,7 +807,7 @@ $('#tocbtn').onclick=openToc;$('#tocx').onclick=closeToc;$('#scrim').onclick=clo
 tl.addEventListener('click',e=>{const a=e.target.closest('a');if(!a)return;e.preventDefault();closeToc();go(a.getAttribute('href').slice(1))});
 addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(h&&h!='p'+page)go(h,true)});
 // start
-applyPrefs();
+applyPrefs();applyLanguage();
 const h=location.hash.slice(1);
 const F0=FILES[ME],first=Math.min(...F0.k);
 if(!(h&&go(h,true))){const p=+store.get(PK);if(!(p>=F0.p0&&p<=F0.p1&&go('p'+p)))showCh(first,true)}

@@ -91,55 +91,72 @@ fen: 1q3r1k/6pp/8/4N3/8/1Q5P/6P1/7K
 
 ::: board #n24 line=104.0
 fen: 4r1k1/p1pb1ppp/Qbp1r3/8/1P6/2Pq1B2/3P1PPP/R1B2RK1
-Morphy. Louis Paulsen. · 흑 차례
+**도해 129** 루이스 파울센(백)과 모피(흑). 흑이 둘 차례
 :::
 
-Young Morphy, in the tournament at New York, 1857, playing against Louis Paulsen, has to move. He had blocked the QP and thus cramped the QR and QB of White with his Queen, but now White attacks that Queen and proposes to exchange. He ponders. Shall I exchange? but no, B—Kt4 will afterwards deprive me of my fine QB. Shall I protect the Queen with Rook so as to block with Rook? The Rook might be driven off by that Bishop. And the King looks weak. A pity that QR ch won’t finish the game right off. Maybe B×P ch goes? No, King takes and unfortunately I have no diagonal Check with Queen so as to drive the King into the open. But there ought to be something, I feel it. How about Q×B? Why, there would be a Check with Castle and B—R6, he cannot guard the threatened Mate by R—Kt, of course—well, I should like to see him stop that attack. Morphy does not cogitate further, the rest of the combination with him is a matter of sentiment.
+1857년 뉴욕 대회에서 루이스 파울센과 맞붙은 젊은 모피가 둘 차례다. 모피는 퀸으로 백의 d폰을 가로막아 퀸 쪽 룩과 비숍의 움직임을 옭아매 놓았다. 그런데 이제 백이 그 퀸을 공격하며 교환을 청한다. 모피는 생각에 잠긴다.
 
-Paulsen, surprised by the combination, does not render the strongest resistance. The game proceeds
+‘교환할까? 안 되지. 그러고 나면 Bg4로 내 좋은 퀸 쪽 비숍을 없애 버릴 테니. 룩으로 퀸을 지켰다가 룩으로 길을 막을까? 그 비숍이 룩을 쫓아낼 수도 있겠군. 그런데 저 킹이 허술해 보인다. 퀸 쪽 룩으로 체크해서 단번에 끝낼 수 없다니 아깝군. 비숍으로 폰을 잡으며 체크하면 어떨까? 안 돼. 킹으로 잡고 나면 퀸으로 대각선에서 체크해 킹을 끌어낼 길이 없잖아. 그래도 뭔가 있을 텐데. 느낌이 와. 퀸으로 비숍을 잡으면? 그렇지, 룩으로 체크하고 Bh3를 두면 되는군. 물론 Rg1로는 메이트를 막을 수 없고. 자, 이 공격을 어떻게 막는지 한번 보고 싶군.’
 
-::: moves
-1. | [Q×B](m:104.1) | [P×Q](m:104.2)
-2. | [R—Kt3 ch](m:104.3) | [K—R](m:104.4)
-3. | [B—R6](m:104.5) | [R—Q](m:104.6)
+모피는 더 생각하지 않는다. 그에게 콤비네이션의 나머지는 감각의 문제다.
+
+콤비네이션에 놀란 파울센은 가장 끈질긴 저항을 하지는 못한다. 실전은 이렇게 진행된다.
+
+[1...Qxf3](m:104.1) [2.gxf3](m:104.2) [Rg6+](m:104.3) [3.Kh1](m:104.4) [Bh3](m:104.5) [4.Rd1](m:104.6) {.m}
+
+최선의 방어는 아니다. 물론 [4.Rg1](m:105.1)은 [4...Rxg1+](m:105.2) [5.Kxg1](m:105.3)에 이어 [[p127]][5...Re1+](m:105.4)로 두 수 안에 메이트가 되니 생각할 수도 없다. 그러나 위협을 막는 다른 방법이 있었다. [4.Qd3](m:106.1)으로 g6의 무시무시한 룩을 공격하는 것이다.
+
+그때 [4...Bg2+](m:106.2) [5.Kg1](m:106.3) [Bxf3+](m:106.4) [6.Qxg6](m:106.5) [hxg6](m:106.6) [7.d4](m:106.7) [Re4](m:106.8) [8.h3](m:106.9)라면 백도 계속 싸워 볼 만하다. 그러니 흑은 단연 [4...f5](m:107.1)를 둘 것이다. 여기서 [5.Qc4+](m:107.2)는 [5...Kf8](m:107.3)!로 Qc7을 막으니 안 된다. 그 대신 [5.Rd1](m:108.1) [Bxf2](m:108.2) [6.Qf1](m:108.3)이면 백은 아직 버틸 수 있다. 또는 [5.Rd1](m:108.1)에 [5...Bg2+](m:109.1) [6.Kg1](m:109.2) [Bxf3+](m:109.3) [7.Kf1](m:109.4) [Bxd1](m:109.5) [8.Qc4+](m:109.6) [Kf8](m:109.7) [9.d4](m:109.8)이면 흑은 [9...Be2+](m:109.9) [10.Qxe2](m:109.10) [Rg1+](m:109.11) 등으로 엔드게임에서 틀림없이 이긴다. 어쨌든 백은 흑을 좀 더 애먹였어야 했다.
+
+[4...Bg2+](m:104.7) [5.Kg1](m:104.8) [Bxf3+](m:104.9) [6.Kf1](m:104.10) [Bg2+](m:104.11) {.m}
+
+[6...Rg2](m:110.1)이 한층 강하다. 그러면 백은 ‘메이트의 그물’에 걸려든다.
+
+[7.Kg1](m:104.12) [Bh3+](m:104.13) [8.Kh1](m:104.14) [Bxf2](m:104.15) [9.Qf1](m:104.16) [Bxf1](m:104.17) {.m}
+
+이렇게 해서 모피는 쉽게 이겼다.
+
+강제력 있는 수를 살펴야 하는 까닭은 승리로 가는 지름길이 체스판 위에 있다면 이렇게 해서 찾아낼 수 있기 때문이다. 또 이 방법은 실용적이다. 헤아릴 수 없이 많은 온건한 수를 모두 고려에서 빼고 사람의 머리로도 쉽게 소화할 수 있는 몇 가지 가능성에 주의를 집중하기 때문이다. 승리를 강제하는 콤비네이션을 찾았다면 상대가 무엇을 해도 소용없다. 왜 이기는지 그 증명을 한눈에 파악할 수 있기 때문이다. 인생에서는 사정이 다르다. 인생의 싸움은 놀이에서처럼 이렇듯 의심의 여지 없이 끝나지 않는다. 놀이는 인생이 우리에게 허락하지 않는 만족을 준다. 체스 플레이어에게는 자신의 수고에 영광의 관을 씌워 주고 온갖 시름을 씻어 주는 그 성공의 이름이 바로 ‘콤비네이션’이다.
+
+콤비네이션은 체스 플레이어의 머릿속에서 태어난다. 거기서 수많은 생각이 빛을 본다. 참된 생각과 그릇된 생각, 강한 생각과 약한 생각, 건강한 생각과 병든 생각이 태어나 서로 밀치고 다툰다. 그 가운데 하나가 [[p128]]체스판 위의 한 수로 모습을 바꾸어 경쟁자들을 물리치고 승리를 거둔다.
+
+체스 마스터는 정말 앞서 그려 보인 대로 생각할까? 아마 그럴 것이다. 다만 좀 돌아가기도 하고 같은 생각을 되풀이하기도 할 것이다. 그러나 어떤 과정을 거쳐 착상이 떠오르느냐는 그리 중요하지 않다. 알아 두어야 할 것은 불도그가 황소를 한번 물면 놓지 않듯이 하나의 착상이 마스터를 사로잡는다는 사실이다. 그 착상에 사로잡힌 마스터의 눈에는 체스판 위에 벌써 그 윤곽이 드러나 거의 형체를 갖춘 듯이 보인다. 기물을 자유자재로 다루는 마스터의 머릿속에 착상이 우연히 떠오르는 일은 없다. 그 근거는 체스판 위에 있다.
+
+콤비네이션이 강제력 있는 수의 연속임을 아는 것만으로는 부족하다. 어째서 그 콤비네이션이 성립하는지도 설명할 수 있어야 한다. 마스터가 살피는 국면에 콤비네이션이 숨어 있다면 거기에는 까닭이 있다. 거꾸로 그런 콤비네이션을 찾을 수 없다면 어째서 없는지도 밝혀낼 수 있다. 가령 킹이 폰 뒤에 안전하게 숨어 있고 잘 배치된 기물 몇 개가 지켜 주는 데다 움직일 여유까지 있다면 아무리 애써도 몇 수 만에 체크메이트할 수는 없다. 그런 국면에서 서둘러 메이트할 콤비네이션을 기어이 찾겠다고 덤비면 시간과 정신력만 낭비한다.
+
+또 동시 공격은 몇 가지 한정된 조건 아래서만 가능하다. 이 조건들은 기하학적이다.[^05-2] 가령 킹과 퀸이 같은 랭크나 파일이나 대각선에 서 있거나, 나이트 하나가 두 기물을 모두 공격할 수 있는 자리에 서 있는 경우다. 이런 동시 공격을 실행하려면 기하학적 조건이 갖추어져야 하고 기동력과 위협이 대단히 큰 기물도 있어야 한다.
+
+이 두 가지 예만 보아도 콤비네이션이 성립할 조건은 한정되어 있음이 충분히 드러난다. 마스터의 머릿속에 착상을 불러일으키는 것은 오직 이 조건들이다. 상대 킹이 거의 움직일 수 없고 보호도 변변히 받지 못할 때에만 마스터는 체크메이트를 강제할 콤비네이션을 찾으려 든다. [[p129]]그때에만 그 국면에 메이트의 착상이 깃들어 있음을 알기 때문이다. 다른 착상도 마찬가지다.
+
+따라서 하나의 착상에는 국면에서 뚜렷이 알아볼 수 있는 하나의 **동기**가 있거나, 여러 동기가 얽혀 이룬 그물이 있어야 한다.
+
+이제 여러 동기를 하나씩 살펴보자.
+
+가장 흔한 동기는 거의 움직이지 못하거나 전혀 움직이지 못하는 기물의 약점이다. 그런 기물은 공격을 부른다. 꼼짝 못 하는 기물을 보는 순간 플레이어의 상상력이 자극을 받는다. 기어코 수비를 무너뜨리고 먹잇감을 손에 넣을 콤비네이션을 찾지 않고는 못 배긴다. 다음의 잘못된 오프닝에서처럼 비숍이 폰 사슬에 몰려 오도 가도 못 하는 일이 흔하다.
+
+[1.e4](m:111.1) [e5](m:111.2) [2.Nf3](m:111.3) [Nc6](m:111.4) [3.Bb5](m:111.5) [a6](m:111.6) [4.Ba4](m:111.7) [d6](m:111.8) [5.d4](m:111.9) [b5](m:111.10) [6.Bb3](m:111.11) [Nxd4](m:111.12) [7.Nxd4](m:111.13) [exd4](m:111.14) [8.Qxd4](m:111.15)? {.m}
+
+여기서는 [8.Bd5](m:2005.1)가 더 낫다.
+
+[8...c5](m:111.16) [9.Qd5](m:111.17) [Be6](m:111.18) [10.Qc6+](m:111.19) [Bd7](m:111.20) [11.Qd5](m:111.21) [c4](m:111.22) {.m}
+
+적진에 너무 깊숙이 들어간 기물이 퇴로를 차단당해 속절없이 잡히는 일도 흔하다. 가로막힌 폰 하나에 적의 여러 기물이 공격을 집중해 수적 우세로 그 폰을 따내기도 한다. 핀에 걸린 기물이, 흔히는 킹 자체가 포위되어 꼼짝 못 하게 된 뒤 적의 기물들이 힘을 합쳐 공격하는 표적이 되기도 한다.
+
+이 동기에 이름을 붙이기 위해 그 밑바탕에 있는 두 가지 생각에 주목하자. 하나는 압도적인 힘이나 수적 우세이고 또 하나는 움직일 수 없다는 것이다. 움직이지 못하는 것은 폭력을 감수해야 한다. 날개가 가벼운 새는 거대한 용에게서도 쉽사리 달아나지만 땅에 단단히 뿌리내린 큰 나무는 꼼짝없이 잎과 열매를, 어쩌면 목숨까지 내주어야 한다. ‘포위’라는 말에는 폭력과 부동이라는 두 생각이 어우러져 있으니 이를 **포위의 동기**라 부르자.
+
+역시 아주 흔한 두 번째 동기는 체스판의 모양과 기물의 움직임이 이루는 기하학에서 비롯하므로 경기 규칙에서 끌어낼 수 있다. 줄여서 **기하학적 동기**라 부르자.
+
+<a href="https://archive.org/details/bwb_S0-CIH-670/page/n155/mode/1up">원문 126–129쪽</a> {.sm}
+
+::: notes
+[^05-2]: 역주. 원서 128쪽 오른쪽 단에서 두 줄의 위치가 서로 뒤바뀌어 있어 문맥에 맞게 바로잡았다.
 :::
 
-Not the best defence. True, 3. [R—Kt](m:105.1) was out of the question because of 4. [R×R ch](m:105.2), [K×R](m:105.3); 5. [[p127]] R—K8 Mate in two, but there was another method to parry the threat, namely, by attack upon the formidable Rook on Kt6 with Q—Q3. If then 4. [B—Kt7 ch](m:106.2), [K—Kt](m:106.3); 5. [B×P ch](m:106.4), [Q×R](m:106.5); 6. [RP×Q](m:106.6), [P—Q4](m:106.7); 7. [R—K5](m:106.8), [P—R3](m:106.9); White would have a chance to continue; hence, surely 4. [P—KB4](m:107.1). After this not 4. [Q—B4 ch](m:107.2); 5. [K—B!](m:107.3) preventing Q—B7, but 4. ——— [R—Q](m:108.1); 5. [B×P](m:108.2), [Q—B](m:108.3); and White can still struggle, or 5. [B—Kt7 ch](m:109.1), [K—Kt](m:109.2); 6. [B×P ch](m:109.3), [K—B](m:109.4); 7. [B×R](m:109.5), [Q—B4 ch](m:109.6); 8. [K—B](m:109.7), [P—Q4](m:109.8), whereupon Black would surely win the Ending with 9. [B—K7 ch](m:109.9), [Q×B](m:109.10); 10. [R—Kt8 ch](m:109.11), etc. But in any case, White should have made it harder for Black.
+**이어서 영어 원문이 표시됩니다. 한국어 번역은 129쪽까지 제공됩니다.** {.sm}
 
-::: moves
-4. | [B—Kt7 ch](m:104.7) | [K—Kt](m:104.8)
-5. | [B×P ch](m:104.9) | [K—B](m:104.10)
-6. | [B—Kt7 ch](m:104.11) | …
-:::
+[[page 130]]
 
-Still stronger 6. [R—Kt7](m:110.1), whereupon White is driven into a “Mating net.”
-
-::: moves
-6. | … | [K—Kt](m:104.12)
-7. | [B—R6 ch](m:104.13) | [K—R](m:104.14)
-8. | [B×P](m:104.15) | [Q—B](m:104.16)
-9. | [B×Q](m:104.17) | 
-:::
-
-and Morphy won easily.
-
-The consideration of forcible moves is necessary because in this way a short road to victory, provided it is on the board, can be discerned. The method is also practical because it eliminates all consideration of the immense multitude of non-violent moves and concentrates the attention upon a few possibilities which the human mind can easily digest. If a combination forcing a win has been found, nothing avails the opponent, for the demonstration of the win can be grasped. In Life it is different. There the struggles are not so indubitably terminated as in play; the play gives us a satisfaction that Life denies us. And for the Chess-player the success which crowns his work, the great dispeller of sorrows, is named “combination.”
-
-The combination is borne in the brain of a Chess player. Many thoughts see the light there—true and false, strong and weak, sound and sick thoughts. They are borne and jostle one another, and one of them, transformed into a move [[p128]] on the board, carries the victory over its rivals.
-
-Does a Chess-master really cogitate as just outlined? Presumably so, but with detours and repetitions. However, it matters not by what process he conceives an idea; the important point to understand is that an idea takes hold of the master as a bulldog does of a bull. The master, in the grasp of an idea, sees that idea suggested and almost embodied on the board. An idea does not arise accidentally in the mind of the master, who dominates the material, but has its raison d’étre on the board.
-
-It is not enough to know that a combination is a sequence of forcible moves; one must be able to give a reason for the existence of that combination. If in the position, examined by the master, a combination is hidden, there is a reason for its existence; and again, if there is no such combination to be found, a reason for this non-existence can be detected. For instance, you will try in vain to Checkmate a mobile King safeguarded behind Pawns and defended by a few well-posted officers, without employing many moves. If in such position you insist upon searching for a combination which will Mate in a hurry, you will only lose time and brain-power. Again, simultaneous attacks are possible only under certain restricted conditions which give rise ditions are geometrical, as, for instance, that King and Queen stand in the same rank or file or diagonal or on points of the domain of the same Knight. To execute such simultaneous attacks, not only must these geometrical conditions be satisfied, but also some very mobile and very threatening pieces are required. Even from these two instances it is sufficiently manifest that the conditions for the existence of a combination are circumscribed. And it is these conditions, and these con-to the ideas in the minds of the master. Only when the hostile King has little mobility and little protection does the master make the attempt to find a combination which aims at a forced Checkmate, [[p129]] because he knows that only then does the position contain the idea of a Mate. And so it is with other ideas.
-
-An idea must therefore have a motif or a net, a web of motifs, which is clearly discernible from the position.
-
-Let us now consider the various motifs, one by one.
-
-The most usual of all motifs is the weakness of a piece of little or no mobility. Such a piece is provocative of attack. The imagination of the player is immediately stirred by the sight of an immobile piece. He is forced to seek for a combination which will finally break down the defence and secure the prey. Often a Bishop is assailed by a chain of Pawns and deprived of all mobility as in the following faulty Opening: 1. [P—K4](m:111.1), [P—K4](m:111.2); 2. [Kt—KB3](m:111.3), [Kt—QB3](m:111.4); 3. [B—Kt5](m:111.5), [P—QR3](m:111.6); 4. [B—R4](m:111.7), [P—Q3](m:111.8); 5. [P—Q4](m:111.9), [P—QKt4](m:111.10); 6. [B—Kt3](m:111.11), [Kt×P](m:111.12); 7. [Kt×Kt](m:111.13), [P×Kt](m:111.14); 8. [Q×Q?](m:111.15) (better B—Q5), P—QB4; 9. [Q—Q5](m:111.17), [B—K3](m:111.18); 10. [Q—B6 ch](m:111.19), [B—Q2](m:111.20); 11. [Q—Q5](m:111.21), [P—B5](m:111.22). Often a piece that has strayed too far into the hostile camp is cut off and falls helplessly. Often many hostile pieces concentrate their attack upon a blocked Pawn and win it by force of numbers. Often a pinned piece, often the King itself, after having been surrounded and made immobile, becomes the target for the united effort of the enemy’s pieces.
-
-To name this motif, let us emphasize the two ideas underlying it: the idea of massive force or of superior number, and that of immobility. What is immobile must suffer violence. The light-winged bird will easily escape the huge dragon, but the firmly rooted big tree must remain still and yield leaves, fruit, perhaps its life. Let us name it the motif of encircling, since in this term the two ideas of violence and of immobility are blended.
-
-A second motif, also very common, may be deduced from the rules of the game, since it originates in the geometry of the Chess-board and of the moves of the pieces. We name it briefly the “geometrical” motif. [[p130]] This motif causes the player to seek for simultaneous attacks and defences.
+This motif causes the player to seek for simultaneous attacks and defences.
 
 ::: board #n25
 fen: 5q2/8/8/8/bk6/1n6/1Q6/1K2N3

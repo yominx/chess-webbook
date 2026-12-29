@@ -1,5 +1,5 @@
 title = "라스커의 체스 교본"
-description = "라스커의 1927년 미국판 체스 교본. 두 서문과 본문 1–126쪽 한국어 번역, 126–374쪽 영어 원문 및 재생 기보."
+description = "라스커의 1927년 미국판 체스 교본. 두 서문과 본문 1–129쪽 한국어 번역, 130–374쪽 영어 원문 및 재생 기보."
 pages = 374
 key = "lm"
 page_attrs = true
@@ -8,6 +8,8 @@ og_image = "og-index.png"
 og_alt = "체스 고전 웹북"
 
 [source]
+language = "en"
+translated_through = 129
 credit = "Emanuel Lasker, <i>Lasker’s Manual of Chess</i> (New York: E. P. Dutton, 1927)"
 link = "https://archive.org/details/bwb_S0-CIH-670"
 page_link = "https://archive.org/details/bwb_S0-CIH-670/page/n{n}/mode/1up"

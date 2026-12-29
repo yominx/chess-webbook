@@ -78,7 +78,7 @@ function pos(L,i){if(!L.p)L.p=[parseFen(L.f)];while(L.p.length<=i)L.p.push(apply
 function numFor(L,k){const ply=L.n+k,mn=Math.floor(ply/2)+1;return ply%2?mn+'...':mn+'.'}
 
 // ---------- page of any element: the last page marker before it ----------
-const markers=[...document.querySelectorAll('.pg')];
+let markers;
 function pageOf(el){if(!el)return null;let lo=0,hi=markers.length-1,ans=null;
  while(lo<=hi){const mid=(lo+hi)>>1,m=markers[mid];
   if(m===el||m.compareDocumentPosition(el)&Node.DOCUMENT_POSITION_FOLLOWING){ans=+m.dataset.p;lo=mid+1}else hi=mid-1}
@@ -162,6 +162,60 @@ $('#x').onclick=closePop;
 // ---------- chapters ----------
 const chs={};document.querySelectorAll('.ch').forEach(c=>chs[+c.dataset.k]=c);
 let ci=-1,page=1;
+// 원문이 있는 장만 전환한다. 쪽과 도해 ID가 문서에 한 번만 나타나도록 본문을 교체한다.
+const editions=JSON.parse($('#editions').textContent);
+const language=$('#language'),langKey=META.key+'-language';
+let preferred=store.get(langKey)||'ko';
+const langLabels=Array.from(language.options,o=>o.textContent);
+function languageFor(k){
+ const edition=editions[k];
+ if(!edition)return 'ko';
+ if(preferred==='original')return 'original';
+ if(!edition.translated||preferred==='en')return 'en';
+ return 'ko'
+}
+function updateLanguage(k){
+ const edition=editions[k];
+ const translated=!edition||edition.translated&&(META.translatedThrough==null||page<=META.translatedThrough);
+ const enabled=[!!edition,!!edition&&META.sourceLanguage==='en',translated];
+ Array.from(language.options).forEach((o,i)=>{
+  o.disabled=!enabled[i];o.textContent=langLabels[i]+(enabled[i]?'':' · 준비 중')
+ });
+ language.value=!translated&&preferred!=='original'?'en':languageFor(k);
+ language.title=!translated?'한국어 번역 준비 중 · 영어 원문 표시':'본문 언어';
+ const title=language.value==='ko'?CHAPTERS[k].t:edition.title;
+ $('#chtitle').textContent=title;document.title=title+' — '+META.title
+}
+function applyLanguage(){
+ for(const [k,edition] of Object.entries(editions)){
+  const ch=chs[k],useSource=languageFor(k)!=='ko'&&(edition.translated||preferred==='original');
+  ch.lang=languageFor(k)==='ko'?'ko':META.sourceLanguage;
+  if(useSource===!!edition.active)continue;
+  const footer=ch.querySelector(':scope > .src'),nav=ch.querySelector(':scope > .chnav');
+  if(useSource){
+   edition.saved=document.createDocumentFragment();
+   while(ch.firstChild&&ch.firstChild!==footer)edition.saved.append(ch.firstChild);
+   footer.insertAdjacentHTML('beforebegin',edition.html);
+  }else{
+   ch.replaceChildren(edition.saved,footer,nav);
+   edition.saved=null
+  }
+  edition.active=useSource
+ }
+ markers=[...document.querySelectorAll('.pg')]
+}
+language.addEventListener('change',()=>{
+ const ch=chs[ci],pos=page;
+ const near=Array.from(ch.querySelectorAll('figure.dg')).find(f=>{
+  const r=f.getBoundingClientRect();return r.top>=HB&&r.top<innerHeight/2
+ });
+ preferred=language.value;store.set(langKey,preferred);closePop();
+ applyLanguage();updateLanguage(ci);drawFigs(ch);
+ const m=near&&document.getElementById(near.id)||ch.querySelector('#p'+pos);
+ if(m)(m.closest('.pgb')||m).scrollIntoView({block:'start'});
+ else scrollTo(0,0)
+});
+
 function drawFig(f){const lab={};(f.dataset.x||'').split(',').forEach(p=>{const [q,v]=p.split(':');if(v)lab[q]=v});
  let bd=f.querySelector(':scope>.bd');if(!bd){bd=document.createElement('div');f.prepend(bd)}
  bd.className='bd';bd.innerHTML=boardHtml(parseFen(f.dataset.f),null,false,true,lab,(f.dataset.draw||'').split(','));f.dataset.mode=textPref?'t':'s'}
@@ -172,10 +226,10 @@ function chNav(k){const nav=chs[k].querySelector('.chnav');if(nav.dataset.done)r
  nav.innerHTML=b(k-1,'pv','◀ 이전 장')+b(k+1,'nx','다음 장 ▶')}
 function showCh(k,top){k=Math.max(0,Math.min(NCH-1,k));if(!chs[k]){away(fileOfCh(k),'ch'+k);return}if(k!=ci){
  Object.entries(chs).forEach(([j,c])=>c.classList.toggle('on',+j==k));ci=k;drawFigs(chs[k]);chNav(k);
- $('#chtitle').textContent=CHAPTERS[k].t;document.title=CHAPTERS[k].t+' — '+META.title;
+ updateLanguage(k);
  $('#prev').disabled=k==0;$('#next').disabled=k==NCH-1}
  if(top){scrollTo(0,0);setPage(CHAPTERS[k].p)}}
-function setPage(p){if(!p||p==page)return;page=p;$('#pgn').textContent=p;store.set(PK,p);history.replaceState(null,'','#p'+p)}
+function setPage(p){if(!p||p==page)return;page=p;if(META.translatedThrough!=null&&ci>=0)updateLanguage(ci);$('#pgn').textContent=p;store.set(PK,p);history.replaceState(null,'','#p'+p)}
 function trackPage(){const ch=chs[ci];if(!ch)return;let p=+ch.dataset.p0;
  for(const m of ch.querySelectorAll('.pg')){if(m.getBoundingClientRect().top<HB+80)p=+m.dataset.p;else break}
  if(innerHeight+scrollY>=document.documentElement.scrollHeight-4){const all=ch.querySelectorAll('.pg');if(all.length)p=+all[all.length-1].dataset.p}
@@ -186,7 +240,10 @@ function go(id,center){let el=document.getElementById(id);
  if(!el){const mp=/^p(\d+)$/.exec(id),mc=/^ch(\d+)$/.exec(id);
   if(mp){const n=+mp[1],F=fileOfPage(n);if(away(F,id))return true;let t=null;for(const m of markers){if(+m.dataset.p<=n)t=m}el=t}
   else if(mc){if(away(fileOfCh(+mc[1]),id))return true}
-  else{const x=(META.xref||{})[id];if(x!=null&&away(FILES[x],id))return true;const o=OUTLINE.find(o=>o.h==id);if(o&&o.f!=null&&away(FILES[o.f],id))return true}}
+  else{const x=(META.xref||{})[id];if(x!=null&&away(FILES[x],id))return true;const o=OUTLINE.find(o=>o.h==id);if(o&&o.f!=null&&away(FILES[o.f],id))return true;if(o&&preferred!=='ko'){
+   const entry=Object.entries(editions).find(([,e])=>e.saved?.getElementById(id));
+   if(entry){const ch=chs[entry[0]];return go(ch.querySelector('#p'+o.p)?'p'+o.p:ch.id,center)}
+  }}}
  if(!el)return false;if(/^ch\d+$/.test(id)&&el.classList.contains('ch')){showCh(+id.slice(2),true);return true}
  const ch=el.closest('.ch');if(!ch)return false;
  showCh(+ch.dataset.k,false);
@@ -203,7 +260,7 @@ $('#book').addEventListener('click',e=>{
  const a=e.target.closest('a[href^="#"]');if(a){e.preventDefault();go(a.getAttribute('href').slice(1),true);return}
  const f=e.target.closest('figure.dg[data-l]');if(f){showBoard(+f.dataset.l,+f.dataset.i,f);return}});
 document.addEventListener('keydown',e=>{
- if(e.target.matches('input')||e.altKey||e.ctrlKey||e.metaKey)return;
+ if(e.target.matches('input,select')||e.altKey||e.ctrlKey||e.metaKey)return;
  if($('#pop').classList.contains('open')){if(e.key=='ArrowRight'){showBoard(cur.li,cur.i+1);e.preventDefault();return}if(e.key=='ArrowLeft'){showBoard(cur.li,cur.i-1);e.preventDefault();return}if(e.key=='Escape'){closePop();return}}
  if(e.key=='Escape'){closeToc();$('#jump').classList.remove('on');$('#prefs').classList.remove('on');return}
  if(e.key=='ArrowRight'&&ci<NCH-1){showCh(ci+1,true);e.preventDefault()}
@@ -235,7 +292,7 @@ $('#tocbtn').onclick=openToc;$('#tocx').onclick=closeToc;$('#scrim').onclick=clo
 tl.addEventListener('click',e=>{const a=e.target.closest('a');if(!a)return;e.preventDefault();closeToc();go(a.getAttribute('href').slice(1))});
 addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(h&&h!='p'+page)go(h,true)});
 // start
-applyPrefs();
+applyPrefs();applyLanguage();
 const h=location.hash.slice(1);
 const F0=FILES[ME],first=Math.min(...F0.k);
 if(!(h&&go(h,true))){const p=+store.get(PK);if(!(p>=F0.p0&&p<=F0.p1&&go('p'+p)))showCh(first,true)}
