@@ -6,6 +6,7 @@
 """
 import base64, html, json, re, sys, tomllib
 from pathlib import Path
+from tools import notation
 
 ROOT = Path(__file__).resolve().parent
 VIEWER = ROOT / "viewer"
@@ -240,12 +241,23 @@ def about_page(folder, cfg):
     return {f"about-{folder.name}.html": re.sub(r"\{\{(\w+)\}\}", lambda m: values[m[1]], read(VIEWER / "about.html"))}
 
 
-def source_edition(folder, name, cfg, rows):
+def source_edition(folder, name, cfg, rows, translated, lines):
     """같은 장의 원문에 번역본과 동일한 도해 재생 위치를 연결한다."""
     path = folder / "original" / name
     if not path.exists():
         return None
     info, body = front_matter(path)
+    # Already annotated English chapters can use the same rendered DOM in all modes.
+    last = cfg["source"].get("translated_through")
+    if last and info["page"] > last:
+        return {"title": info["title"], "html": ""}
+    boundary = f"[[p{last + 1}]]" if last else ""
+    tail = ""
+    if boundary and boundary in body:
+        body, _ = body.split(boundary, 1)
+        translated, tail = translated.split(f"[[page {last + 1}]]", 1)
+        tail = f"\n\n[[page {last + 1}]]" + tail
+    body = notation.annotate(body, folder, lines, name) + tail
     links = {}
     for row in rows:
         match = re.search(r'<figure [^>]*id="([^"]+)"[^>]*data-l="(\d+)" data-i="(\d+)"', row)
@@ -269,13 +281,16 @@ def build_book(folder):
     translated_through = cfg["source"].get("translated_through")
     for fi, o in enumerate(outs):
         o["sections"], ks, o["editions"] = [], [], {}
+        o["lines"] = json.loads(read(folder / "lines" / (Path(o["file"]).stem + ".json")))
         for name in o["chapters"]:
             path = folder / "chapters" / name
             try:
                 meta, body = front_matter(path)
                 k = len(chapters)
+                if cfg["source"].get("language") == "en":
+                    body = notation.modernize(body, o["lines"])
                 rows = render(body, str(meta["page"]) if cfg["page_attrs"] else None, folder)
-                edition = source_edition(folder, name, cfg, rows)
+                edition = source_edition(folder, name, cfg, rows, body, o["lines"])
                 if edition:
                     edition["translated"] = translated_through is None or meta["page"] <= translated_through
                     o["editions"][k] = edition
@@ -300,8 +315,8 @@ def build_book(folder):
         own = set(re.findall(r'href="#([^"]+)"', o["body"]))
         refs |= own
         cross |= {r for r in own if where.get(r, fi) != fi}
-        o["lines"] = json.loads(read(folder / "lines" / (Path(o["file"]).stem + ".json")))
-        for l, i in re.findall(r'data-l="(\d+)" data-i="(\d+)"', o["body"]):
+        all_text = o["body"] + "".join(e["html"] for e in o["editions"].values())
+        for l, i in re.findall(r'data-l="(\d+)" data-i="(\d+)"', all_text):
             if l not in o["lines"] or int(i) > len(o["lines"][l]["m"]):
                 errors.append(f'{o["file"]}: 기보 {l}.{i} 가 lines 에 없습니다')
     errors += [f"연결 대상이 없습니다: #{r}" for r in sorted(refs - where.keys())]

@@ -93,7 +93,10 @@
 {{body}}
 </main>
 <div id="scrim"></div>
-<nav id="toc" aria-label="목차"><header><b>목차</b><button id="tocx" aria-label="닫기">✕</button></header><ol></ol></nav>
+<nav id="toc" aria-label="목차"><header><b>목차</b><button id="pin" aria-pressed="false">고정</button><button id="tocx" aria-label="닫기">✕</button></header>
+<input id="find" type="search" aria-label="책 전체 검색" placeholder="책 전체 검색" autocomplete="off">
+<small id="count" role="status"></small>
+<div id="hits" hidden></div><ol></ol></nav>
 <div id="pop"><div id="card" role="dialog" aria-label="체스판">
 <div id="grip" title="끌어서 크기 조절" aria-hidden="true"></div>
 <div id="ptop"><div id="ptitle" title="제목이나 체스판을 끌어서 이동"><div id="pmove"><span></span><span id="pturn"></span></div><div id="psub"></div></div>

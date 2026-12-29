@@ -30,9 +30,9 @@ Black, S. Bergh, to play. Dr. Lindehn.
 :::
 
 ::: moves
-1. | Q—B8 ch | Q×Q
-2. | P—B7 ch | Kt—B2
-3. | P×Q | wins.
+1. | [Qf1+](m:272.1) | [Qxf1](m:272.2)
+2. | [e2+](m:272.3) | [Nf2](m:272.4)
+3. | [exf1=Q+](m:272.5) | wins.
 :::
 
 ::: board #n93 line=273.0

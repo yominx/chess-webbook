@@ -239,3 +239,26 @@ body.small-card #list{display:none}
 /* ---------- 장 끝의 원문 출처 ---------- */
 #book p.src{margin:2.6em 0 0;padding-top:.8em;border-top:1px solid var(--line);font:.82em/1.6 var(--sans);color:var(--mute);text-indent:0;text-align:left}
 #book p.src a{color:var(--acc)}
+
+/* 목차와 책 전체 검색 */
+#toc #pin{font-size:14px;padding:0 12px;color:var(--acc);background:var(--chip)}
+#toc #pin[aria-pressed=true]{color:white;background:var(--btn)}
+#toc ol,#hits{position:relative;overscroll-behavior:contain;min-height:0;flex:1;overflow:auto}
+#toc li:not([hidden]){display:flex;align-items:stretch}
+#toc li a{flex:1;overflow-wrap:anywhere}
+#toc .fold{width:34px;flex:none;color:var(--acc)}
+#toc .fold:before{content:"";display:inline-block;width:7px;height:7px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(-45deg)}
+#toc .fold[aria-expanded=true]:before{transform:rotate(45deg)}
+#toc li .fold+a{padding-left:4px}
+#find{margin:12px 14px 6px;padding:10px 12px;border:1px solid var(--rule);border-radius:9px;background:var(--bg);color:var(--ink);font:16px var(--sans)}
+#count:not(:empty){margin:4px 16px 10px;color:var(--mute)}
+#hits a,#hits button{display:block;padding:12px 16px;text-decoration:none;color:var(--ink);font:14px/1.6 var(--sans);border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+#hits small{display:block;color:var(--acc);font-weight:600;margin-bottom:4px}
+#hits mark{background:var(--hl);color:var(--ink)}
+#hits a:hover,#toc li a:hover,#toc .fold:hover{background:var(--chip)}
+#hits button{width:100%;color:var(--acc)}
+@media(max-width:1079px){#toc #pin{display:none}}
+@media screen and (min-width:1080px){
+ body.pinned{--rail:clamp(280px,23vw,360px);padding-left:var(--rail)}
+ .pinned #toc{top:var(--hb);width:var(--rail);border-right:1px solid var(--line);box-shadow:none;z-index:9}
+}
