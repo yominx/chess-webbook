@@ -3,6 +3,37 @@
 체스 고전을 한국어로 읽는 웹북입니다. 본문의 수를 누르면 체스판이 열립니다.
 <https://yominx.github.io/chess-webbook/>
 
+## 로그인 서버 실행
+
+이 브랜치는 Django로 홈과 계정을 처리하고 기존 주소로 책과 이미지를 제공합니다. 비회원도 모든 책을 읽을 수 있습니다. 가입에는 아이디와 비밀번호만 사용합니다. 읽던 쪽과 뷰어 설정은 브라우저에 남습니다. 공용 기기에서는 로그아웃 후에도 최근 읽은 책이 보입니다.
+
+저장소 루트에서 Python 3.11 이상으로 실행합니다. 홈은 Django 템플릿이므로 서버를 통해 열어야 합니다.
+
+```sh
+python3 -m venv .venv
+. .venv/bin/activate
+python -m pip install -r server/requirements.txt
+export WEBBOOK_DEV=1
+python -m server migrate
+python -m server test server
+python -m server runserver 127.0.0.1:8000
+```
+
+<http://127.0.0.1:8000/> 에서 가입하면 바로 로그인됩니다. 로그인 상태에서 홈 상단의 비밀번호 변경과 로그아웃을 이용합니다. 같은 IP와 아이디 조합으로 5회 실패하면 15분간 로그인을 제한합니다. 이메일 복구 기능은 없습니다. 운영자는 본인 확인 후 `python -m server changepassword 아이디` 로 재설정할 수 있습니다.
+
+### 운영 배포
+
+- `WEBBOOK_DEV`를 해제하고 `WEBBOOK_HOST`에 도메인 하나를 지정합니다. `WEBBOOK_SECRET_KEY`는 `python -c 'import secrets; print(secrets.token_urlsafe(64))'` 로 한 번 생성해 서버 비밀 저장소에 보관합니다.
+- `WEBBOOK_DB`에 배포 폴더 밖의 영구 SQLite 파일 경로를 지정합니다. 기본값은 저장소 루트의 `webbook.sqlite3`입니다. 서비스 계정만 접근할 수 있도록 디렉터리 권한을 제한하고 백업합니다.
+- HTTPS 전용으로 서비스합니다. 신뢰할 수 있는 프록시가 외부의 `X-Forwarded-Proto`를 덮어쓰고 백엔드로의 직접 접속을 차단한 경우에만 `WEBBOOK_TRUST_PROXY=1`을 설정합니다. 프록시에서 가입과 로그인 요청 빈도를 제한합니다. 저장소 전체를 정적 경로로 공개하지 마세요.
+- 운영 환경 변수를 적용한 후 아래 명령을 실행합니다. 만료된 세션은 `python -m server clearsessions` 로 매일 정리합니다.
+
+```sh
+python -m server check --deploy
+python -m server migrate
+gunicorn server.wsgi:application --bind 127.0.0.1:8000 --no-control-socket
+```
+
 ## 체스 고전 번역 이어가기
 
 Codex에서 `$chess-translate 베르거 제3부(152쪽)부터 순서대로 번역해 줘`처럼 요청합니다. 다른 에이전트는 [번역 스킬](.agents/skills/chess-translate/SKILL.md)을 열고 같은 절차를 따르면 됩니다.

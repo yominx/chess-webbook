@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if mode == 'signup' %}회원가입{% elif mode == 'login' %}로그인{% elif mode == 'locked' %}로그인 제한{% else %}비밀번호 변경{% endif %} · 체스 고전 웹북</title>
+<style>
+:root{color-scheme:light dark;--bg:#f4f1ea;--paper:#fffefb;--ink:#191d1c;--mute:#5f6b67;--acc:#214f49;--line:#d3dbd7;--err:#aa3826}
+@media(prefers-color-scheme:dark){:root{--bg:#0f1312;--paper:#171c1a;--ink:#e4e9e6;--mute:#afbcb7;--acc:#8cc7bb;--line:#475751;--err:#ffab98}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 "Noto Sans KR","Apple SD Gothic Neo",sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+main{width:min(410px,92%);margin:clamp(24px,9vh,96px) auto}
+a{color:var(--acc);text-underline-offset:4px}
+.brand,h1{font:700 1.35rem/1.5 "Noto Serif KR",serif;text-decoration:none}
+section{background:var(--paper);border:1px solid var(--line);border-radius:16px;margin-top:18px;padding:clamp(18px,5vw,30px)}
+h1{margin:0 0 16px}
+label{display:block;font-weight:600;margin-top:14px}
+input,button{display:block;width:100%;background:var(--paper);color:inherit;border:1px solid var(--line);border-radius:8px;font:inherit;font-size:16px;padding:10px 12px;margin-top:5px}
+button{background:var(--acc);color:var(--paper);font-weight:700;cursor:pointer;margin-top:22px}
+:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+p{margin:16px 0 0;color:var(--mute);font-size:.9rem}
+ul,.help{padding:0;list-style:none;font-size:.82rem;color:var(--mute);margin:6px 0}
+.errorlist{color:var(--err)}
+</style>
+</head>
+<body>
+<main>
+<a class="brand" href="/">♞ 체스 고전 웹북</a>
+<section>
+{% if mode == 'done' %}
+<h1>비밀번호를 변경했습니다</h1>
+<a href="/">서재로 돌아가기</a>
+{% elif mode == 'locked' %}
+<h1>로그인이 잠시 제한됐습니다</h1>
+<p>여러 번 로그인에 실패했습니다. 15분 후 다시 시도해 주세요.</p>
+<p><a href="/">로그인 없이 책 읽기</a></p>
+{% else %}
+<h1>{% if mode == 'signup' %}회원가입{% elif mode == 'login' %}로그인{% else %}비밀번호 변경{% endif %}</h1>
+<form method="post">
+{% csrf_token %}
+{% if next %}<input type="hidden" name="next" value="{{ next }}">{% endif %}
+{{ form.non_field_errors }}
+{% for field in form %}
+<label for="{{ field.id_for_label }}">{% if field.name == 'username' %}아이디{% else %}{{ field.label }}{% endif %}</label>
+{{ field }}
+{{ field.errors }}
+{% if field.help_text %}<div class="help" id="{{ field.auto_id }}_helptext">{{ field.help_text|safe }}</div>{% endif %}
+{% endfor %}
+<button>{% if mode == 'signup' %}가입하고 로그인{% elif mode == 'login' %}로그인{% else %}비밀번호 변경{% endif %}</button>
+</form>
+{% if mode == 'login' %}<p>처음 오셨나요? <a href="/signup/">회원가입</a></p>
+{% elif mode == 'signup' %}<p>이미 가입하셨나요? <a href="/login/">로그인</a></p>
+{% else %}<p><a href="/">취소</a></p>{% endif %}
+{% endif %}
+</section>
+</main>
+</body>
+</html>
