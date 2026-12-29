@@ -8,8 +8,6 @@ ocr = true
 
 ## § 4. Läufer und Springer in Verbindung miteinander.
 
-S 4. Läufer und Springer in Verbindung miteinander.
-
 Der Besitz eines Läufers und eines Springers reicht bereits aus, um den feindlichen König mattsetzen zu können. Jedoch ist die Herbeiführung der Mattstellungen aus dem Grunde weniger leicht, weil zwei Figuren von verschiedener Gangweise kooperieren und der Springer insbesondere nicht imstande ist, hinter dem retirierenden König zwei oder mehrere Felder nebeneinander abzuschneiden. Man vergleiche z. B. Nr. 5, Anmerkung zum vierten Zuge. Der feindliche König muß in eine Ecke gedrängt werden, deren Farbe mit der Farbe des Läufers übereinstimmt. Das Matt kann entweder auf dem Eckfelde selbst (in diesem Falle vom Läufer) oder auf einem der anliegenden Randfelder (in diesem Falle vom Springer) gegeben werden. Zur Erzwingung des Matt ist gewöhnlich eine weit größere Anzahl von Zügen erforderlich, als im Spiele der zwei Läufer; doch kann die Zahl von 31—32 Zügen, je nachdem Weiß oder Schwarz am Zuge ist, als stets genügende bezeichnet werden.
 
 Das Endspiel zerfällt gewöhnlich in zwei Teile. Steht nämlich der Roi depouille frei auf dem Brette, so bewegt er sich nach jener Ecke hin, in welcher er nicht mattgesetzt werden kann (welche nicht die Farbe des Läufers hat). Der Angreifende muß daher zuerst solche Dispositionen treffen, welche die baldmöglichste Erreichung dieser ersten, ungeeigneten (aber bei richtiger Verteidigung unvermeidbaren) Eckposition gestatten. Hierauf folgt das Treiben des Königs von der einen Ecke zur andern,

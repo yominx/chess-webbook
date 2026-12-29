@@ -6,10 +6,6 @@ ocr = true
 
 ## Erster Abschnitt. Die einzelnen Schachsteine gegen den entblößten feindlichen König.
 
-Erster Abschnitt.
-
-Die einzelnen Schachsteine gegen den entblöfsten feindlichen König.
-
 (Das Mattsetzen des Roi depouille.)
 
 Allgemeine Übersicht.
