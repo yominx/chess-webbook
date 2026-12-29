@@ -1,860 +1,529 @@
 +++
-title = "하프 오픈 게임"
+title = "세미오픈 게임"
 page = 97
 +++
 
-## The Half-Open Games {#h1}
+## 세미오픈 게임 {#h1}
 
-If White or Black in the first move advances P—K4, whereas the opponent holds the KP back, one-half of the board is open to the play of pieces whereas the other half abounds with obstructions.
+첫 수에 백이나 흑 한쪽이 킹 폰을 두 칸 전진시키고 상대는 킹 폰을 제자리에 두면 체스판의 한쪽 절반은 기물이 움직일 수 있게 열리지만 다른 절반에는 장애물이 가득하다.
 
-An accurate theory of these Openings does not as yet exist. He who plays open should—and this much may safely be said—hold the centre without advancing Pawns until he has his Castles ready; then he may push his Pawns with the intention of opening lines for the Rooks. The defence should resist the opening of lines, at least until it has exchanged a hostile Bishop. The attack must lose no time, the defence no space.
+이런 오프닝에 대해서는 아직 정확한 이론이 없다. 다만 이만큼은 자신 있게 말할 수 있다. 진영을 연 쪽은 룩이 준비될 때까지 폰을 더 밀지 말고 중앙을 지켜야 한다. 그때가 되면 룩이 쓸 선을 열기 위해 폰을 밀어도 좋다. 수비하는 쪽은 적어도 상대 비숍 하나를 교환할 때까지는 선이 열리지 않도록 버텨야 한다. 공격은 시간을 잃지 말아야 하고 수비는 공간을 잃지 말아야 한다.
 
-## The Opening of Niemzowitch {#h2}
+### 님조비치 오프닝 {#h2}
 
-::: moves
-1. | [P—K4](m:9.1) | [Kt—QB3](m:9.2)
-:::
+[1.e4](m:9.1) [Nc6](m:9.2) {.m}
 
-White will now desire to make P—K4 difficult.
+이제 백은 흑이 …e5를 두기 어렵게 만들고 싶을 것이다.
 
-::: moves
-2. | [P—Q4](m:9.3) | [P—Q4](m:9.4)
-:::
+[2.d4](m:9.3) [d5](m:9.4) {.m}
 
 [[page 98]]
 
-Black thus disputes with White the possession of the centre. If now 3. [P—K5](m:10.1), Black may develop B—B4 and fight for point K5, particularly after having induced White to push P—KB4. To be sure, White would have no bad game after 3. [P—K5](m:10.1), [B—B4](m:10.2); 4. [B—K3](m:10.3), [P—K3](m:10.4); 5. [B—Q3](m:10.5), [KKt—K2](m:10.6); 6. [Kt—K2](m:10.7), but nothing to boast of. To maintain the mobility is better strategy.
+이렇게 해서 흑도 백과 중앙의 소유권을 다툰다. 여기서 [3.e5](m:10.1)라면 흑은 [3...Bf5](m:10.2)로 전개해 e5 칸을 놓고 싸울 수 있다. 특히 백이 f4로 폰을 밀도록 유도한 뒤라면 더욱 그렇다. 물론 다음 수순을 거치면 백의 형세도 나쁘지 않지만 자랑할 만한 것도 없다.
 
-::: moves
-3. | [Kt—QB3](m:9.5) | [P×P](m:9.6)
-4. | [P—Q5](m:9.7) | …
-:::
+[3.e5](m:10.1) [Bf5](m:10.2) [4.Be3](m:10.3) [e6](m:10.4) [5.Bd3](m:10.5) [Nge7](m:10.6) [6.Ne2](m:10.7) {.m}
 
-The Knight has nowhere points of support and best retreats.
+기동성을 유지하는 편이 더 좋은 전략이다.
 
-::: moves
-4. | … | [Kt—Kt](m:9.8)
-5. | [Kt×P](m:9.9) | [P—K3](m:9.10)
-:::
+[3.Nc3](m:9.5) [dxe4](m:9.6) [4.d5](m:9.7) {.m}
 
-Black may try 5. [P—K4](m:11.1) too.
+나이트가 의지할 거점이 어디에도 없으므로 물러나는 것이 제일이다.
 
-::: moves
-6. | [B—QB4](m:9.11) | 
-:::
+[4...Nb8](m:9.8) [5.Nxe4](m:9.9) [e6](m:9.10) {.m}
 
-The centre is opened; hence, pieces must hurry into it.
+흑은 [5...e5](m:11.1)도 시도해 볼 만하다.
 
-::: moves
-6. | … | [Kt—KB3](m:9.12)
-7. | [QB—Kt5](m:9.13) | [B—K2](m:9.14)
-8. | [B×Kt](m:9.15) | [B×B](m:9.16)
-9. | [P×P](m:9.17) | [B×P](m:9.18)
-10. | [Q×Q ch](m:9.19) | [B×Q](m:9.20)
-11. | [B×B](m:9.21) | [P×B](m:9.22)
-:::
+[6.Bc4](m:9.11) {.m}
 
-White has a slight advantage. Black would have done better with 6. [B—K2](m:12.1), but White has advantage also then by capturing K6. If 6. [Q—K2](m:13.1); 7. [Q—K2](m:13.2).
+중앙이 열렸다. 그러니 기물들이 서둘러 중앙으로 뛰어들어야 한다.
 
-The Opening of Niemzowitch is by no means untenable; that Opening suits a certain temperament which can defend patiently and at times assail surprisingly and fiercely.
+[6...Nf6](m:9.12) [7.Bg5](m:9.13) [Be7](m:9.14) [8.Bxf6](m:9.15) [Bxf6](m:9.16) [9.dxe6](m:9.17) [Bxe6](m:9.18) [10.Qxd8+](m:9.19) [Bxd8](m:9.20) [11.Bxe6](m:9.21) [fxe6](m:9.22) {.m}
 
-White may turn it into a branch of the Scandinavian Opening treated of later.
+백이 조금 유리하다. 흑은 [6...Be7](m:12.1)이 더 나았겠지만 그래도 백이 [7.dxe6](m:12.2)으로 잡아 유리하다. [6...Qe7](m:13.1)이라면 [7.Qe2](m:13.2)다.
 
-*The Fianchetti*
+님조비치 오프닝은 얼마든지 버텨 낼 만하다. 끈기 있게 수비하다가 때로는 돌연 맹공을 퍼부을 줄 아는 기질에 잘 맞는다.
 
-::: moves
-1. | [P—K4](m:14.1) | [P—KKt3](m:14.2)
-:::
+백은 이 오프닝을 뒤에서 다룰 스칸디나비안 오프닝의 한 변형으로 이끌 수도 있다.
 
-(Fianchetto of the King).
+### 피앙케토 {#fianchetti}
 
-::: moves
-1. | [P—K4](m:15.1) | [P—QKt3](m:15.2)
-:::
+[1.e4](m:16.1) [g6](m:16.2) {.m}
 
-(Fianchetto of the Queen).
+킹사이드 피앙케토다.
 
-Ancient Openings, presumably generated at a time before our rule of Castling was introduced and when another form of Castling, a jump of the King over two squares, was lawful. These were sane rules, and it would have been better if they had not been changed. After that unfortunate change, the Fianchetti lost their original purpose of providing a safe [[p99]] square for the King and developing the Castles. Today they present a weakness in that they leave the centre of the board in the control of the enemy. True, they do not present targets in the centre either, but a fighter is used to being a target as well as a shot.
+[1.e4](m:17.1) [b6](m:17.2) {.m}
 
-One can only conjecture the course of the game, since rigid analysis of the multitude of possibilities is out of the question.
+퀸사이드 피앙케토다.
 
-::: moves
-1. | [P—K4](m:16.1) | [P—KKt3](m:16.2)
-2. | [P—Q4](m:16.3) | [B—Kt2](m:16.4)
-3. | [Kt—KB3](m:16.5) | [P—Q3](m:16.6)
-4. | [Kt—B3](m:16.7) | [Kt—Q2](m:16.8)
-:::
+이 유서 깊은 오프닝들은 아마 지금의 캐슬링 규칙이 도입되기 전, 킹이 두 칸을 뛰어넘는 다른 형태의 캐슬링이 허용되던 시대에 생겨났을 것이다. 그때 규칙도 합리적이었다. 바꾸지 않았더라면 더 좋았을 것이다. 그 유감스러운 변경으로 피앙케토는 킹에게 [[p99]]안전한 자리를 마련하고 룩을 전개한다는 본래의 목적을 잃었다. 오늘날에는 중앙의 지배권을 상대에게 내준다는 약점이 있다. 물론 이쪽도 중앙에 공격할 표적을 내놓지 않지만 싸움꾼이라면 쏘는 일만큼이나 표적이 되는 일에도 익숙한 법이다.
 
-So far White has had no serious problems, but now it becomes difficult to find a weak point in the Black camp that can be assailed. Well, it may be worth while to aim for the Black KB that defends the points KB6 and KR6.
+가능한 수순이 너무 많아 엄밀히 분석하기란 불가능하니 대국의 흐름은 짐작만 해 볼 수 있다.
 
-::: moves
-5. | [B—K3](m:16.9) | [KKt—B3](m:16.10)
-6. | [P—KR3](m:16.11) | …
-:::
+[1.e4](m:16.1) [g6](m:16.2) [2.d4](m:16.3) [Bg7](m:16.4) [3.Nf3](m:16.5) [d6](m:16.6) [4.Nc3](m:16.7) [Nd7](m:16.8) {.m}
 
-It is necessary to safeguard the QB, otherwise White’s plan becomes a joke.
+여기까지 백에게는 별 어려움이 없었다. 그러나 이제는 흑 진영에서 공격할 만한 약점을 찾기가 어렵다. 그렇다면 f6과 h6을 지키는 흑 킹 비숍을 겨냥해 볼 만하겠다.
 
-::: moves
-6. | … | [O—O](m:16.12)
-7. | [Q—Q2](m:16.13) | [P—K4](m:16.14)
-:::
+[5.Be3](m:16.9) [Ngf6](m:16.10) [6.h3](m:16.11) {.m}
 
-Now Black has his KR in play and therefore advances in the centre.
+퀸 비숍을 안전하게 지켜 두어야 한다. 그러지 않으면 백의 계획은 웃음거리가 된다.
 
-::: moves
-8. | [B—Q3](m:16.15) | [P×P](m:16.16)
-9. | [B×P](m:16.17) | [R—K](m:16.18)
-10. | [O—O—O](m:16.19) | …
-:::
+[6...O-O](m:16.12) [7.Qd2](m:16.13) [e5](m:16.14) {.m}
 
-White Castles Queen’s side because he has a target for his KR in advancing P—KR4—KR5, also to develop his QR. White has the freer game.
+이제 흑은 킹 룩을 싸움에 투입할 수 있게 되었으므로 중앙에서 전진한다.
 
-Similarly, at the Fianchetto of the Queen.
+[8.Bd3](m:16.15) [exd4](m:16.16) [9.Bxd4](m:16.17) [Re8](m:16.18) [10.O-O-O](m:16.19) {.m}
 
-::: moves
-1. | [P—K4](m:17.1) | [P—QKt3](m:17.2)
-2. | [P—Q4](m:17.3) | [B—Kt2](m:17.4)
-3. | [Kt—QB3](m:17.5) | [Kt—KB3](m:17.6)
-4. | [B—Q3](m:17.7) | [P—K3](m:17.8)
-5. | [Kt—B3](m:17.9) | …
-:::
+백이 퀸사이드로 캐슬링하는 것은 h4–h5로 전진할 때 킹 룩이 겨눌 표적이 있기 때문이며, 아울러 퀸 룩을 전개하려는 것이다. 백이 더 자유롭게 움직일 수 있다.
 
-White must be careful not to advance Pawns beyond the fourth line before he has his Rooks ready.
+퀸사이드 피앙케토도 비슷하다.
 
-::: moves
-5. | … | [P—QB4](m:17.10)
-:::
+[1.e4](m:17.1) [b6](m:17.2) [2.d4](m:17.3) [Bb7](m:17.4) [3.Nc3](m:17.5) [Nf6](m:17.6) [4.Bd3](m:17.7) [e6](m:17.8) [5.Nf3](m:17.9) {.m}
 
-To lay hold on the point K4
+백은 룩이 준비되기 전에 폰을 4랭크 너머로 밀지 않도록 주의해야 한다.
 
-::: moves
-6. | [O—O](m:17.11) | [P—B5](m:17.12)
-:::
+[5...c5](m:17.10) {.m}
 
-That is very problematical.
+e5 칸을 장악하려는 수다.
 
-::: moves
-7. | [B×P](m:17.13) | [Kt×P](m:17.14)
-8. | [Kt×Kt](m:17.15) | [B×Kt](m:17.16)
-9. | [R—K](m:17.17) | [B—Kt2](m:17.18)
-10. | [P—Q5](m:17.19) | …
-:::
+[6.O-O](m:17.11) [c4](m:17.12) {.m}
 
-As soon as the position is opened, White holds the advantage.
+이 수는 아주 의심스럽다.
+
+[7.Bxc4](m:17.13) [Nxe4](m:17.14) [8.Nxe4](m:17.15) [Bxe4](m:17.16) [9.Re1](m:17.17) [Bb7](m:17.18) [10.d5](m:17.19) {.m}
+
+국면이 열리자마자 백이 우세해진다.
+
+<a href="https://archive.org/details/bwb_S0-CIH-670/page/n126/mode/1up">원문 97–99쪽</a> {.sm}
 
 [[page 100]]
 
-## Alekhine’s Opening {#h3}
+### 알레힌 오프닝 {#h3}
 
-::: moves
-1. | [P—K4](m:18.1) | [Kt—KB3](m:18.2)
-:::
+[1.e4](m:18.1) [Nf6](m:18.2) {.m}
 
-This Opening is the refuge for all those desirous of escaping from the book knowledge. The Opening has also the advantage of variety. On the other hand, it does not satisfy the craving for Logic.
+이 오프닝은 책에서 배운 지식을 벗어나고 싶은 이들의 피난처다. 변화가 다채롭다는 장점도 있다. 다만 논리를 갈망하는 마음은 채워 주지 못한다.
 
-::: moves
-2. | [P—K5](m:18.3) | …
-:::
+[2.e5](m:18.3) {.m}
 
-The indicated move, since otherwise Black, not White, would determine the law of action.
+당연한 수다. 이렇게 두지 않으면 싸움의 방향을 흑이 정하게 되기 때문이다.
 
-::: moves
-2. | … | [Kt—Q4](m:18.4)
-:::
+[2...Nd5](m:18.4) {.m}
 
-White cannot permit the Knight to stay in the centre; it is best to ask it at once where it wishes to lodge.
+백은 나이트를 중앙에 그대로 둘 수 없다. 어디에 자리를 잡을 작정인지 당장 물어보는 편이 좋다.
 
-::: moves
-3. | [P—QB4](m:18.5) | [Kt—Kt3](m:18.6)
-4. | [P—Q4](m:18.7) | [P—Q3](m:18.8)
-5. | [P—B4](m:18.9) | …
-:::
+[3.c4](m:18.5) [Nb6](m:18.6) [4.d4](m:18.7) [d6](m:18.8) [5.f4](m:18.9) {.m}
 
-These moves are prescribed unless White desires to forego his initiative.
+백이 주도권을 포기하지 않는 한 이 수순을 따라야 한다.
 
-::: moves
-5. | … | [P×P](m:18.10)
-6. | [BP×P](m:18.11) | [Kt—B3](m:18.12)
-:::
+[5...dxe5](m:18.10) [6.fxe5](m:18.11) [Nc6](m:18.12) {.m}
 
-Black makes this move with a divided mind. He would like to advance 6. [P—QB4](m:19.1), but for the present this counter-thrust is easily parried by P—Q5. If 6. [P—K3](m:20.2); 7. [Kt—QB3](m:20.3) again prevents P—QB4, Black certainly bears constantly in mind the idea of advancing the QBP, that shall break the chain of White Pawns.
+흑은 마음이 두 갈래로 갈린 채 이 수를 둔다. [6...c5](m:19.1)로 전진하고 싶지만 지금은 [7.d5](m:19.2)로 이 반격을 손쉽게 막을 수 있다. [6...e6](m:1292.12)이라 해도 [7.Nc3](m:1292.13)가 다시 …c5를 막는다. 분명 흑은 백의 폰 사슬을 끊어 놓을 c폰의 전진을 줄곧 염두에 두고 있다.
 
-::: moves
-7. | [B—K3](m:18.13) | …
-:::
+[7.Be3](m:18.13) {.m}
 
-7. [Kt—KB3](m:21.1) because of 7. [B—Kt5](m:21.2), and the Knight is embarrassed, since the Pawns QB4 and Q4 are under pressure. The advance 8. [P—K6](m:21.3) fails on account of 8. [P×P](m:21.4) followed by the counter-sacrifice 9. P—K4; 10. [P—Q5](m:17.19), Kt—Q5; and a speedy P—K3.
+[7.Nf3](m:21.1)는 [7...Bg4](m:21.2) 때문에 좋지 않다. c4와 d4의 폰이 압력을 받고 있어 나이트의 처지가 난처하다. [8.e6](m:21.3)으로 밀어도 [8...fxe6](m:21.4) 다음 흑이 아홉째 수에 …e5로 도리어 폰을 희생하고, 10.d5에 …Nd4로 응수한 뒤 곧 …e6로 밀면 실패한다.
 
-::: moves
-7. | … | [B—B4](m:18.14)
-8. | [QKt—B3](m:18.15) | [P—K3](m:18.16)
-9. | [Kt—B3](m:18.17) | …
-:::
+[7...Bf5](m:18.14) [8.Nc3](m:18.15) [e6](m:18.16) [9.Nf3](m:18.17) {.m}
 
 ::: board #n4 line=18.17
 fen: r2qkb1r/ppp2ppp/1nn1p3/4Pb2/2PP4/2N1BN2/PP4PP/R2QKB1R
-Position after the ninth move of White. · 흑 차례
+**도해 109** 백의 아홉째 수 직후
 :::
 
 [[page 101]]
 
-Here Black must come to a decision whether he wishes to resume his old plan of P—QB4 or whether he should rather put pressure on the QP and play for development. The attack 9. [Kt—Kt5](m:22.1); 10. [R—B](m:22.2), [P—QB4](m:22.3); 11. [B—K2](m:22.4) is undertaken by a minority of pieces and should lead to nothing but trouble. Black will scarcely be able to do better than
+이제 흑은 …c5라는 원래 계획으로 돌아갈지, 아니면 퀸 폰에 압력을 가하며 전개에 힘쓸지 결정해야 한다. [9...Nb4](m:22.1) [10.Rc1](m:22.2) [c5](m:22.3) [11.Be2](m:22.4)로 공격하는 것은 소수의 기물만 동원하는 셈이니 곤경만 자초할 것이다. 흑은 다음보다 더 나은 수를 찾기 어려울 것이다.
 
-::: moves
-9. | … | [Q—Q2](m:18.18)
-10. | [B—K2](m:18.19) | [O—O—O](m:18.20)
-:::
+[9...Qd7](m:18.18) [10.Be2](m:18.19) [O-O-O](m:18.20) {.m}
 
-Apparently, B—KKt5 is the threat, but the KBP is as weak as the QP. In reality, the threat is P—KB3.
+얼핏 보면 …Bg4가 위협인 듯하지만 f폰도 d폰만큼 약하다. 실제 위협은 …f6다.
 
-::: moves
-11. | [Q—Q2](m:18.21) | [P—B3](m:18.22)
-:::
+[11.Qd2](m:18.21) [f6](m:18.22) {.m}
 
-If first 11. [B—K2](m:23.1); 12. [QR—Q](m:23.2), the advance of the KBP is no longer so powerful.
+먼저 [11...Be7](m:23.1)로 두면 [12.Rd1](m:23.2) 뒤에 f폰의 전진이 더는 큰 위력을 발휘하지 못한다.
 
-::: moves
-12. | [P×P](m:18.23) | [P×P](m:18.24)
-13. | [O—O](m:18.25) | …
-:::
+[12.exf6](m:18.23) [gxf6](m:18.24) [13.O-O](m:18.25) {.m}
 
-The situation has cleared. White, his QBP and QP holding the central position, is assured of the initiative remaining in his hands. He is strong also on the KB’s file. Black has the KKt’s file. This is no position in which the master may take a nap. It is a breeding-ground for combinations. True, White seems to have the stronger position, but this may not be the judgment of History. We must thank Alekhine for his discovery of the possibilities latent in 1. [Kt—KB3](m:18.2).
+이제 상황이 명료해졌다. 백은 c폰과 d폰으로 중앙을 지키고 있으니 주도권을 계속 쥘 수 있다. f파일에서도 백이 강하다. 흑에게는 g파일이 있다. 마스터라도 한눈팔 수 있는 국면이 아니다. 콤비네이션이 싹트는 토양이다. 지금은 백의 진영이 더 강해 보이지만 훗날 역사가 어떤 판정을 내릴지는 모른다. [1...Nf6](m:18.2)에 숨어 있던 가능성을 발견한 알레힌에게 감사해야 한다.
 
-## From’s Gambit {#h4}
+### 프롬 갬빗 {#h4}
 
-::: moves
-1. | [P—KB4](m:24.1) | [P—K4](m:24.2)
-2. | [P×P](m:24.3) | …
-:::
+[1.f4](m:24.1) [e5](m:24.2) [2.fxe5](m:24.3) {.m}
 
-To capture the Pawn is superior to declining the offer by 2. [P—Q3](m:25.1) or 2. [P—K4](m:26.1).
+[2.d3](m:25.1)이나 [2.e4](m:26.1)로 제안을 거절하기보다 폰을 잡는 편이 낫다.
 
-::: moves
-2. | … | [P—Q3](m:24.4)
-3. | [P×P](m:24.5) | [B×P](m:24.6)
-4. | [Kt—KB3](m:24.7) | …
-:::
+[2...d6](m:24.4) [3.exd6](m:24.5) [Bxd6](m:24.6) [4.Nf3](m:24.7) {.m}
 
-The attack formerly ran KKt—R3—Kt5 and Kt×RP. To spoil this plan Lipke invented the reply 5. [P—Q4](m:27.2), 6. [Q—Q3](m:27.4), 7. [Q—K4 ch](m:27.6) that is upsetting.
+예전에는 흑이 킹 나이트를 h6과 g4를 거쳐 h2 폰을 잡으러 보냈다. 이 계획을 깨뜨리기 위해 립케는 상대를 당황하게 만드는 백의 응수 [5.d4](m:27.2), [6.Qd3](m:27.4), [7.Qe4+](m:27.6)를 고안했다.
 
-::: moves
-4. | … | [P—KKt4](m:24.8)
-:::
+[4...g5](m:24.8) {.m}
 
-I played this in my match against Bird, 1890.
+1890년 버드와의 매치에서 내가 둔 수다.
 
-::: moves
-5. | [P—Q4](m:24.9) | [P—Kt5](m:24.10)
-6. | [Kt—K5](m:24.11) | [B×Kt](m:24.12)
-7. | [P×B](m:24.13) | [Q×Q ch](m:24.14)
-8. | [K×Q](m:24.15) | [Kt—QB3](m:24.16)
-9. | [Kt—B3](m:24.17) | [B—K3](m:24.18)
-10. | [B—Kt5!](m:24.19) | …
-:::
+[5.d4](m:24.9) [g4](m:24.10) [6.Ne5](m:24.11) [Bxe5](m:24.12) [7.dxe5](m:24.13) [Qxd1+](m:24.14) [8.Kxd1](m:24.15) [Nc6](m:24.16) [9.Nc3](m:24.17) [Be6](m:24.18) [10.Bg5!](m:24.19) {.m}
 
 [[page 102]]
 
-in order to prevent O—O—O (Rubinstein).
+흑의 퀸사이드 캐슬링을 막기 위해서다(루빈스타인).
 
-::: moves
-10. | … | [Kt×P](m:24.20)
-11. | [Kt—Kt5!](m:24.21) | [K—Q2](m:24.22)
-12. | [K—K](m:24.23) | [B—B5](m:24.24)
-13. | [R—Q ch](m:24.25) | [K—B3](m:24.26)
-14. | [Kt—Q4](m:24.27) | [K—Kt3](m:24.28)
-15. | [P—K3](m:24.29) | [P—KB3](m:24.30)
-16. | [B—R4](m:24.31) | [QR—KB](m:24.32)
-:::
+[10...Nxe5](m:24.20) [11.Nb5!](m:24.21) [11...Kd7](m:24.22) [12.Ke1](m:24.23) [Bc4](m:24.24) [13.Rd1+](m:24.25) [Kc6](m:24.26) [14.Nd4+](m:24.27) [Kb6](m:24.28) [15.e3](m:24.29) [f6](m:24.30) [16.Bh4](m:24.31) [Rf8](m:24.32) {.m}
 
-White has now the initiative. To develop the Black KKt is no easy task. True, the White KP is weak, but, all in all, to counter the Opening 1. [P—KB4](m:28.1) with a Gambit is not wise; the simple 1. [P—Q4](m:28.2) is stronger.
+이제 백이 주도권을 쥐었다. 흑 킹 나이트를 전개하기가 여간 어렵지 않다. 물론 백의 킹 폰은 약하다. 그러나 종합해 보면 [1.f4](m:28.1)에 갬빗으로 맞서는 것은 현명하지 않다. 단순한 [1...d5](m:28.2)가 더 강하다.
 
-## Caro-Kann {#h5}
+<a href="https://archive.org/details/bwb_S0-CIH-670/page/n129/mode/1up">원문 100–102쪽</a> {.sm}
 
-::: moves
-1. | [P—K4](m:29.1) | [P—QB3](m:29.2)
-2. | [P—Q4](m:29.3) | [P—Q4](m:29.4)
-:::
+### 카로칸 {#h5}
 
-The meaning of the first move of Black is his second move. The first move is merely a preparation, to secure the Black QP and to menace the White KP.
+[1.e4](m:29.1) [c6](m:29.2) [2.d4](m:29.3) [d5](m:29.4) {.m}
 
-After 3. [P—K5](m:30.1) Black could develop all his pieces at his ease by B—B4, P—K3, QKt—Q2, an occasional P—QB4, etc. Black has difficulties only if 3. [P×P](m:31.1) or 3. [Kt—QB3](m:32.1) or possibly 3. [P—KB3](m:33.1).
+흑의 첫 수가 뜻하는 바는 둘째 수에 있다. 첫 수는 퀸 폰을 든든히 받치고 백 킹 폰을 위협하기 위한 준비일 뿐이다.
 
-::: moves
-3. | [P×P](m:31.1) | …
-:::
+[3.e5](m:30.1)라면 흑은 …Bf5, …e6, …Nd7에 때로 …c5까지 두어 모든 기물을 느긋하게 전개할 수 있다. 백이 [3.exd5](m:31.1)나 [3.Nc3](m:32.1), 어쩌면 [3.f3](m:33.1)로 둘 때에만 흑에게 어려움이 생긴다.
 
-If 3. ——— [Q×P](m:31.2) the first move of Black seems almost lost. Therefore
+[3.exd5](m:31.1) {.m}
 
-::: moves
-3. | … | [P×P](m:34.1)
-4. | [P—QB3](m:34.2) | …
-:::
+[3...Qxd5](m:31.2)로 두면 흑의 첫 수가 거의 헛수가 된 듯하다. 따라서 다음과 같이 둔다.
 
-To secure the QP and to have the Queen ready on the Queen’s side.
+[3...cxd5](m:34.1) [4.c3](m:34.2) {.m}
 
-::: moves
-4. | … | [Kt—QB3](m:34.3)
-5. | [B—Q3](m:34.4) | [Kt—B3](m:34.5)
-6. | [P—KB4?](m:34.6) | …
-:::
+퀸 폰을 지키고 퀸사이드에서 퀸이 출동할 채비를 해 두려는 것이다.
 
-Hereby White becomes strong on K5 but weak on K4.
+[4...Nc6](m:34.3) [5.Bd3](m:34.4) [Nf6](m:34.5) [6.f4?](m:34.6) {.m}
 
-::: moves
-6. | … | [B—Kt5](m:34.7)
-7. | [Kt—B3](m:34.8) | [P—K3](m:34.9)
-8. | [O—O](m:34.10) | [B—Q3](m:34.11)
-9. | [Q—Kt3](m:34.12) | [Q—B2](m:34.13)
-10. | [Kt—K5](m:34.14) | [B—B4](m:34.15)
-:::
+이렇게 하면 백은 e5에서 강해지지만 e4에서는 약해진다.
 
-Black thus dominates K5 and is safe.
+[6...Bg4](m:34.7) [7.Nf3](m:34.8) [e6](m:34.9) [8.O-O](m:34.10) [Bd6](m:34.11) [9.Qb3](m:34.12) [Qc7](m:34.13) [10.Ne5](m:34.14) [Bf5](m:34.15) {.m}
 
-::: moves
-6. | [Kt—B3](m:35.1) | [B—Kt5](m:35.2)
-7. | [QKt—Q2](m:35.3) | [P—K3](m:35.4)
-8. | [O—O](m:35.5) | [B—Q3](m:35.6)
-9. | [R—K](m:35.7) | [O—O](m:35.8)
-10. | [Kt—B](m:35.9) | …
-:::
+이로써 흑은 e4를 장악해 안전하다.
 
-A calm position, Black has a target for attack in the Pawn QB3 that he might seek to engage by P—QKt4—Kt5, in order to open lines for the Rooks and possibly to weaken the White QP. White can make this plan illusory by P—QR4. [[p103]] Besides, he has chances on the King’s side. But taken all in all, the position is exceedingly balanced.
+[6.Nf3](m:35.1) [Bg4](m:35.2) [7.Nbd2](m:35.3) [e6](m:35.4) [8.O-O](m:35.5) [Bd6](m:35.6) [9.Re1](m:35.7) [O-O](m:35.8) [10.Nf1](m:35.9) {.m}
+
+차분한 국면이다. 흑에게는 c3 폰이라는 공격 목표가 있다. …b5–b4로 이 폰에 싸움을 걸어 룩이 쓸 길을 열고, 가능하면 백의 퀸 폰도 약하게 만들려 할 것이다. 백은 a4로 이 계획을 수포로 돌릴 수 있다. [[p103]]게다가 킹사이드에도 기회가 있다. 그러나 전체로 보면 양쪽이 지극히 팽팽하다.
 
 ::: board #n5 line=35.9
 fen: r2q1rk1/pp3ppp/2nbpn2/3p4/3P2b1/2PB1N2/PP3PPP/R1BQRNK1
-Position after the tenth move of White. · 흑 차례
+**도해 110** 백의 열째 수 직후
 :::
 
-::: moves
-3. | [P—KB3](m:33.1) | …
-:::
+[3.f3](m:33.1) {.m}
 
-with the intention of holding the centre. Black cannot reduce this plan ad absurdum simply by 3. [P×P](m:33.2); 4. [P×P](m:33.3), [P—K4](m:33.4), because White then develops rapidly with 5. [Kt—KB3](m:33.5), [P×P](m:33.6); 6. [B—QB4](m:33.7).
+중앙을 지키려는 뜻이다. 흑이 간단히 [3...dxe4](m:33.2) [4.fxe4](m:33.3) [e5](m:33.4)로 이 계획이 터무니없음을 증명할 수는 없다. 그러면 백이 [5.Nf3](m:33.5) [exd4](m:33.6) [6.Bc4](m:33.7)로 신속하게 전개하기 때문이다.
 
-::: moves
-3. | … | [P—K3](m:36.1)
-4. | [Kt—B3](m:36.2) | [P—QB4!](m:36.3)
-:::
+[3...e6](m:36.1) [4.Nc3](m:36.2) [c5!](m:36.3) {.m}
 
-This is the manner of meeting White’s plan.
+백의 계획에는 이렇게 맞서야 한다.
 
-::: moves
-5. | [P×QP](m:36.4) | [KP×P](m:36.5)
-6. | [P×P](m:36.6) | [P—Q5](m:36.7)
-7. | [Kt—K4](m:36.8) | [P—B4](m:36.9)
-:::
+[5.exd5](m:36.4) [exd5](m:36.5) [6.dxc5](m:36.6) [d4](m:36.7) [7.Ne4](m:36.8) [f5](m:36.9) {.m}
 
-Not 7. [B×P](m:37.1); 8. [Kt×B](m:37.2), [Q—R4 ch](m:37.3), as the German edition mistakenly has it, because of 9. [P—B3!](m:37.4) threatening Q—R4 ch.
+독일어판에는 [7...Bxc5](m:37.1) [8.Nxc5](m:37.2) [Qa5+](m:37.3)으로 잘못 나와 있다. [9.c3!](m:37.4)로 Qa4+를 위협하므로 안 된다.
 
-::: moves
-8. | [Kt—Q6 ch](m:36.10) | [B×Kt](m:36.11)
-9. | [P×B](m:36.12) | [Q×P](m:36.13)
-:::
+[8.Nd6+](m:36.10) [Bxd6](m:36.11) [9.cxd6](m:36.12) [Qxd6](m:36.13) {.m}
 
-Black has a point of invasion at K6 where he might try to post a Knight. The third move of White is now worse than useless.
+흑은 e3에 침투할 발판을 얻었다. 거기에 나이트를 배치해 볼 만하다. 이제 백의 셋째 수는 무용지물을 넘어 해로운 수가 되었다.
 
-The strongest line of play is
+가장 강한 수순은 다음과 같다.
 
-::: moves
-3. | [Kt—QB3](m:32.1) | [P×P](m:38.1)
-4. | [Kt×P](m:38.2) | [Kt—KB3](m:38.3)
-5. | [Kt×Kt ch](m:38.4) | …
-:::
+[3.Nc3](m:32.1) [3...dxe4](m:38.1) [4.Nxe4](m:38.2) [Nf6](m:38.3) [5.Nxf6+](m:38.4) {.m}
 
-Possibly 5. Kt—QB8, but not 5. [Kt—Kt3](m:40.1) which can be met by 5. [P—K4](m:40.2).
+[5.Nc3](m:39.1)도 가능하겠지만 [5.Ng3](m:40.1)는 [5...e5](m:40.2)로 맞설 수 있어 좋지 않다.
 
-::: moves
-5. | … | [KP×Kt](m:38.5)
-:::
+[5...exf6](m:38.5) {.m}
 
-Thus White has the advantage on the Queen’s side, although Black, by virtue of his rapid development and his Pawn plus on the King’s side, has enough force to make counter-play.
+이로써 백은 퀸사이드에서 우세를 누린다. 그러나 흑도 전개가 빠르고 킹사이드에 폰이 하나 더 있어서 충분히 반격할 힘이 있다.
 
-::: moves
-6. | [B—QB4](m:38.6) | …
-:::
+[6.Bc4](m:38.6) {.m}
 
-Here White dominates the important points Q5 and K6.
+이 자리에서 백은 중요한 d5와 e6을 지배한다.
 
-::: moves
-6. | … | [B—Q3](m:38.7)
-7. | [Q—K2 ch](m:38.8) | [B—K2](m:38.9)
-:::
+[6...Bd6](m:38.7) [7.Qe2+](m:38.8) [Be7](m:38.9) {.m}
 
-Black had better avoid [[p104]] the exchange of Queens, since White has advantages for the Ending, while Black has opportunities for attack against the King.
+흑은 [[p104]]퀸 교환을 피하는 편이 좋다. 엔드게임에서는 백에게 유리한 점이 있는 반면 흑에게는 킹을 공격할 기회가 있기 때문이다.
 
-::: moves
-8. | [Kt—B3](m:38.10) | [O—O](m:38.11)
-9. | [O—O](m:38.12) | [R—K](m:38.13)
-10. | [R—K](m:38.14) | [Kt—Q2](m:38.15)
-11. | [P—B3](m:38.16) | [Kt—Kt3](m:38.17)
-12. | [B—Kt3](m:38.18) | …
-:::
+[8.Nf3](m:38.10) [O-O](m:38.11) [9.O-O](m:38.12) [Re8](m:38.13) [10.Re1](m:38.14) [Nd7](m:38.15) [11.c3](m:38.16) [Nb6](m:38.17) [12.Bb3](m:38.18) {.m}
 
-In a celebrated game, Forgacs versus Dr. Bernstein, White, in similar position, followed the plan B—B, P—QKt3, P—QB4.
+포르가치와 베른슈타인 박사가 벌인 유명한 대국에서 백은 이와 비슷한 국면에서 비숍을 f1으로 물리고 b3, c4로 전진하는 계획을 따랐다.
 
-::: moves
-12. | … | [B—KKt5](m:38.19)
-13. | [B—Q2](m:38.20) | …
-:::
+[12...Bg4](m:38.19) [13.Bd2](m:38.20) {.m}
 
 ::: board #n6 line=38.20
 fen: r2qr1k1/pp2bppp/1np2p2/8/3P2b1/1BP2N2/PP1BQPPP/R3R1K1
-Position after the thirteenth move of White. · 흑 차례
+**도해 111** 백의 열셋째 수 직후
 :::
 
-The plan of White is to make his Queen’s side Pawns tell and to remain rather on the defensive on the King’s side. Black will try to provoke the move of a White Pawn on the King’s side and then to proceed with his majority of Pawns on that side against the advanced Pawn. With excellent play, say in a correspondence game between masters, White might be found to hold a minute advantage.
+백의 계획은 퀸사이드 폰의 힘을 발휘하게 하고 킹사이드에서는 주로 수세를 취하는 것이다. 흑은 백이 킹사이드 폰 하나를 밀도록 유도한 다음 그쪽에서 수적으로 우세한 폰들을 이끌고 전진해 온 폰을 공격하려 할 것이다. 가령 마스터들의 통신 대국처럼 양쪽이 아주 잘 둔다면 백에게 미세한 우세가 있음이 드러날지도 모른다.
 
-## The Scandinavian Opening {#h6}
+<a href="https://archive.org/details/bwb_S0-CIH-670/page/n131/mode/1up">원문 102–104쪽</a> {.sm}
 
-::: moves
-1. | [P—K4](m:41.1) | [P—Q4](m:41.2)
-:::
+### 스칸디나비안 오프닝 {#h6}
 
-An essentially sound idea. Black disputes the centre from the very start. It is his aim to neutralize each piece, that White develops by opposing to it an equivalent piece and to proceed with his own development as rapidly as possible. To give an instance:
+[1.e4](m:41.1) [d5](m:41.2) {.m}
 
-::: moves
-2. | [P×P](m:41.3) | [Q×P](m:41.4)
-3. | [Kt—QB3](m:41.5) | [Q—QR4](m:41.6)
-4. | [P—Q4](m:41.7) | [P—K4](m:41.8)
-5. | [Kt—B3](m:41.9) | [B—KKt5](m:41.10)
-6. | [P×P](m:41.11) | [Kt—QB3](m:41.12)
-7. | [B—K2](m:41.13) | [B—Kt5](m:41.14)
-8. | [O—O](m:41.15) | [KKt—K2](m:41.16)
-:::
+근본적으로 건전한 착상이다. 흑은 처음부터 중앙을 다툰다. 백이 기물을 전개할 때마다 그에 맞먹는 기물로 맞서서 그 힘을 상쇄하고 자신도 되도록 빨리 전개하려는 것이다. 예를 들어 보자.
 
-The Pawn cannot be saved. The later it is captured, the better.
+[2.exd5](m:41.3) [Qxd5](m:41.4) [3.Nc3](m:41.5) [Qa5](m:41.6) [4.d4](m:41.7) [e5](m:41.8) [5.Nf3](m:41.9) [Bg4](m:41.10) [6.dxe5](m:41.11) [Nc6](m:41.12) [7.Be2](m:41.13) [Bb4](m:41.14) [8.O-O](m:41.15) [Nge7](m:41.16) {.m}
 
-To meet this plan of campaign White must [[p105]] avoid exchanges of minor pieces. Then the Black Queen will at last be a target. Such is the meaning of the following play:
+폰은 지킬 수 없다. 잡히는 시기가 늦을수록 좋다.
 
-::: moves
-4. | [Kt—B3](m:42.1) | [Kt—QB3](m:42.2)
-5. | [B—K2](m:42.3) | [B—Kt5](m:42.4)
-6. | [P—KR3](m:42.5) | [B—R4](m:42.6)
-7. | [O—O](m:42.7) | [Kt—B3](m:42.8)
-8. | [P—Q3](m:42.9) | [P—K3](m:42.10)
-9. | [B—Q2](m:42.11) | …
-:::
+흑의 이 작전에 맞서려면 백은 [[p105]]나이트와 비숍의 교환을 피해야 한다. 그러면 흑 퀸은 결국 공격의 표적이 된다. 다음 수순의 뜻이 바로 여기에 있다.
 
-Black finds it difficult to discover a secure place for his Queen. Note that KR4, which would be advantageous, is blocked by the QB, whence the move 6. [P—KR3](m:42.5), that otherwise is questionable. Possibly that move might have been made at a later stage with equal effect.
+[4.Nf3](m:42.1) [Nc6](m:42.2) [5.Be2](m:42.3) [Bg4](m:42.4) [6.h3](m:42.5) [Bh5](m:42.6) [7.O-O](m:42.7) [Nf6](m:42.8) [8.d3](m:42.9) [e6](m:42.10) [9.Bd2](m:42.11) {.m}
+
+흑은 퀸이 안전하게 머물 자리를 찾기가 어렵다. 퀸이 가면 좋을 h5를 자기 퀸 비숍이 가로막고 있다는 점에 주목하라. 그래서 백이 [6.h3](m:42.5)를 둔 것이다. 그 이유가 없다면 의심스러운 수다. 어쩌면 좀 더 뒤에 두어도 같은 효과를 거두었을지 모른다.
 
 ::: board #n7 line=42.11
 fen: r3kb1r/ppp2ppp/2n1pn2/q6b/8/2NP1N1P/PPPBBPP1/R2Q1RK1
-Position after the ninth move of White. · 흑 차례
+**도해 112** 백의 아홉째 수 직후
 :::
 
-It remains for us to consider the attitude White should adopt if Black does not at once recapture the Pawn. In that case, it is hardly advisable to hold on to it since Black would then get a rapid and efficient development. But by his willingness to abandon the Pawn plus, White may get an even better development than the above.
+흑이 곧바로 폰을 되잡지 않을 때 백이 어떤 태도를 취해야 할지 살펴보는 일이 남았다. 그럴 때는 여분의 폰을 끝까지 지키려 들지 않는 편이 좋다. 그러다가는 흑이 빠르고 효과적으로 전개하게 된다. 반대로 백이 기꺼이 폰을 돌려줄 생각이라면 앞의 예보다 더 잘 전개할 수도 있다.
 
-::: moves
-2. | … | [Kt—KB3](m:43.1)
-3. | [P—Q4](m:43.2) | [Q×P](m:43.3)
-4. | [Kt—QB3](m:43.4) | [Q—QR4](m:43.5)
-5. | [Kt—KB3](m:43.6) | …
-:::
+[2...Nf6](m:43.1) [3.d4](m:43.2) [Qxd5](m:43.3) [4.Nc3](m:43.4) [Qa5](m:43.5) [5.Nf3](m:43.6) {.m}
 
-and now 5. [P—K4](m:44.1) is out of the question. And if
+이제 [5...e5](m:44.1)는 생각할 수도 없다. 또 다음과 같이 두면 어떨까?
 
-::: moves
-5. | … | [B—Kt5](m:43.7)
-6. | [P—KR3](m:43.8) | [B—R4](m:43.9)
-7. | [P—KKt4](m:43.10) | [B—Kt3](m:43.11)
-8. | [Kt—K5](m:43.12) | …
-:::
+[5...Bg4](m:43.7) [6.h3](m:43.8) [Bh5](m:43.9) [7.g4](m:43.10) [Bg6](m:43.11) [8.Ne5](m:43.12) {.m}
 
-and the Queen is assailed at once, whereby White anew gains a move, because a developing move, such as 8 QKt—Q2, would be answered by 9. [Kt—B4](m:45.2), [Q—R3](m:45.3); 10. [P—Q5](m:45.4), whereby the Queen is shut in. Therefore
+퀸이 당장 공격을 받아 백은 또 한 템포를 번다. 가령 [8...Nbd7](m:45.1)처럼 전개하는 수에는 [9.Nc4](m:45.2) [Qa6](m:45.3) [10.d5](m:45.4)로 응수해 퀸을 가두기 때문이다. 따라서 다음과 같이 둔다.
 
-::: moves
-8. | … | [Kt—K5](m:43.13)
-9. | [B—Kt2](m:43.14) | [Kt×Kt](m:43.15)
-:::
+[8...Ne4](m:43.13) [9.Bg2](m:43.14) [Nxc3](m:43.15) [10.Qd2](m:43.16) {.m}
 
-10. [Q—Q2](m:43.16) with favourable development. And if
+백이 전개에서 유리하다. 한편 흑이 나이트로 잡으면 다음과 같다.
 
-::: moves
-3. | … | [Kt×P](m:46.1)
-:::
+[3...Nxd5](m:46.1) {.m}
 
 [[page 106]]
 
-::: moves
-4. | [P—QB4](m:46.2) | [Kt—KB3](m:46.3)
-5. | [Kt—KB3](m:46.4) | …
-:::
+[4.c4](m:46.2) [Nf6](m:46.3) [5.Nf3](m:46.4) {.m}
 
-In development White is even with Black. But White has a phalanx of Pawns in the centre and has thus far the best of it.
+전개에서는 백과 흑이 대등하다. 그러나 백은 중앙에 폰이 나란히 늘어서 있어 그만큼 크게 앞선다.
 
-## The Sicilian Opening {#h7}
+<a href="https://archive.org/details/bwb_S0-CIH-670/page/n133/mode/1up">원문 104–106쪽</a> {.sm}
 
-::: moves
-1. | [P—K4](m:47.1) | [P—QB4](m:47.2)
-2. | [Kt—KB3](m:47.3) | [P—K3](m:47.4)
-3. | [P—Q4](m:47.5) | [P×P](m:47.6)
-4. | [Kt×P](m:47.7) | …
-:::
+### 시실리안 오프닝 {#h7}
 
-Thus White, not Black, dominates the point Q4.
+[1.e4](m:47.1) [c5](m:47.2) [2.Nf3](m:47.3) [e6](m:47.4) [3.d4](m:47.5) [cxd4](m:47.6) [4.Nxd4](m:47.7) {.m}
 
-::: moves
-4. | … | [Kt—KB3](m:47.8)
-:::
+이렇게 해서 d4를 지배하는 쪽은 백이다.
 
-Black prevents P—QB4 which would press upon Q5 as well as QKt5, hampering the Black Pawns.
+[4...Nf6](m:47.8) {.m}
 
-::: moves
-5. | [Kt—QB3](m:47.9) | …
-:::
+흑은 백의 c4를 막는다. 백이 그렇게 밀면 d5와 b5에 동시에 압력을 가해 흑 폰의 활동을 방해할 것이기 때문이다.
 
-It cannot be helped, the QBP must be blocked.
+[5.Nc3](m:47.9) {.m}
 
-::: moves
-5. | … | [Kt—B3](m:47.10)
-:::
+달리 도리가 없다. c폰의 길을 막아야 한다.
 
-Whether this Knight should rather aim for Q2 is a question. Presumably, either variation is playable.
+[5...Nc6](m:47.10) {.m}
 
-::: moves
-6. | [Kt×Kt](m:47.11) | [KtP×Kt](m:47.12)
-:::
+이 나이트가 차라리 d7을 노려야 할지는 생각해 볼 문제다. 아마 두 변형 모두 둘 만할 것이다.
 
-Otherwise, White, without having to run risks, would have a slight advantage by exchanging Queens.
+[6.Nxc6](m:47.11) [bxc6](m:47.12) {.m}
 
-::: moves
-7. | [P—K5](m:47.13) | [Kt—Q4](m:47.14)
-8. | [Kt—K4](m:47.15) | [Q—B2](m:47.16)
-9. | [P—KB4](m:47.17) | …
-:::
+다른 수라면 백이 아무런 위험도 무릅쓸 필요 없이 퀸을 교환해 조금 유리해진다.
 
-thus a game of mine against Lipschutz.
+[7.e5](m:47.13) [Nd5](m:47.14) [8.Ne4](m:47.15) [Qc7](m:47.16) [9.f4](m:47.17) {.m}
 
-::: moves
-9. | … | [P—KB4](m:47.18)
-10. | [P×P in passing](m:47.19) | [Kt×P](m:47.20)
-11. | [Kt×Kt ch](m:47.21) | [P×Kt](m:47.22)
-12. | [Q—R5 ch](m:47.23) | [K—Q](m:47.24)
-:::
+내가 립슈츠와 둔 대국이 이렇게 진행되었다.
+
+[9...f5](m:47.18) [10.exf6](m:47.19) (앙파상) [10...Nxf6](m:47.20) [11.Nxf6+](m:47.21) [gxf6](m:47.22) [12.Qh5+](m:47.23) [Kd8](m:47.24) {.m}
 
 ::: board #n8 line=47.24
 fen: r1bk1b1r/p1qp3p/2p1pp2/7Q/5P2/8/PPP3PP/R1B1KB1R
-Position after the twelfth move of Black. · 백 차례
+**도해 113** 흑의 열두째 수 직후
 :::
 
-White has an attack against the King, but the position is very difficult inasmuch as Black has strong Pawns and good mobility. As an instance
+백은 킹을 공격할 수 있다. 그러나 흑의 폰들이 강하고 기물의 기동성도 좋아서 국면은 매우 어렵다. 예를 들어 보자.
 
-::: moves
-13. | [B—K3](m:47.25) | [P—Q4](m:47.26)
-14. | [O—O—O](m:47.27) | [Q—KKt2](m:47.28)
-15. | [B—B4](m:47.29) | [B—Q2](m:47.30)
-:::
+[13.Be3](m:47.25) [d5](m:47.26) [14.O-O-O](m:47.27) [Qg7](m:47.28) [15.Bc4](m:47.29) [Bd7](m:47.30) {.m}
 
-and attack against the King has considerable difficulties to overcome. [[p107]] But White plays preferably
+이렇게 되면 킹을 공격하는 데 상당한 어려움이 따른다. [[p107]]그러나 백은 다음과 같이 두는 편이 낫다.
 
-::: moves
-13. | [B—Q2](m:48.1) | [P—Q4](m:48.2)
-14. | [O—O—O](m:48.3) | …
-:::
+[13.Bd2](m:48.1) [d5](m:48.2) [14.O-O-O](m:48.3) {.m}
 
-with an eventual P—B4 to loosen the array of Pawns.
+나중에 c4로 폰 대열을 흔들려는 것이다.
 
-The tempting
+다음 수는 솔깃하지만 아마 더 약할 것이다.
 
-::: moves
-5. | … | [B—Kt5](m:49.1)
-:::
+[5...Bb4](m:49.1) {.m}
 
-is probably weaker. White simply develops
+백은 그저 전개하면 된다.
 
-::: moves
-6. | [B—Q3](m:49.2) | …
-:::
+[6.Bd3](m:49.2) {.m}
 
-and now threatens an attack against the King’s side, for instance,
+이제 백이 킹사이드 공격을 위협한다. 예를 들어 보자.
 
-::: moves
-6. | … | [P—Q4](m:49.3)
-7. | [P—K5](m:49.4) | [KKt—Q2](m:49.5)
-8. | [Q—Kt4](m:49.6) | …
-:::
+[6...d5](m:49.3) [7.e5](m:49.4) [Nfd7](m:49.5) [8.Qg4](m:49.6) {.m}
 
-whereupon Black must weaken the King’s side. And if
+그러면 흑은 킹사이드가 약해지는 수를 둘 수밖에 없다. 또 다음처럼 진행되면 어떨까?
 
-::: moves
-6. | … | [Kt—B3](m:50.1)
-7. | [Kt×Kt](m:50.2) | [KtP×Kt](m:50.3)
-8. | [P—K5](m:50.4) | [Kt—Q4](m:50.5)
-9. | [Q—Kt4](m:50.6) | [P—Kt3](m:50.7)
-10. | [O—O](m:50.8) | …
-:::
+[6...Nc6](m:50.1) [7.Nxc6](m:50.2) [bxc6](m:50.3) [8.e5](m:50.4) [Nd5](m:50.5) [9.Qg4](m:50.6) [g6](m:50.7) [10.O-O](m:50.8) {.m}
 
-and Black can win the Pawn only by giving away his fine KB, whereupon Black is in trouble on the Black squares, particularly after B—R3.
+흑은 좋은 킹 비숍을 내주어야만 폰을 딸 수 있다. 그러고 나면 검은 칸에서 곤란을 겪는다. 특히 백이 Ba3로 둔 뒤에 그렇다.
 
-Immensely more difficult becomes the game if Black plays to hold on to his KB and also keeps his QP back
+흑이 킹 비숍을 지키는 데 힘쓰고 퀸 폰도 뒤에 남겨 두면 대국은 훨씬 더 어려워진다.
 
-::: moves
-2. | [Kt—KB3](m:47.3) | [P—K3](m:47.4)
-3. | [P—Q4](m:47.5) | [P×P](m:47.6)
-4. | [Kt×P](m:47.7) | [Kt—KB3](m:47.8)
-5. | [Kt—QB3](m:47.9) | [P—Q3](m:51.1)
-6. | [B—K2](m:51.2) | [B—K2](m:51.3)
-7. | [O—O](m:51.4) | [O—O](m:51.5)
-8. | [B—K3](m:51.6) | [Kt—QB3](m:51.7)
-9. | [P—B4](m:51.8) | [Q—B2](m:51.9)
-10. | [Q—K](m:51.10) | [P—QR3](m:51.11)
-:::
+[2.Nf3](m:47.3) [e6](m:47.4) [3.d4](m:47.5) [cxd4](m:47.6) [4.Nxd4](m:47.7) [Nf6](m:47.8) [5.Nc3](m:47.9) [d6](m:51.1) [6.Be2](m:51.2) [Be7](m:51.3) [7.O-O](m:51.4) [O-O](m:51.5) [8.Be3](m:51.6) [Nc6](m:51.7) [9.f4](m:51.8) [Qc7](m:51.9) [10.Qe1](m:51.10) [a6](m:51.11) {.m}
 
-in order to push P—QKt4 and to obtain for the QB a favourable diagonal.
+…b5로 전진해 퀸 비숍에 좋은 대각선을 마련해 주려는 뜻이다.
 
-::: moves
-11. | [B—B3](m:51.12) | [Kt—QR4](m:51.13)
-12. | [QR—Q](m:51.14) | [Kt—B5](m:51.15)
-13. | [B—B](m:51.16) | …
-:::
+[11.Bf3](m:51.12) [Na5](m:51.13) [12.Rd1](m:51.14) [Nc4](m:51.15) [13.Bc1](m:51.16) {.m}
 
 ::: board #n9 line=51.16
 fen: r1b2rk1/1pq1bppp/p2ppn2/8/2nNPP2/2N2B2/PPP3PP/2BRQRK1
-Position after the thirteenth move of White. · 흑 차례
+**도해 114** 백의 열셋째 수 직후
 :::
 
-White has covered his weaknesses well and also threatens an attack by Q—Kt3 or P—KKt4, but Black has counter-play on the Queen’s side and also in the centre, where he [[p108]] can advance P—K4 under many conditions.
+백은 약점을 잘 지켰고 Qg3나 g4로 공격할 기세다. 그러나 흑에게도 퀸사이드와 중앙에서 반격할 기회가 있다. 중앙에서는 [[p108]]여러 상황에서 …e5로 전진할 수 있다.
 
-Black can also play Fianchetto with the KB. But then he will not touch the KP, so as to keep the QB free and to guard his KB3 with a Pawn.
+흑은 킹 비숍을 피앙케토할 수도 있다. 다만 그럴 때는 퀸 비숍이 자유롭게 움직이고 폰으로 f6을 지킬 수 있도록 킹 폰을 건드리지 않는다.
 
-::: moves
-2. | … | [Kt—QB3](m:52.1)
-3. | [P—Q4](m:52.2) | [P×P](m:52.3)
-4. | [Kt×P](m:52.4) | [Kt—B3](m:52.5)
-5. | [Kt—QB3](m:52.6) | [P—Q3](m:52.7)
-6. | [B—K2](m:52.8) | [P—KKt3](m:52.9)
-7. | [O—O](m:52.10) | [B—Kt2](m:52.11)
-8. | [B—K3](m:52.12) | [O—O](m:52.13)
-:::
+[2...Nc6](m:52.1) [3.d4](m:52.2) [cxd4](m:52.3) [4.Nxd4](m:52.4) [Nf6](m:52.5) [5.Nc3](m:52.6) [d6](m:52.7) [6.Be2](m:52.8) [g6](m:52.9) [7.O-O](m:52.10) [Bg7](m:52.11) [8.Be3](m:52.12) [O-O](m:52.13) {.m}
 
-Not 8. [P—Q4](m:53.1) because of B—QKt5.
+[8...d5](m:53.1)는 Bb5가 있어 안 된다.
 
-::: moves
-9. | [K—R](m:52.14) | …
-:::
+[9.Kh1](m:52.14) {.m}
 
 ::: board #n10 line=52.14
 fen: r1bq1rk1/pp2ppbp/2np1np1/8/3NP3/2N1B3/PPP1BPPP/R2Q1R1K
-Position after the ninth move of White. · 흑 차례
+**도해 115** 백의 아홉째 수 직후
 :::
 
-White will attempt to get an opening by P—KB4. Black has again space on the Queen’s side and in the centre. For instance, 9. ——— [P—Q4](m:54.1); 10. [Kt×Kt](m:54.2), [P×Kt](m:54.3); 11. [P—K5](m:54.4). Or else 9. ——— [Kt—KKt5](m:55.1); 10. [B×Kt](m:55.2), [B×B](m:55.3); 11. [Q×B](m:55.4), [Kt×Kt](m:55.5); 12. [Q—Q](m:55.6) followed by P—KB4.
+백은 f4로 돌파구를 열려 할 것이다. 흑은 이번에도 퀸사이드와 중앙에 활동할 공간이 있다. 가령 [9...d5](m:54.1) [10.Nxc6](m:54.2) [bxc6](m:54.3) [11.e5](m:54.4). 또는 [9...Ng4](m:55.1) [10.Bxg4](m:55.2) [Bxg4](m:55.3) [11.Qxg4](m:55.4) [Nxd4](m:55.5) [12.Qd1](m:55.6)에 이어 f4로 둔다.
 
-The attempt to convert the Sicilian Opening into a Gambit is feeble.
+시실리안 오프닝을 갬빗으로 바꾸려는 시도는 힘이 없다.
 
-::: moves
-1. | [P—K4](m:56.1) | [P—QB4](m:56.2)
-2. | [P—QKt4](m:56.3) | [P×P](m:56.4)
-3. | [P—QR3](m:56.5) | [P—Q4](m:56.6)
-4. | [P×P](m:56.7) | [Q×P](m:56.8)
-5. | [B—Kt2](m:56.9) | [P—K4](m:56.10)
-:::
+[1.e4](m:56.1) [c5](m:56.2) [2.b4](m:56.3) [cxb4](m:56.4) [3.a3](m:56.5) [d5](m:56.6) [4.exd5](m:56.7) [Qxd5](m:56.8) [5.Bb2](m:56.9) [e5](m:56.10) {.m}
 
-and Black is well developed.
+흑의 전개가 좋다.
 
-All in all, the Sicilian Opening is full of tension.
+전반적으로 시실리안 오프닝은 긴장감이 넘친다.
 
-## The French Opening {#h8}
+<a href="https://archive.org/details/bwb_S0-CIH-670/page/n135/mode/1up">원문 106–108쪽</a> {.sm}
 
-::: moves
-1. | [P—K4](m:57.1) | [P—K3](m:57.2)
-:::
+### 프렌치 오프닝 {#h8}
 
-A very logical move, developing and at the same time preparatory to P—Q4 which engages the White KP and forces White to a far-reaching decision.
+[1.e4](m:57.1) [e6](m:57.2) {.m}
 
-::: moves
-2. | [P—Q4](m:57.3) | [P—Q4](m:57.4)
-3. | [Kt—QB3](m:57.5) | …
-:::
+아주 논리적인 수다. 전개하는 동시에 …d5를 준비한다. 이 전진은 백의 킹 폰에 싸움을 걸어 백에게 앞날에 두고두고 영향을 미칠 결정을 요구한다.
 
-In case of the exchange 3. [P×P](m:58.1), [P×P](m:58.2), the game tends to a Draw of which the symmetrical variation 4, Kt—KB3, Kt—KB3; 5. [B—Q3](m:58.5), [B—Q3](m:58.6); 6. [[p109]] O—O, O—O; 7. [B—KKt5](m:58.9), [B—KKt5](m:58.10); 8. [P—B3](m:58.11), [QKt—Q2](m:58.12); 9. [QKt—Q2](m:58.13), [P—B3](m:58.14); 10. [R—K](m:58.15), [Q—B2](m:58.16); 11. [Q—B2](m:58.17), [KR—K](m:58.18); furnishes a frightful instance. To produce tensions only two ways seem practicable—the advance P—QB4 and Castling Queen’s side, but in either case the peril seems greater than the gain, so that such an enterprise hardly seems justified, least of all for the second player.
+[2.d4](m:57.3) [d5](m:57.4) [3.Nc3](m:57.5) {.m}
 
-::: moves
-3. | … | [Kt—KB3](m:57.6)
-:::
+[3.exd5](m:58.1) [exd5](m:58.2)로 교환하면 대국은 무승부로 기운다. 다음 대칭형 변형은 그야말로 끔찍한 예다.
 
-3. [P×P](m:58.1) Black would leave point K5 to White. True, even then Black would have a firm position.
+[4.Nf3](m:58.3) [Nf6](m:58.4) [5.Bd3](m:58.5) [Bd6](m:58.6) {.m}
 
-::: moves
-4. | [B—KKt5](m:57.7) | …
-:::
+[[page 109]]
 
-If 4. [B—Q3](m:60.1), [P—QB4!](m:60.2); 5. [Kt—B3](m:60.3), [BP×P](m:60.4); 6. [Kt×P](m:60.5), [P—K4](m:60.6); 7. [Kt—B3](m:60.7), [P—Q5](m:60.8); and Black has nothing to fear.
+[6.O-O](m:58.7) [O-O](m:58.8) [7.Bg5](m:58.9) [Bg4](m:58.10) [8.c3](m:58.11) [Nbd7](m:58.12) [9.Nbd2](m:58.13) [c6](m:58.14) [10.Re1](m:58.15) [Qc7](m:58.16) [11.Qc2](m:58.17) [Rfe8](m:58.18) {.m}
 
-::: moves
-4. | … | [B—K2](m:57.8)
-5. | [P—K5](m:57.9) | [KKt—Q2](m:57.10)
-6. | [P—KR4](m:57.11) | …
-:::
+긴장을 조성할 수 있는 방법은 c폰을 두 칸 밀거나 퀸사이드로 캐슬링하는 두 가지뿐인 듯하다. 그러나 어느 쪽이나 얻는 것보다 위험이 더 커 보여 감행할 명분이 없다. 특히 후수인 흑은 더욱 그렇다.
 
-For Black to accept this sacrifice is hazardous and hardly advisable; he will be unable to bring his plus to bear upon the struggle, even if he survives the attack. From the immense multitude of possibilities an instance—alas! only one out of so many—may be given here: 6. ——— [B×B](m:61.1); 7. [P×B](m:61.2), [Q×P](m:61.3); 8 Kt—R3, Q—R3; 9. [P—KKt3](m:61.6), [P—QR3](m:61.7); 10. [P—B4](m:61.8), and White has an excellent development and many targets for attack besides.
+[3...Nf6](m:57.6) {.m}
 
-::: moves
-6. | … | [O—O](m:57.12)
-:::
+[3...dxe4](m:59.1)라면 흑은 e5 칸을 백에게 내준다. 물론 그래도 흑의 진영은 견고하다.
 
-If 6. ——— [P—QB4](m:62.1); 7. [Kt—Kt5](m:62.2), [P×P?](m:62.3); 8. [Kt—Q6 ch](m:62.4), [K—B](m:62.5); 9. [Q—R5](m:62.6) appears to win. And if 7. [P—B3](m:63.1); 8. [B—Q3](m:63.2) initiating a powerful attack.
+[4.Bg5](m:57.7) {.m}
 
-::: moves
-7. | [B—Q3](m:57.13) | [R—K](m:57.14)
-8. | [Q—R5](m:57.15) | [Kt—B](m:57.16)
-9. | [R—R3](m:57.17) | [P—QB4](m:57.18)
-:::
+[4.Bd3](m:60.1)라면 [4...c5!](m:60.2) [5.Nf3](m:60.3) [cxd4](m:60.4) [6.Nxd4](m:60.5) [e5](m:60.6) [7.Nf3](m:60.7) [d4](m:60.8)로 흑은 걱정할 것이 없다.
 
-If now 10. [R—Kt3](m:64.1), [Kt—QB3!](m:64.2)
+[4...Be7](m:57.8) [5.e5](m:57.9) [Nfd7](m:57.10) [6.h4](m:57.11) {.m}
 
-::: moves
-10. | [R—B3](m:57.19) | [Kt—Kt3](m:57.20)
-:::
+흑이 이 희생을 받아들이는 것은 위험해서 권하기 어렵다. 설령 공격을 견뎌 내더라도 얻은 이득을 싸움에 써먹을 수 없을 것이다. 무수한 가능성 가운데 예를 들어 보자. 아쉽게도 그 많은 것 중 단 하나만 들 수 있겠다.
 
-It is this manœuvre that delays White’s attack and thus allows Black a counter-attack. To give an idea of the closeness of the fight, note 11. [Kt—R3](m:57.21), [Kt—Q2](m:57.22); 12. [B×B](m:57.23), [R×B](m:57.24); 13. [Kt—KKt5](m:57.25), [QKt—B](m:57.26); 14. [Kt×RP?](m:57.27), [Kt×Kt](m:57.28); 15. [R×P](m:57.29), [Kt(Kt3)—B!](m:65.1) A last minute’s escape, for if 15. ——— [R×R](m:66.1); 16. [[p110]] B×Kt, and Black is slaughtered. As it is White loses. Again:
+[6...Bxg5](m:61.1) [7.hxg5](m:61.2) [Qxg5](m:61.3) [8.Nh3](m:61.4) [Qh6](m:61.5) [9.g3](m:61.6) [a6](m:61.7) [10.f4](m:61.8) {.m}
+
+백은 전개가 훌륭할 뿐 아니라 공격할 표적도 많다.
+
+[6...O-O](m:57.12) {.m}
+
+[6...c5](m:62.1) [7.Nb5](m:62.2) [cxd4?](m:62.3) [8.Nd6+](m:62.4) [Kf8](m:62.5) [9.Qh5](m:62.6)이면 백이 이길 듯하다. 또 [7...f6](m:63.1)이라면 [8.Bd3](m:63.2)로 강력한 공격을 시작한다.
+
+[7.Bd3](m:57.13) [Re8](m:57.14) [8.Qh5](m:57.15) [Nf8](m:57.16) [9.Rh3](m:57.17) [c5](m:57.18) {.m}
+
+이제 [10.Rg3](m:64.1)라면 [10...Nc6!](m:64.2)이다.
+
+[10.Rf3](m:57.19) [Ng6](m:57.20) {.m}
 
 ::: board #n11 line=57.20
 fen: rnbqr1k1/pp2bppp/4p1n1/2ppP1BQ/3P3P/2NB1R2/PPP2PP1/R3K1N1
-Position after the tenth move of Black. · 백 차례
+**도해 116** 흑의 열째 수 직후
 :::
 
-::: moves
-8. | [Q—Kt4](m:67.1) | [P—KB4](m:67.2)
-9. | [Q—R5](m:67.3) | [Kt—B](m:67.4)
-10. | [P—KKt4](m:67.5) | [B×B](m:67.6)
-11. | [P×B](m:67.7) | [P—KKt3](m:67.8)
-12. | [Q—R6](m:67.9) | [P—B3](m:67.10)
-:::
+바로 이 나이트 기동이 백의 공격을 늦추어 흑에게 반격할 기회를 준다. 싸움이 얼마나 아슬아슬한지 다음 수순을 보라.
+
+[11.Nh3](m:57.21) [Nd7](m:57.22) [12.Bxe7](m:57.23) [Rxe7](m:57.24) [13.Ng5](m:57.25) [Ndf8](m:57.26) [14.Nxh7?](m:57.27) [14...Nxh7](m:57.28) [15.Rxf7](m:57.29) [Ngf8!](m:65.1) {.m}
+
+마지막 순간에 빠져나왔다. [15...Rxf7](m:66.1)이라면 [[p110]][16.Bxg6](m:66.2)으로 흑이 참패한다. 실제 수순에서는 백이 진다. 다른 예를 보자.
+
+[8.Qg4](m:67.1) [f5](m:67.2) [9.Qh5](m:67.3) [Nf8](m:67.4) [10.g4](m:67.5) [Bxg5](m:67.6) [11.hxg5](m:67.7) [g6](m:67.8) [12.Qh6](m:67.9) [c6](m:67.10) {.m}
 
 ::: board #n12 line=67.10
 fen: rnbqrnk1/pp5p/2p1p1pQ/3pPpP1/3P2P1/2NB4/PPP2P2/R3K1NR
-Position after the twelfth move of Black. · 백 차례
+**도해 117** 흑의 열두째 수 직후
 :::
 
-It is not easy to force an entrance into the Black camp. Black needs only to place a Castle on KKt2, in order to prevent sacrifices of Knights on KR4 or KKt3. Black can take the initiative on the extreme Queen’s side. The QB dominates K3 and prevents a sacrifice on KB4.
+흑진을 억지로 뚫고 들어가기란 쉽지 않다. 흑은 g7에 룩 하나만 놓으면 h5나 g6에서 나이트를 희생하는 수를 막을 수 있다. 퀸사이드 가장자리에서는 흑이 주도권을 잡을 수 있다. 퀸 비숍이 e6을 지배하고 f5에서 희생하는 수를 막는다.
 
-In the French game the older masters, when playing White, used to open the square Q4 in order to occupy it with a Knight which thence exerts strong pressure. There are many ways to this goal, for instance, the one preferred by Steinitz.
+옛 마스터들은 프렌치 게임에서 백을 잡으면 으레 d4 칸을 비워 나이트를 들여놓았다. 나이트는 거기서 강력한 압력을 행사한다. 이 목적을 이루는 길은 많다. 슈타이니츠가 즐겨 두던 수순을 예로 들어 보자.
 
-::: moves
-1. | [P—K4](m:68.1) | [P—K3](m:68.2)
-2. | [P—Q4](m:68.3) | [P—Q4](m:68.4)
-3. | [Kt—QB3](m:68.5) | [Kt—KB3](m:68.6)
-4. | [P—K5](m:68.7) | [KKt—Q2](m:68.8)
-5. | [P—B4](m:68.9) | [P—QB4](m:68.10)
-6. | [P×P](m:68.11) | [Kt—QB3](m:68.12)
-:::
+[1.e4](m:68.1) [e6](m:68.2) [2.d4](m:68.3) [d5](m:68.4) [3.Nc3](m:68.5) [Nf6](m:68.6) [4.e5](m:68.7) [Nfd7](m:68.8) [5.f4](m:68.9) [c5](m:68.10) [6.dxc5](m:68.11) [Nc6](m:68.12) {.m}
 
-Better than 6. [B×P](m:69.1); 7. [Q—Kt4](m:69.2); whereupon Black must make some weakening move such as K—B or P—KKt3. One must not think, however, that this mistake would require Black to pay for it with the extreme penalty of losing.
+[6...Bxc5](m:69.1) [7.Qg4](m:69.2)로 두는 것보다 낫다. 그렇게 두면 흑은 …Kf8이나 …g6처럼 자기 진영을 약화시키는 수를 두어야 한다. 그러나 이런 실수의 대가로 흑이 패배라는 극형을 받아야 한다고 생각해서는 안 된다.
 
-::: moves
-7. | [B—K3](m:68.13) | [Kt×BP](m:68.14)
-8. | [Kt—B3](m:68.15) | [B—K2](m:68.16)
-:::
+[7.Be3](m:68.13) [Nxc5](m:68.14) [8.Nf3](m:68.15) [Be7](m:68.16) {.m}
 
 [[page 111]]
 
-::: moves
-9. | [B—Q3](m:68.17) | [O—O](m:68.18)
-10. | [Kt—K2](m:68.19) | …
-:::
+[9.Bd3](m:68.17) [O-O](m:68.18) [10.Ne2](m:68.19) {.m}
 
-White secures Q4 also against P—KB3, which he simply captures. The game then slows down. As compensation for White’s strong point in the centre Black has the QB’s file.
+백은 …f6에도 그 폰을 그냥 잡으면 되므로 d4를 안전하게 확보한다. 이제부터 대국의 진행이 느려진다. 백이 중앙에 강력한 거점을 얻은 대가로 흑은 c파일을 갖는다.
 
-Not to be recommended is the advance P—K5 unless White does so without losing a move thereby. Since the P on K5 is easily assailable, the QP must aid it and itself becomes a target. The White officers hardly get a fair chance in all this. Still, this line of play has also an advantage, namely, in White’s gaining room. To give an instance,
+백이 한 템포도 잃지 않고 밀 수 있는 경우가 아니라면 e5 전진은 권할 만하지 않다. e5 폰은 공격받기 쉬워 퀸 폰이 도우러 나서야 하고 그러다 보면 그 자신도 표적이 된다. 이러는 동안 백 기물들은 좀처럼 제대로 활동할 기회를 얻지 못한다. 그래도 이 수순에는 백이 공간을 얻는다는 이점도 있다. 예를 들어 보자.
 
-::: moves
-2. | [P—Q4](m:68.3) | [P—Q4](m:68.4)
-3. | [P—K5](m:70.1) | [P—QB4](m:70.2)
-4. | [Kt—KB3](m:70.3) | [Kt—QB3](m:70.4)
-5. | [P×P](m:70.5) | [B×P](m:70.6)
-6. | [B—Q3](m:70.7) | [KKt—K2](m:70.8)
-7. | [O—O](m:70.9) | [Kt—Kt3](m:70.10)
-8. | [B×Kt](m:70.11) | [RP×B](m:70.12)
-9. | [QKt—Q2](m:70.13) | [B—Q2](m:70.14)
-10. | [Kt—Kt3](m:70.15) | [B—Kt3](m:70.16)
-11. | [P—QR4](m:70.17) | …
-:::
+[3.e5](m:70.1) [c5](m:70.2) [4.Nf3](m:70.3) [Nc6](m:70.4) [5.dxc5](m:70.5) [Bxc5](m:70.6) [6.Bd3](m:70.7) [Nge7](m:70.8) [7.O-O](m:70.9) [Ng6](m:70.10) [8.Bxg6](m:70.11) [hxg6](m:70.12) [9.Nbd2](m:70.13) [Bd7](m:70.14) [10.Nb3](m:70.15) [Bb6](m:70.16) [11.a4](m:70.17) {.m}
 
-and again
+또 이런 예도 있다.
 
-::: moves
-4. | … | [Q—Kt3](m:71.1)
-5. | [P—QB3](m:71.2) | [Kt—QB3](m:71.3)
-6. | [B—K2](m:71.4) | [P×P](m:71.5)
-7. | [P×P](m:71.6) | [KKt—K2](m:71.7)
-8. | [Kt—R3](m:71.8) | [Kt—B4](m:71.9)
-9. | [Kt—B2](m:71.10) | [B—Kt5 ch](m:71.11)
-10. | [K—B](m:71.12) | [P—KR4](m:71.13)
-:::
+[4...Qb6](m:71.1) [5.c3](m:71.2) [Nc6](m:71.3) [6.Be2](m:71.4) [cxd4](m:71.5) [7.cxd4](m:71.6) [Nge7](m:71.7) [8.Na3](m:71.8) [Nf5](m:71.9) [9.Nc2](m:71.10) [Bb4+](m:71.11) [10.Kf1](m:71.12) [h5](m:71.13) {.m}
 
-These modes of development, which are numerous, are not aggressive. Still they do not lead to dead losses, but may, by good luck, produce good contests occasionally.
+이처럼 다양한 전개 방식은 공격적이지 않다. 그래도 꼼짝없이 지는 국면에 이르지는 않으며 어쩌다 운이 좋으면 멋진 승부가 벌어지기도 한다.
 
-What a pity that the first player has it in his power to reduce the French game to a sterile and lifeless position almost certain to end in a Draw! Otherwise, it would pose so many problems which would gladden the heart of every genuine Chess-lover.
+백이 마음만 먹으면 프렌치 게임을 거의 틀림없이 무승부로 끝날 메마르고 생기 없는 국면으로 바꿀 수 있다니 얼마나 애석한 일인가! 그렇지만 않다면 진정으로 체스를 사랑하는 이라면 누구나 가슴이 뛸 만한 문제들을 얼마나 많이 던져 줄 것인가.
 
-## Sicilian in the First Move {#h9}
+<a href="https://archive.org/details/bwb_S0-CIH-670/page/n137/mode/1up">원문 108–111쪽</a> {.sm}
 
-::: moves
-1. | [P—QB4](m:72.1) | [P—K4](m:72.2)
-:::
+### 백이 먼저 두는 시실리안 {#h9}
 
-Since the Sicilian yields a fair game to the second player, one is tempted to think that it should be proportionately stronger when essayed by the first player, who has all the advantages of that Opening and a move into the bargain.
+[1.c4](m:72.1) [e5](m:72.2) {.m}
 
-::: moves
-2. | [Kt—QB3](m:72.3) | [Kt—KB3](m:72.4)
-3. | [Kt—B3](m:72.5) | [Kt—QB3](m:72.6)
-4. | [P—K3](m:72.7) | …
-:::
+시실리안으로 후수인 흑이 해볼 만한 판을 얻는다면 선수를 쥔 백이 시도할 때는 그만큼 더 강력하리라고 생각하기 쉽다. 백은 이 오프닝의 이점을 고스란히 누리면서 한 수까지 더 두었으니 말이다.
+
+[2.Nc3](m:72.3) [Nf6](m:72.4) [3.Nf3](m:72.5) [Nc6](m:72.6) [4.e3](m:72.7) {.m}
 
 [[page 112]]
 
-Shall Black now advance 4. [P—Q4?](m:73.1) But after 5. [P×P](m:73.2), [Kt×P](m:73.3); 6. [B—Kt5](m:73.4), the move which White is ahead gives him a far superior game than Black could obtain in the equivalent variation of the Sicilian. Must Black play
+여기서 흑은 [4...d5](m:73.1)로 밀어야 할까? 그러나 [5.cxd5](m:73.2) [Nxd5](m:73.3) [6.Bb5](m:73.4)가 되면 백은 한 수 앞선 덕분에 시실리안의 같은 변형에서 흑이 얻을 수 있는 것보다 훨씬 좋은 판을 얻는다. 그렇다면 흑은 [4...d6](m:74.1)로 두어야 할까? 그러면 백은 d4로 밀고 제법 좋은 판을 얻는다. 예를 들어 보자.
 
-::: moves
-4. | … | [P—Q3?](m:74.1)
-:::
+[4...d6](m:74.1) [5.d4](m:75.1) [Be7](m:75.2) {.m}
 
-White will then advance P—Q4 and fare rather well, as for instance,
+[5...exd4](m:76.1) [6.Nxd4](m:76.2)라면 백의 두 나이트가 좋은 자리를 차지한다.
 
-::: moves
-4. | … | [P—Q3](m:74.1)
-5. | [P—Q4](m:75.1) | [B—K2](m:75.2)
-:::
+[6.Be2](m:75.3) [O-O](m:75.4) [7.O-O](m:75.5) [Bf5](m:75.6) [8.b3](m:75.7) [Re8](m:75.8) [9.Bb2](m:75.9) [Nd7](m:75.10) {.m}
 
-If 5. [P×P](m:76.1); 6. [Kt×P](m:76.2), and the White Knights are well posted.
+백이 d5를 장악하고 있어 흑은 주도권을 잡기 어렵다. 백이 퀸사이드 폰들을 밀어 공격할 계획인지, 아니면 기물을 모아 킹을 공격할 계획인지에 따라 때로는 그 칸으로 퀸 나이트가 뛰어들 수도 있고 퀸 폰이 전진할 수도 있다.
 
-::: moves
-6. | [B—K2](m:75.3) | [O—O](m:75.4)
-7. | [O—O](m:75.5) | [B—B4](m:75.6)
-8. | [P—QKt3](m:75.7) | [R—K](m:75.8)
-9. | [B—Kt2](m:75.9) | [Kt—Q2](m:75.10)
-:::
+백이 주도권을 쥐겠다고 나설 때까지 끈기 있게 기다리는 것 이상의 일을 흑이 하고 싶다면, 국면을 닫아 두고 처음에는 백의 수를 그대로 따라 두는 것이 좋겠다.
 
-It is difficult for Black to obtain the initiative, because White is in command of Q5 where the QKt can occasionally effect an entrance or where the QP may advance, accordingly as White plans an attack by advancing his Pawns on the Queen’s side or by concentration of pieces against the King.
+[1.c4](m:77.1) [c5](m:77.2) [2.Nc3](m:77.3) [Nc6](m:77.4) [3.Nf3](m:77.5) [Nf6](m:77.6) [4.d4](m:77.7) [d5](m:77.8) {.m}
 
-If Black desires to do more than patiently wait for the initiative that White might be disposed to take, he will do well to keep the game closed and to imitate at first the moves of White.
+이제 [5.e3](m:78.1)라면 [5...e6](m:78.2)이다. 그러나 흑은 다음 변형처럼 결단력 있게 자기 길을 갈 줄도 알아야 한다.
 
-::: moves
-1. | [P—QB4](m:77.1) | [P—QB4](m:77.2)
-2. | [Kt—QB3](m:77.3) | [Kt—QB3](m:77.4)
-3. | [Kt—B3](m:77.5) | [Kt—B3](m:77.6)
-4. | [P—Q4](m:77.7) | [P—Q4](m:77.8)
-:::
+[5.Bg5](m:77.9) [cxd4](m:77.10) [6.Nxd4](m:77.11) [Qb6](m:77.12) [7.Ndb5](m:77.13) [dxc4](m:77.14) [8.Bxf6](m:77.15) [gxf6](m:77.16) [9.Nd5](m:77.17) [Qa5+](m:77.18) [10.Qd2](m:77.19) [Qxd2+](m:77.20) [11.Kxd2](m:77.21) [Bh6+](m:77.22) [12.e3](m:77.23) [O-O](m:77.24) [13.Bxc4](m:77.25) [Rd8](m:77.26) [14.Ke2](m:77.27) [Bg7](m:77.28) {.m}
 
-If now 5. [P—K3](m:78.1) so P—K3. But Black must be resolute enough to go his own way, as, for instance, in the following variation:
+또는 [7.Be3](m:79.1) [e5](m:79.2).
 
-::: moves
-5. | [B—KKt5](m:77.9) | [P×QP](m:77.10)
-6. | [KKt×P](m:77.11) | [Q—Kt3](m:77.12)
-7. | [KKt—Kt5](m:77.13) | [P×P](m:77.14)
-8. | [B×Kt](m:77.15) | [P×B](m:77.16)
-9. | [Kt—Q5](m:77.17) | [Q—R4 ch](m:77.18)
-10. | [Q—Q2](m:77.19) | [Q×Q ch](m:77.20)
-11. | [K×Q](m:77.21) | [B—R3 ch](m:77.22)
-12. | [P—K3](m:77.23) | [O—O](m:77.24)
-13. | [B×P](m:77.25) | [R—Q](m:77.26)
-14. | [K—K2](m:77.27) | [B—Kt2](m:77.28)
-:::
+[8.Nxc6](m:80.1) [Qxb2](m:80.2) {.m}
 
-or else 7. [B—K3](m:79.1), [P—K4](m:79.2).
+앞에서 흑이 둔 첫 네 수는 건전하다. 그만큼은 상당히 확실하다. 나머지는 모두 추측이며 의도적으로 추측을 내놓은 것이다. 비평과 실전의 혹독한 검증을 거친 것으로 여겨서는 결코 안 된다. 우리가 방금 밟아 본 땅은 아직 꽤 [[p113]]새롭다. 독자도 다른 누구 못지않게 이곳을 탐험할 수 있다.
 
-::: moves
-8. | [Kt×Kt](m:80.1) | [Q×KtP](m:80.2)
-:::
-
-The above first four moves of Black are sound: that much is fairly certain. All the rest is speculative and is meant to be so and must in no way be considered as having gone through the mill of criticism and experience. The ground trodden above is yet rather [[p113]] new, and you may explore it as well as anybody else.
+<a href="https://archive.org/details/bwb_S0-CIH-670/page/n140/mode/1up">원문 111–113쪽</a> {.sm}

@@ -5,105 +5,69 @@ page = 95
 
 [[page 95]]
 
-::: board #n1
+::: board #n1 line=1275.19
 fen: r2qkb1r/1bp2ppp/p2p1n2/1p2p1B1/3PP3/1P3N2/1PP2PPP/RN1QR1K1
-Position after the tenth move of White. · 흑 차례
+**도해 106** 백의 열째 수 직후
 :::
 
-Secondly
+둘째는 다음과 같다.
 
-::: moves
-5. | … | [B—K2](m:1.10)
-6. | [R—K](m:1.11) | [P—QKt4](m:1.12)
-7. | [B—Kt3](m:1.13) | [P—Q3](m:1.14)
-:::
+[5...Be7](m:1.10) [6.Re1](m:1.11) [b5](m:1.12) [7.Bb3](m:1.13) [d6](m:1.14) {.m}
 
-The two modes of development are interchangeable.
+이 두 전개 방식은 수순을 서로 바꾸어 두어도 된다.
 
-::: moves
-8. | [P—B3](m:1.15) | …
-:::
+[8.c3](m:1.15) {.m}
 
-in order to guard the KB now against exchange
+이제 킹 비숍이 교환당하지 않도록 피할 길을 마련한다.
 
-::: moves
-8. | … | [Kt—QR4](m:1.16)
-9. | [B—B2](m:1.17) | [P—QB4](m:1.18)
-10. | [P—Q4](m:1.19) | [Q—B2](m:1.20)
-:::
-
-The move QB—Kt5, which pins the White Knight, is the problem under consideration. Shall White prevent the move or not? Shall he play P—KR3 now, or should he have played before? To me it seems better not to lose time with such slow, defensive moves so early in the game.
+[8...Na5](m:1.16) [9.Bc2](m:1.17) [c5](m:1.18) [10.d4](m:1.19) [Qc7](m:1.20) {.m}
 
 ::: board #n2 line=1.20
 fen: r1b1k2r/2q1bppp/p2p1n2/npp1p3/3PP3/2P2N2/PPB2PPP/RNBQR1K1
-Position after the tenth move of Black. · 백 차례
+**도해 107** 흑의 열째 수 직후
 :::
 
-Judging the position, it appears that the White QKt aims at the square KB, whence it can go to K3 or Kt3, the White QR desires to occupy QB, the QB has not made up its mind whether to go to Kt5, K3 or perhaps Kt2. Black, on the other hand, desires to take possession of the QB’s file, to exert pressure on Q5 and to use his QB, which stands mobile and efficient, for manifold threats.
+여기서 생각해 볼 문제는 백 나이트를 핀에 거는 …Bg4다. 백은 이 수를 막아야 할까, 말아야 할까? 지금 h3를 두어야 할까, 아니면 벌써 두었어야 했을까? 내 생각에는 이렇게 이른 시기에 그런 느린 수비 수로 시간을 잃지 않는 편이 낫다.
 
-The possibilities are exceedingly manifold. For instance,
+국면을 살펴보면 백 퀸 나이트는 f1을 노리는 듯하다. 거기서 e3이나 g3로 갈 수 있다. 백 퀸 룩은 c1을 차지하고 싶어 한다. 퀸 비숍은 g5로 갈지, e3으로 갈지, 어쩌면 b2로 갈지 아직 마음을 정하지 못했다. 한편 흑은 c파일을 장악하고 d4에 압력을 가하며, 기동성이 좋고 효율적으로 활약할 수 있는 퀸 비숍으로 갖가지 위협을 만들어 내고 싶어 한다.
 
-::: moves
-11. | [QKt—Q2](m:1.21) | [Kt—B3](m:1.22)
-12. | [P—Q5](m:1.23) | [Kt—Q](m:1.24)
-13. | [Kt—B](m:1.25) | [O—O](m:1.26)
-14. | [P—KR3](m:1.27) | [Kt—K](m:1.28)
-:::
+가능한 수순은 무척 다양하다. 예를 들어 보자.
+
+[11.Nbd2](m:1.21) [Nc6](m:1.22) [12.d5](m:1.23) [Nd8](m:1.24) [13.Nf1](m:1.25) [O-O](m:1.26) [14.h3](m:1.27) [Ne8](m:1.28) {.m}
 
 [[page 96]]
 
-::: moves
-15. | [P—KKt4](m:1.29) | [P—B3](m:1.30)
-16. | [Kt—Kt3](m:1.31) | [Kt—B2](m:1.32)
-:::
+[15.g4](m:1.29) [f6](m:1.30) [16.Ng3](m:1.31) [Nf7](m:1.32) {.m}
 
-Black will play P—KKt3 and KKt—Kt2; White will try to force an entrance for his Rooks on the KKt’s file by posting his Knight on B5. Again
+흑은 …g6와 …Ng7을 두려 할 것이다. 백은 나이트를 f5에 배치해 룩들이 g파일로 돌입할 길을 뚫으려 할 것이다. 또 다른 예를 보자.
 
-::: moves
-11. | [QKt—Q2](m:1.21) | [Kt—B3](m:1.22)
-12. | [Kt—B](m:2.1) | [BP×P](m:2.2)
-13. | [P×P](m:2.3) | [B—Kt5](m:2.4)
-14. | [P—Q5](m:2.5) | [Kt—Q5](m:2.6)
-15. | [B—Q3](m:2.7) | [Kt—R4](m:2.8)
-16. | [Kt—Kt3](m:2.9) | [Kt—B5](m:2.10)
-17. | [B—B](m:2.11) | [P—KKt4](m:2.12)
-18. | [B—K3](m:2.13) | …
-:::
+[11.Nbd2](m:1.21) [Nc6](m:1.22) [12.Nf1](m:2.1) [cxd4](m:2.2) [13.cxd4](m:2.3) [Bg4](m:2.4) [14.d5](m:2.5) [Nd4](m:2.6) [15.Bd3](m:2.7) [Nh5](m:2.8) [16.Ng3](m:2.9) [Nf4](m:2.10) [17.Bf1](m:2.11) [g5](m:2.12) [18.Be3](m:2.13) {.m}
 
-All in all, in this variation the law of action is rather dictated by White. But Black, by abstaining from QB4, can choose a simpler line of play.
+대체로 이 변형에서는 백이 싸움의 방향을 정하는 편이다. 그러나 흑은 …c5를 두지 않으면 더 단순한 길을 택할 수 있다.
 
-::: moves
-8. | … | [O—O](m:3.1)
-9. | [P—Q4](m:3.2) | [B—Kt5](m:3.3)
-:::
+[8...O-O](m:3.1) [9.d4](m:3.2) [Bg4](m:3.3) {.m}
 
 ::: board #n3 line=3.3
 fen: r2q1rk1/2p1bppp/p1np1n2/1p2p3/3PP1b1/1BP2N2/PP3PPP/RNBQR1K1
-Position after the ninth move of Black. · 백 차례
+**도해 108** 흑의 아홉째 수 직후
 :::
 
-Black plans something like this: 10. [B—K3](m:4.1), [R—K](m:4.2); 11. [QKt—Q2](m:4.3), [P—Q4](m:4.4). The question is only, if 10. [B—Kt5](m:5.1) would not give the game a turn, since after the exchange of that Bishop for Knight the move B—Q5 would threaten to hamper the Black Knight greatly. Also 10. [P—QR4](m:6.1), which would keep the Black Queen busy, is effective. Enough, there are still problems to be solved; the truth in Chess is not all known yet—not by a long way, luckily.
+흑의 계획은 대략 [10.Be3](m:4.1) [Re8](m:4.2) [11.Nbd2](m:4.3) [d5](m:4.4)와 같다. 다만 [10.Bg5](m:5.1)가 국면을 바꾸어 놓지 않을까 하는 의문이 든다. 그 비숍을 나이트와 바꾸고 나면 Bd5로 흑의 남은 나이트를 몹시 곤란하게 만들 수 있기 때문이다. 흑 퀸을 바쁘게 만들 [10.a4](m:6.1)도 효과적이다. 이쯤 해 두자. 아직도 풀어야 할 문제가 남아 있다. 체스의 진리가 다 밝혀진 것은 아니다. 다행히도 아직 한참 멀었다.
 
-Finally, White may follow the plan to lose no time whatever and accordingly even give up his precious KB.
+### 교환 변형 {#ruy-exchange}
 
-::: moves
-4. | [B×Kt](m:7.1) | [QP×B](m:7.2)
-5. | [P—Q4](m:7.3) | [P×P](m:7.4)
-6. | [Q×P](m:7.5) | [Q×Q](m:7.6)
-7. | [Kt×Q](m:7.7) | …
-:::
+끝으로 백은 한 템포도 잃지 않겠다는 방침에 따라 귀중한 킹 비숍까지 내줄 수 있다.
 
-Black must not refuse this simplification, otherwise he loses too much space. Now White has four Pawns against three on the King’s side, Black has a Doubled Pawn on the Queen’s side and therefore difficulties in obtaining a Passed Pawn except with the aid of his pieces. But he has [[p97]] efficient pieces and need have no apprehensions in entering upon the struggle.
+[4.Bxc6](m:7.1) [dxc6](m:7.2) [5.d4](m:7.3) [exd4](m:7.4) [6.Qxd4](m:7.5) [Qxd4](m:7.6) [7.Nxd4](m:7.7) {.m}
 
-::: moves
-7. | … | [B—Q3](m:7.8)
-8. | [Kt—B3](m:7.9) | [B—Q2](m:7.10)
-9. | [B—K3](m:7.11) | [O—O—O](m:7.12)
-10. | [O—O—O](m:7.13) | …
-:::
+흑은 이 단순화를 거절해서는 안 된다. 그러면 너무 많은 공간을 잃는다. 이제 킹사이드에는 백 폰이 넷, 흑 폰이 셋이다. 퀸사이드에서 흑은 더블 폰이 있어 기물의 도움 없이는 패스드 폰을 만들기 어렵다. 그러나 흑에게는 [[p97]]잘 활동하는 기물이 있으므로 싸움에 나서면서 겁낼 필요는 없다.
 
-White and Black, of course, are at liberty to choose other lines of play. To determine whether this plan is a little superior to that plan or not, we have discovered, as yet, no means but patient and repeated trials.
+[7...Bd6](m:7.8) [8.Nc3](m:7.9) [Bd7](m:7.10) [9.Be3](m:7.11) [O-O-O](m:7.12) [10.O-O-O](m:7.13) {.m}
 
-Significant is, however, that the move P—KB3, ordinarily weak, after the exchange of the hostile KB becomes very effective. This observation is due to Steinitz. Dr. Bernstein has applied it happily in the above question, in recommending against 5. [Kt—B3](m:8.1) the defence P—KB3.
+물론 백도 흑도 다른 수순을 얼마든지 택할 수 있다. 이 계획이 저 계획보다 조금이라도 나은지 알아내는 데에는 아직 끈기 있게 거듭 시도해 보는 것 말고 다른 방법을 찾지 못했다.
 
-The Ruy Lopez Opening will continue to set tasks and offer fertile suggestions to Chess masters for a long time to come. This Opening is dearest and nearest to the spirit of the old game—that spirit, which dislikes rigid dogmas but, on the contrary, loves motion and struggle.
+다만 보통은 약한 수인 …f6가 상대 킹 비숍을 교환하고 나면 대단히 효과적이 된다는 점은 주목할 만하다. 이것은 슈타이니츠가 알아낸 사실이다. 베른슈타인 박사는 위 문제에 이 관찰을 잘 응용해 [5.Nc3](m:8.1)에 대한 방어로 [5...f6](m:8.2)를 권했다.
+
+루이 로페즈는 앞으로도 오랫동안 체스 마스터들에게 과제를 던지고 풍성한 영감을 줄 것이다. 이 오프닝은 유서 깊은 체스의 정신에 가장 가깝고도 친숙하다. 경직된 교리를 싫어하고 움직임과 싸움을 사랑하는 바로 그 정신이다.
+
+<a href="https://archive.org/details/bwb_S0-CIH-670/page/n124/mode/1up">원문 95–97쪽</a> {.sm}

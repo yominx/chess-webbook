@@ -3,349 +3,235 @@ title = "클로즈드 오프닝"
 page = 113
 +++
 
-## The Closed Openings {#h10}
+## 클로즈드 오프닝 {#h10}
 
-It is not so long ago that a game in which neither player advanced P—K4 was a rarity. Now such games, at least in the contests of masters, have become the rule.
+어느 쪽도 킹 폰을 두 칸 밀지 않는 대국이 드물던 때가 그리 오래전이 아니다. 지금은 적어도 마스터들의 대결에서는 그런 대국이 오히려 보통이다.
 
-Many causes have contributed thereto. The other Openings are already well known, and to try to introduce winning innovations into them has become a very risky business. In the Closed Openings, on the contrary, not only is our knowledge limited, but even our methods of analysis fail to produce results, for these results become perceptible only after many moves in a long drawn-out Ending.
+여기에는 여러 이유가 있다. 다른 오프닝은 이미 잘 알려져 있어 승리를 가져다줄 새 수를 도입하려는 시도가 대단히 위험해졌다. 반면 클로즈드 오프닝에서는 우리가 아는 것도 적거니와, 우리가 쓰는 분석법으로도 좀처럼 성과를 거두지 못한다. 기나긴 엔드게임에서 수없이 많은 수를 두고 나서야 비로소 그 결과가 눈에 보이기 때문이다.
 
-The methods which operate in these Openings are based not on “combination” but on “positional” play. These terms, their meanings, their laws will be explained in the chapters that follow. In the meanwhile, not very much can be said on the theory of the Closed Openings.
+이런 오프닝에서 통하는 수법의 바탕은 ‘포지션 플레이’에 있다. 이 말과 ‘콤비네이션’이라는 말의 뜻이며 각각을 지배하는 법칙은 앞으로 이어지는 장들에서 설명하겠다. 그때까지는 클로즈드 오프닝의 이론에 관해 그리 많은 말을 할 수 없다.
 
-## The Queen’s Gambit {#h11}
+### 퀸스 갬빗 {#h11}
 
-::: moves
-1. | [P—Q4](m:81.1) | [P—Q4](m:81.2)
-2. | [P—QB4](m:81.3) | …
-:::
+[1.d4](m:81.1) [d5](m:81.2) [2.c4](m:81.3) {.m}
 
-To accept the Gambit is feasible, but it must not be done with the intent of holding fast to the Pawn.
+갬빗을 받아들여도 좋다. 다만 폰을 끝까지 지킬 생각으로 받아들여서는 안 된다.
 
-::: moves
-2. | … | [P×P](m:81.4)
-3. | [Kt—KB3](m:81.5) | …
-:::
+[2...dxc4](m:81.4) [3.Nf3](m:81.5) {.m}
 
-Not 3. [P—K3](m:82.1) on account of 3. [P—K4](m:82.2); 4. [B×P](m:82.3), [P×P](m:82.4); 5. [P×P](m:82.5), [B—Q3](m:82.6); whereupon Black’s pieces are untrammelled.
+[3.e3](m:82.1)는 [3...e5](m:82.2) [4.Bxc4](m:82.3) [exd4](m:82.4) [5.exd4](m:82.5) [Bd6](m:82.6)으로 흑 기물이 자유로워지므로 좋지 않다.
 
-::: moves
-3. | … | [P—K3](m:81.6)
-:::
+[3...e6](m:81.6) {.m}
 
-If 3. [P—QKt4](m:83.1); 4. [P—QR4](m:83.2), [P—QB3](m:83.3); 5. [P×P](m:83.4), [P×P](m:83.5); 6. [P—QKt3](m:83.6) regaining the Pawn easily with an easy game.
+[3...b5](m:83.1)라면 [4.a4](m:83.2) [c6](m:83.3) [5.axb5](m:83.4) [cxb5](m:83.5) [6.b3](m:83.6)으로 백이 손쉽게 폰을 되찾고 편하게 둘 수 있다.
 
-::: moves
-4. | [P—K3](m:81.7) | [Kt—KB3](m:81.8)
-5. | [B×P](m:81.9) | [P—QR3](m:81.10)
-:::
+[4.e3](m:81.7) [Nf6](m:81.8) [5.Bxc4](m:81.9) [a6](m:81.10) {.m}
 
-in order to obtain development by P—QKt4
+…b5로 전개하려는 뜻이다.
 
-::: moves
-6. | [P—QR4](m:81.11) | …
-:::
+[6.a4](m:81.11) {.m}
 
-the Black QB shall not get an outlet.
+흑 퀸 비숍이 나올 길을 주지 않겠다는 것이다.
 
-::: moves
-6. | … | [P—QB4](m:81.12)
-7. | [O—O](m:81.13) | …
-:::
+[6...c5](m:81.12) [7.O-O](m:81.13) {.m}
 
-in order soon to be able to use the KR on the Queen’s file.
+곧 킹 룩을 d파일에 쓸 수 있게 한다.
 
-::: moves
-7. | … | [Kt—B3](m:81.14)
-8. | [Kt—B3](m:81.15) | [B—K2](m:81.16)
-:::
+[7...Nc6](m:81.14) [8.Nc3](m:81.15) [Be7](m:81.16) {.m}
 
 [[page 114]]
 
-::: moves
-9. | [Q—K2](m:81.17) | …
-10. | [R—Q](m:81.19) | [P×P](m:81.20)
-11. | [P×P](m:81.21) | [Kt—QKt5](m:81.22)
-:::
+[9.Qe2](m:81.17) [O-O](m:81.18) [10.Rd1](m:81.19) [cxd4](m:81.20) [11.exd4](m:81.21) [Nb4](m:81.22) {.m}
 
 ::: board #n13 line=81.22
 fen: r1bq1rk1/1p2bppp/p3pn2/8/PnBP4/2N2N2/1P2QPPP/R1BR2K1
-Position after the eleventh move of Black. · 백 차례
+**도해 118** 흑의 열한째 수 직후
 :::
 
-White has the initiative, Black is cramped. A method of development for Black is Q—R4, R—Q, B—Q2, B—K, QR—B. Another one would be KKt—Q4, P—KB4, P—QKt3. The pieces then are mobile, but the KP would be very weak.
+백은 주도권을 쥐고 있고 흑은 비좁다. 흑이 전개하는 방법으로 …Qa5, …Rd8, …Bd7, …Be8, …Rac8이 있다. 또 …Nfd5, …f5, …b6도 생각할 수 있다. 그러면 기물은 자유롭게 움직이겠지만 킹 폰이 몹시 약해질 것이다.
 
-Standard play is to decline the Gambit and to guard the QP by a Pawn.
+정석은 갬빗을 거절하고 폰으로 퀸 폰을 지키는 것이다.
 
-::: moves
-2. | … | [P—K3](m:84.1)
-:::
+[2...e6](m:84.1) {.m}
 
-This move protects as well as develops.
+수비와 전개를 겸하는 수다.
 
-::: moves
-3. | [Kt—KB3](m:84.2) | [P—QB4](m:84.3)
-:::
+[3.Nf3](m:84.2) [c5](m:84.3) {.m}
 
-This move is worthy of consideration because Black thereby strengthens his centre so as to keep the balance there. Its drawback is that the lines are opened very rapidly which benefits the first player more than the defence.
+흑이 이렇게 중앙을 강화해 균형을 유지하므로 검토할 만한 수다. 단점은 선이 너무 빨리 열려 수비하는 쪽보다 선수를 쥔 쪽에 더 이롭다는 것이다.
 
-::: moves
-4. | [P×QP](m:84.4) | …
-:::
+[4.cxd5](m:84.4) {.m}
 
-Herewith White wishes to create a vulnerable point in the Black camp whereas his own position on Q4 remains very strong.
+백은 d4에서 자기 진영을 아주 튼튼하게 유지하면서 흑진에 공격할 만한 약점을 만들고 싶어 한다.
 
-::: moves
-4. | … | [P×P](m:84.5)
-5. | [Kt—B3](m:84.6) | [Kt—QB3](m:84.7)
-6. | [P—KKt3](m:84.8) | …
-:::
+[4...exd5](m:84.5) [5.Nc3](m:84.6) [Nc6](m:84.7) [6.g3](m:84.8) {.m}
 
-in order to exert pressure on Q5. With 6. [B—KKt5](m:85.1), [B—K2!](m:85.2); 7. [B×B](m:85.3), [KKt×B](m:85.4); 8. [P—K3](m:85.5) (with 8. [P×P](m:86.1), [P—Q5](m:86.2), Black gains space whereas the Pawn plus cannot be long maintained); 8. ———Q—Kt3; 9. [Q—Q2](m:85.7), [P×P](m:85.8); 10. [P×P](m:85.9) and the game is equalized.
+d5에 압력을 가하려는 수다. [6.Bg5](m:85.1) [Be7](m:85.2) [7.Bxe7](m:85.3) [Ngxe7](m:85.4) [8.e3](m:85.5) 대신 백이 여덟째 수에 [8.dxc5](m:86.1)로 잡으면 [8...d4](m:86.2)로 흑이 공간을 얻고 백은 여분의 폰을 오래 지키지 못한다. 본래 수순인 [8.e3](m:85.5)에는 [8...Qb6](m:85.6) [9.Qd2](m:85.7) [cxd4](m:85.8) [10.exd4](m:85.9)로 형세가 대등해진다.
 
-::: moves
-6. | … | [Kt—B3](m:84.9)
-:::
+[6...Nf6](m:84.9) {.m}
 
-To play to exchange the QB by B—KKt5 would be weak. White would reply 7. [B—Kt2](m:84.10) and be glad to give his Knight for the very mobile Bishop.
+…Bg4로 퀸 비숍을 교환하려는 것은 약한 수다. 백은 7.Bg2로 응수하고 활동 반경이 무척 넓은 그 비숍과 자기 나이트를 기꺼이 바꿀 것이다.
 
 [[page 115]]
 
-::: moves
-7. | [B—Kt2](m:84.10) | [B—K2](m:84.11)
-8. | [O—O](m:84.12) | [O—O](m:84.13)
-9. | [B—Kt5](m:84.14) | [B—K3](m:84.15)
-:::
+[7.Bg2](m:84.10) [Be7](m:84.11) [8.O-O](m:84.12) [O-O](m:84.13) [9.Bg5](m:84.14) [Be6](m:84.15) {.m}
 
-The QP requires this protection although the Bishop would otherwise be better off on B4 or Kt5.
+퀸 폰은 이렇게 지켜 주어야 한다. 그럴 필요만 없다면 비숍은 f5나 g4에 있는 편이 더 좋을 것이다.
 
-::: moves
-10. | [P×P](m:84.16) | [B×P](m:84.17)
-11. | [QR—B](m:84.18) | [B—K2](m:84.19)
-12. | [Kt—Q4](m:84.20) | [Kt×Kt](m:84.21)
-:::
+[10.dxc5](m:84.16) [Bxc5](m:84.17) [11.Rc1](m:84.18) [Be7](m:84.19) [12.Nd4](m:84.20) [Nxd4](m:84.21) {.m}
 
-in order to preserve the QB.
+퀸 비숍을 보존하기 위해서다.
 
-::: moves
-13. | [Q×Kt](m:84.22) | [Q—R4](m:84.23)
-:::
+[13.Qxd4](m:84.22) [Qa5](m:84.23) {.m}
 
-These moves form a logical chain although the order of these moves may be changed.
+순서는 바뀔 수 있어도 이 수들은 논리적으로 이어진다.
 
 ::: board #n14 line=84.23
 fen: r4rk1/pp2bppp/4bn2/q2p2B1/3Q4/2N3P1/PP2PPBP/2R2RK1
-Position after the thirteenth move of Black. · 백 차례
+**도해 119** 흑의 열셋째 수 직후
 :::
 
-I append moves from a game, Marshall versus Rubinstein.
+마셜과 루빈스타인의 대국에서 이어진 수들을 덧붙인다.
 
-::: moves
-14. | [P—QKt4](m:84.24) | [Q—R6](m:84.25)
-15. | [Q—Q3](m:84.26) | [Q×KtP](m:84.27)
-16. | [B×Kt](m:84.28) | [B×B](m:84.29)
-17. | [Kt×P](m:84.30) | [B×Kt](m:84.31)
-18. | [B×B](m:84.32) | [QR—Q](m:84.33)
-:::
+[14.b4](m:84.24) [Qa3](m:84.25) [15.Qd3](m:84.26) [Qxb4](m:84.27) [16.Bxf6](m:84.28) [Bxf6](m:84.29) [17.Nxd5](m:84.30) [Bxd5](m:84.31) [18.Bxd5](m:84.32) [Rad8](m:84.33) {.m}
 
-whereupon White has an advantage by his powerful well-supported Bishop.
+튼튼한 지원을 받는 강력한 비숍 덕분에 백이 유리하다.
 
-::: moves
-1. | [P—Q4](m:87.1) | [P—Q4](m:87.2)
-2. | [P—QB4](m:87.3) | [P—K3](m:87.4)
-3. | [Kt—KB3](m:87.5) | [Kt—KB3](m:87.6)
-4. | [Kt—B3](m:87.7) | [QKt—Q2](m:87.8)
-:::
+[1.d4](m:87.1) [d5](m:87.2) [2.c4](m:87.3) [e6](m:87.4) [3.Nf3](m:87.5) [Nf6](m:87.6) [4.Nc3](m:87.7) [Nbd7](m:87.8) {.m}
 
-Even though Black does not advance his QBP at once, he is well advised to keep himself ready to do so and therefore not to block the Pawn.
+흑은 당장 c폰을 밀지 않더라도 언제든 밀 준비를 갖추는 편이 좋다. 따라서 이 폰의 앞길을 가로막지 않는 것이 현명하다.
 
-::: moves
-5. | [B—Kt5](m:87.9) | [B—K2](m:87.10)
-5. | … | [P—B3](m:88.1)
-:::
+[5.Bg5](m:87.9) [Be7](m:87.10) {.m}
 
-QB3 may very well be played. After 6. [P—K3](m:88.2), [Q—R4](m:88.3); 7. [Kt—Q2](m:88.4), [B—Kt5](m:88.5); 8. [Q—B2](m:88.6), [O—O](m:88.7); 9. [B—K2](m:88.8), [P×P](m:88.9); 10. [B×Kt](m:88.10), [Kt×B](m:88.11); 11. [Kt×P](m:88.12), [Q—B2](m:88.13); Black may then obtain play by his two Bishops, though in the centre White has a counter-balancing advantage.
+[5...c6](m:88.1)도 아주 좋은 수다.
 
-::: moves
-6. | [P—K3](m:87.11) | [O—O](m:87.12)
-7. | [QR—B](m:87.13) | [R—K](m:87.14)
-8. | [Q—B2](m:87.15) | [P—B3](m:87.16)
-:::
+[6.e3](m:88.2) [Qa5](m:88.3) [7.Nd2](m:88.4) [Bb4](m:88.5) [8.Qc2](m:88.6) [O-O](m:88.7) [9.Be2](m:88.8) [dxc4](m:88.9) [10.Bxf6](m:88.10) [Nxf6](m:88.11) [11.Nxc4](m:88.12) [Qc7](m:88.13) {.m}
 
-White, having no other developing move to make, [[p116]] is now almost forced to play the KB.
+이렇게 되면 흑은 두 비숍을 활용해 싸움을 벌일 수 있고, 백에게는 이에 맞먹는 중앙의 우세가 있다.
 
-::: moves
-9. | [B—Q3](m:87.17) | [P×P](m:87.18)
-10. | [B×P](m:87.19) | [Kt—Q4](m:87.20)
-11. | [Kt—K4](m:87.21) | …
-:::
+[6.e3](m:87.11) [O-O](m:87.12) [7.Rc1](m:87.13) [Re8](m:87.14) [8.Qc2](m:87.15) [c6](m:87.16) {.m}
 
-If 11. [B×B](m:89.1), [Q×B](m:89.2); Black may attempt to obtain an open game by Kt×Kt followed by P—K4.
+이제 백은 달리 전개할 수가 없어 [[p116]]거의 어쩔 수 없이 킹 비숍을 움직여야 한다.
 
-::: moves
-11. | … | [Kt—B](m:87.22)
-:::
+[9.Bd3](m:87.17) [dxc4](m:87.18) [10.Bxc4](m:87.19) [Nd5](m:87.20) [11.Ne4](m:87.21) {.m}
+
+[11.Bxe7](m:89.1) [Qxe7](m:89.2)라면 흑은 나이트를 잡고 이어서 …e5로 밀어 열린 국면을 만들려 할 수 있다.
+
+[11...Nf8](m:87.22) {.m}
 
 ::: board #n15 line=87.22
 fen: r1bqrnk1/pp2bppp/2p1p3/3n2B1/2BPN3/4PN2/PPQ2PPP/2R1K2R
-Position after the eleventh move of Black. · 백 차례
+**도해 120** 흑의 열한째 수 직후
 :::
 
-Black will now slowly gain ground and beat back any attack since his position is void of weak spots.
+흑진에는 약점이 없으므로 흑은 이제 서서히 공간을 넓혀 가며 어떤 공격이든 물리칠 것이다.
 
-::: moves
-1. | [P—Q4](m:90.1) | [P—Q4](m:90.2)
-2. | [P—QB4](m:90.3) | [P—QB3](m:90.4)
-3. | [Kt—KB3](m:90.5) | [Kt—KB3](m:90.6)
-4. | [Kt—B3](m:90.7) | [P×P](m:90.8)
-:::
+[1.d4](m:90.1) [d5](m:90.2) [2.c4](m:90.3) [c6](m:90.4) [3.Nf3](m:90.5) [Nf6](m:90.6) [4.Nc3](m:90.7) [dxc4](m:90.8) {.m}
 
-Also this is playable although White, with best play, always keeps the initiative.
+이것도 둘 만하다. 다만 백이 최선으로 두면 줄곧 주도권을 유지한다.
 
-::: moves
-5. | [P—K3](m:90.9) | …
-:::
+[5.e3](m:90.9) {.m}
 
-If 5. [P—QR4](m:91.1), [B—B4](m:91.2); 6. [P—K3](m:91.3), [Kt—QR3!](m:91.4); 7. [B×P](m:91.5), [Kt—QKt5](m:91.6); the excellent position of the QKt gives Black a chance for a strong fight.
+[5.a4](m:91.1) [Bf5](m:91.2) [6.e3](m:91.3) [Na6!](m:91.4) [7.Bxc4](m:91.5) [Nb4](m:91.6)이면 흑 퀸 나이트의 자리가 아주 좋아 흑도 힘차게 싸울 수 있다.
 
-::: moves
-5. | … | [P—QKt4](m:90.10)
-6. | [P—QR4](m:90.11) | [P—Kt5](m:90.12)
-7. | [Kt—R2](m:90.13) | [P—K3](m:90.14)
-8. | [B×P](m:90.15) | [B—K2](m:90.16)
-9. | [O—O](m:90.17) | [O—O](m:90.18)
-10. | [Q—K2](m:90.19) | [QKt—Q2](m:90.20)
-11. | [KR—Q](m:90.21) | [P—B4](m:90.22)
-12. | [P—QKt3](m:90.23) | [Q—Kt3](m:90.24)
-13. | [B—Kt2](m:90.25) | [B—Kt2](m:90.26)
-14. | [Kt—B](m:90.27) | [KR—Q](m:90.28)
-15. | [Kt—Q3](m:90.29) | …
-:::
+[5...b5](m:90.10) [6.a4](m:90.11) [b4](m:90.12) [7.Na2](m:90.13) [e6](m:90.14) [8.Bxc4](m:90.15) [Be7](m:90.16) [9.O-O](m:90.17) [O-O](m:90.18) [10.Qe2](m:90.19) [Nbd7](m:90.20) [11.Rd1](m:90.21) [c5](m:90.22) [12.b3](m:90.23) [Qb6](m:90.24) [13.Bb2](m:90.25) [Bb7](m:90.26) [14.Nc1](m:90.27) [Rfd8](m:90.28) [15.Nd3](m:90.29) {.m}
 
 ::: board #n16 line=90.29
 fen: r2r2k1/pb1nbppp/1q2pn2/2p5/PpBP4/1P1NPN2/1B2QPPP/R2R2K1
-Position after the fifteenth move of White. · 흑 차례
+**도해 121** 백의 열다섯째 수 직후
 :::
 
-White has a weak spot on QB3 that gives Black hope for counter-action.
+백의 c3 칸이 약하므로 흑에게도 반격의 희망이 있다.
 
 [[page 117]]
 
-Other defences of the Queen’s Gambit, although playable, are difficult and cramped or not wholly sound.
+퀸스 갬빗에 맞서는 다른 방어들도 둘 수는 있다. 다만 두기 어렵고 비좁거나, 완전히 건전하다고 보기 어렵다.
 
-*Other QP Games*
+### 그 밖의 퀸 폰 게임 {#other-qp}
 
-::: moves
-1. | [P—Q4](m:90.1) | 
-:::
+[1.d4](m:92.1) {.m}
 
-Black as well as White may vary from the above in manifold ways. White may play his QB to KB4 or to QKt2 or to Q2, Black may keep back his QP or advance it no farther than Q3 and develop his KB to Kt2. These lines of play, however, are not so vigorous as those treated above. They have variety, but not much point. A few instances must suffice.
+백도 흑도 앞에서 본 수순을 여러 가지로 바꿀 수 있다. 백은 퀸 비숍을 f4나 b2 또는 d2로 보낼 수 있다. 흑은 퀸 폰을 제자리에 두거나 기껏해야 d6까지만 밀고 킹 비숍을 g7로 전개할 수 있다. 하지만 이런 수순은 앞에서 다룬 것만큼 힘차지는 않다. 변화는 다양하되 뚜렷한 노림수는 별로 없다. 몇 가지 예면 충분하겠다.
 
-::: moves
-1. | … | [P—Q4](m:90.2)
-2. | [B—B4](m:93.1) | [Kt—KB3](m:93.2)
-3. | [P—K3](m:93.3) | [P—QB4](m:93.4)
-4. | [Kt—KB3](m:93.5) | [Kt—B3](m:93.6)
-5. | [B—Q3](m:93.7) | [P—K3](m:93.8)
-6. | [O—O](m:93.9) | [B—K2](m:93.10)
-7. | [P—QB3](m:93.11) | [Q—Kt3](m:93.12)
-8. | [Q—B2](m:93.13) | 
-:::
+[1...d5](m:90.2) [2.Bf4](m:93.1) [Nf6](m:93.2) [3.e3](m:93.3) [c5](m:93.4) [4.Nf3](m:93.5) [Nc6](m:93.6) [5.Bd3](m:93.7) [e6](m:93.8) [6.O-O](m:93.9) [Be7](m:93.10) [7.c3](m:93.11) [Qb6](m:93.12) [8.Qc2](m:93.13) {.m}
 
-And again
+또 다른 예를 보자.
 
-::: moves
-1. | … | [Kt—KB3](m:92.2)
-2. | [Kt—KB3](m:92.3) | [P—KKt3](m:92.4)
-3. | [P—QB4](m:92.5) | [B—Kt2](m:92.6)
-4. | [Kt—B3](m:92.7) | [O—O](m:92.8)
-5. | [P—K3](m:92.9) | [P—Q3](m:92.10)
-6. | [B—Q3](m:92.11) | [QKt—Q2](m:92.12)
-7. | [O—O](m:92.13) | [P—K4](m:92.14)
-:::
+[1...Nf6](m:92.2) [2.Nf3](m:92.3) [g6](m:92.4) [3.c4](m:92.5) [Bg7](m:92.6) [4.Nc3](m:92.7) [O-O](m:92.8) [5.e3](m:92.9) [d6](m:92.10) [6.Bd3](m:92.11) [Nbd7](m:92.12) [7.O-O](m:92.13) [e5](m:92.14) {.m}
 
-Now the game is half open.
+이제 세미오픈 게임이 되었다.
 
-::: moves
-8. | [Q—B2](m:92.15) | [R—K](m:92.16)
-9. | [B—Q2](m:92.17) | …
-:::
+[8.Qc2](m:92.15) [Re8](m:92.16) [9.Bd2](m:92.17) {.m}
 
-White will place his Castles on K and Q with the intention of then opening a line or two. He has a firm and strong position.
+백은 룩을 e1과 d1에 배치하고 나서 한두 파일을 열 생각이다. 백진은 견고하고 강력하다.
 
-To speak at length of these lines of play would be futile at this point. The best way to become acquainted with them is to study them according to the principles to be dealt with in the chapters which follow. Besides, these variations are merely side issues. Zukertort or Reti Opening
+지금 이런 수순을 길게 이야기해 보아야 소용이 없다. 이 수순들에 익숙해지는 가장 좋은 방법은 앞으로 몇 장에 걸쳐 다룰 원칙에 따라 연구하는 것이다. 게다가 이 변형들은 곁가지에 지나지 않는다.
 
-::: moves
-1. | [Kt—KB3](m:94.1) | [P—Q4](m:94.2)
-2. | [P—QB4](m:94.3) | …
-:::
+### 추케르토르트 또는 레티 오프닝 {#reti}
 
-A spiritual Opening which possesses, it is true, not so much force as variety, but which is exceedingly plastic and therefore susceptible of being turned into many wholly different shapes.
+[1.Nf3](m:94.1) [d5](m:94.2) [2.c4](m:94.3) {.m}
+
+재치가 돋보이는 오프닝이다. 위력보다는 다양성이 앞서는 것은 사실이지만 워낙 유연해서 아주 다른 여러 형태로 바뀔 수 있다.
 
 [[page 118]]
 
-Black is not bound down to any particular defence. He may, for instance, continue P×P or P—QB3 or P—K3 or P—Q5: all these moves are quite playable. Black must not, however, advance Pawns incautiously or exchange centre Pawns too readily for wing Pawns.
+흑이 특정한 방어에 얽매일 필요는 없다. 예를 들어 …dxc4, …c6, …e6, …d4 모두 충분히 둘 만하다. 그러나 경솔하게 폰을 밀거나 중앙 폰을 날개 폰과 너무 쉽게 바꾸어서는 안 된다.
 
-::: moves
-2. | … | [P—K3](m:94.4)
-3. | [P—QKt3](m:94.5) | [Kt—KB3](m:94.6)
-4. | [B—Kt2](m:94.7) | [P—QB4](m:94.8)
-5. | [P—KKt3](m:94.9) | [Kt—B3](m:94.10)
-6. | [B—Kt2](m:94.11) | [P—QR4](m:94.12)
-:::
+[2...e6](m:94.4) [3.b3](m:94.5) [Nf6](m:94.6) [4.Bb2](m:94.7) [c5](m:94.8) [5.g3](m:94.9) [Nc6](m:94.10) [6.Bg2](m:94.11) [a5](m:94.12) {.m}
 
-In thus developing the QR, Black escapes the necessity of providing an exit for the QB. If 7. [P×P](m:94.13) Black might well respond with Kt×P; and though the White QB exerts pressure and perhaps forces P—KB3 Black has a good centre. If White does not play P×P, the Black QP may finally slip past and establish a rather formidable wedge of Pawns.
+이렇게 퀸 룩을 전개하면 흑은 굳이 퀸 비숍이 나갈 길을 마련하지 않아도 된다. [7.cxd5](m:94.13)라면 흑은 [7...Nxd5](m:94.14)로 응수할 만하다. 백 퀸 비숍이 압력을 가해 어쩌면 …f6를 강요하겠지만 흑의 중앙이 좋다. 백이 잡지 않으면 흑의 퀸 폰이 마침내 그 옆을 지나 전진해 제법 무서운 쐐기 모양의 폰 대열을 만들 수도 있다.
 
-::: moves
-2. | … | [P—QB3](m:95.1)
-:::
+[2...c6](m:95.1) {.m}
 
-White can now follow the regular lines with 3. [P—Q4](m:96.1) or else leave the centre open for a while longer.
+이제 백은 [3.d4](m:96.1)로 정석을 따를 수도 있고 한동안 더 중앙을 열어 둘 수도 있다.
 
-::: moves
-3. | [P—KKt3](m:95.2) | [Kt—B3](m:95.3)
-4. | [B—Kt2](m:95.4) | [B—B4](m:95.5)
-:::
+[3.g3](m:95.2) [Nf6](m:95.3) [4.Bg2](m:95.4) [Bf5](m:95.5) {.m}
 
-Herewith Black aims to dominate K5 and to develop the QR. But Black must be careful not to permit White to exchange the Bishop by Kt—KR4. In reply to that move, the Bishop must be ready to sidestep the attack with B—K5 or B—Kt5 as long as no safe retreat is provided for it with P—KR3.
+흑은 e4를 지배하고 퀸 룩을 전개하려 한다. 다만 백이 Nh4로 비숍을 교환하지 못하도록 조심해야 한다. …h6로 안전한 퇴로를 마련하기 전에는 그 수에 …Be4나 …Bg4로 공격을 피할 준비가 되어 있어야 한다.
 
-::: moves
-5. | [O—O](m:95.6) | [P—K3](m:95.7)
-6. | [P—Q3](m:95.8) | [QKt—Q2](m:95.9)
-7. | [P—QKt3](m:95.10) | [B—Q3](m:95.11)
-8. | [B—Kt2](m:95.12) | [O—O](m:95.13)
-9. | [QKt—Q2](m:95.14) | [P—K4](m:95.15)
-:::
+[5.O-O](m:95.6) [e6](m:95.7) [6.d3](m:95.8) [Nbd7](m:95.9) [7.b3](m:95.10) [Bd6](m:95.11) [8.Bb2](m:95.12) [O-O](m:95.13) [9.Nbd2](m:95.14) [e5](m:95.15) {.m}
 
-It is time to open the centre, the Rooks are ready for action.
+중앙을 열 때가 되었다. 룩들이 출동할 준비를 마쳤다.
 
 ::: board #n17 line=95.15
 fen: r2q1rk1/pp1n1ppp/2pb1n2/3ppb2/2P5/1P1P1NP1/PB1NPPBP/R2Q1RK1
-Position after the ninth move of Black. · 백 차례
+**도해 122** 흑의 아홉째 수 직후
 :::
 
-Black is firm enough in the centre and can make [[p119]] a play on the Queen’s side by P—QR4.
+흑은 중앙에서 충분히 견고하며 [[p119]]…a5로 퀸사이드에서 싸움을 벌일 수 있다.
 
-## A Summary {#h12}
+### 오프닝의 원칙을 돌아보며 {#h12}
 
-In looking back upon the lines of play already discussed, which have evolved through the cooperation of many masters in many trials, we discern, in the web of variations, a certain trend, a certain rule or law.
+지금까지 살펴본 수순들은 수많은 마스터가 힘을 합쳐 거듭 실험한 끝에 발전시킨 것이다. 이를 돌이켜 보면 복잡하게 얽힌 변형들 속에서 어떤 경향, 어떤 규칙이나 법칙이 눈에 들어온다.
 
-Firstly: It is of great value for either side to dominate points. Hence, not only the gain of material, pieces or Pawns, is important, but also the holding in hand of space. The more space you dominate, the less space for the opponent in which to move his pieces about, the more restricted the number of moves with which he may threaten you or guard himself against your threats.
+**첫째.** 양쪽 모두에게 칸을 지배하는 일은 대단히 가치가 크다. 그러므로 기물이나 폰을 따내는 물질적 이득뿐 아니라 공간의 확보도 중요하다. 내가 지배하는 공간이 넓을수록 상대가 기물을 움직일 공간은 줄어들고, 나를 위협하거나 내 위협을 막기 위해 상대가 둘 수 있는 수도 그만큼 줄어든다.
 
-Secondly: He who dominates central squares is better off than the ruler over wing squares. The squares have not an equal value. Those of the centre are the most important ones because thence Queen, Bishop and Knight command the largest number of squares. In the centre the important lines intersect. The struggle in the Opening turns therefore essentially round the domination of the centre proper K4, K5, Q4, Q5, and the extended centre from QB3, QB6 to KB3, KB6.
+**둘째.** 중앙의 칸을 지배하는 쪽이 날개의 칸을 지배하는 쪽보다 유리하다. 모든 칸의 가치가 똑같지는 않다. 중앙의 칸들이 가장 중요한 까닭은 거기서 퀸과 비숍과 나이트가 가장 많은 칸을 지배하기 때문이다. 중요한 선들이 중앙에서 교차한다. 그러므로 오프닝의 싸움은 본질적으로 좁은 의미의 중앙인 e4, e5, d4, d5, 그리고 c3, c6, f3, f6을 네 모서리로 하는 넓은 의미의 중앙을 누가 지배하느냐에 달려 있다.
 
-Thirdly: He will have gained the advantage in the Opening who first succeeds in bringing Pawns and pieces to dominate the extended centre, and in such a way as not only to command as much area as possible, but to cramp the opponent.
+**셋째.** 폰과 기물을 움직여 넓은 의미의 중앙을 먼저 지배하는 쪽이 오프닝에서 우위를 차지한다. 이때 되도록 넓은 영역을 지배하는 동시에 상대의 활동도 제약할 수 있어야 한다.
 
-Fourthly: To fix the exchange value of the Pawns and pieces and the move, in order to decide whether we may sacrifice a Pawn for so many moves gained in development and similar questions, the following table will be found to be a fairly accurate guide:
+**넷째.** 전개에서 몇 수를 벌기 위해 폰 하나를 희생해도 좋은지, 또는 이와 비슷한 문제를 판단하려면 폰과 기물과 한 수 사이의 교환 가치를 정해야 한다. 다음 표가 꽤 정확한 길잡이가 될 것이다.
 
-The Value of the first move = 1; of the second move = ⅘; of the third move = ¾; of the fourth move = ⅔; of the fifth move = ½; of the KP or QP = 2; of the KBP or QBP = 1½; [[p120]] of the KKt or QKtP = 1¼ [printed 5/4]; of the KRP or QRP = ½; of the Kt = 4½; of the KB = 5; of the QB = 4½; of the KR = 7; of the QR = 6; of the Q = 11.
+<table class="sc"><caption>전개와 폰의 가치</caption><tbody><tr><th scope="row">첫째 수</th><td>1</td></tr><tr><th scope="row">둘째 수</th><td>⅘</td></tr><tr><th scope="row">셋째 수</th><td>¾</td></tr><tr><th scope="row">넷째 수</th><td>⅔</td></tr><tr><th scope="row">다섯째 수</th><td>½</td></tr><tr><th scope="row">킹 폰·퀸 폰</th><td>2</td></tr><tr><th scope="row">비숍 폰</th><td>1½</td></tr></tbody></table>
 
-These are, of course, only estimates based on experience. The numbers given are obviously only approximate. But even though the position is complicated, they can still be of service in helping to determine whether one may venture upon sacrificing a piece for two Pawns, and in elucidating similar thorny problems.
+[[page 120]]
 
-Such a table, if it were possible, ought to include the values of dominating squares also, but I am not sure whether the table thus extended would retain its original form, whether it would not necessarily be more complex, whether it would not have to work with pairs of numbers and groups of squares. The virtue of the original table, however, is just its lack of complication. It is better, therefore, to go no farther but to stop right here and use only arithmetic. It is better to breed within yourself a sound judgment concerning the value of the squares. Practice and intelligent criticism will help you to develop it. The acquisition of such judgment is a hundred times more precious than the mere learning of a table of values just as in Life it is more important to breed than to learn. This practice you will find to be splendid discipline for you.
+<table class="sc"><caption>폰과 기물의 가치</caption><tbody><tr><th scope="row">나이트 폰</th><td>1¼</td></tr><tr><th scope="row">룩 폰</th><td>½</td></tr><tr><th scope="row">나이트</th><td>4½</td></tr><tr><th scope="row">킹 비숍</th><td>5</td></tr><tr><th scope="row">퀸 비숍</th><td>4½</td></tr><tr><th scope="row">킹 룩</th><td>7</td></tr><tr><th scope="row">퀸 룩</th><td>6</td></tr><tr><th scope="row">퀸</th><td>11</td></tr></tbody></table>
 
-It is enough to understand and, from the above variations, to be able to prove that for the purpose of the domination of the squares—well understood, not for the attack against the King—the centre is the most important space.
+물론 이것은 경험에 바탕을 둔 추정치일 뿐이다. 제시한 숫자들은 당연히 근삿값에 지나지 않는다. 그래도 아무리 국면이 복잡하더라도 폰 둘을 얻기 위해 기물 하나를 과감히 희생해도 좋을지 판단하거나 이와 비슷하게 까다로운 문제를 푸는 데 도움이 된다.
 
-Also the attack against the King is important in the Opening, as well as the manner in which the squares are dominated.
+가능하다면 이런 표에 칸을 지배하는 가치도 넣어야 할 것이다. 그러나 그렇게 확장한 표가 원래 형태를 유지할 수 있을지는 자신이 없다. 필연적으로 더 복잡해져서 수를 둘씩 짝짓고 칸도 무리 지어 다루어야 할지 모른다. 그런데 원래 표의 장점은 바로 단순함이다. 그러니 더 나아가지 말고 여기서 멈추어 산술만 쓰는 편이 낫다.
 
-Thus, pressure against the squares surrounding the Castled King is advantageous. But this is an inferior advantage because he who dominates the centre can combat menacing pieces by obstruction or exchange. [[p121]] Again it is important that you are able to place on the dominated squares pieces of minor value which are safe there and whence they have a wide range. At times open lines of Rooks and Bishops may have a value equivalent to that of a few Pawns.
+칸의 가치를 올바로 판단하는 힘은 스스로 기르는 편이 좋다. 연습과 사려 깊은 비평이 이 힘을 길러 줄 것이다. 살면서 단순히 배우는 일보다 스스로 길러 내는 일이 더 중요하듯, 이런 판단력을 얻는 것이 가치표를 그저 외우는 것보다 백 배나 귀하다. 이 연습이 훌륭한 훈련이 된다는 것을 독자도 알게 될 것이다.
 
-But here we encounter no problems further concerning the Opening. These we shall have to examine very accurately later and from wholly different points of view.
+칸을 지배한다는 목적에서 중앙이 가장 중요한 공간임을 이해하고 위의 변형들로 이를 증명할 수 있으면 충분하다. 여기서 말하는 목적은 어디까지나 칸의 지배다. 킹을 공격하는 문제와는 구별해야 한다.
+
+오프닝에서는 킹에 대한 공격도 중요하고, 칸을 어떤 방식으로 지배하느냐도 중요하다.
+
+예컨대 캐슬링한 킹 주변의 칸들에 압력을 가하는 것은 유리하다. 그러나 그 이점은 한 단계 아래다. 중앙을 지배하는 쪽은 길을 막거나 교환하는 방법으로 위협해 오는 기물에 맞설 수 있기 때문이다.
+
+[[page 121]]
+
+또 자신이 지배하는 칸에 비교적 가치가 낮은 기물을 안전하게 배치하고 거기서 넓은 활동 범위를 확보할 수 있어야 한다. 때로는 룩과 비숍에 열린 길이 폰 몇 개와 맞먹는 가치를 지니기도 한다.
+
+그러나 여기서부터는 더 이상 오프닝에 국한된 문제가 아니다. 나중에 전혀 다른 여러 관점에서 아주 면밀히 살펴보아야 할 문제들이다.

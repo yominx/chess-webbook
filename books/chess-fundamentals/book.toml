@@ -11,6 +11,7 @@ og_alt = "체스의 기초 — 카파블랑카"
 
 # 각 장 끝에 표시하는 원문 출처
 [source]
+language = "en"
 credit = "José Raúl Capablanca, <i>Chess Fundamentals</i> (New York: Harcourt, Brace, 1921; 1934년 머리말 수록판)"
 link = "https://www.gutenberg.org/ebooks/33870"
 label = "영어 원문(Project Gutenberg)"

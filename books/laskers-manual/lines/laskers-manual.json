@@ -1,2846 +1,374 @@
 {
-"1": {
-"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
-"n": 0,
-"m": [
-"e2e4",
-"e7e5",
-"g1f3",
-"b8c6",
-"f1b5",
-"a7a6",
-"b5a4",
-"g8f6",
-"e1g1",
-"f8e7",
-"f1e1",
-"b7b5",
-"a4b3",
-"d7d6",
-"c2c3",
-"c6a5",
-"b3c2",
-"c7c5",
-"d2d4",
-"d8c7",
-"b1d2",
-"a5c6",
-"d4d5",
-"c6d8",
-"d2f1",
-"e8g8",
-"h2h3",
-"f6e8",
-"g2g4",
-"f7f6",
-"f1g3",
-"d8f7"
-],
-"s": [
-"e4",
-"e5",
-"Nf3",
-"Nc6",
-"Bb5",
-"a6",
-"Ba4",
-"Nf6",
-"O-O",
-"Be7",
-"Re1",
-"b5",
-"Bb3",
-"d6",
-"c3",
-"Na5",
-"Bc2",
-"c5",
-"d4",
-"Qc7",
-"Nbd2",
-"Nc6",
-"d5",
-"Nd8",
-"Nf1",
-"O-O",
-"h3",
-"Ne8",
-"g4",
-"f6",
-"Ng3",
-"Nf7"
-],
-"t": "루이 로페즈 (이어짐)"
-},
-"2": {
-"f": "r1b1k2r/2q1bppp/p1np1n2/1pp1p3/3PP3/2P2N2/PPBN1PPP/R1BQR1K1 w kq - 3 12",
-"n": 22,
-"m": [
-"d2f1",
-"c5d4",
-"c3d4",
-"c8g4",
-"d4d5",
-"c6d4",
-"c2d3",
-"f6h5",
-"f1g3",
-"h5f4",
-"d3f1",
-"g7g5",
-"c1e3"
-],
-"s": [
-"Nf1",
-"cxd4",
-"cxd4",
-"Bg4",
-"d5",
-"Nd4",
-"Bd3",
-"Nh5",
-"Ng3",
-"Nf4",
-"Bf1",
-"g5",
-"Be3"
-],
-"t": "루이 로페즈 (이어짐)",
-"u": [
-1,
-22
-]
-},
-"3": {
-"f": "r1bqk2r/2p1bppp/p1np1n2/1p2p3/4P3/1BP2N2/PP1P1PPP/RNBQR1K1 b kq - 0 8",
-"n": 15,
-"m": [
-"e8g8",
-"d2d4",
-"c8g4"
-],
-"s": [
-"O-O",
-"d4",
-"Bg4"
-],
-"t": "루이 로페즈 (이어짐)",
-"u": [
-1,
-15
-]
-},
-"4": {
-"f": "r2q1rk1/2p1bppp/p1np1n2/1p2p3/3PP1b1/1BP2N2/PP3PPP/RNBQR1K1 w - - 1 10",
-"n": 18,
-"m": [
-"c1e3",
-"f8e8",
-"b1d2",
-"d6d5"
-],
-"s": [
-"Be3",
-"Re8",
-"Nbd2",
-"d5"
-],
-"t": "루이 로페즈 (이어짐)",
-"u": [
-3,
-3
-]
-},
-"5": {
-"f": "r2q1rk1/2p1bppp/p1np1n2/1p2p3/3PP1b1/1BP2N2/PP3PPP/RNBQR1K1 w - - 1 10",
-"n": 18,
-"m": [
-"c1g5"
-],
-"s": [
-"Bg5"
-],
-"t": "루이 로페즈 (이어짐)",
-"u": [
-3,
-3
-]
-},
-"6": {
-"f": "r2q1rk1/2p1bppp/p1np1n2/1p2p3/3PP1b1/1BP2N2/PP3PPP/RNBQR1K1 w - - 1 10",
-"n": 18,
-"m": [
-"a2a4"
-],
-"s": [
-"a4"
-],
-"t": "루이 로페즈 (이어짐)",
-"u": [
-3,
-3
-]
-},
-"7": {
-"f": "r1bqkbnr/1ppp1ppp/p1n5/1B2p3/4P3/5N2/PPPP1PPP/RNBQK2R w KQkq - 0 4",
-"n": 6,
-"m": [
-"b5c6",
-"d7c6",
-"d2d4",
-"e5d4",
-"d1d4",
-"d8d4",
-"f3d4",
-"f8d6",
-"b1c3",
-"c8d7",
-"c1e3",
-"e8c8",
-"e1c1"
-],
-"s": [
-"Bxc6",
-"dxc6",
-"d4",
-"exd4",
-"Qxd4",
-"Qxd4",
-"Nxd4",
-"Bd6",
-"Nc3",
-"Bd7",
-"Be3",
-"O-O-O",
-"O-O-O"
-],
-"t": "루이 로페즈 (이어짐)",
-"u": [
-1,
-6
-]
-},
-"8": {
-"f": "r1bqkbnr/1pp2ppp/p1p5/4p3/4P3/5N2/PPPP1PPP/RNBQK2R w KQkq - 0 5",
-"n": 8,
-"m": [
-"b1c3"
-],
-"s": [
-"Nc3"
-],
-"t": "루이 로페즈 (이어짐)",
-"u": [
-7,
-2
-]
-},
-"9": {
-"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
-"n": 0,
-"m": [
-"e2e4",
-"b8c6",
-"d2d4",
-"d7d5",
-"b1c3",
-"d5e4",
-"d4d5",
-"c6b8",
-"c3e4",
-"e7e6",
-"f1c4",
-"g8f6",
-"c1g5",
-"f8e7",
-"g5f6",
-"e7f6",
-"d5e6",
-"c8e6",
-"d1d8",
-"f6d8",
-"c4e6",
-"f7e6"
-],
-"s": [
-"e4",
-"Nc6",
-"d4",
-"d5",
-"Nc3",
-"dxe4",
-"d5",
-"Nb8",
-"Nxe4",
-"e6",
-"Bc4",
-"Nf6",
-"Bg5",
-"Be7",
-"Bxf6",
-"Bxf6",
-"dxe6",
-"Bxe6",
-"Qxd8+",
-"Bxd8",
-"Bxe6",
-"fxe6"
-],
-"t": "하프 오픈 게임"
-},
-"10": {
-"f": "r1bqkbnr/ppp1pppp/2n5/3p4/3PP3/8/PPP2PPP/RNBQKBNR w KQkq - 0 3",
-"n": 4,
-"m": [
-"e4e5",
-"c8f5",
-"c1e3",
-"e7e6",
-"f1d3",
-"g8e7",
-"g1e2"
-],
-"s": [
-"e5",
-"Bf5",
-"Be3",
-"e6",
-"Bd3",
-"Nge7",
-"Ne2"
-],
-"t": "하프 오픈 게임",
-"u": [
-9,
-4
-]
-},
-"11": {
-"f": "rnbqkbnr/ppp1pppp/8/3P4/4N3/8/PPP2PPP/R1BQKBNR b KQkq - 0 5",
-"n": 9,
-"m": [
-"e7e5"
-],
-"s": [
-"e5"
-],
-"t": "하프 오픈 게임",
-"u": [
-9,
-9
-]
-},
-"12": {
-"f": "rnbqkbnr/ppp2ppp/4p3/3P4/2B1N3/8/PPP2PPP/R1BQK1NR b KQkq - 1 6",
-"n": 11,
-"m": [
-"f8e7"
-],
-"s": [
-"Be7"
-],
-"t": "하프 오픈 게임",
-"u": [
-9,
-11
-]
-},
-"13": {
-"f": "rnbqkbnr/ppp2ppp/4p3/3P4/2B1N3/8/PPP2PPP/R1BQK1NR b KQkq - 1 6",
-"n": 11,
-"m": [
-"d8e7",
-"d1e2"
-],
-"s": [
-"Qe7",
-"Qe2"
-],
-"t": "하프 오픈 게임",
-"u": [
-9,
-11
-]
-},
-"14": {
-"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
-"n": 0,
-"m": [
-"e2e4",
-"g7g6"
-],
-"s": [
-"e4",
-"g6"
-],
-"t": "하프 오픈 게임"
-},
-"15": {
-"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
-"n": 0,
-"m": [
-"e2e4",
-"b7b6"
-],
-"s": [
-"e4",
-"b6"
-],
-"t": "하프 오픈 게임"
-},
-"16": {
-"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
-"n": 0,
-"m": [
-"e2e4",
-"g7g6",
-"d2d4",
-"f8g7",
-"g1f3",
-"d7d6",
-"b1c3",
-"b8d7",
-"c1e3",
-"g8f6",
-"h2h3",
-"e8g8",
-"d1d2",
-"e7e5",
-"f1d3",
-"e5d4",
-"e3d4",
-"f8e8",
-"e1c1"
-],
-"s": [
-"e4",
-"g6",
-"d4",
-"Bg7",
-"Nf3",
-"d6",
-"Nc3",
-"Nd7",
-"Be3",
-"Ngf6",
-"h3",
-"O-O",
-"Qd2",
-"e5",
-"Bd3",
-"exd4",
-"Bxd4",
-"Re8",
-"O-O-O"
-],
-"t": "하프 오픈 게임"
-},
-"17": {
-"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
-"n": 0,
-"m": [
-"e2e4",
-"b7b6",
-"d2d4",
-"c8b7",
-"b1c3",
-"g8f6",
-"f1d3",
-"e7e6",
-"g1f3",
-"c7c5",
-"e1g1",
-"c5c4",
-"d3c4",
-"f6e4",
-"c3e4",
-"b7e4",
-"f1e1",
-"e4b7",
-"d4d5"
-],
-"s": [
-"e4",
-"b6",
-"d4",
-"Bb7",
-"Nc3",
-"Nf6",
-"Bd3",
-"e6",
-"Nf3",
-"c5",
-"O-O",
-"c4",
-"Bxc4",
-"Nxe4",
-"Nxe4",
-"Bxe4",
-"Re1",
-"Bb7",
-"d5"
-],
-"t": "하프 오픈 게임"
-},
-"18": {
-"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
-"n": 0,
-"m": [
-"e2e4",
-"g8f6",
-"e4e5",
-"f6d5",
-"c2c4",
-"d5b6",
-"d2d4",
-"d7d6",
-"f2f4",
-"d6e5",
-"f4e5",
-"b8c6",
-"c1e3",
-"c8f5",
-"b1c3",
-"e7e6",
-"g1f3",
-"d8d7",
-"f1e2",
-"e8c8",
-"d1d2",
-"f7f6",
-"e5f6",
-"g7f6",
-"e1g1"
-],
-"s": [
-"e4",
-"Nf6",
-"e5",
-"Nd5",
-"c4",
-"Nb6",
-"d4",
-"d6",
-"f4",
-"dxe5",
-"fxe5",
-"Nc6",
-"Be3",
-"Bf5",
-"Nc3",
-"e6",
-"Nf3",
-"Qd7",
-"Be2",
-"O-O-O",
-"Qd2",
-"f6",
-"exf6",
-"gxf6",
-"O-O"
-],
-"t": "하프 오픈 게임"
-},
-"19": {
-"f": "rnbqkb1r/ppp1pppp/1n6/4P3/2PP4/8/PP4PP/RNBQKBNR b KQkq - 0 6",
-"n": 11,
-"m": [
-"c7c5"
-],
-"s": [
-"c5"
-],
-"t": "하프 오픈 게임",
-"u": [
-18,
-11
-]
-},
-"20": {
-"f": "rnbqkb1r/ppp1pppp/1n6/4p3/2PP1P2/8/PP4PP/RNBQKBNR w KQkq - 0 6",
-"n": 10,
-"m": [
-"d4d5",
-"e7e6",
-"b1c3"
-],
-"s": [
-"d5",
-"e6",
-"Nc3"
-],
-"t": "하프 오픈 게임",
-"u": [
-18,
-10
-]
-},
-"21": {
-"f": "r1bqkb1r/ppp1pppp/1nn5/4P3/2PP4/8/PP4PP/RNBQKBNR w KQkq - 1 7",
-"n": 12,
-"m": [
-"g1f3",
-"c8g4",
-"e5e6",
-"f7e6"
-],
-"s": [
-"Nf3",
-"Bg4",
-"e6",
-"fxe6"
-],
-"t": "하프 오픈 게임",
-"u": [
-18,
-12
-]
-},
-"22": {
-"f": "r2qkb1r/ppp2ppp/1nn1p3/4Pb2/2PP4/2N1BN2/PP4PP/R2QKB1R b KQkq - 1 9",
-"n": 17,
-"m": [
-"c6b4",
-"a1c1",
-"c7c5",
-"f1e2"
-],
-"s": [
-"Nb4",
-"Rc1",
-"c5",
-"Be2"
-],
-"t": "하프 오픈 게임",
-"u": [
-18,
-17
-]
-},
-"23": {
-"f": "2kr1b1r/pppq1ppp/1nn1p3/4Pb2/2PP4/2N1BN2/PP1QB1PP/R3K2R b KQ - 5 11",
-"n": 21,
-"m": [
-"f8e7",
-"a1d1"
-],
-"s": [
-"Be7",
-"Rd1"
-],
-"t": "하프 오픈 게임",
-"u": [
-18,
-21
-]
-},
-"24": {
-"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
-"n": 0,
-"m": [
-"f2f4",
-"e7e5",
-"f4e5",
-"d7d6",
-"e5d6",
-"f8d6",
-"g1f3",
-"g7g5",
-"d2d4",
-"g5g4",
-"f3e5",
-"d6e5",
-"d4e5",
-"d8d1",
-"e1d1",
-"b8c6",
-"b1c3",
-"c8e6",
-"c1g5",
-"c6e5",
-"c3b5",
-"e8d7",
-"d1e1",
-"e6c4",
-"a1d1",
-"d7c6",
-"b5d4",
-"c6b6",
-"e2e3",
-"f7f6",
-"g5h4",
-"a8f8"
-],
-"s": [
-"f4",
-"e5",
-"fxe5",
-"d6",
-"exd6",
-"Bxd6",
-"Nf3",
-"g5",
-"d4",
-"g4",
-"Ne5",
-"Bxe5",
-"dxe5",
-"Qxd1+",
-"Kxd1",
-"Nc6",
-"Nc3",
-"Be6",
-"Bg5",
-"Nxe5",
-"Nb5",
-"Kd7",
-"Ke1",
-"Bc4",
-"Rd1+",
-"Kc6",
-"Nd4+",
-"Kb6",
-"e3",
-"f6",
-"Bh4",
-"Rf8"
-],
-"t": "하프 오픈 게임"
-},
-"25": {
-"f": "rnbqkbnr/pppp1ppp/8/4p3/5P2/8/PPPPP1PP/RNBQKBNR w KQkq - 0 2",
-"n": 2,
-"m": [
-"d2d3"
-],
-"s": [
-"d3"
-],
-"t": "하프 오픈 게임",
-"u": [
-24,
-2
-]
-},
-"26": {
-"f": "rnbqkbnr/pppp1ppp/8/4p3/5P2/8/PPPPP1PP/RNBQKBNR w KQkq - 0 2",
-"n": 2,
-"m": [
-"e2e4"
-],
-"s": [
-"e4"
-],
-"t": "하프 오픈 게임",
-"u": [
-24,
-2
-]
-},
-"27": {
-"f": "rnbqk1nr/ppp2ppp/3b4/8/8/5N2/PPPPP1PP/RNBQKB1R b KQkq - 1 4",
-"n": 7,
-"m": [
-"g8h6",
-"d2d4",
-"h6g4",
-"d1d3",
-"g4h2",
-"d3e4"
-],
-"s": [
-"Nh6",
-"d4",
-"Ng4",
-"Qd3",
-"Nxh2",
-"Qe4+"
-],
-"t": "하프 오픈 게임",
-"u": [
-24,
-7
-]
-},
-"28": {
-"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
-"n": 0,
-"m": [
-"f2f4",
-"d7d5"
-],
-"s": [
-"f4",
-"d5"
-],
-"t": "하프 오픈 게임"
-},
-"29": {
-"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
-"n": 0,
-"m": [
-"e2e4",
-"c7c6",
-"d2d4",
-"d7d5"
-],
-"s": [
-"e4",
-"c6",
-"d4",
-"d5"
-],
-"t": "하프 오픈 게임"
-},
-"30": {
-"f": "rnbqkbnr/pp2pppp/2p5/3p4/3PP3/8/PPP2PPP/RNBQKBNR w KQkq - 0 3",
-"n": 4,
-"m": [
-"e4e5"
-],
-"s": [
-"e5"
-],
-"t": "하프 오픈 게임",
-"u": [
-29,
-4
-]
-},
-"31": {
-"f": "rnbqkbnr/pp2pppp/2p5/3p4/3PP3/8/PPP2PPP/RNBQKBNR w KQkq - 0 3",
-"n": 4,
-"m": [
-"e4d5",
-"d8d5"
-],
-"s": [
-"exd5",
-"Qxd5"
-],
-"t": "하프 오픈 게임",
-"u": [
-29,
-4
-]
-},
-"32": {
-"f": "rnbqkbnr/pp2pppp/2p5/3p4/3PP3/8/PPP2PPP/RNBQKBNR w KQkq - 0 3",
-"n": 4,
-"m": [
-"b1c3"
-],
-"s": [
-"Nc3"
-],
-"t": "하프 오픈 게임",
-"u": [
-29,
-4
-]
-},
-"33": {
-"f": "rnbqkbnr/pp2pppp/2p5/3p4/3PP3/8/PPP2PPP/RNBQKBNR w KQkq - 0 3",
-"n": 4,
-"m": [
-"f2f3",
-"d5e4",
-"f3e4",
-"e7e5",
-"g1f3",
-"e5d4",
-"f1c4"
-],
-"s": [
-"f3",
-"dxe4",
-"fxe4",
-"e5",
-"Nf3",
-"exd4",
-"Bc4"
-],
-"t": "하프 오픈 게임",
-"u": [
-29,
-4
-]
-},
-"34": {
-"f": "rnbqkbnr/pp2pppp/2p5/3P4/3P4/8/PPP2PPP/RNBQKBNR b KQkq - 0 3",
-"n": 5,
-"m": [
-"c6d5",
-"c2c3",
-"b8c6",
-"f1d3",
-"g8f6",
-"f2f4",
-"c8g4",
-"g1f3",
-"e7e6",
-"e1g1",
-"f8d6",
-"d1b3",
-"d8c7",
-"f3e5",
-"g4f5"
-],
-"s": [
-"cxd5",
-"c3",
-"Nc6",
-"Bd3",
-"Nf6",
-"f4",
-"Bg4",
-"Nf3",
-"e6",
-"O-O",
-"Bd6",
-"Qb3",
-"Qc7",
-"Ne5",
-"Bf5"
-],
-"t": "하프 오픈 게임",
-"u": [
-31,
-1
-]
-},
-"35": {
-"f": "r1bqkb1r/pp2pppp/2n2n2/3p4/3P4/2PB4/PP3PPP/RNBQK1NR w KQkq - 3 6",
-"n": 10,
-"m": [
-"g1f3",
-"c8g4",
-"b1d2",
-"e7e6",
-"e1g1",
-"f8d6",
-"f1e1",
-"e8g8",
-"d2f1"
-],
-"s": [
-"Nf3",
-"Bg4",
-"Nbd2",
-"e6",
-"O-O",
-"Bd6",
-"Re1",
-"O-O",
-"Nf1"
-],
-"t": "하프 오픈 게임",
-"u": [
-34,
-5
-]
-},
-"36": {
-"f": "rnbqkbnr/pp2pppp/2p5/3p4/3PP3/5P2/PPP3PP/RNBQKBNR b KQkq - 0 3",
-"n": 5,
-"m": [
-"e7e6",
-"b1c3",
-"c6c5",
-"e4d5",
-"e6d5",
-"d4c5",
-"d5d4",
-"c3e4",
-"f7f5",
-"e4d6",
-"f8d6",
-"c5d6",
-"d8d6"
-],
-"s": [
-"e6",
-"Nc3",
-"c5",
-"exd5",
-"exd5",
-"dxc5",
-"d4",
-"Ne4",
-"f5",
-"Nd6+",
-"Bxd6",
-"cxd6",
-"Qxd6"
-],
-"t": "하프 오픈 게임",
-"u": [
-33,
-1
-]
-},
-"37": {
-"f": "rnbqkbnr/pp3ppp/8/2P5/3pN3/5P2/PPP3PP/R1BQKBNR b KQkq - 1 7",
-"n": 13,
-"m": [
-"f8c5",
-"e4c5",
-"d8a5",
-"c2c3"
-],
-"s": [
-"Bxc5",
-"Nxc5",
-"Qa5+",
-"c3"
-],
-"t": "하프 오픈 게임",
-"u": [
-36,
-8
-]
-},
-"38": {
-"f": "rnbqkbnr/pp2pppp/2p5/3p4/3PP3/2N5/PPP2PPP/R1BQKBNR b KQkq - 1 3",
-"n": 5,
-"m": [
-"d5e4",
-"c3e4",
-"g8f6",
-"e4f6",
-"e7f6",
-"f1c4",
-"f8d6",
-"d1e2",
-"d6e7",
-"g1f3",
-"e8g8",
-"e1g1",
-"f8e8",
-"f1e1",
-"b8d7",
-"c2c3",
-"d7b6",
-"c4b3",
-"c8g4",
-"c1d2"
-],
-"s": [
-"dxe4",
-"Nxe4",
-"Nf6",
-"Nxf6+",
-"exf6",
-"Bc4",
-"Bd6",
-"Qe2+",
-"Be7",
-"Nf3",
-"O-O",
-"O-O",
-"Re8",
-"Re1",
-"Nd7",
-"c3",
-"Nb6",
-"Bb3",
-"Bg4",
-"Bd2"
-],
-"t": "하프 오픈 게임",
-"u": [
-32,
-1
-]
-},
-"40": {
-"f": "rnbqkb1r/pp2pppp/2p2n2/8/3PN3/8/PPP2PPP/R1BQKBNR w KQkq - 1 5",
-"n": 8,
-"m": [
-"e4g3",
-"e7e5"
-],
-"s": [
-"Ng3",
-"e5"
-],
-"t": "하프 오픈 게임",
-"u": [
-38,
-3
-]
-},
-"41": {
-"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
-"n": 0,
-"m": [
-"e2e4",
-"d7d5",
-"e4d5",
-"d8d5",
-"b1c3",
-"d5a5",
-"d2d4",
-"e7e5",
-"g1f3",
-"c8g4",
-"d4e5",
-"b8c6",
-"f1e2",
-"f8b4",
-"e1g1",
-"g8e7"
-],
-"s": [
-"e4",
-"d5",
-"exd5",
-"Qxd5",
-"Nc3",
-"Qa5",
-"d4",
-"e5",
-"Nf3",
-"Bg4",
-"dxe5",
-"Nc6",
-"Be2",
-"Bb4",
-"O-O",
-"Nge7"
-],
-"t": "하프 오픈 게임"
-},
-"42": {
-"f": "rnb1kbnr/ppp1pppp/8/q7/8/2N5/PPPP1PPP/R1BQKBNR w KQkq - 2 4",
-"n": 6,
-"m": [
-"g1f3",
-"b8c6",
-"f1e2",
-"c8g4",
-"h2h3",
-"g4h5",
-"e1g1",
-"g8f6",
-"d2d3",
-"e7e6",
-"c1d2"
-],
-"s": [
-"Nf3",
-"Nc6",
-"Be2",
-"Bg4",
-"h3",
-"Bh5",
-"O-O",
-"Nf6",
-"d3",
-"e6",
-"Bd2"
-],
-"t": "하프 오픈 게임",
-"u": [
-41,
-6
-]
-},
-"43": {
-"f": "rnbqkbnr/ppp1pppp/8/3P4/8/8/PPPP1PPP/RNBQKBNR b KQkq - 0 2",
-"n": 3,
-"m": [
-"g8f6",
-"d2d4",
-"d8d5",
-"b1c3",
-"d5a5",
-"g1f3",
-"c8g4",
-"h2h3",
-"g4h5",
-"g2g4",
-"h5g6",
-"f3e5",
-"f6e4",
-"f1g2",
-"e4c3",
-"d1d2"
-],
-"s": [
-"Nf6",
-"d4",
-"Qxd5",
-"Nc3",
-"Qa5",
-"Nf3",
-"Bg4",
-"h3",
-"Bh5",
-"g4",
-"Bg6",
-"Ne5",
-"Ne4",
-"Bg2",
-"Nxc3",
-"Qd2"
-],
-"t": "하프 오픈 게임",
-"u": [
-41,
-3
-]
-},
-"44": {
-"f": "rnb1kb1r/ppp1pppp/5n2/q7/3P4/2N2N2/PPP2PPP/R1BQKB1R b KQkq - 3 5",
-"n": 9,
-"m": [
-"e7e5"
-],
-"s": [
-"e5"
-],
-"t": "하프 오픈 게임",
-"u": [
-43,
-6
-]
-},
-"45": {
-"f": "rn2kb1r/ppp1pppp/5nb1/q3N3/3P2P1/2N4P/PPP2P2/R1BQKB1R b KQkq - 2 8",
-"n": 15,
-"m": [
-"b8d7",
-"e5c4",
-"a5a6",
-"d4d5"
-],
-"s": [
-"Nbd7",
-"Nc4",
-"Qa6",
-"d5"
-],
-"t": "하프 오픈 게임",
-"u": [
-43,
-12
-]
-},
-"46": {
-"f": "rnbqkb1r/ppp1pppp/5n2/3P4/3P4/8/PPP2PPP/RNBQKBNR b KQkq - 0 3",
-"n": 5,
-"m": [
-"f6d5",
-"c2c4",
-"d5f6",
-"g1f3"
-],
-"s": [
-"Nxd5",
-"c4",
-"Nf6",
-"Nf3"
-],
-"t": "하프 오픈 게임",
-"u": [
-43,
-2
-]
-},
-"47": {
-"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
-"n": 0,
-"m": [
-"e2e4",
-"c7c5",
-"g1f3",
-"e7e6",
-"d2d4",
-"c5d4",
-"f3d4",
-"g8f6",
-"b1c3",
-"b8c6",
-"d4c6",
-"b7c6",
-"e4e5",
-"f6d5",
-"c3e4",
-"d8c7",
-"f2f4",
-"f7f5",
-"e5f6",
-"d5f6",
-"e4f6",
-"g7f6",
-"d1h5",
-"e8d8",
-"c1e3",
-"d7d5",
-"e1c1",
-"c7g7",
-"f1c4",
-"c8d7"
-],
-"s": [
-"e4",
-"c5",
-"Nf3",
-"e6",
-"d4",
-"cxd4",
-"Nxd4",
-"Nf6",
-"Nc3",
-"Nc6",
-"Nxc6",
-"bxc6",
-"e5",
-"Nd5",
-"Ne4",
-"Qc7",
-"f4",
-"f5",
-"exf6",
-"Nxf6",
-"Nxf6+",
-"gxf6",
-"Qh5+",
-"Kd8",
-"Be3",
-"d5",
-"O-O-O",
-"Qg7",
-"Bc4",
-"Bd7"
-],
-"t": "하프 오픈 게임"
-},
-"48": {
-"f": "r1bk1b1r/p1qp3p/2p1pp2/7Q/5P2/8/PPP3PP/R1B1KB1R w KQ - 2 13",
-"n": 24,
-"m": [
-"c1d2",
-"d7d5",
-"e1c1"
-],
-"s": [
-"Bd2",
-"d5",
-"O-O-O"
-],
-"t": "하프 오픈 게임",
-"u": [
-47,
-24
-]
-},
-"49": {
-"f": "rnbqkb1r/pp1p1ppp/4pn2/8/3NP3/2N5/PPP2PPP/R1BQKB1R b KQkq - 2 5",
-"n": 9,
-"m": [
-"f8b4",
-"f1d3",
-"d7d5",
-"e4e5",
-"f6d7",
-"d1g4"
-],
-"s": [
-"Bb4",
-"Bd3",
-"d5",
-"e5",
-"Nfd7",
-"Qg4"
-],
-"t": "하프 오픈 게임",
-"u": [
-47,
-9
-]
-},
-"50": {
-"f": "rnbqk2r/pp1p1ppp/4pn2/8/1b1NP3/2NB4/PPP2PPP/R1BQK2R b KQkq - 4 6",
-"n": 11,
-"m": [
-"b8c6",
-"d4c6",
-"b7c6",
-"e4e5",
-"f6d5",
-"d1g4",
-"g7g6",
-"e1g1"
-],
-"s": [
-"Nc6",
-"Nxc6",
-"bxc6",
-"e5",
-"Nd5",
-"Qg4",
-"g6",
-"O-O"
-],
-"t": "하프 오픈 게임",
-"u": [
-49,
-2
-]
-},
-"51": {
-"f": "rnbqkb1r/pp1p1ppp/4pn2/8/3NP3/2N5/PPP2PPP/R1BQKB1R b KQkq - 2 5",
-"n": 9,
-"m": [
-"d7d6",
-"f1e2",
-"f8e7",
-"e1g1",
-"e8g8",
-"c1e3",
-"b8c6",
-"f2f4",
-"d8c7",
-"d1e1",
-"a7a6",
-"e2f3",
-"c6a5",
-"a1d1",
-"a5c4",
-"e3c1"
-],
-"s": [
-"d6",
-"Be2",
-"Be7",
-"O-O",
-"O-O",
-"Be3",
-"Nc6",
-"f4",
-"Qc7",
-"Qe1",
-"a6",
-"Bf3",
-"Na5",
-"Rd1",
-"Nc4",
-"Bc1"
-],
-"t": "하프 오픈 게임",
-"u": [
-47,
-9
-]
-},
-"52": {
-"f": "rnbqkbnr/pp1ppppp/8/2p5/4P3/5N2/PPPP1PPP/RNBQKB1R b KQkq - 1 2",
-"n": 3,
-"m": [
-"b8c6",
-"d2d4",
-"c5d4",
-"f3d4",
-"g8f6",
-"b1c3",
-"d7d6",
-"f1e2",
-"g7g6",
-"e1g1",
-"f8g7",
-"c1e3",
-"e8g8",
-"g1h1"
-],
-"s": [
-"Nc6",
-"d4",
-"cxd4",
-"Nxd4",
-"Nf6",
-"Nc3",
-"d6",
-"Be2",
-"g6",
-"O-O",
-"Bg7",
-"Be3",
-"O-O",
-"Kh1"
-],
-"t": "하프 오픈 게임",
-"u": [
-47,
-3
-]
-},
-"53": {
-"f": "r1bqk2r/pp2ppbp/2np1np1/8/3NP3/2N1B3/PPP1BPPP/R2Q1RK1 b kq - 3 8",
-"n": 15,
-"m": [
-"d6d5"
-],
-"s": [
-"d5"
-],
-"t": "하프 오픈 게임",
-"u": [
-52,
-12
-]
-},
-"54": {
-"f": "r1bq1rk1/pp2ppbp/2np1np1/8/3NP3/2N1B3/PPP1BPPP/R2Q1R1K b - - 5 9",
-"n": 17,
-"m": [
-"d6d5",
-"d4c6",
-"b7c6",
-"e4e5"
-],
-"s": [
-"d5",
-"Nxc6",
-"bxc6",
-"e5"
-],
-"t": "하프 오픈 게임",
-"u": [
-52,
-14
-]
-},
-"55": {
-"f": "r1bq1rk1/pp2ppbp/2np1np1/8/3NP3/2N1B3/PPP1BPPP/R2Q1R1K b - - 5 9",
-"n": 17,
-"m": [
-"f6g4",
-"e2g4",
-"c8g4",
-"d1g4",
-"c6d4",
-"g4d1"
-],
-"s": [
-"Ng4",
-"Bxg4",
-"Bxg4",
-"Qxg4",
-"Nxd4",
-"Qd1"
-],
-"t": "하프 오픈 게임",
-"u": [
-52,
-14
-]
-},
-"56": {
-"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
-"n": 0,
-"m": [
-"e2e4",
-"c7c5",
-"b2b4",
-"c5b4",
-"a2a3",
-"d7d5",
-"e4d5",
-"d8d5",
-"c1b2",
-"e7e5"
-],
-"s": [
-"e4",
-"c5",
-"b4",
-"cxb4",
-"a3",
-"d5",
-"exd5",
-"Qxd5",
-"Bb2",
-"e5"
-],
-"t": "하프 오픈 게임"
-},
-"57": {
-"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
-"n": 0,
-"m": [
-"e2e4",
-"e7e6",
-"d2d4",
-"d7d5",
-"b1c3",
-"g8f6",
-"c1g5",
-"f8e7",
-"e4e5",
-"f6d7",
-"h2h4",
-"e8g8",
-"f1d3",
-"f8e8",
-"d1h5",
-"d7f8",
-"h1h3",
-"c7c5",
-"h3f3",
-"f8g6",
-"g1h3",
-"b8d7",
-"g5e7",
-"e8e7",
-"h3g5",
-"d7f8",
-"g5h7",
-"f8h7",
-"f3f7"
-],
-"s": [
-"e4",
-"e6",
-"d4",
-"d5",
-"Nc3",
-"Nf6",
-"Bg5",
-"Be7",
-"e5",
-"Nfd7",
-"h4",
-"O-O",
-"Bd3",
-"Re8",
-"Qh5",
-"Nf8",
-"Rh3",
-"c5",
-"Rf3",
-"Ng6",
-"Nh3",
-"Nd7",
-"Bxe7",
-"Rxe7",
-"Ng5",
-"Ndf8",
-"Nxh7",
-"Nxh7",
-"Rxf7"
-],
-"t": "하프 오픈 게임"
-},
-"58": {
-"f": "rnbqkbnr/ppp2ppp/4p3/3p4/3PP3/8/PPP2PPP/RNBQKBNR w KQkq - 0 3",
-"n": 4,
-"m": [
-"e4d5",
-"e6d5",
-"g1f3",
-"g8f6",
-"f1d3",
-"f8d6",
-"e1g1",
-"e8g8",
-"c1g5",
-"c8g4",
-"c2c3",
-"b8d7",
-"b1d2",
-"c7c6",
-"f1e1",
-"d8c7",
-"d1c2",
-"f8e8"
-],
-"s": [
-"exd5",
-"exd5",
-"Nf3",
-"Nf6",
-"Bd3",
-"Bd6",
-"O-O",
-"O-O",
-"Bg5",
-"Bg4",
-"c3",
-"Nbd7",
-"Nbd2",
-"c6",
-"Re1",
-"Qc7",
-"Qc2",
-"Rfe8"
-],
-"t": "하프 오픈 게임",
-"u": [
-57,
-4
-]
-},
-"60": {
-"f": "rnbqkb1r/ppp2ppp/4pn2/3p4/3PP3/2N5/PPP2PPP/R1BQKBNR w KQkq - 2 4",
-"n": 6,
-"m": [
-"f1d3",
-"c7c5",
-"g1f3",
-"c5d4",
-"f3d4",
-"e6e5",
-"d4f3",
-"d5d4"
-],
-"s": [
-"Bd3",
-"c5",
-"Nf3",
-"cxd4",
-"Nxd4",
-"e5",
-"Nf3",
-"d4"
-],
-"t": "하프 오픈 게임",
-"u": [
-57,
-6
-]
-},
-"61": {
-"f": "rnbqk2r/pppnbppp/4p3/3pP1B1/3P3P/2N5/PPP2PP1/R2QKBNR b KQkq - 0 6",
-"n": 11,
-"m": [
-"e7g5",
-"h4g5",
-"d8g5",
-"g1h3",
-"g5h6",
-"g2g3",
-"a7a6",
-"f2f4"
-],
-"s": [
-"Bxg5",
-"hxg5",
-"Qxg5",
-"Nh3",
-"Qh6",
-"g3",
-"a6",
-"f4"
-],
-"t": "하프 오픈 게임",
-"u": [
-57,
-11
-]
-},
-"62": {
-"f": "rnbqk2r/pppnbppp/4p3/3pP1B1/3P3P/2N5/PPP2PP1/R2QKBNR b KQkq - 0 6",
-"n": 11,
-"m": [
-"c7c5",
-"c3b5",
-"c5d4",
-"b5d6",
-"e8f8",
-"d1h5"
-],
-"s": [
-"c5",
-"Nb5",
-"cxd4",
-"Nd6+",
-"Kf8",
-"Qh5"
-],
-"t": "하프 오픈 게임",
-"u": [
-57,
-11
-]
-},
-"63": {
-"f": "rnbqk2r/pp1nbppp/4p3/1NppP1B1/3P3P/8/PPP2PP1/R2QKBNR b KQkq - 1 7",
-"n": 13,
-"m": [
-"f7f6",
-"f1d3"
-],
-"s": [
-"f6",
-"Bd3"
-],
-"t": "하프 오픈 게임",
-"u": [
-62,
-2
-]
-},
-"64": {
-"f": "rnbqrnk1/pp2bppp/4p3/2ppP1BQ/3P3P/2NB3R/PPP2PP1/R3K1N1 w Q - 0 10",
-"n": 18,
-"m": [
-"h3g3",
-"b8c6"
-],
-"s": [
-"Rg3",
-"Nc6"
-],
-"t": "하프 오픈 게임",
-"u": [
-57,
-18
-]
-},
-"65": {
-"f": "r1bq2k1/pp2rRpn/4p1n1/2ppP2Q/3P3P/2NB4/PPP2PP1/R3K3 b Q - 0 15",
-"n": 29,
-"m": [
-"g6f8"
-],
-"s": [
-"Ngf8"
-],
-"t": "하프 오픈 게임",
-"u": [
-57,
-29
-]
-},
-"66": {
-"f": "r1bq2k1/pp2rRpn/4p1n1/2ppP2Q/3P3P/2NB4/PPP2PP1/R3K3 b Q - 0 15",
-"n": 29,
-"m": [
-"e7f7",
-"d3g6"
-],
-"s": [
-"Rxf7",
-"Bxg6"
-],
-"t": "하프 오픈 게임",
-"u": [
-57,
-29
-]
-},
-"67": {
-"f": "rnbqr1k1/pppnbppp/4p3/3pP1B1/3P3P/2NB4/PPP2PP1/R2QK1NR w KQ - 3 8",
-"n": 14,
-"m": [
-"d1g4",
-"f7f5",
-"g4h5",
-"d7f8",
-"g2g4",
-"e7g5",
-"h4g5",
-"g7g6",
-"h5h6",
-"c7c6"
-],
-"s": [
-"Qg4",
-"f5",
-"Qh5",
-"Nf8",
-"g4",
-"Bxg5",
-"hxg5",
-"g6",
-"Qh6",
-"c6"
-],
-"t": "하프 오픈 게임",
-"u": [
-57,
-14
-]
-},
-"68": {
-"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
-"n": 0,
-"m": [
-"e2e4",
-"e7e6",
-"d2d4",
-"d7d5",
-"b1c3",
-"g8f6",
-"e4e5",
-"f6d7",
-"f2f4",
-"c7c5",
-"d4c5",
-"b8c6",
-"c1e3",
-"d7c5",
-"g1f3",
-"f8e7",
-"f1d3",
-"e8g8",
-"c3e2"
-],
-"s": [
-"e4",
-"e6",
-"d4",
-"d5",
-"Nc3",
-"Nf6",
-"e5",
-"Nfd7",
-"f4",
-"c5",
-"dxc5",
-"Nc6",
-"Be3",
-"Nxc5",
-"Nf3",
-"Be7",
-"Bd3",
-"O-O",
-"Ne2"
-],
-"t": "하프 오픈 게임"
-},
-"69": {
-"f": "rnbqkb1r/pp1n1ppp/4p3/2PpP3/5P2/2N5/PPP3PP/R1BQKBNR b KQkq - 0 6",
-"n": 11,
-"m": [
-"f8c5",
-"d1g4"
-],
-"s": [
-"Bxc5",
-"Qg4"
-],
-"t": "하프 오픈 게임",
-"u": [
-68,
-11
-]
-},
-"70": {
-"f": "rnbqkbnr/ppp2ppp/4p3/3p4/3PP3/8/PPP2PPP/RNBQKBNR w KQkq - 0 3",
-"n": 4,
-"m": [
-"e4e5",
-"c7c5",
-"g1f3",
-"b8c6",
-"d4c5",
-"f8c5",
-"f1d3",
-"g8e7",
-"e1g1",
-"e7g6",
-"d3g6",
-"h7g6",
-"b1d2",
-"c8d7",
-"d2b3",
-"c5b6",
-"a2a4"
-],
-"s": [
-"e5",
-"c5",
-"Nf3",
-"Nc6",
-"dxc5",
-"Bxc5",
-"Bd3",
-"Nge7",
-"O-O",
-"Ng6",
-"Bxg6",
-"hxg6",
-"Nbd2",
-"Bd7",
-"Nb3",
-"Bb6",
-"a4"
-],
-"t": "하프 오픈 게임",
-"u": [
-68,
-4
-]
-},
-"71": {
-"f": "rnbqkbnr/pp3ppp/4p3/2ppP3/3P4/5N2/PPP2PPP/RNBQKB1R b KQkq - 1 4",
-"n": 7,
-"m": [
-"d8b6",
-"c2c3",
-"b8c6",
-"f1e2",
-"c5d4",
-"c3d4",
-"g8e7",
-"b1a3",
-"e7f5",
-"a3c2",
-"f8b4",
-"e1f1",
-"h7h5"
-],
-"s": [
-"Qb6",
-"c3",
-"Nc6",
-"Be2",
-"cxd4",
-"cxd4",
-"Nge7",
-"Na3",
-"Nf5",
-"Nc2",
-"Bb4+",
-"Kf1",
-"h5"
-],
-"t": "하프 오픈 게임",
-"u": [
-70,
-3
-]
-},
-"72": {
-"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
-"n": 0,
-"m": [
-"c2c4",
-"e7e5",
-"b1c3",
-"g8f6",
-"g1f3",
-"b8c6",
-"e2e3"
-],
-"s": [
-"c4",
-"e5",
-"Nc3",
-"Nf6",
-"Nf3",
-"Nc6",
-"e3"
-],
-"t": "하프 오픈 게임"
-},
-"73": {
-"f": "r1bqkb1r/pppp1ppp/2n2n2/4p3/2P5/2N1PN2/PP1P1PPP/R1BQKB1R b KQkq - 0 4",
-"n": 7,
-"m": [
-"d7d5",
-"c4d5",
-"f6d5",
-"f1b5"
-],
-"s": [
-"d5",
-"cxd5",
-"Nxd5",
-"Bb5"
-],
-"t": "하프 오픈 게임",
-"u": [
-72,
-7
-]
-},
-"74": {
-"f": "r1bqkb1r/pppp1ppp/2n2n2/4p3/2P5/2N1PN2/PP1P1PPP/R1BQKB1R b KQkq - 0 4",
-"n": 7,
-"m": [
-"d7d6"
-],
-"s": [
-"d6"
-],
-"t": "하프 오픈 게임",
-"u": [
-72,
-7
-]
-},
-"75": {
-"f": "r1bqkb1r/ppp2ppp/2np1n2/4p3/2P5/2N1PN2/PP1P1PPP/R1BQKB1R w KQkq - 0 5",
-"n": 8,
-"m": [
-"d2d4",
-"f8e7",
-"f1e2",
-"e8g8",
-"e1g1",
-"c8f5",
-"b2b3",
-"f8e8",
-"c1b2",
-"f6d7"
-],
-"s": [
-"d4",
-"Be7",
-"Be2",
-"O-O",
-"O-O",
-"Bf5",
-"b3",
-"Re8",
-"Bb2",
-"Nd7"
-],
-"t": "하프 오픈 게임",
-"u": [
-74,
-1
-]
-},
-"76": {
-"f": "r1bqkb1r/ppp2ppp/2np1n2/4p3/2PP4/2N1PN2/PP3PPP/R1BQKB1R b KQkq - 0 5",
-"n": 9,
-"m": [
-"e5d4",
-"f3d4"
-],
-"s": [
-"exd4",
-"Nxd4"
-],
-"t": "하프 오픈 게임",
-"u": [
-75,
-1
-]
-},
-"77": {
-"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
-"n": 0,
-"m": [
-"c2c4",
-"c7c5",
-"b1c3",
-"b8c6",
-"g1f3",
-"g8f6",
-"d2d4",
-"d7d5",
-"c1g5",
-"c5d4",
-"f3d4",
-"d8b6",
-"d4b5",
-"d5c4",
-"g5f6",
-"g7f6",
-"c3d5",
-"b6a5",
-"d1d2",
-"a5d2",
-"e1d2",
-"f8h6",
-"e2e3",
-"e8g8",
-"f1c4",
-"f8d8",
-"d2e2",
-"h6g7"
-],
-"s": [
-"c4",
-"c5",
-"Nc3",
-"Nc6",
-"Nf3",
-"Nf6",
-"d4",
-"d5",
-"Bg5",
-"cxd4",
-"Nxd4",
-"Qb6",
-"Ndb5",
-"dxc4",
-"Bxf6",
-"gxf6",
-"Nd5",
-"Qa5+",
-"Qd2",
-"Qxd2+",
-"Kxd2",
-"Bh6+",
-"e3",
-"O-O",
-"Bxc4",
-"Rd8",
-"Ke2",
-"Bg7"
-],
-"t": "하프 오픈 게임"
-},
-"78": {
-"f": "r1bqkb1r/pp2pppp/2n2n2/2pp4/2PP4/2N2N2/PP2PPPP/R1BQKB1R w KQkq - 0 5",
-"n": 8,
-"m": [
-"e2e3"
-],
-"s": [
-"e3"
-],
-"t": "하프 오픈 게임",
-"u": [
-77,
-8
-]
-},
-"79": {
-"f": "r1b1kb1r/pp2pppp/1qn2n2/3p2B1/2PN4/2N5/PP2PPPP/R2QKB1R w KQkq - 1 7",
-"n": 12,
-"m": [
-"g5e3",
-"e7e5"
-],
-"s": [
-"Be3",
-"e5"
-],
-"t": "하프 오픈 게임",
-"u": [
-77,
-12
-]
-},
-"80": {
-"f": "r1b1kb1r/pp3ppp/1qn2n2/3pp3/2PN4/2N1B3/PP2PPPP/R2QKB1R w KQkq - 0 8",
-"n": 14,
-"m": [
-"d4c6",
-"b6b2"
-],
-"s": [
-"Nxc6",
-"Qxb2"
-],
-"t": "하프 오픈 게임",
-"u": [
-79,
-2
-]
-},
-"81": {
-"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
-"n": 0,
-"m": [
-"d2d4",
-"d7d5",
-"c2c4",
-"d5c4",
-"g1f3",
-"e7e6",
-"e2e3",
-"g8f6",
-"f1c4",
-"a7a6",
-"a2a4",
-"c7c5",
-"e1g1",
-"b8c6",
-"b1c3",
-"f8e7",
-"d1e2",
-"e8g8",
-"f1d1",
-"c5d4",
-"e3d4",
-"c6b4"
-],
-"s": [
-"d4",
-"d5",
-"c4",
-"dxc4",
-"Nf3",
-"e6",
-"e3",
-"Nf6",
-"Bxc4",
-"a6",
-"a4",
-"c5",
-"O-O",
-"Nc6",
-"Nc3",
-"Be7",
-"Qe2",
-"O-O",
-"Rd1",
-"cxd4",
-"exd4",
-"Nb4"
-],
-"t": "클로즈드 오프닝"
-},
-"82": {
-"f": "rnbqkbnr/ppp1pppp/8/8/2pP4/8/PP2PPPP/RNBQKBNR w KQkq - 0 3",
-"n": 4,
-"m": [
-"e2e3",
-"e7e5",
-"f1c4",
-"e5d4",
-"e3d4",
-"f8d6"
-],
-"s": [
-"e3",
-"e5",
-"Bxc4",
-"exd4",
-"exd4",
-"Bd6"
-],
-"t": "클로즈드 오프닝",
-"u": [
-81,
-4
-]
-},
-"83": {
-"f": "rnbqkbnr/ppp1pppp/8/8/2pP4/5N2/PP2PPPP/RNBQKB1R b KQkq - 1 3",
-"n": 5,
-"m": [
-"b7b5",
-"a2a4",
-"c7c6",
-"a4b5",
-"c6b5",
-"b2b3"
-],
-"s": [
-"b5",
-"a4",
-"c6",
-"axb5",
-"cxb5",
-"b3"
-],
-"t": "클로즈드 오프닝",
-"u": [
-81,
-5
-]
-},
-"84": {
-"f": "rnbqkbnr/ppp1pppp/8/3p4/2PP4/8/PP2PPPP/RNBQKBNR b KQkq - 0 2",
-"n": 3,
-"m": [
-"e7e6",
-"g1f3",
-"c7c5",
-"c4d5",
-"e6d5",
-"b1c3",
-"b8c6",
-"g2g3",
-"g8f6",
-"f1g2",
-"f8e7",
-"e1g1",
-"e8g8",
-"c1g5",
-"c8e6",
-"d4c5",
-"e7c5",
-"a1c1",
-"c5e7",
-"f3d4",
-"c6d4",
-"d1d4",
-"d8a5",
-"b2b4",
-"a5a3",
-"d4d3",
-"a3b4",
-"g5f6",
-"e7f6",
-"c3d5",
-"e6d5",
-"g2d5",
-"a8d8"
-],
-"s": [
-"e6",
-"Nf3",
-"c5",
-"cxd5",
-"exd5",
-"Nc3",
-"Nc6",
-"g3",
-"Nf6",
-"Bg2",
-"Be7",
-"O-O",
-"O-O",
-"Bg5",
-"Be6",
-"dxc5",
-"Bxc5",
-"Rc1",
-"Be7",
-"Nd4",
-"Nxd4",
-"Qxd4",
-"Qa5",
-"b4",
-"Qa3",
-"Qd3",
-"Qxb4",
-"Bxf6",
-"Bxf6",
-"Nxd5",
-"Bxd5",
-"Bxd5",
-"Rad8"
-],
-"t": "클로즈드 오프닝",
-"u": [
-81,
-3
-]
-},
-"85": {
-"f": "r1bqkbnr/pp3ppp/2n5/2pp4/3P4/2N2N2/PP2PPPP/R1BQKB1R w KQkq - 2 6",
-"n": 10,
-"m": [
-"c1g5",
-"f8e7",
-"g5e7",
-"g8e7",
-"e2e3",
-"d8b6",
-"d1d2",
-"c5d4",
-"e3d4"
-],
-"s": [
-"Bg5",
-"Be7",
-"Bxe7",
-"Ngxe7",
-"e3",
-"Qb6",
-"Qd2",
-"cxd4",
-"exd4"
-],
-"t": "클로즈드 오프닝",
-"u": [
-84,
-7
-]
-},
-"86": {
-"f": "r1bqk2r/pp2nppp/2n5/2pp4/3P4/2N2N2/PP2PPPP/R2QKB1R w KQkq - 0 8",
-"n": 14,
-"m": [
-"d4c5",
-"d5d4"
-],
-"s": [
-"dxc5",
-"d4"
-],
-"t": "클로즈드 오프닝",
-"u": [
-85,
-4
-]
-},
-"87": {
-"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
-"n": 0,
-"m": [
-"d2d4",
-"d7d5",
-"c2c4",
-"e7e6",
-"g1f3",
-"g8f6",
-"b1c3",
-"b8d7",
-"c1g5",
-"f8e7",
-"e2e3",
-"e8g8",
-"a1c1",
-"f8e8",
-"d1c2",
-"c7c6",
-"f1d3",
-"d5c4",
-"d3c4",
-"f6d5",
-"c3e4",
-"d7f8"
-],
-"s": [
-"d4",
-"d5",
-"c4",
-"e6",
-"Nf3",
-"Nf6",
-"Nc3",
-"Nbd7",
-"Bg5",
-"Be7",
-"e3",
-"O-O",
-"Rc1",
-"Re8",
-"Qc2",
-"c6",
-"Bd3",
-"dxc4",
-"Bxc4",
-"Nd5",
-"Ne4",
-"Nf8"
-],
-"t": "클로즈드 오프닝"
-},
-"88": {
-"f": "r1bqkb1r/pppn1ppp/4pn2/3p2B1/2PP4/2N2N2/PP2PPPP/R2QKB1R b KQkq - 5 5",
-"n": 9,
-"m": [
-"c7c6",
-"e2e3",
-"d8a5",
-"f3d2",
-"f8b4",
-"d1c2",
-"e8g8",
-"f1e2",
-"d5c4",
-"g5f6",
-"d7f6",
-"d2c4",
-"a5c7"
-],
-"s": [
-"c6",
-"e3",
-"Qa5",
-"Nd2",
-"Bb4",
-"Qc2",
-"O-O",
-"Be2",
-"dxc4",
-"Bxf6",
-"Nxf6",
-"Nxc4",
-"Qc7"
-],
-"t": "클로즈드 오프닝",
-"u": [
-87,
-9
-]
-},
-"89": {
-"f": "r1bqr1k1/pp1nbppp/2p1p3/3n2B1/2BP4/2N1PN2/PPQ2PPP/2R1K2R w K - 1 11",
-"n": 20,
-"m": [
-"g5e7",
-"d8e7"
-],
-"s": [
-"Bxe7",
-"Qxe7"
-],
-"t": "클로즈드 오프닝",
-"u": [
-87,
-20
-]
-},
-"90": {
-"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
-"n": 0,
-"m": [
-"d2d4",
-"d7d5",
-"c2c4",
-"c7c6",
-"g1f3",
-"g8f6",
-"b1c3",
-"d5c4",
-"e2e3",
-"b7b5",
-"a2a4",
-"b5b4",
-"c3a2",
-"e7e6",
-"f1c4",
-"f8e7",
-"e1g1",
-"e8g8",
-"d1e2",
-"b8d7",
-"f1d1",
-"c6c5",
-"b2b3",
-"d8b6",
-"c1b2",
-"c8b7",
-"a2c1",
-"f8d8",
-"c1d3"
-],
-"s": [
-"d4",
-"d5",
-"c4",
-"c6",
-"Nf3",
-"Nf6",
-"Nc3",
-"dxc4",
-"e3",
-"b5",
-"a4",
-"b4",
-"Na2",
-"e6",
-"Bxc4",
-"Be7",
-"O-O",
-"O-O",
-"Qe2",
-"Nbd7",
-"Rd1",
-"c5",
-"b3",
-"Qb6",
-"Bb2",
-"Bb7",
-"Nc1",
-"Rfd8",
-"Nd3"
-],
-"t": "클로즈드 오프닝"
-},
-"91": {
-"f": "rnbqkb1r/pp2pppp/2p2n2/8/2pP4/2N2N2/PP2PPPP/R1BQKB1R w KQkq - 0 5",
-"n": 8,
-"m": [
-"a2a4",
-"c8f5",
-"e2e3",
-"b8a6",
-"f1c4",
-"a6b4"
-],
-"s": [
-"a4",
-"Bf5",
-"e3",
-"Na6",
-"Bxc4",
-"Nb4"
-],
-"t": "클로즈드 오프닝",
-"u": [
-90,
-8
-]
-},
-"92": {
-"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
-"n": 0,
-"m": [
-"d2d4",
-"g8f6",
-"g1f3",
-"g7g6",
-"c2c4",
-"f8g7",
-"b1c3",
-"e8g8",
-"e2e3",
-"d7d6",
-"f1d3",
-"b8d7",
-"e1g1",
-"e7e5",
-"d1c2",
-"f8e8",
-"c1d2"
-],
-"s": [
-"d4",
-"Nf6",
-"Nf3",
-"g6",
-"c4",
-"Bg7",
-"Nc3",
-"O-O",
-"e3",
-"d6",
-"Bd3",
-"Nbd7",
-"O-O",
-"e5",
-"Qc2",
-"Re8",
-"Bd2"
-],
-"t": "클로즈드 오프닝"
-},
-"93": {
-"f": "rnbqkbnr/ppp1pppp/8/3p4/3P4/8/PPP1PPPP/RNBQKBNR w KQkq - 0 2",
-"n": 2,
-"m": [
-"c1f4",
-"g8f6",
-"e2e3",
-"c7c5",
-"g1f3",
-"b8c6",
-"f1d3",
-"e7e6",
-"e1g1",
-"f8e7",
-"c2c3",
-"d8b6",
-"d1c2"
-],
-"s": [
-"Bf4",
-"Nf6",
-"e3",
-"c5",
-"Nf3",
-"Nc6",
-"Bd3",
-"e6",
-"O-O",
-"Be7",
-"c3",
-"Qb6",
-"Qc2"
-],
-"t": "클로즈드 오프닝",
-"u": [
-90,
-2
-]
-},
-"94": {
-"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
-"n": 0,
-"m": [
-"g1f3",
-"d7d5",
-"c2c4",
-"e7e6",
-"b2b3",
-"g8f6",
-"c1b2",
-"c7c5",
-"g2g3",
-"b8c6",
-"f1g2",
-"a7a5",
-"c4d5"
-],
-"s": [
-"Nf3",
-"d5",
-"c4",
-"e6",
-"b3",
-"Nf6",
-"Bb2",
-"c5",
-"g3",
-"Nc6",
-"Bg2",
-"a5",
-"cxd5"
-],
-"t": "클로즈드 오프닝"
-},
-"95": {
-"f": "rnbqkbnr/ppp1pppp/8/3p4/2P5/5N2/PP1PPPPP/RNBQKB1R b KQkq - 0 2",
-"n": 3,
-"m": [
-"c7c6",
-"g2g3",
-"g8f6",
-"f1g2",
-"c8f5",
-"e1g1",
-"e7e6",
-"d2d3",
-"b8d7",
-"b2b3",
-"f8d6",
-"c1b2",
-"e8g8",
-"b1d2",
-"e6e5"
-],
-"s": [
-"c6",
-"g3",
-"Nf6",
-"Bg2",
-"Bf5",
-"O-O",
-"e6",
-"d3",
-"Nbd7",
-"b3",
-"Bd6",
-"Bb2",
-"O-O",
-"Nbd2",
-"e5"
-],
-"t": "클로즈드 오프닝",
-"u": [
-94,
-3
-]
-},
-"96": {
-"f": "rnbqkbnr/pp2pppp/2p5/3p4/2P5/5N2/PP1PPPPP/RNBQKB1R w KQkq - 0 3",
-"n": 4,
-"m": [
-"d2d4"
-],
-"s": [
-"d4"
-],
-"t": "클로즈드 오프닝",
-"u": [
-95,
-1
-]
-}
+"1": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "f1b5", "a7a6", "b5a4", "g8f6", "e1g1", "f8e7", "f1e1", "b7b5", "a4b3", "d7d6", "c2c3", "c6a5", "b3c2", "c7c5", "d2d4", "d8c7", "b1d2", "a5c6", "d4d5", "c6d8", "d2f1", "e8g8", "h2h3", "f6e8", "g2g4", "f7f6", "f1g3", "d8f7"], "s": ["e4", "e5", "Nf3", "Nc6", "Bb5", "a6", "Ba4", "Nf6", "O-O", "Be7", "Re1", "b5", "Bb3", "d6", "c3", "Na5", "Bc2", "c5", "d4", "Qc7", "Nbd2", "Nc6", "d5", "Nd8", "Nf1", "O-O", "h3", "Ne8", "g4", "f6", "Ng3", "Nf7"], "t": "비숍을 먼저 전개하면"},
+"2": {"f": "r1b1k2r/2q1bppp/p1np1n2/1pp1p3/3PP3/2P2N2/PPBN1PPP/R1BQR1K1 w kq - 3 12", "n": 22, "m": ["d2f1", "c5d4", "c3d4", "c8g4", "d4d5", "c6d4", "c2d3", "f6h5", "f1g3", "h5f4", "d3f1", "g7g5", "c1e3"], "s": ["Nf1", "cxd4", "cxd4", "Bg4", "d5", "Nd4", "Bd3", "Nh5", "Ng3", "Nf4", "Bf1", "g5", "Be3"], "t": "중앙을 교환하면", "u": [1, 22]},
+"3": {"f": "r1bqk2r/2p1bppp/p1np1n2/1p2p3/4P3/1BP2N2/PP1P1PPP/RNBQR1K1 b kq - 0 8", "n": 15, "m": ["e8g8", "d2d4", "c8g4"], "s": ["O-O", "d4", "Bg4"], "t": "단순한 방어", "u": [1, 15]},
+"4": {"f": "r2q1rk1/2p1bppp/p1np1n2/1p2p3/3PP1b1/1BP2N2/PP3PPP/RNBQR1K1 w - - 1 10", "n": 18, "m": ["c1e3", "f8e8", "b1d2", "d6d5"], "s": ["Be3", "Re8", "Nbd2", "d5"], "t": "루이 로페즈 (이어짐)", "u": [3, 3]},
+"5": {"f": "r2q1rk1/2p1bppp/p1np1n2/1p2p3/3PP1b1/1BP2N2/PP3PPP/RNBQR1K1 w - - 1 10", "n": 18, "m": ["c1g5"], "s": ["Bg5"], "t": "백이 핀을 걸면", "u": [3, 3]},
+"6": {"f": "r2q1rk1/2p1bppp/p1np1n2/1p2p3/3PP1b1/1BP2N2/PP3PPP/RNBQR1K1 w - - 1 10", "n": 18, "m": ["a2a4"], "s": ["a4"], "t": "퀸사이드에 손을 대면", "u": [3, 3]},
+"7": {"f": "r1bqkbnr/1ppp1ppp/p1n5/1B2p3/4P3/5N2/PPPP1PPP/RNBQK2R w KQkq - 0 4", "n": 6, "m": ["b5c6", "d7c6", "d2d4", "e5d4", "d1d4", "d8d4", "f3d4", "f8d6", "b1c3", "c8d7", "c1e3", "e8c8", "e1c1"], "s": ["Bxc6", "dxc6", "d4", "exd4", "Qxd4", "Qxd4", "Nxd4", "Bd6", "Nc3", "Bd7", "Be3", "O-O-O", "O-O-O"], "t": "루이 로페스 교환 변형", "u": [1, 6]},
+"8": {"f": "r1bqkbnr/1pp2ppp/p1p5/4p3/4P3/5N2/PPPP1PPP/RNBQK2R w KQkq - 0 5", "n": 8, "m": ["b1c3", "f7f6"], "s": ["Nc3", "f6"], "t": "베른슈타인의 제안", "u": [7, 2]},
+"9": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "b8c6", "d2d4", "d7d5", "b1c3", "d5e4", "d4d5", "c6b8", "c3e4", "e7e6", "f1c4", "g8f6", "c1g5", "f8e7", "g5f6", "e7f6", "d5e6", "c8e6", "d1d8", "f6d8", "c4e6", "f7e6"], "s": ["e4", "Nc6", "d4", "d5", "Nc3", "dxe4", "d5", "Nb8", "Nxe4", "e6", "Bc4", "Nf6", "Bg5", "Be7", "Bxf6", "Bxf6", "dxe6", "Bxe6", "Qxd8+", "Bxd8", "Bxe6", "fxe6"], "t": "님조비치 오프닝"},
+"10": {"f": "r1bqkbnr/ppp1pppp/2n5/3p4/3PP3/8/PPP2PPP/RNBQKBNR w KQkq - 0 3", "n": 4, "m": ["e4e5", "c8f5", "c1e3", "e7e6", "f1d3", "g8e7", "g1e2"], "s": ["e5", "Bf5", "Be3", "e6", "Bd3", "Nge7", "Ne2"], "t": "백이 중앙을 닫으면", "u": [9, 4]},
+"11": {"f": "rnbqkbnr/ppp1pppp/8/3P4/4N3/8/PPP2PPP/R1BQKBNR b KQkq - 0 5", "n": 9, "m": ["e7e5"], "s": ["e5"], "t": "흑의 다른 전진", "u": [9, 9]},
+"12": {"f": "rnbqkbnr/ppp2ppp/4p3/3P4/2B1N3/8/PPP2PPP/R1BQK1NR b KQkq - 1 6", "n": 11, "m": ["f8e7", "d5e6"], "s": ["Be7", "dxe6"], "t": "비숍을 먼저 내면", "u": [9, 11]},
+"13": {"f": "rnbqkbnr/ppp2ppp/4p3/3P4/2B1N3/8/PPP2PPP/R1BQK1NR b KQkq - 1 6", "n": 11, "m": ["d8e7", "d1e2"], "s": ["Qe7", "Qe2"], "t": "퀸을 내면", "u": [9, 11]},
+"14": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "g7g6"], "s": ["e4", "g6"], "t": "하프 오픈 게임"},
+"15": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "b7b6"], "s": ["e4", "b6"], "t": "하프 오픈 게임"},
+"16": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "g7g6", "d2d4", "f8g7", "g1f3", "d7d6", "b1c3", "b8d7", "c1e3", "g8f6", "h2h3", "e8g8", "d1d2", "e7e5", "f1d3", "e5d4", "e3d4", "f8e8", "e1c1"], "s": ["e4", "g6", "d4", "Bg7", "Nf3", "d6", "Nc3", "Nd7", "Be3", "Ngf6", "h3", "O-O", "Qd2", "e5", "Bd3", "exd4", "Bxd4", "Re8", "O-O-O"], "t": "킹사이드 피앙케토"},
+"17": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "b7b6", "d2d4", "c8b7", "b1c3", "g8f6", "f1d3", "e7e6", "g1f3", "c7c5", "e1g1", "c5c4", "d3c4", "f6e4", "c3e4", "b7e4", "f1e1", "e4b7", "d4d5"], "s": ["e4", "b6", "d4", "Bb7", "Nc3", "Nf6", "Bd3", "e6", "Nf3", "c5", "O-O", "c4", "Bxc4", "Nxe4", "Nxe4", "Bxe4", "Re1", "Bb7", "d5"], "t": "퀸사이드 피앙케토"},
+"18": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "g8f6", "e4e5", "f6d5", "c2c4", "d5b6", "d2d4", "d7d6", "f2f4", "d6e5", "f4e5", "b8c6", "c1e3", "c8f5", "b1c3", "e7e6", "g1f3", "d8d7", "f1e2", "e8c8", "d1d2", "f7f6", "e5f6", "g7f6", "e1g1"], "s": ["e4", "Nf6", "e5", "Nd5", "c4", "Nb6", "d4", "d6", "f4", "dxe5", "fxe5", "Nc6", "Be3", "Bf5", "Nc3", "e6", "Nf3", "Qd7", "Be2", "O-O-O", "Qd2", "f6", "exf6", "gxf6", "O-O"], "t": "알레힌 오프닝"},
+"19": {"f": "rnbqkb1r/ppp1pppp/1n6/4P3/2PP4/8/PP4PP/RNBQKBNR b KQkq - 0 6", "n": 11, "m": ["c7c5", "d4d5"], "s": ["c5", "d5"], "t": "c폰의 반격", "u": [18, 11]},
+"20": {"f": "rnbqkb1r/ppp1pppp/1n6/4p3/2PP1P2/8/PP4PP/RNBQKBNR w KQkq - 0 6", "n": 10, "m": ["d4d5", "e7e6", "b1c3"], "s": ["d5", "e6", "Nc3"], "t": "하프 오픈 게임", "u": [18, 10]},
+"21": {"f": "r1bqkb1r/ppp1pppp/1nn5/4P3/2PP4/8/PP4PP/RNBQKBNR w KQkq - 1 7", "n": 12, "m": ["g1f3", "c8g4", "e5e6", "f7e6"], "s": ["Nf3", "Bg4", "e6", "fxe6"], "t": "나이트를 먼저 내면", "u": [18, 12]},
+"22": {"f": "r2qkb1r/ppp2ppp/1nn1p3/4Pb2/2PP4/2N1BN2/PP4PP/R2QKB1R b KQkq - 1 9", "n": 17, "m": ["c6b4", "a1c1", "c7c5", "f1e2"], "s": ["Nb4", "Rc1", "c5", "Be2"], "t": "병력이 모자란 공격", "u": [18, 17]},
+"23": {"f": "2kr1b1r/pppq1ppp/1nn1p3/4Pb2/2PP4/2N1BN2/PP1QB1PP/R3K2R b KQ - 5 11", "n": 21, "m": ["f8e7", "a1d1"], "s": ["Be7", "Rd1"], "t": "흑이 비숍부터 내면", "u": [18, 21]},
+"24": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["f2f4", "e7e5", "f4e5", "d7d6", "e5d6", "f8d6", "g1f3", "g7g5", "d2d4", "g5g4", "f3e5", "d6e5", "d4e5", "d8d1", "e1d1", "b8c6", "b1c3", "c8e6", "c1g5", "c6e5", "c3b5", "e8d7", "d1e1", "e6c4", "a1d1", "d7c6", "b5d4", "c6b6", "e2e3", "f7f6", "g5h4", "a8f8"], "s": ["f4", "e5", "fxe5", "d6", "exd6", "Bxd6", "Nf3", "g5", "d4", "g4", "Ne5", "Bxe5", "dxe5", "Qxd1+", "Kxd1", "Nc6", "Nc3", "Be6", "Bg5", "Nxe5", "Nb5", "Kd7", "Ke1", "Bc4", "Rd1+", "Kc6", "Nd4+", "Kb6", "e3", "f6", "Bh4", "Rf8"], "t": "프롬 갬빗"},
+"25": {"f": "rnbqkbnr/pppp1ppp/8/4p3/5P2/8/PPPPP1PP/RNBQKBNR w KQkq - 0 2", "n": 2, "m": ["d2d3"], "s": ["d3"], "t": "하프 오픈 게임", "u": [24, 2]},
+"26": {"f": "rnbqkbnr/pppp1ppp/8/4p3/5P2/8/PPPPP1PP/RNBQKBNR w KQkq - 0 2", "n": 2, "m": ["e2e4"], "s": ["e4"], "t": "하프 오픈 게임", "u": [24, 2]},
+"27": {"f": "rnbqk1nr/ppp2ppp/3b4/8/8/5N2/PPPPP1PP/RNBQKB1R b KQkq - 1 4", "n": 7, "m": ["g8h6", "d2d4", "h6g4", "d1d3", "g4h2", "d3e4"], "s": ["Nh6", "d4", "Ng4", "Qd3", "Nxh2", "Qe4+"], "t": "립케의 대응", "u": [24, 7]},
+"28": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["f2f4", "d7d5"], "s": ["f4", "d5"], "t": "버드 오프닝에 대한 응수"},
+"29": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "c7c6", "d2d4", "d7d5"], "s": ["e4", "c6", "d4", "d5"], "t": "하프 오픈 게임"},
+"30": {"f": "rnbqkbnr/pp2pppp/2p5/3p4/3PP3/8/PPP2PPP/RNBQKBNR w KQkq - 0 3", "n": 4, "m": ["e4e5"], "s": ["e5"], "t": "하프 오픈 게임", "u": [29, 4]},
+"31": {"f": "rnbqkbnr/pp2pppp/2p5/3p4/3PP3/8/PPP2PPP/RNBQKBNR w KQkq - 0 3", "n": 4, "m": ["e4d5", "d8d5"], "s": ["exd5", "Qxd5"], "t": "하프 오픈 게임", "u": [29, 4]},
+"32": {"f": "rnbqkbnr/pp2pppp/2p5/3p4/3PP3/8/PPP2PPP/RNBQKBNR w KQkq - 0 3", "n": 4, "m": ["b1c3"], "s": ["Nc3"], "t": "하프 오픈 게임", "u": [29, 4]},
+"33": {"f": "rnbqkbnr/pp2pppp/2p5/3p4/3PP3/8/PPP2PPP/RNBQKBNR w KQkq - 0 3", "n": 4, "m": ["f2f3", "d5e4", "f3e4", "e7e5", "g1f3", "e5d4", "f1c4"], "s": ["f3", "dxe4", "fxe4", "e5", "Nf3", "exd4", "Bc4"], "t": "하프 오픈 게임", "u": [29, 4]},
+"34": {"f": "rnbqkbnr/pp2pppp/2p5/3P4/3P4/8/PPP2PPP/RNBQKBNR b KQkq - 0 3", "n": 5, "m": ["c6d5", "c2c3", "b8c6", "f1d3", "g8f6", "f2f4", "c8g4", "g1f3", "e7e6", "e1g1", "f8d6", "d1b3", "d8c7", "f3e5", "g4f5"], "s": ["cxd5", "c3", "Nc6", "Bd3", "Nf6", "f4", "Bg4", "Nf3", "e6", "O-O", "Bd6", "Qb3", "Qc7", "Ne5", "Bf5"], "t": "하프 오픈 게임", "u": [31, 1]},
+"35": {"f": "r1bqkb1r/pp2pppp/2n2n2/3p4/3P4/2PB4/PP3PPP/RNBQK1NR w KQkq - 3 6", "n": 10, "m": ["g1f3", "c8g4", "b1d2", "e7e6", "e1g1", "f8d6", "f1e1", "e8g8", "d2f1"], "s": ["Nf3", "Bg4", "Nbd2", "e6", "O-O", "Bd6", "Re1", "O-O", "Nf1"], "t": "하프 오픈 게임", "u": [34, 5]},
+"36": {"f": "rnbqkbnr/pp2pppp/2p5/3p4/3PP3/5P2/PPP3PP/RNBQKBNR b KQkq - 0 3", "n": 5, "m": ["e7e6", "b1c3", "c6c5", "e4d5", "e6d5", "d4c5", "d5d4", "c3e4", "f7f5", "e4d6", "f8d6", "c5d6", "d8d6"], "s": ["e6", "Nc3", "c5", "exd5", "exd5", "dxc5", "d4", "Ne4", "f5", "Nd6+", "Bxd6", "cxd6", "Qxd6"], "t": "하프 오픈 게임", "u": [33, 1]},
+"37": {"f": "rnbqkbnr/pp3ppp/8/2P5/3pN3/5P2/PPP3PP/R1BQKBNR b KQkq - 1 7", "n": 13, "m": ["f8c5", "e4c5", "d8a5", "c2c3"], "s": ["Bxc5", "Nxc5", "Qa5+", "c3"], "t": "하프 오픈 게임", "u": [36, 8]},
+"38": {"f": "rnbqkbnr/pp2pppp/2p5/3p4/3PP3/2N5/PPP2PPP/R1BQKBNR b KQkq - 1 3", "n": 5, "m": ["d5e4", "c3e4", "g8f6", "e4f6", "e7f6", "f1c4", "f8d6", "d1e2", "d6e7", "g1f3", "e8g8", "e1g1", "f8e8", "f1e1", "b8d7", "c2c3", "d7b6", "c4b3", "c8g4", "c1d2"], "s": ["dxe4", "Nxe4", "Nf6", "Nxf6+", "exf6", "Bc4", "Bd6", "Qe2+", "Be7", "Nf3", "O-O", "O-O", "Re8", "Re1", "Nd7", "c3", "Nb6", "Bb3", "Bg4", "Bd2"], "t": "하프 오픈 게임", "u": [32, 1]},
+"40": {"f": "rnbqkb1r/pp2pppp/2p2n2/8/3PN3/8/PPP2PPP/R1BQKBNR w KQkq - 1 5", "n": 8, "m": ["e4g3", "e7e5"], "s": ["Ng3", "e5"], "t": "하프 오픈 게임", "u": [38, 3]},
+"41": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "d7d5", "e4d5", "d8d5", "b1c3", "d5a5", "d2d4", "e7e5", "g1f3", "c8g4", "d4e5", "b8c6", "f1e2", "f8b4", "e1g1", "g8e7"], "s": ["e4", "d5", "exd5", "Qxd5", "Nc3", "Qa5", "d4", "e5", "Nf3", "Bg4", "dxe5", "Nc6", "Be2", "Bb4", "O-O", "Nge7"], "t": "하프 오픈 게임"},
+"42": {"f": "rnb1kbnr/ppp1pppp/8/q7/8/2N5/PPPP1PPP/R1BQKBNR w KQkq - 2 4", "n": 6, "m": ["g1f3", "b8c6", "f1e2", "c8g4", "h2h3", "g4h5", "e1g1", "g8f6", "d2d3", "e7e6", "c1d2"], "s": ["Nf3", "Nc6", "Be2", "Bg4", "h3", "Bh5", "O-O", "Nf6", "d3", "e6", "Bd2"], "t": "하프 오픈 게임", "u": [41, 6]},
+"43": {"f": "rnbqkbnr/ppp1pppp/8/3P4/8/8/PPPP1PPP/RNBQKBNR b KQkq - 0 2", "n": 3, "m": ["g8f6", "d2d4", "d8d5", "b1c3", "d5a5", "g1f3", "c8g4", "h2h3", "g4h5", "g2g4", "h5g6", "f3e5", "f6e4", "f1g2", "e4c3", "d1d2"], "s": ["Nf6", "d4", "Qxd5", "Nc3", "Qa5", "Nf3", "Bg4", "h3", "Bh5", "g4", "Bg6", "Ne5", "Ne4", "Bg2", "Nxc3", "Qd2"], "t": "하프 오픈 게임", "u": [41, 3]},
+"44": {"f": "rnb1kb1r/ppp1pppp/5n2/q7/3P4/2N2N2/PPP2PPP/R1BQKB1R b KQkq - 3 5", "n": 9, "m": ["e7e5"], "s": ["e5"], "t": "하프 오픈 게임", "u": [43, 6]},
+"45": {"f": "rn2kb1r/ppp1pppp/5nb1/q3N3/3P2P1/2N4P/PPP2P2/R1BQKB1R b KQkq - 2 8", "n": 15, "m": ["b8d7", "e5c4", "a5a6", "d4d5"], "s": ["Nbd7", "Nc4", "Qa6", "d5"], "t": "하프 오픈 게임", "u": [43, 12]},
+"46": {"f": "rnbqkb1r/ppp1pppp/5n2/3P4/3P4/8/PPP2PPP/RNBQKBNR b KQkq - 0 3", "n": 5, "m": ["f6d5", "c2c4", "d5f6", "g1f3"], "s": ["Nxd5", "c4", "Nf6", "Nf3"], "t": "하프 오픈 게임", "u": [43, 2]},
+"47": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "c7c5", "g1f3", "e7e6", "d2d4", "c5d4", "f3d4", "g8f6", "b1c3", "b8c6", "d4c6", "b7c6", "e4e5", "f6d5", "c3e4", "d8c7", "f2f4", "f7f5", "e5f6", "d5f6", "e4f6", "g7f6", "d1h5", "e8d8", "c1e3", "d7d5", "e1c1", "c7g7", "f1c4", "c8d7"], "s": ["e4", "c5", "Nf3", "e6", "d4", "cxd4", "Nxd4", "Nf6", "Nc3", "Nc6", "Nxc6", "bxc6", "e5", "Nd5", "Ne4", "Qc7", "f4", "f5", "exf6", "Nxf6", "Nxf6+", "gxf6", "Qh5+", "Kd8", "Be3", "d5", "O-O-O", "Qg7", "Bc4", "Bd7"], "t": "하프 오픈 게임"},
+"48": {"f": "r1bk1b1r/p1qp3p/2p1pp2/7Q/5P2/8/PPP3PP/R1B1KB1R w KQ - 2 13", "n": 24, "m": ["c1d2", "d7d5", "e1c1"], "s": ["Bd2", "d5", "O-O-O"], "t": "하프 오픈 게임", "u": [47, 24]},
+"49": {"f": "rnbqkb1r/pp1p1ppp/4pn2/8/3NP3/2N5/PPP2PPP/R1BQKB1R b KQkq - 2 5", "n": 9, "m": ["f8b4", "f1d3", "d7d5", "e4e5", "f6d7", "d1g4"], "s": ["Bb4", "Bd3", "d5", "e5", "Nfd7", "Qg4"], "t": "하프 오픈 게임", "u": [47, 9]},
+"50": {"f": "rnbqk2r/pp1p1ppp/4pn2/8/1b1NP3/2NB4/PPP2PPP/R1BQK2R b KQkq - 4 6", "n": 11, "m": ["b8c6", "d4c6", "b7c6", "e4e5", "f6d5", "d1g4", "g7g6", "e1g1"], "s": ["Nc6", "Nxc6", "bxc6", "e5", "Nd5", "Qg4", "g6", "O-O"], "t": "하프 오픈 게임", "u": [49, 2]},
+"51": {"f": "rnbqkb1r/pp1p1ppp/4pn2/8/3NP3/2N5/PPP2PPP/R1BQKB1R b KQkq - 2 5", "n": 9, "m": ["d7d6", "f1e2", "f8e7", "e1g1", "e8g8", "c1e3", "b8c6", "f2f4", "d8c7", "d1e1", "a7a6", "e2f3", "c6a5", "a1d1", "a5c4", "e3c1"], "s": ["d6", "Be2", "Be7", "O-O", "O-O", "Be3", "Nc6", "f4", "Qc7", "Qe1", "a6", "Bf3", "Na5", "Rd1", "Nc4", "Bc1"], "t": "하프 오픈 게임", "u": [47, 9]},
+"52": {"f": "rnbqkbnr/pp1ppppp/8/2p5/4P3/5N2/PPPP1PPP/RNBQKB1R b KQkq - 1 2", "n": 3, "m": ["b8c6", "d2d4", "c5d4", "f3d4", "g8f6", "b1c3", "d7d6", "f1e2", "g7g6", "e1g1", "f8g7", "c1e3", "e8g8", "g1h1"], "s": ["Nc6", "d4", "cxd4", "Nxd4", "Nf6", "Nc3", "d6", "Be2", "g6", "O-O", "Bg7", "Be3", "O-O", "Kh1"], "t": "하프 오픈 게임", "u": [47, 3]},
+"53": {"f": "r1bqk2r/pp2ppbp/2np1np1/8/3NP3/2N1B3/PPP1BPPP/R2Q1RK1 b kq - 3 8", "n": 15, "m": ["d6d5"], "s": ["d5"], "t": "하프 오픈 게임", "u": [52, 12]},
+"54": {"f": "r1bq1rk1/pp2ppbp/2np1np1/8/3NP3/2N1B3/PPP1BPPP/R2Q1R1K b - - 5 9", "n": 17, "m": ["d6d5", "d4c6", "b7c6", "e4e5"], "s": ["d5", "Nxc6", "bxc6", "e5"], "t": "하프 오픈 게임", "u": [52, 14]},
+"55": {"f": "r1bq1rk1/pp2ppbp/2np1np1/8/3NP3/2N1B3/PPP1BPPP/R2Q1R1K b - - 5 9", "n": 17, "m": ["f6g4", "e2g4", "c8g4", "d1g4", "c6d4", "g4d1"], "s": ["Ng4", "Bxg4", "Bxg4", "Qxg4", "Nxd4", "Qd1"], "t": "하프 오픈 게임", "u": [52, 14]},
+"56": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "c7c5", "b2b4", "c5b4", "a2a3", "d7d5", "e4d5", "d8d5", "c1b2", "e7e5"], "s": ["e4", "c5", "b4", "cxb4", "a3", "d5", "exd5", "Qxd5", "Bb2", "e5"], "t": "하프 오픈 게임"},
+"57": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e6", "d2d4", "d7d5", "b1c3", "g8f6", "c1g5", "f8e7", "e4e5", "f6d7", "h2h4", "e8g8", "f1d3", "f8e8", "d1h5", "d7f8", "h1h3", "c7c5", "h3f3", "f8g6", "g1h3", "b8d7", "g5e7", "e8e7", "h3g5", "d7f8", "g5h7", "f8h7", "f3f7"], "s": ["e4", "e6", "d4", "d5", "Nc3", "Nf6", "Bg5", "Be7", "e5", "Nfd7", "h4", "O-O", "Bd3", "Re8", "Qh5", "Nf8", "Rh3", "c5", "Rf3", "Ng6", "Nh3", "Nd7", "Bxe7", "Rxe7", "Ng5", "Ndf8", "Nxh7", "Nxh7", "Rxf7"], "t": "하프 오픈 게임"},
+"58": {"f": "rnbqkbnr/ppp2ppp/4p3/3p4/3PP3/8/PPP2PPP/RNBQKBNR w KQkq - 0 3", "n": 4, "m": ["e4d5", "e6d5", "g1f3", "g8f6", "f1d3", "f8d6", "e1g1", "e8g8", "c1g5", "c8g4", "c2c3", "b8d7", "b1d2", "c7c6", "f1e1", "d8c7", "d1c2", "f8e8"], "s": ["exd5", "exd5", "Nf3", "Nf6", "Bd3", "Bd6", "O-O", "O-O", "Bg5", "Bg4", "c3", "Nbd7", "Nbd2", "c6", "Re1", "Qc7", "Qc2", "Rfe8"], "t": "하프 오픈 게임", "u": [57, 4]},
+"60": {"f": "rnbqkb1r/ppp2ppp/4pn2/3p4/3PP3/2N5/PPP2PPP/R1BQKBNR w KQkq - 2 4", "n": 6, "m": ["f1d3", "c7c5", "g1f3", "c5d4", "f3d4", "e6e5", "d4f3", "d5d4"], "s": ["Bd3", "c5", "Nf3", "cxd4", "Nxd4", "e5", "Nf3", "d4"], "t": "하프 오픈 게임", "u": [57, 6]},
+"61": {"f": "rnbqk2r/pppnbppp/4p3/3pP1B1/3P3P/2N5/PPP2PP1/R2QKBNR b KQkq - 0 6", "n": 11, "m": ["e7g5", "h4g5", "d8g5", "g1h3", "g5h6", "g2g3", "a7a6", "f2f4"], "s": ["Bxg5", "hxg5", "Qxg5", "Nh3", "Qh6", "g3", "a6", "f4"], "t": "하프 오픈 게임", "u": [57, 11]},
+"62": {"f": "rnbqk2r/pppnbppp/4p3/3pP1B1/3P3P/2N5/PPP2PP1/R2QKBNR b KQkq - 0 6", "n": 11, "m": ["c7c5", "c3b5", "c5d4", "b5d6", "e8f8", "d1h5"], "s": ["c5", "Nb5", "cxd4", "Nd6+", "Kf8", "Qh5"], "t": "하프 오픈 게임", "u": [57, 11]},
+"63": {"f": "rnbqk2r/pp1nbppp/4p3/1NppP1B1/3P3P/8/PPP2PP1/R2QKBNR b KQkq - 1 7", "n": 13, "m": ["f7f6", "f1d3"], "s": ["f6", "Bd3"], "t": "하프 오픈 게임", "u": [62, 2]},
+"64": {"f": "rnbqrnk1/pp2bppp/4p3/2ppP1BQ/3P3P/2NB3R/PPP2PP1/R3K1N1 w Q - 0 10", "n": 18, "m": ["h3g3", "b8c6"], "s": ["Rg3", "Nc6"], "t": "하프 오픈 게임", "u": [57, 18]},
+"65": {"f": "r1bq2k1/pp2rRpn/4p1n1/2ppP2Q/3P3P/2NB4/PPP2PP1/R3K3 b Q - 0 15", "n": 29, "m": ["g6f8"], "s": ["Ngf8"], "t": "하프 오픈 게임", "u": [57, 29]},
+"66": {"f": "r1bq2k1/pp2rRpn/4p1n1/2ppP2Q/3P3P/2NB4/PPP2PP1/R3K3 b Q - 0 15", "n": 29, "m": ["e7f7", "d3g6"], "s": ["Rxf7", "Bxg6"], "t": "하프 오픈 게임", "u": [57, 29]},
+"67": {"f": "rnbqr1k1/pppnbppp/4p3/3pP1B1/3P3P/2NB4/PPP2PP1/R2QK1NR w KQ - 3 8", "n": 14, "m": ["d1g4", "f7f5", "g4h5", "d7f8", "g2g4", "e7g5", "h4g5", "g7g6", "h5h6", "c7c6"], "s": ["Qg4", "f5", "Qh5", "Nf8", "g4", "Bxg5", "hxg5", "g6", "Qh6", "c6"], "t": "하프 오픈 게임", "u": [57, 14]},
+"68": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e6", "d2d4", "d7d5", "b1c3", "g8f6", "e4e5", "f6d7", "f2f4", "c7c5", "d4c5", "b8c6", "c1e3", "d7c5", "g1f3", "f8e7", "f1d3", "e8g8", "c3e2"], "s": ["e4", "e6", "d4", "d5", "Nc3", "Nf6", "e5", "Nfd7", "f4", "c5", "dxc5", "Nc6", "Be3", "Nxc5", "Nf3", "Be7", "Bd3", "O-O", "Ne2"], "t": "하프 오픈 게임"},
+"69": {"f": "rnbqkb1r/pp1n1ppp/4p3/2PpP3/5P2/2N5/PPP3PP/R1BQKBNR b KQkq - 0 6", "n": 11, "m": ["f8c5", "d1g4"], "s": ["Bxc5", "Qg4"], "t": "하프 오픈 게임", "u": [68, 11]},
+"70": {"f": "rnbqkbnr/ppp2ppp/4p3/3p4/3PP3/8/PPP2PPP/RNBQKBNR w KQkq - 0 3", "n": 4, "m": ["e4e5", "c7c5", "g1f3", "b8c6", "d4c5", "f8c5", "f1d3", "g8e7", "e1g1", "e7g6", "d3g6", "h7g6", "b1d2", "c8d7", "d2b3", "c5b6", "a2a4"], "s": ["e5", "c5", "Nf3", "Nc6", "dxc5", "Bxc5", "Bd3", "Nge7", "O-O", "Ng6", "Bxg6", "hxg6", "Nbd2", "Bd7", "Nb3", "Bb6", "a4"], "t": "하프 오픈 게임", "u": [68, 4]},
+"71": {"f": "rnbqkbnr/pp3ppp/4p3/2ppP3/3P4/5N2/PPP2PPP/RNBQKB1R b KQkq - 1 4", "n": 7, "m": ["d8b6", "c2c3", "b8c6", "f1e2", "c5d4", "c3d4", "g8e7", "b1a3", "e7f5", "a3c2", "f8b4", "e1f1", "h7h5"], "s": ["Qb6", "c3", "Nc6", "Be2", "cxd4", "cxd4", "Nge7", "Na3", "Nf5", "Nc2", "Bb4+", "Kf1", "h5"], "t": "하프 오픈 게임", "u": [70, 3]},
+"72": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["c2c4", "e7e5", "b1c3", "g8f6", "g1f3", "b8c6", "e2e3"], "s": ["c4", "e5", "Nc3", "Nf6", "Nf3", "Nc6", "e3"], "t": "하프 오픈 게임"},
+"73": {"f": "r1bqkb1r/pppp1ppp/2n2n2/4p3/2P5/2N1PN2/PP1P1PPP/R1BQKB1R b KQkq - 0 4", "n": 7, "m": ["d7d5", "c4d5", "f6d5", "f1b5"], "s": ["d5", "cxd5", "Nxd5", "Bb5"], "t": "하프 오픈 게임", "u": [72, 7]},
+"74": {"f": "r1bqkb1r/pppp1ppp/2n2n2/4p3/2P5/2N1PN2/PP1P1PPP/R1BQKB1R b KQkq - 0 4", "n": 7, "m": ["d7d6"], "s": ["d6"], "t": "하프 오픈 게임", "u": [72, 7]},
+"75": {"f": "r1bqkb1r/ppp2ppp/2np1n2/4p3/2P5/2N1PN2/PP1P1PPP/R1BQKB1R w KQkq - 0 5", "n": 8, "m": ["d2d4", "f8e7", "f1e2", "e8g8", "e1g1", "c8f5", "b2b3", "f8e8", "c1b2", "f6d7"], "s": ["d4", "Be7", "Be2", "O-O", "O-O", "Bf5", "b3", "Re8", "Bb2", "Nd7"], "t": "하프 오픈 게임", "u": [74, 1]},
+"76": {"f": "r1bqkb1r/ppp2ppp/2np1n2/4p3/2PP4/2N1PN2/PP3PPP/R1BQKB1R b KQkq - 0 5", "n": 9, "m": ["e5d4", "f3d4"], "s": ["exd4", "Nxd4"], "t": "하프 오픈 게임", "u": [75, 1]},
+"77": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["c2c4", "c7c5", "b1c3", "b8c6", "g1f3", "g8f6", "d2d4", "d7d5", "c1g5", "c5d4", "f3d4", "d8b6", "d4b5", "d5c4", "g5f6", "g7f6", "c3d5", "b6a5", "d1d2", "a5d2", "e1d2", "f8h6", "e2e3", "e8g8", "f1c4", "f8d8", "d2e2", "h6g7"], "s": ["c4", "c5", "Nc3", "Nc6", "Nf3", "Nf6", "d4", "d5", "Bg5", "cxd4", "Nxd4", "Qb6", "Ndb5", "dxc4", "Bxf6", "gxf6", "Nd5", "Qa5+", "Qd2", "Qxd2+", "Kxd2", "Bh6+", "e3", "O-O", "Bxc4", "Rd8", "Ke2", "Bg7"], "t": "하프 오픈 게임"},
+"78": {"f": "r1bqkb1r/pp2pppp/2n2n2/2pp4/2PP4/2N2N2/PP2PPPP/R1BQKB1R w KQkq - 0 5", "n": 8, "m": ["e2e3", "e7e6"], "s": ["e3", "e6"], "t": "하프 오픈 게임", "u": [77, 8]},
+"79": {"f": "r1b1kb1r/pp2pppp/1qn2n2/3p2B1/2PN4/2N5/PP2PPPP/R2QKB1R w KQkq - 1 7", "n": 12, "m": ["g5e3", "e7e5"], "s": ["Be3", "e5"], "t": "하프 오픈 게임", "u": [77, 12]},
+"80": {"f": "r1b1kb1r/pp3ppp/1qn2n2/3pp3/2PN4/2N1B3/PP2PPPP/R2QKB1R w KQkq - 0 8", "n": 14, "m": ["d4c6", "b6b2"], "s": ["Nxc6", "Qxb2"], "t": "하프 오픈 게임", "u": [79, 2]},
+"81": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["d2d4", "d7d5", "c2c4", "d5c4", "g1f3", "e7e6", "e2e3", "g8f6", "f1c4", "a7a6", "a2a4", "c7c5", "e1g1", "b8c6", "b1c3", "f8e7", "d1e2", "e8g8", "f1d1", "c5d4", "e3d4", "c6b4"], "s": ["d4", "d5", "c4", "dxc4", "Nf3", "e6", "e3", "Nf6", "Bxc4", "a6", "a4", "c5", "O-O", "Nc6", "Nc3", "Be7", "Qe2", "O-O", "Rd1", "cxd4", "exd4", "Nb4"], "t": "클로즈드 오프닝"},
+"82": {"f": "rnbqkbnr/ppp1pppp/8/8/2pP4/8/PP2PPPP/RNBQKBNR w KQkq - 0 3", "n": 4, "m": ["e2e3", "e7e5", "f1c4", "e5d4", "e3d4", "f8d6"], "s": ["e3", "e5", "Bxc4", "exd4", "exd4", "Bd6"], "t": "클로즈드 오프닝", "u": [81, 4]},
+"83": {"f": "rnbqkbnr/ppp1pppp/8/8/2pP4/5N2/PP2PPPP/RNBQKB1R b KQkq - 1 3", "n": 5, "m": ["b7b5", "a2a4", "c7c6", "a4b5", "c6b5", "b2b3"], "s": ["b5", "a4", "c6", "axb5", "cxb5", "b3"], "t": "클로즈드 오프닝", "u": [81, 5]},
+"84": {"f": "rnbqkbnr/ppp1pppp/8/3p4/2PP4/8/PP2PPPP/RNBQKBNR b KQkq - 0 2", "n": 3, "m": ["e7e6", "g1f3", "c7c5", "c4d5", "e6d5", "b1c3", "b8c6", "g2g3", "g8f6", "f1g2", "f8e7", "e1g1", "e8g8", "c1g5", "c8e6", "d4c5", "e7c5", "a1c1", "c5e7", "f3d4", "c6d4", "d1d4", "d8a5", "b2b4", "a5a3", "d4d3", "a3b4", "g5f6", "e7f6", "c3d5", "e6d5", "g2d5", "a8d8"], "s": ["e6", "Nf3", "c5", "cxd5", "exd5", "Nc3", "Nc6", "g3", "Nf6", "Bg2", "Be7", "O-O", "O-O", "Bg5", "Be6", "dxc5", "Bxc5", "Rc1", "Be7", "Nd4", "Nxd4", "Qxd4", "Qa5", "b4", "Qa3", "Qd3", "Qxb4", "Bxf6", "Bxf6", "Nxd5", "Bxd5", "Bxd5", "Rad8"], "t": "클로즈드 오프닝", "u": [81, 3]},
+"85": {"f": "r1bqkbnr/pp3ppp/2n5/2pp4/3P4/2N2N2/PP2PPPP/R1BQKB1R w KQkq - 2 6", "n": 10, "m": ["c1g5", "f8e7", "g5e7", "g8e7", "e2e3", "d8b6", "d1d2", "c5d4", "e3d4"], "s": ["Bg5", "Be7", "Bxe7", "Ngxe7", "e3", "Qb6", "Qd2", "cxd4", "exd4"], "t": "클로즈드 오프닝", "u": [84, 7]},
+"86": {"f": "r1bqk2r/pp2nppp/2n5/2pp4/3P4/2N2N2/PP2PPPP/R2QKB1R w KQkq - 0 8", "n": 14, "m": ["d4c5", "d5d4"], "s": ["dxc5", "d4"], "t": "클로즈드 오프닝", "u": [85, 4]},
+"87": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["d2d4", "d7d5", "c2c4", "e7e6", "g1f3", "g8f6", "b1c3", "b8d7", "c1g5", "f8e7", "e2e3", "e8g8", "a1c1", "f8e8", "d1c2", "c7c6", "f1d3", "d5c4", "d3c4", "f6d5", "c3e4", "d7f8"], "s": ["d4", "d5", "c4", "e6", "Nf3", "Nf6", "Nc3", "Nbd7", "Bg5", "Be7", "e3", "O-O", "Rc1", "Re8", "Qc2", "c6", "Bd3", "dxc4", "Bxc4", "Nd5", "Ne4", "Nf8"], "t": "클로즈드 오프닝"},
+"88": {"f": "r1bqkb1r/pppn1ppp/4pn2/3p2B1/2PP4/2N2N2/PP2PPPP/R2QKB1R b KQkq - 5 5", "n": 9, "m": ["c7c6", "e2e3", "d8a5", "f3d2", "f8b4", "d1c2", "e8g8", "f1e2", "d5c4", "g5f6", "d7f6", "d2c4", "a5c7"], "s": ["c6", "e3", "Qa5", "Nd2", "Bb4", "Qc2", "O-O", "Be2", "dxc4", "Bxf6", "Nxf6", "Nxc4", "Qc7"], "t": "클로즈드 오프닝", "u": [87, 9]},
+"89": {"f": "r1bqr1k1/pp1nbppp/2p1p3/3n2B1/2BP4/2N1PN2/PPQ2PPP/2R1K2R w K - 1 11", "n": 20, "m": ["g5e7", "d8e7"], "s": ["Bxe7", "Qxe7"], "t": "클로즈드 오프닝", "u": [87, 20]},
+"90": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["d2d4", "d7d5", "c2c4", "c7c6", "g1f3", "g8f6", "b1c3", "d5c4", "e2e3", "b7b5", "a2a4", "b5b4", "c3a2", "e7e6", "f1c4", "f8e7", "e1g1", "e8g8", "d1e2", "b8d7", "f1d1", "c6c5", "b2b3", "d8b6", "c1b2", "c8b7", "a2c1", "f8d8", "c1d3"], "s": ["d4", "d5", "c4", "c6", "Nf3", "Nf6", "Nc3", "dxc4", "e3", "b5", "a4", "b4", "Na2", "e6", "Bxc4", "Be7", "O-O", "O-O", "Qe2", "Nbd7", "Rd1", "c5", "b3", "Qb6", "Bb2", "Bb7", "Nc1", "Rfd8", "Nd3"], "t": "클로즈드 오프닝"},
+"91": {"f": "rnbqkb1r/pp2pppp/2p2n2/8/2pP4/2N2N2/PP2PPPP/R1BQKB1R w KQkq - 0 5", "n": 8, "m": ["a2a4", "c8f5", "e2e3", "b8a6", "f1c4", "a6b4"], "s": ["a4", "Bf5", "e3", "Na6", "Bxc4", "Nb4"], "t": "클로즈드 오프닝", "u": [90, 8]},
+"92": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["d2d4", "g8f6", "g1f3", "g7g6", "c2c4", "f8g7", "b1c3", "e8g8", "e2e3", "d7d6", "f1d3", "b8d7", "e1g1", "e7e5", "d1c2", "f8e8", "c1d2"], "s": ["d4", "Nf6", "Nf3", "g6", "c4", "Bg7", "Nc3", "O-O", "e3", "d6", "Bd3", "Nbd7", "O-O", "e5", "Qc2", "Re8", "Bd2"], "t": "클로즈드 오프닝"},
+"93": {"f": "rnbqkbnr/ppp1pppp/8/3p4/3P4/8/PPP1PPPP/RNBQKBNR w KQkq - 0 2", "n": 2, "m": ["c1f4", "g8f6", "e2e3", "c7c5", "g1f3", "b8c6", "f1d3", "e7e6", "e1g1", "f8e7", "c2c3", "d8b6", "d1c2"], "s": ["Bf4", "Nf6", "e3", "c5", "Nf3", "Nc6", "Bd3", "e6", "O-O", "Be7", "c3", "Qb6", "Qc2"], "t": "클로즈드 오프닝", "u": [90, 2]},
+"94": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["g1f3", "d7d5", "c2c4", "e7e6", "b2b3", "g8f6", "c1b2", "c7c5", "g2g3", "b8c6", "f1g2", "a7a5", "c4d5", "f6d5"], "s": ["Nf3", "d5", "c4", "e6", "b3", "Nf6", "Bb2", "c5", "g3", "Nc6", "Bg2", "a5", "cxd5", "Nxd5"], "t": "클로즈드 오프닝"},
+"95": {"f": "rnbqkbnr/ppp1pppp/8/3p4/2P5/5N2/PP1PPPPP/RNBQKB1R b KQkq - 0 2", "n": 3, "m": ["c7c6", "g2g3", "g8f6", "f1g2", "c8f5", "e1g1", "e7e6", "d2d3", "b8d7", "b2b3", "f8d6", "c1b2", "e8g8", "b1d2", "e6e5"], "s": ["c6", "g3", "Nf6", "Bg2", "Bf5", "O-O", "e6", "d3", "Nbd7", "b3", "Bd6", "Bb2", "O-O", "Nbd2", "e5"], "t": "클로즈드 오프닝", "u": [94, 3]},
+"96": {"f": "rnbqkbnr/pp2pppp/2p5/3p4/2P5/5N2/PP1PPPPP/RNBQKB1R w KQkq - 0 3", "n": 4, "m": ["d2d4"], "s": ["d4"], "t": "클로즈드 오프닝", "u": [95, 1]},
+"1001": {"f": "5k2/6N1/4Q3/8/2p5/2P5/1bKP4/5r2 w - - 0 1", "n": 0, "m": ["c2b2"], "s": ["Kxb2"], "t": "백 킹의 유일한 수"},
+"1002": {"f": "5k2/6N1/4Q3/8/2p5/2P5/1bKP4/5r2 b - - 0 1", "n": 1, "m": ["f8g7"], "s": ["Kxg7"], "t": "흑 킹의 유일한 수"},
+"1003": {"f": "r3k2r/ppp2ppp/2q5/8/1Q6/7P/PBP2PP1/R3K2R w KQkq - 0 1", "n": 0, "m": ["e1g1"], "s": ["O-O"], "t": "백의 킹사이드 캐슬링"},
+"1004": {"f": "r3k2r/ppp2ppp/2q5/8/1Q6/7P/PBP2PP1/R3K2R w KQkq - 0 1", "n": 0, "m": ["e1c1"], "s": ["O-O-O"], "t": "백의 퀸사이드 캐슬링"},
+"1005": {"f": "r3k2r/ppp2ppp/2q5/8/1Q6/7P/PBP2PP1/R3K2R b KQkq - 0 1", "n": 1, "m": ["e8c8"], "s": ["O-O-O"], "t": "흑의 퀸사이드 캐슬링"},
+"1006": {"f": "6k1/6n1/5N2/5n1b/8/6R1/4N3/3K4 b - - 0 1", "n": 1, "m": ["g8f7"], "s": ["Kf7"], "t": "나이트의 체크를 피하는 킹"},
+"1007": {"f": "1r4k1/ppp2p2/3p1n2/4p2p/3P2p1/2P3P1/PP2PPBP/3R2K1 w - - 0 1", "n": 0, "m": ["f2f4", "g4f3"], "s": ["f4", "gxf3"], "t": "앙파상"},
+"1008": {"f": "6k1/4P1pp/8/8/8/7P/5pRK/6BR w - - 0 1", "n": 0, "m": ["e7e8q"], "s": ["e8=Q#"], "t": "퀸 승격"},
+"1009": {"f": "6k1/4P1pp/8/8/8/7P/5pRK/6BR b - - 0 1", "n": 1, "m": ["f2f1n"], "s": ["f1=N#"], "t": "나이트 승격"},
+"1010": {"f": "k2b4/2pp4/1Q6/7r/5B2/5pPq/PP3P1P/4nRK1 w - - 0 1", "n": 0, "m": ["b6a6", "a8b8", "a6b6", "b8a8", "b6a6", "a8b8"], "s": ["Qa6+", "Kb8", "Qb6+", "Ka8", "Qa6+", "Kb8"], "t": "퍼페추얼 체크"},
+"1011": {"f": "k2b4/2pp4/1Q6/7r/5B2/5pPq/PP3P1P/4nRK1 w - - 0 1", "n": 0, "m": ["b6a6", "a8b8", "a6b6", "b8c8", "b6a6", "c8b8"], "s": ["Qa6+", "Kb8", "Qb6+", "Kc8", "Qa6+", "Kb8"], "t": "흑 킹이 c8로 가면", "u": [1010, 3]},
+"1012": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5"], "s": ["e4", "e5"], "t": "양쪽의 P–K4"},
+"1013": {"f": "8/8/4K3/3R4/2k5/8/8/8 w - - 0 1", "n": 0, "m": ["e6d6", "c4c3", "d6c5", "c3b3", "d5d4", "b3c3", "c5d5", "c3c2", "d5c4"], "s": ["Kd6", "Kc3", "Kc5", "Kb3", "Rd4", "Kc3", "Kd5", "Kc2", "Kc4"], "t": "룩의 그물"},
+"1014": {"f": "8/8/4K3/3R4/2k5/8/8/8 w - - 0 1", "n": 0, "m": ["e6d6", "c4b4", "d5c5"], "s": ["Kd6", "Kb4", "Rc5"], "t": "흑 킹이 b4로 물러나면", "u": [1013, 1]},
+"1015": {"f": "8/8/4K3/3R4/2k5/8/8/8 w - - 0 1", "n": 0, "m": ["e6d6", "c4b3", "d5c5"], "s": ["Kd6", "Kb3", "Rc5"], "t": "흑 킹이 b3으로 물러나면", "u": [1013, 1]},
+"1016": {"f": "6k1/8/6K1/3NN3/8/8/8/8 w - - 0 1", "n": 0, "m": ["e5d7", "g8h8"], "s": ["Nd7", "Kh8"], "t": "f8을 막아도"},
+"1017": {"f": "6k1/8/6K1/3NN3/8/8/8/8 w - - 0 1", "n": 0, "m": ["e5d7", "g8h8", "d5f6"], "s": ["Nd7", "Kh8", "N5f6"], "t": "스테일메이트가 되는 첫 번째 수", "u": [1016, 2]},
+"1018": {"f": "6k1/8/6K1/3NN3/8/8/8/8 w - - 0 1", "n": 0, "m": ["e5d7", "g8h8", "d5e7"], "s": ["Nd7", "Kh8", "Ne7"], "t": "스테일메이트가 되는 두 번째 수", "u": [1016, 2]},
+"1019": {"f": "6k1/8/6K1/3NN3/8/8/8/8 w - - 0 1", "n": 0, "m": ["d5f6", "g8h8", "e5f7"], "s": ["Nf6+", "Kh8", "Nf7#"], "t": "흑이 귀퉁이로 들어가면"},
+"1020": {"f": "6k1/8/6K1/3NN3/8/8/8/8 w - - 0 1", "n": 0, "m": ["d5f6", "g8f8"], "s": ["Nf6+", "Kf8"], "t": "올바른 수비", "u": [1019, 1]},
+"1021": {"f": "k7/4N3/K7/8/3B4/8/8/8 w - - 0 1", "n": 0, "m": ["a6b6", "a8b8", "b6c6", "b8a8", "e7d5", "a8b8", "d5c7", "b8c8", "d4a7", "c8d8", "c7d5", "d8e8", "c6d6", "e8f7", "d5e7", "f7f6", "a7e3", "f6f7", "e3d4", "f7e8", "d6e6", "e8d8", "d4b6", "d8e8", "e7f5", "e8f8", "f5d6", "f8g7", "e6f5", "g7h6", "b6d8", "h6h5", "d6e8", "h5h6", "d8g5", "h6h7", "f5f6", "h7g8", "f6e7", "g8h7", "e7f7", "h7h8", "g5h6", "h8h7", "h6f8", "h7h8", "f8g7", "h8h7", "e8f6"], "s": ["Kb6", "Kb8", "Kc6", "Ka8", "Nd5", "Kb8", "Nc7", "Kc8", "Ba7", "Kd8", "Nd5", "Ke8", "Kd6", "Kf7", "Ne7", "Kf6", "Be3", "Kf7", "Bd4", "Ke8", "Ke6", "Kd8", "Bb6+", "Ke8", "Nf5", "Kf8", "Nd6", "Kg7", "Kf5", "Kh6", "Bd8", "Kh5", "Ne8", "Kh6", "Bg5+", "Kh7", "Kf6", "Kg8", "Ke7", "Kh7", "Kf7", "Kh8", "Bh6", "Kh7", "Bf8", "Kh8", "Bg7+", "Kh7", "Nf6#"], "t": "비숍과 나이트로 메이트하기"},
+"1022": {"f": "8/3k4/8/2K5/3P4/8/8/8 w - - 0 1", "n": 0, "m": ["c5d5", "d7e7", "d5c6", "e7d8", "c6d6", "d8c8", "d6e7"], "s": ["Kd5", "Ke7", "Kc6", "Kd8", "Kd6", "Kc8", "Ke7"], "t": "백이 먼저 두면"},
+"1023": {"f": "8/3k4/8/2K5/3P4/8/8/8 b - - 0 1", "n": 1, "m": ["d7c7", "d4d5", "c7d7", "d5d6", "d7d8", "c5c6", "d8c8", "d6d7", "c8d8", "c6d6"], "s": ["Kc7", "d5", "Kd7", "d6", "Kd8", "Kc6", "Kc8", "d7+", "Kd8", "Kd6"], "t": "흑이 먼저 두면"},
+"1024": {"f": "8/3k4/8/2K5/3P4/8/8/8 b - - 0 1", "n": 1, "m": ["d7c7", "d4d5", "c7d7", "d5d6", "d7c8", "c5c6", "c8d8", "d6d7", "d8e7", "c6c7"], "s": ["Kc7", "d5", "Kd7", "d6", "Kc8", "Kc6", "Kd8", "d7", "Ke7", "Kc7"], "t": "흑이 오포지션을 내주면", "u": [1023, 4]},
+"1025": {"f": "r3r2k/1qb5/8/8/8/5R2/3Q2PP/7K w - - 0 1", "n": 0, "m": ["d2h6", "h8g8", "h6g6", "g8h8", "f3h3"], "s": ["Qh6+", "Kg8", "Qg6+", "Kh8", "Rh3#"], "t": "텅 빈 킹사이드"},
+"1026": {"f": "7r/5pp1/5k2/R7/7q/7P/6P1/1R4K1 w - - 0 1", "n": 0, "m": ["b1b6", "f6e7", "a5a7", "e7e8", "b6b8", "h4d8", "b8d8", "e8d8", "a7a8", "d8e7", "a8h8"], "s": ["Rb6+", "Ke7", "Ra7+", "Ke8", "Rb8+", "Qd8", "Rxd8+", "Kxd8", "Ra8+", "Ke7", "Rxh8"], "t": "노출된 킹을 쫓아 룩을 얻다"},
+"1027": {"f": "7r/5pp1/5k2/R7/7q/7P/6P1/1R4K1 b - - 0 1", "n": 1, "m": ["g7g6"], "s": ["g6"], "t": "흑이 먼저 피난처를 만들면"},
+"1028": {"f": "r5k1/4Rp2/5Qp1/8/5p2/6nP/1B4P1/6K1 b - - 0 1", "n": 1, "m": ["a8a1", "g1h2", "a1h1"], "s": ["Ra1+", "Kh2", "Rh1#"], "t": "첫 랭크 침입"},
+"1029": {"f": "r5k1/4Rp2/5Qp1/8/5p2/6nP/1B4P1/6K1 b - - 0 1", "n": 1, "m": ["a8a1", "g1f2", "a1f1"], "s": ["Ra1+", "Kf2", "Rf1#"], "t": "킹이 f2로 나가면", "u": [1028, 1]},
+"1030": {"f": "1q2r2k/7r/5Rn1/3bB3/3b4/7P/4n2K/8 w - - 0 1", "n": 0, "m": ["f6f8"], "s": ["Rf8#"], "t": "더블 체크"},
+"1031": {"f": "7k/8/8/8/8/2q5/8/K1B5 w - - 0 1", "n": 0, "m": ["c1b2"], "s": ["Bb2"], "t": "체크를 막으며 핀을 걸다"},
+"1032": {"f": "8/7P/8/8/3k4/8/p6K/8 b - - 0 1", "n": 1, "m": ["a2a1q", "h7h8q"], "s": ["a1=Q", "h8=Q+"], "t": "먼저 승격하고도 퀸을 잃다"},
+"1033": {"f": "5q2/2k2b2/8/8/8/8/R4RP1/6K1 w - - 0 1", "n": 0, "m": ["f2f7", "f8f7", "a2a7"], "s": ["Rxf7+", "Qxf7", "Ra7+"], "t": "7랭크에서 거듭되는 공격"},
+"1034": {"f": "3q1rk1/5pb1/7p/3b4/8/4Q1R1/5PPP/5RK1 w - - 0 1", "n": 0, "m": ["e3h6", "d8f6", "h6f6"], "s": ["Qxh6", "Qf6", "Qxf6"], "t": "핀에 묶인 비숍"},
+"1035": {"f": "7k/8/8/2r5/8/6Q1/8/7K w - - 0 1", "n": 0, "m": ["g3b8", "h8h7", "b8a7"], "s": ["Qb8+", "Kh7", "Qa7+"], "t": "룩을 노리는 체크"},
+"1036": {"f": "3qk3/3p1p2/8/2b1n3/8/2P5/3P1P2/3QK3 w - - 0 1", "n": 0, "m": ["d2d4"], "s": ["d4"], "t": "폰 포크"},
+"1037": {"f": "rn3r1k/ppp3R1/3p4/8/8/3P4/1BP5/1K6 w - - 0 1", "n": 0, "m": ["g7c7", "h8g8", "c7g7", "g8h8", "g7b7"], "s": ["Rxc7+", "Kg8", "Rg7+", "Kh8", "Rxb7+"], "t": "디스커버드 체크"},
+"1038": {"f": "rn3r1k/ppp3R1/3p4/8/8/3P4/1BP5/1K6 w - - 0 1", "n": 0, "m": ["g7c7", "f8f6"], "s": ["Rxc7+", "Rf6"], "t": "룩으로 가리면", "u": [1037, 1]},
+"1039": {"f": "3qk3/3p4/5n2/6B1/8/5N2/3P1K2/3Q4 b - - 0 1", "n": 1, "m": ["f6e4"], "s": ["Ne4+"], "t": "체크로 핀을 풀다"},
+"1040": {"f": "r2qkbnr/2p2ppp/p1np4/1p2p2b/4P3/1BN2N1P/PPPP1PP1/R1BQK2R w - - 0 1", "n": 0, "m": ["f3e5", "h5d1", "b3f7", "e8e7", "c3d5"], "s": ["Nxe5", "Bxd1", "Bxf7+", "Ke7", "Nd5#"], "t": "해군 사관생도의 메이트"},
+"1041": {"f": "8/8/8/r3k3/3r4/2B3N1/5K2/8 w - - 0 1", "n": 0, "m": ["g3e2", "a5a4", "e2d4", "a4d4", "f2e3"], "s": ["Ne2", "Ra4", "Nxd4", "Rxd4", "Ke3"], "t": "한 점을 두 번 공격하기"},
+"1042": {"f": "r1bqk1nr/ppp2ppp/2np4/2b1p3/2B1P3/2P2N2/PP1P1PPP/RNBQK2R w - - 0 1", "n": 0, "m": ["d2d4"], "s": ["d4"], "t": "세 기물이 떠받치는 전진"},
+"1043": {"f": "8/4k3/4n3/2q5/3r4/2Q5/4N3/6K1 w - - 0 1", "n": 0, "m": ["c3c5", "e6c5", "e2d4"], "s": ["Qxc5+", "Nxc5", "Nxd4"], "t": "수비하는 퀸부터 교환하기"},
+"1044": {"f": "3BB1kr/5rq1/6Q1/8/8/8/8/6K1 w - - 0 1", "n": 0, "m": ["e8f7", "g8f8", "d8e7", "f8e7", "g6g7"], "s": ["Bxf7+", "Kf8", "Be7+", "Kxe7", "Qxg7"], "t": "서로 묶인 퀸"},
+"1045": {"f": "3r2k1/5ppp/8/3p4/8/8/1PP2PPP/3R1K2 w - - 0 1", "n": 0, "m": ["d1d4", "g8f8", "c2c4", "d8b8"], "s": ["Rd4", "Kf8", "c4", "Rb8"], "t": "막아 놓고 공격하기"},
+"1046": {"f": "3r2k1/5ppp/8/3p4/8/8/1PP2PPP/3R1K2 w - - 0 1", "n": 0, "m": ["d1d4", "g8f8", "c2c4", "d5c4", "d4d8"], "s": ["Rd4", "Kf8", "c4", "dxc4", "Rxd8+"], "t": "폰으로 잡으면", "u": [1045, 3]},
+"1047": {"f": "8/8/3k4/3p4/3Kp3/8/P4P2/8 w - - 0 1", "n": 0, "m": ["a2a4", "d6e6", "a4a5", "e6d6", "a5a6", "d6c6", "a6a7", "c6b7", "d4d5", "b7a7", "d5e4"], "s": ["a4", "Ke6", "a5", "Kd6", "a6", "Kc6", "a7", "Kb7", "Kxd5", "Kxa7", "Kxe4"], "t": "패스드 폰으로 킹을 유인하다"},
+"1048": {"f": "3n2nr/4Pqpp/2k5/8/8/8/2B3PP/6K1 w - - 0 1", "n": 0, "m": ["e7d8n"], "s": ["exd8=N+"], "t": "폰 하나가 세 기물을 이긴다"},
+"1049": {"f": "8/3k4/3p3R/2bKp3/4Pp2/5P2/8/8 w - - 0 1", "n": 0, "m": ["h6h7", "d7d8", "d5e6"], "s": ["Rh7+", "Kd8", "Ke6"], "t": "룩과 비숍의 교환"},
+"1050": {"f": "2k5/2p5/p2q4/8/8/P6R/1P6/K6R w - - 0 1", "n": 0, "m": ["h3c3"], "s": ["Rc3"], "t": "c파일에 룩을 겹칠 준비"},
+"1051": {"f": "8/8/8/3q4/pk6/2R5/1P6/1K6 w - - 0 1", "n": 0, "m": ["c3a3"], "s": ["Ra3"], "t": "서로 지키는 킹과 룩과 폰"},
+"1052": {"f": "8/8/8/8/7Q/5K2/6r1/6k1 b - - 0 1", "n": 1, "m": ["g2d2", "h4g5", "g1h1", "g5h6", "h1g1", "h6g6", "g1h2", "g6h7", "h2g1", "h7b1"], "s": ["Rd2", "Qg5+", "Kh1", "Qh6+", "Kg1", "Qg6+", "Kh2", "Qh7+", "Kg1", "Qb1+"], "t": "추크츠방에 걸린 룩"},
+"1053": {"f": "8/8/8/8/7Q/5K2/6r1/6k1 b - - 0 1", "n": 1, "m": ["g2d2", "h4g5", "g1h1", "g5h6", "h1g1", "h6g6", "g1h2", "g6h7", "h2g1", "h7g8"], "s": ["Rd2", "Qg5+", "Kh1", "Qh6+", "Kg1", "Qg6+", "Kh2", "Qh7+", "Kg1", "Qg8+"], "t": "g8에서도 체크", "u": [1052, 9]},
+"1054": {"f": "8/8/8/8/7Q/5K2/6r1/6k1 w - - 0 1", "n": 0, "m": ["h4d4", "g1h1", "d4h8", "h1g1", "h8h4"], "s": ["Qd4+", "Kh1", "Qh8+", "Kg1", "Qh4"], "t": "백 차례일 때의 수순"},
+"1055": {"f": "8/8/8/8/7Q/5K2/6r1/6k1 b - - 0 1", "n": 1, "m": ["g2d2", "h4g5", "g1h1", "g5h6", "d2h2", "h6c1"], "s": ["Rd2", "Qg5+", "Kh1", "Qh6+", "Rh2", "Qc1#"], "t": "룩으로 막으면 메이트", "u": [1052, 4]},
+"1056": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "g8f6", "f3e5", "d7d6", "e5f3", "f6e4", "d2d4", "d6d5", "f1d3", "b8c6", "e1g1", "f8e7", "b1d2", "f7f5", "c2c4", "c8e6", "c4d5", "e6d5", "f1e1"], "s": ["e4", "e5", "Nf3", "Nf6", "Nxe5", "d6", "Nf3", "Nxe4", "d4", "d5", "Bd3", "Nc6", "O-O", "Be7", "Nbd2", "f5", "c4", "Be6", "cxd5", "Bxd5", "Re1"], "t": "러시안 게임"},
+"1057": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "g8f6", "f3e5", "f6e4", "d1e2", "d8e7", "e2e4", "d7d6", "d2d4", "f7f6", "b1c3"], "s": ["e4", "e5", "Nf3", "Nf6", "Nxe5", "Nxe4", "Qe2", "Qe7", "Qxe4", "d6", "d4", "f6", "Nc3"], "t": "흑이 곧바로 되잡으면", "u": [1056, 5]},
+"1058": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "g8f6", "f3e5", "d7d6", "e5f3", "f6e4", "d2d4", "d6d5", "f1d3", "f8d6", "e1g1", "c8g4", "c2c4", "e8g8", "b1c3"], "s": ["e4", "e5", "Nf3", "Nf6", "Nxe5", "d6", "Nf3", "Nxe4", "d4", "d5", "Bd3", "Bd6", "O-O", "Bg4", "c4", "O-O", "Nc3"], "t": "중앙에서 앞서는 백", "u": [1056, 11]},
+"1059": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "g8f6", "f3e5", "d7d6", "e5f3", "f6e4", "d2d4", "d6d5", "f1d3", "b8c6", "e1g1", "f8e7", "b1d2", "f7f5", "c2c4", "c6b4", "d3b1"], "s": ["e4", "e5", "Nf3", "Nf6", "Nxe5", "d6", "Nf3", "Nxe4", "d4", "d5", "Bd3", "Nc6", "O-O", "Be7", "Nbd2", "f5", "c4", "Nb4", "Bb1"], "t": "비숍을 물려 지키다", "u": [1056, 17]},
+"1060": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "g8f6", "f3e5", "d7d6", "e5f3", "f6e4", "d2d4", "d6d5", "f1d3", "b8c6", "e1g1", "f8e7", "b1d2", "f7f5", "c2c4", "c8e6", "f1e1", "d5c4", "d2e4", "c4d3", "e4c5", "e6d5", "c1g5"], "s": ["e4", "e5", "Nf3", "Nf6", "Nxe5", "d6", "Nf3", "Nxe4", "d4", "d5", "Bd3", "Nc6", "O-O", "Be7", "Nbd2", "f5", "c4", "Be6", "Re1", "dxc4", "Nxe4", "cxd3", "Nc5", "Bd5", "Bg5"], "t": "룩부터 전개하면", "u": [1056, 18]},
+"1061": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "g8f6", "f3e5", "d7d6", "e5f3", "f6e4", "d2d4", "d6d5", "f1d3", "b8c6", "e1g1", "f8e7", "b1d2", "f7f5", "c2c4", "e4d2", "c1d2", "e8g8", "d1b3"], "s": ["e4", "e5", "Nf3", "Nf6", "Nxe5", "d6", "Nf3", "Nxe4", "d4", "d5", "Bd3", "Nc6", "O-O", "Be7", "Nbd2", "f5", "c4", "Nxd2", "Bxd2", "O-O", "Qb3"], "t": "흑이 나이트를 교환하면", "u": [1056, 17]},
+"1062": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "g8f6", "f3e5", "d7d6", "e5f3", "f6e4", "d2d4", "d6d5", "f1d3", "b8c6", "e1g1", "f8e7", "b1d2", "c8f5", "f1e1", "e4d2", "d1d2", "f5d3", "d2d3", "e8g8", "c1d2", "e7f6", "f3e5"], "s": ["e4", "e5", "Nf3", "Nf6", "Nxe5", "d6", "Nf3", "Nxe4", "d4", "d5", "Bd3", "Nc6", "O-O", "Be7", "Nbd2", "Bf5", "Re1", "Nxd2", "Qxd2", "Bxd3", "Qxd3", "O-O", "Bd2", "Bf6", "Ne5"], "t": "흑의 비숍 전개", "u": [1056, 15]},
+"1063": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "g8f6", "f3e5", "d7d6", "e5f3", "f6e4", "d2d4", "d6d5", "f1d3", "b8c6", "e1g1", "f8e7", "b1d2", "c8f5", "f1e1", "e4d2", "d1d2", "f5g6", "f3e5"], "s": ["e4", "e5", "Nf3", "Nf6", "Nxe5", "d6", "Nf3", "Nxe4", "d4", "d5", "Bd3", "Nc6", "O-O", "Be7", "Nbd2", "Bf5", "Re1", "Nxd2", "Qxd2", "Bg6", "Ne5"], "t": "비숍이 물러나면", "u": [1062, 19]},
+"1064": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "g8f6", "f3e5", "d7d6", "e5f3", "f6e4", "d2d4", "d6d5", "f1d3", "b8c6", "e1g1", "f8e7", "b1d2", "c8f5", "f1e1", "e4d2", "d1d2", "f5g4", "f3e5"], "s": ["e4", "e5", "Nf3", "Nf6", "Nxe5", "d6", "Nf3", "Nxe4", "d4", "d5", "Bd3", "Nc6", "O-O", "Be7", "Nbd2", "Bf5", "Re1", "Nxd2", "Qxd2", "Bg4", "Ne5"], "t": "비숍이 g4로 가면", "u": [1062, 19]},
+"1065": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "g8f6", "f3e5", "d7d6", "e5f3", "f6e4", "d2d4", "d6d5", "f1d3", "b8c6", "e1g1", "f8e7", "b1d2", "c8f5", "f1e1", "e4d2", "d1d2", "d8d7", "d3b5"], "s": ["e4", "e5", "Nf3", "Nf6", "Nxe5", "d6", "Nf3", "Nxe4", "d4", "d5", "Bd3", "Nc6", "O-O", "Be7", "Nbd2", "Bf5", "Re1", "Nxd2", "Qxd2", "Qd7", "Bb5"], "t": "퀸을 d7에 두면", "u": [1062, 19]},
+"1066": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "g8f6", "f3e5", "d7d6", "e5f3", "f6e4", "d2d4", "d6d5", "f1d3", "b8c6", "e1g1", "f8e7", "b1d2", "e4f6", "c2c3", "e8g8", "f3e5"], "s": ["e4", "e5", "Nf3", "Nf6", "Nxe5", "d6", "Nf3", "Nxe4", "d4", "d5", "Bd3", "Nc6", "O-O", "Be7", "Nbd2", "Nf6", "c3", "O-O", "Ne5"], "t": "전초기지를 버리면", "u": [1056, 15]},
+"1067": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "g8f6", "f3e5", "d7d6", "e5f3", "f6e4", "d1e2", "d8e7", "d2d3", "e4f6", "c1g5", "e7e2", "f1e2", "f6d5"], "s": ["e4", "e5", "Nf3", "Nf6", "Nxe5", "d6", "Nf3", "Nxe4", "Qe2", "Qe7", "d3", "Nf6", "Bg5", "Qxe2+", "Bxe2", "Nd5"], "t": "퀸 교환 뒤의 엔드게임", "u": [1056, 8]},
+"1068": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "g8f6", "f3e5", "d7d6", "e5f3", "f6e4", "d1e2", "d8e7", "d2d3", "e4f6", "c1g5", "c8e6"], "s": ["e4", "e5", "Nf3", "Nf6", "Nxe5", "d6", "Nf3", "Nxe4", "Qe2", "Qe7", "d3", "Nf6", "Bg5", "Be6"], "t": "비숍을 e6으로", "u": [1067, 13]},
+"1069": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "g8f6", "f3e5", "d7d6", "e5f3", "f6e4", "d1e2", "d8e7", "d2d3", "e4f6", "c1g5", "b8d7"], "s": ["e4", "e5", "Nf3", "Nf6", "Nxe5", "d6", "Nf3", "Nxe4", "Qe2", "Qe7", "d3", "Nf6", "Bg5", "Nbd7"], "t": "퀸 쪽 나이트를 전개하면", "u": [1067, 13]},
+"1070": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "g8f6", "f3e5", "d7d6", "e5f3", "f6e4", "d2d4", "d6d5", "f1d3", "b8c6", "e1g1", "f8e7", "f1e1", "c8g4", "c2c3", "f7f5", "c3c4", "g4h5", "d3e4", "d5e4", "d4d5", "e8g8"], "s": ["e4", "e5", "Nf3", "Nf6", "Nxe5", "d6", "Nf3", "Nxe4", "d4", "d5", "Bd3", "Nc6", "O-O", "Be7", "Re1", "Bg4", "c3", "f5", "c4", "Bh5", "Bxe4", "dxe4", "d5", "O-O"], "t": "지나친 욕심", "u": [1056, 14]},
+"1071": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "g8f6", "f3e5", "d7d6", "e5f3", "f6e4", "d2d4", "d6d5", "f1d3", "b8c6", "e1g1", "f8e7", "f1e1", "c8g4", "d3e4", "d5e4", "e1e4", "g4f3", "g2f3", "f7f5", "e4f4", "e8g8", "d4d5", "e7g5"], "s": ["e4", "e5", "Nf3", "Nf6", "Nxe5", "d6", "Nf3", "Nxe4", "d4", "d5", "Bd3", "Nc6", "O-O", "Be7", "Re1", "Bg4", "Bxe4", "dxe4", "Rxe4", "Bxf3", "gxf3", "f5", "Rf4", "O-O", "d5", "Bg5"], "t": "되잡을 수 없는 이유", "u": [1070, 16]},
+"1072": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "f1c4", "f8e7", "b1c3", "g8f6", "d2d3", "d7d6", "a2a3", "c8e6", "c1e3", "e8g8", "e1g1", "f6g4", "f3d2"], "s": ["e4", "e5", "Nf3", "Nc6", "Bc4", "Be7", "Nc3", "Nf6", "d3", "d6", "a3", "Be6", "Be3", "O-O", "O-O", "Ng4", "Nd2"], "t": "헝가리안 게임"},
+"1073": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "f1c4", "f8e7", "b1c3", "g8f6", "d2d3", "d7d6", "a2a3", "c8e6", "c1e3", "e8g8", "e1g1", "d6d5", "e4d5", "f6d5", "d1d2"], "s": ["e4", "e5", "Nf3", "Nc6", "Bc4", "Be7", "Nc3", "Nf6", "d3", "d6", "a3", "Be6", "Be3", "O-O", "O-O", "d5", "exd5", "Nxd5", "Qd2"], "t": "중앙에서 교환하면", "u": [1072, 15]},
+"1074": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "d7d6", "d2d4", "f7f5", "f1c4", "f5e4", "f3e5", "d6e5", "d1h5", "e8d7", "h5f5", "d7c6", "f5e5", "a7a6", "c1e3", "g8f6", "b1c3", "c8g4", "h2h3", "f8d6", "e5a5", "b7b6", "a5a4", "b6b5", "c3b5"], "s": ["e4", "e5", "Nf3", "d6", "d4", "f5", "Bc4", "fxe4", "Nxe5", "dxe5", "Qh5+", "Kd7", "Qf5+", "Kc6", "Qxe5", "a6", "Be3", "Nf6", "Nc3", "Bg4", "h3", "Bd6", "Qa5", "b6", "Qa4+", "b5", "Nxb5"], "t": "필리도르 오프닝"},
+"1075": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "d7d6", "d2d4", "f7f5", "f1c4", "f5e4", "f3e5", "d6e5", "d1h5", "g7g6", "h5e5"], "s": ["e4", "e5", "Nf3", "d6", "d4", "f5", "Bc4", "fxe4", "Nxe5", "dxe5", "Qh5+", "g6", "Qxe5+"], "t": "g폰으로 막으면", "u": [1074, 11]},
+"1076": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "d7d6", "d2d4", "e5d4", "f3d4", "g8f6", "b1c3", "f8e7", "f1e2", "b8c6", "e1g1", "e8g8", "f2f4", "f8e8", "e2f3", "c8d7", "g1h1"], "s": ["e4", "e5", "Nf3", "d6", "d4", "exd4", "Nxd4", "Nf6", "Nc3", "Be7", "Be2", "Nc6", "O-O", "O-O", "f4", "Re8", "Bf3", "Bd7", "Kh1"], "t": "끈기 있는 수비", "u": [1074, 5]},
+"1077": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "d7d6", "d2d4", "e5d4", "d1d4", "b8c6", "f1b5"], "s": ["e4", "e5", "Nf3", "d6", "d4", "exd4", "Qxd4", "Nc6", "Bb5"], "t": "퀸으로 되잡으면", "u": [1076, 6]},
+"1078": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "d7d6", "d2d4", "e5d4", "f3d4", "g8f6", "b1c3", "f8e7", "f1e2", "b8c6", "e1g1", "e8g8", "f2f4", "f8e8", "e2f3", "c8d7", "b2b3", "d6d5", "e4d5", "e7c5", "d5c6", "d7c6", "c3e2", "c6f3", "f1f3", "e8e2"], "s": ["e4", "e5", "Nf3", "d6", "d4", "exd4", "Nxd4", "Nf6", "Nc3", "Be7", "Be2", "Nc6", "O-O", "O-O", "f4", "Re8", "Bf3", "Bd7", "b3", "d5", "exd5", "Bc5", "dxc6", "Bxc6", "Ne2", "Bxf3", "Rxf3", "Rxe2"], "t": "성급한 b폰 전진", "u": [1076, 18]},
+"1079": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "d7d6", "d2d4", "b8d7", "c1g5", "f8e7", "g5e7", "d8e7", "b1c3", "g8f6", "d1d2", "e8g8", "e1c1"], "s": ["e4", "e5", "Nf3", "d6", "d4", "Nd7", "Bg5", "Be7", "Bxe7", "Qxe7", "Nc3", "Ngf6", "Qd2", "O-O", "O-O-O"], "t": "핸햄 디펜스", "u": [1074, 5]},
+"1080": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "d7d6", "d2d4", "b8c6", "d4e5", "c6e5", "f3e5", "d6e5", "d1d8", "e8d8"], "s": ["e4", "e5", "Nf3", "d6", "d4", "Nc6", "dxe5", "Nxe5", "Nxe5", "dxe5", "Qxd8+", "Kxd8"], "t": "퀸 교환으로 흑 킹을 끌어내다", "u": [1074, 5]},
+"1081": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "d7d6", "d2d4", "b8d7", "f1c4", "c7c6", "c1g5", "d8c7", "c2c3", "g8f6", "b1d2"], "s": ["e4", "e5", "Nf3", "d6", "d4", "Nd7", "Bc4", "c6", "Bg5", "Qc7", "c3", "Ngf6", "Nbd2"], "t": "핸햄 디펜스의 또 다른 변형", "u": [1079, 6]},
+"1082": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "d7d6", "d2d4", "b8d7", "f1c4", "c7c6", "c1g5", "d8b6", "c4b3"], "s": ["e4", "e5", "Nf3", "d6", "d4", "Nd7", "Bc4", "c6", "Bg5", "Qb6", "Bb3"], "t": "흑 퀸이 노출되면", "u": [1081, 9]},
+"1083": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "d7d6", "d2d4", "b8d7", "f1c4", "c7c6", "c1g5", "d8c7", "c2c3", "h7h6", "g5h4"], "s": ["e4", "e5", "Nf3", "d6", "d4", "Nd7", "Bc4", "c6", "Bg5", "Qc7", "c3", "h6", "Bh4"], "t": "룩 폰을 움직이면", "u": [1081, 11]},
+"1084": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "f1c4", "g8f6", "f3g5", "d7d5", "e4d5", "c6a5", "c4b5", "c7c6", "d5c6", "b7c6", "b5e2", "h7h6", "g5f3", "e5e4", "f3e5", "f8d6", "d2d4", "d8c7", "c1d2", "a5b7", "e5c4", "d6h2", "d2e3", "h2f4", "b1c3"], "s": ["e4", "e5", "Nf3", "Nc6", "Bc4", "Nf6", "Ng5", "d5", "exd5", "Na5", "Bb5+", "c6", "dxc6", "bxc6", "Be2", "h6", "Nf3", "e4", "Ne5", "Bd6", "d4", "Qc7", "Bd2", "Nb7", "Nc4", "Bxh2", "Be3", "Bf4", "Nc3"], "t": "프러시안 오프닝"},
+"1085": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "f1c4", "g8f6", "f3g5", "d7d5", "e4d5", "f6d5", "g5f7", "e8f7", "d1f3", "f7e6", "b1c3", "c6e7", "d2d4", "c7c6", "c1g5", "e5d4", "e1c1", "d4c3", "h1e1", "e6d7", "c4d5", "c3b2", "c1b1"], "s": ["e4", "e5", "Nf3", "Nc6", "Bc4", "Nf6", "Ng5", "d5", "exd5", "Nxd5", "Nxf7", "Kxf7", "Qf3+", "Ke6", "Nc3", "Ne7", "d4", "c6", "Bg5", "exd4", "O-O-O", "dxc3", "Rhe1+", "Kd7", "Bxd5", "cxb2+", "Kb1"], "t": "나이트를 희생하는 공격", "u": [1084, 9]},
+"1086": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "f1c4", "g8f6", "f3g5", "d7d5", "e4d5", "f6d5", "g5f7", "e8f7", "d1f3", "f7e6", "b1c3", "c6e7", "d2d4", "c7c6", "c1g5", "h7h6", "g5e7", "f8e7", "e1c1", "h8f8", "f3e4"], "s": ["e4", "e5", "Nf3", "Nc6", "Bc4", "Nf6", "Ng5", "d5", "exd5", "Nxd5", "Nxf7", "Kxf7", "Qf3+", "Ke6", "Nc3", "Ne7", "d4", "c6", "Bg5", "h6", "Bxe7", "Bxe7", "O-O-O", "Rf8", "Qe4"], "t": "h폰을 밀면", "u": [1085, 19]},
+"1087": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "f1c4", "g8f6", "f3g5", "d7d5", "e4d5", "f6d5", "g5f7", "e8f7", "d1f3", "f7e6", "b1c3", "c6b4", "f3e4", "c7c6", "d2d4"], "s": ["e4", "e5", "Nf3", "Nc6", "Bc4", "Nf6", "Ng5", "d5", "exd5", "Nxd5", "Nxf7", "Kxf7", "Qf3+", "Ke6", "Nc3", "Nb4", "Qe4", "c6", "d4"], "t": "레온하르트의 제안", "u": [1085, 15]},
+"1088": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "f1c4", "g8f6", "f3g5", "d7d5", "e4d5", "c6a5", "c4b5", "c8d7", "d1e2"], "s": ["e4", "e5", "Nf3", "Nc6", "Bc4", "Nf6", "Ng5", "d5", "exd5", "Na5", "Bb5+", "Bd7", "Qe2"], "t": "비숍으로 막으면", "u": [1084, 11]},
+"1089": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "f1c4", "g8f6", "f3g5", "d7d5", "e4d5", "c6a5", "c4b5", "c7c6", "d5c6", "b7c6", "b5e2", "h7h6", "g5f3", "e5e4", "f3e5", "d8d5", "f2f4", "f8c5", "h1f1"], "s": ["e4", "e5", "Nf3", "Nc6", "Bc4", "Nf6", "Ng5", "d5", "exd5", "Na5", "Bb5+", "c6", "dxc6", "bxc6", "Be2", "h6", "Nf3", "e4", "Ne5", "Qd5", "f4", "Bc5", "Rf1"], "t": "퀸을 중앙에 내면", "u": [1084, 19]},
+"1090": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "f1c4", "g8f6", "f3g5", "d7d5", "e4d5", "c6a5", "c4b5", "c7c6", "d5c6", "b7c6", "b5e2", "h7h6", "g5f3", "e5e4", "f3e5", "f8d6", "d2d4", "d8c7", "c1d2", "d6e5", "d4e5", "c7e5", "d2c3"], "s": ["e4", "e5", "Nf3", "Nc6", "Bc4", "Nf6", "Ng5", "d5", "exd5", "Na5", "Bb5+", "c6", "dxc6", "bxc6", "Be2", "h6", "Nf3", "e4", "Ne5", "Bd6", "d4", "Qc7", "Bd2", "Bxe5", "dxe5", "Qxe5", "Bc3"], "t": "백 나이트를 교환하면", "u": [1084, 23]},
+"1091": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "f1c4", "g8f6", "f3g5", "d7d5", "e4d5", "c6d4", "c2c3", "b7b5", "c4f1", "f6d5", "c3d4", "d8g5", "d4e5", "g5e5", "d1e2", "e5e2", "f1e2", "c7c6"], "s": ["e4", "e5", "Nf3", "Nc6", "Bc4", "Nf6", "Ng5", "d5", "exd5", "Nd4", "c3", "b5", "Bf1", "Nxd5", "cxd4", "Qxg5", "dxe5", "Qxe5+", "Qe2", "Qxe2+", "Bxe2", "c6"], "t": "중앙으로 들어가는 나이트", "u": [1084, 9]},
+"1092": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "f1c4", "g8f6", "f3g5", "d7d5", "e4d5", "c6d4", "c2c3", "b7b5", "c3d4", "b5c4", "d4e5", "d8d5", "e1g1", "c8b7", "g5f3", "f6d7", "b1c3"], "s": ["e4", "e5", "Nf3", "Nc6", "Bc4", "Nf6", "Ng5", "d5", "exd5", "Nd4", "c3", "b5", "cxd4", "bxc4", "dxe5", "Qxd5", "O-O", "Bb7", "Nf3", "Nd7", "Nc3"], "t": "나이트를 잡는 변형", "u": [1091, 12]},
+"1093": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "f1c4", "g8f6", "d2d3"], "s": ["e4", "e5", "Nf3", "Nc6", "Bc4", "Nf6", "d3"], "t": "차분한 전개", "u": [1084, 6]},
+"1094": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "f1c4", "g8f6", "d2d4", "e5d4", "e1g1", "f6e4", "f1e1", "d7d5", "c4d5", "d8d5", "b1c3", "d5a5", "c3e4", "c8e6", "e4g5", "e8c8", "g5e6", "f7e6", "e1e6", "a5f5", "d1e2", "f8d6", "c1g5", "d8f8", "a1d1", "h7h6", "g5c1", "c8d7", "e6e4", "f8e8", "e4e8", "h8e8", "e2d3", "f5d3", "d1d3", "c6b4", "d3d4", "b4c2"], "s": ["e4", "e5", "Nf3", "Nc6", "Bc4", "Nf6", "d4", "exd4", "O-O", "Nxe4", "Re1", "d5", "Bxd5", "Qxd5", "Nc3", "Qa5", "Nxe4", "Be6", "Neg5", "O-O-O", "Nxe6", "fxe6", "Rxe6", "Qf5", "Qe2", "Bd6", "Bg5", "Rdf8", "Rd1", "h6", "Bc1", "Kd7", "Re4", "Re8", "Rxe8", "Rxe8", "Qd3", "Qxd3", "Rxd3", "Nb4", "Rxd4", "Nxc2"], "t": "중앙 폰을 밀어 전개하다", "u": [1084, 6]},
+"1095": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "f1c4", "g8f6", "d2d4", "e5d4", "e1g1", "f6e4", "f1e1", "d7d5", "c4d5", "d8d5", "b1c3", "d5a5", "c3e4", "c8e6", "e4g5", "a5d5", "g5f7"], "s": ["e4", "e5", "Nf3", "Nc6", "Bc4", "Nf6", "d4", "exd4", "O-O", "Nxe4", "Re1", "d5", "Bxd5", "Qxd5", "Nc3", "Qa5", "Nxe4", "Be6", "Neg5", "Qd5", "Nxf7"], "t": "퀸으로 막으면", "u": [1094, 19]},
+"1096": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "d2d4", "e5d4", "d1d4", "b8c6", "d4e3", "g8f6", "b1c3", "f8b4", "c1d2", "e8g8", "e1c1", "d7d6", "e3g3", "c6e5"], "s": ["e4", "e5", "d4", "exd4", "Qxd4", "Nc6", "Qe3", "Nf6", "Nc3", "Bb4", "Bd2", "O-O", "O-O-O", "d6", "Qg3", "Ne5"], "t": "센터 갬빗"},
+"1097": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "d2d4", "e5d4", "d1d4", "b8c6", "d4a4"], "s": ["e4", "e5", "d4", "exd4", "Qxd4", "Nc6", "Qa4"], "t": "퀸이 a4로 가면", "u": [1096, 6]},
+"1098": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "d2d4", "e5d4", "d1d4", "b8c6", "d4e3", "g8f6", "e4e5", "f6g4", "e3e4", "d7d5", "e5d6", "c8e6"], "s": ["e4", "e5", "d4", "exd4", "Qxd4", "Nc6", "Qe3", "Nf6", "e5", "Ng4", "Qe4", "d5", "exd6+", "Be6"], "t": "성급한 공격", "u": [1096, 8]},
+"1099": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "d2d4", "e5d4", "c2c3", "d7d5", "e4d5", "g8f6", "d1d4", "d8d5", "g1f3", "b8c6"], "s": ["e4", "e5", "d4", "exd4", "c3", "d5", "exd5", "Nf6", "Qxd4", "Qxd5", "Nf3", "Nc6"], "t": "폰을 내주는 갬빗", "u": [1096, 4]},
+"1100": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "f1c4", "g8f6", "d2d4", "b8c6", "g1f3", "e5d4", "e1g1"], "s": ["e4", "e5", "Bc4", "Nf6", "d4", "Nc6", "Nf3", "exd4", "O-O"], "t": "킹 비숍 오프닝"},
+"1101": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "f1c4", "g8f6", "d2d4", "e5d4", "e4e5", "d7d5"], "s": ["e4", "e5", "Bc4", "Nf6", "d4", "exd4", "e5", "d5"], "t": "흑이 폰을 잡으면", "u": [1100, 5]},
+"1102": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "f1c4", "g8f6", "d2d4", "b8c6", "d4e5", "c6e5", "c4b3", "f8c5", "f2f4", "e5g4", "e4e5", "g4f2", "d1e2", "f6g8"], "s": ["e4", "e5", "Bc4", "Nf6", "d4", "Nc6", "dxe5", "Nxe5", "Bb3", "Bc5", "f4", "Neg4", "e5", "Nf2", "Qe2", "Ng8"], "t": "성급한 폰 전진", "u": [1100, 6]},
+"1103": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "f1c4", "g8f6", "d2d4", "b8c6", "g1f3", "e5d4", "e1g1", "f8c5"], "s": ["e4", "e5", "Bc4", "Nf6", "d4", "Nc6", "Nf3", "exd4", "O-O", "Bc5"], "t": "막스 랑게 어택으로", "u": [1100, 9]},
+"1104": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "f1c4", "g8f6", "d2d4", "b8c6", "g1f3", "e5d4", "e1g1", "f6e4"], "s": ["e4", "e5", "Bc4", "Nf6", "d4", "Nc6", "Nf3", "exd4", "O-O", "Nxe4"], "t": "프러시안 오프닝으로", "u": [1100, 9]},
+"1105": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "f1c4", "g8f6", "d2d4", "b8c6", "g1f3", "e5d4", "e1g1", "d7d6"], "s": ["e4", "e5", "Bc4", "Nf6", "d4", "Nc6", "Nf3", "exd4", "O-O", "d6"], "t": "폰으로 지키는 전개", "u": [1100, 9]},
+"1106": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "f1c4", "g8f6", "d2d4", "b8c6", "g1f3", "e5d4", "e1g1", "f8e7", "e4e5", "f6g4", "f1e1", "d7d6", "e5d6", "d8d6", "h2h3", "g4f6"], "s": ["e4", "e5", "Bc4", "Nf6", "d4", "Nc6", "Nf3", "exd4", "O-O", "Be7", "e5", "Ng4", "Re1", "d6", "exd6", "Qxd6", "h3", "Nf6"], "t": "비숍을 전개하고 반격하다", "u": [1100, 9]},
+"1107": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "f1c4", "g8f6", "d2d4", "b8c6", "g1f3", "e5d4", "e1g1", "f8e7", "f1e1", "d7d6", "f3d4", "e8g8"], "s": ["e4", "e5", "Bc4", "Nf6", "d4", "Nc6", "Nf3", "exd4", "O-O", "Be7", "Re1", "d6", "Nxd4", "O-O"], "t": "룩을 먼저 전개하면", "u": [1106, 10]},
+"1108": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "f1c4", "g8f6", "d2d3", "b8c6", "b1c3", "f8b4", "g1e2", "d7d5", "e4d5", "f6d5", "e1g1", "c8e6"], "s": ["e4", "e5", "Bc4", "Nf6", "d3", "Nc6", "Nc3", "Bb4", "Ne2", "d5", "exd5", "Nxd5", "O-O", "Be6"], "t": "느린 전개", "u": [1100, 4]},
+"1109": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "d2d4", "e5d4", "f1c4", "g8f6", "e1g1", "f8c5", "e4e5", "d7d5", "e5f6", "d5c4", "f1e1", "c8e6", "f3g5", "d8d5", "b1c3", "d5f5", "c3e4", "c5f8", "g5f7", "e8f7", "e4g5", "f7g8", "g5e6", "a8e8"], "s": ["e4", "e5", "Nf3", "Nc6", "d4", "exd4", "Bc4", "Nf6", "O-O", "Bc5", "e5", "d5", "exf6", "dxc4", "Re1+", "Be6", "Ng5", "Qd5", "Nc3", "Qf5", "Nce4", "Bf8", "Nxf7", "Kxf7", "Ng5+", "Kg8", "Nxe6", "Re8"], "t": "막스 랑게 어택"},
+"1110": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "d2d4", "e5d4", "f1c4", "g8f6", "e1g1", "f8c5", "e4e5", "f6g4", "c1f4", "d7d6", "e5d6", "c7d6", "f1e1", "e8f8", "h2h3", "g4f6", "b1d2", "c8f5", "d2b3", "d8b6"], "s": ["e4", "e5", "Nf3", "Nc6", "d4", "exd4", "Bc4", "Nf6", "O-O", "Bc5", "e5", "Ng4", "Bf4", "d6", "exd6", "cxd6", "Re1+", "Kf8", "h3", "Nf6", "Nbd2", "Bf5", "Nb3", "Qb6"], "t": "슈타이니츠 변형", "u": [1109, 11]},
+"1111": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "d2d4", "e5d4", "f1c4", "g8f6", "e1g1", "f8c5", "e4e5", "f6g4", "c4f7", "e8f7", "f3g5", "f7g8", "d1g4", "d7d5", "e5e6", "d8f6"], "s": ["e4", "e5", "Nf3", "Nc6", "d4", "exd4", "Bc4", "Nf6", "O-O", "Bc5", "e5", "Ng4", "Bxf7+", "Kxf7", "Ng5+", "Kg8", "Qxg4", "d5", "e6", "Qf6"], "t": "비숍을 서둘러 희생하면", "u": [1110, 12]},
+"1112": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "d2d4", "e5d4", "f1c4", "g8f6", "e1g1", "f8c5", "e4e5", "f6g4", "h2h3", "g4e5", "f3e5", "c6e5", "f1e1", "d7d6", "f2f4", "d4d3", "c1e3", "d3c2", "d1c2", "d8h4", "c2f2", "h4f2", "e3f2", "c5f2", "g1f2", "c8e6"], "s": ["e4", "e5", "Nf3", "Nc6", "d4", "exd4", "Bc4", "Nf6", "O-O", "Bc5", "e5", "Ng4", "h3", "Ngxe5", "Nxe5", "Nxe5", "Re1", "d6", "f4", "d3+", "Be3", "dxc2", "Qxc2", "Qh4", "Qf2", "Qxf2+", "Bxf2", "Bxf2+", "Kxf2", "Be6"], "t": "h폰으로 몰아내면", "u": [1110, 12]},
+"1113": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "d2d4", "e5d4", "f1c4", "g8f6", "e1g1", "f8c5", "e4e5", "d7d5", "e5f6", "d5c4", "f1e1", "e8f8", "c1g5"], "s": ["e4", "e5", "Nf3", "Nc6", "d4", "exd4", "Bc4", "Nf6", "O-O", "Bc5", "e5", "d5", "exf6", "dxc4", "Re1+", "Kf8", "Bg5"], "t": "킹으로 피하면", "u": [1109, 15]},
+"1114": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "d2d4", "e5d4", "f1c4", "g8f6", "e1g1", "f8c5", "e4e5", "d7d5", "e5f6", "d5c4", "f1e1", "c8e6", "f6g7", "h8g8", "c1g5", "c5e7", "g5e7", "d8e7", "f3d4", "a8d8", "c2c3", "g8g7", "d1a4", "e8f8"], "s": ["e4", "e5", "Nf3", "Nc6", "d4", "exd4", "Bc4", "Nf6", "O-O", "Bc5", "e5", "d5", "exf6", "dxc4", "Re1+", "Be6", "fxg7", "Rg8", "Bg5", "Be7", "Bxe7", "Qxe7", "Nxd4", "Rd8", "c3", "Rxg7", "Qa4", "Kf8"], "t": "폰을 잡으면", "u": [1109, 16]},
+"1115": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "d2d4", "e5d4", "f1c4", "g8f6", "e1g1", "f8c5", "e4e5", "d7d5", "e5f6", "d5c4", "f1e1", "c8e6", "f3g5", "d8d5", "b1c3", "d5f5", "c3e4", "c5b6", "f6g7", "h8g8", "g2g4", "f5g6", "g5e6", "f7e6", "c1g5"], "s": ["e4", "e5", "Nf3", "Nc6", "d4", "exd4", "Bc4", "Nf6", "O-O", "Bc5", "e5", "d5", "exf6", "dxc4", "Re1+", "Be6", "Ng5", "Qd5", "Nc3", "Qf5", "Nce4", "Bb6", "fxg7", "Rg8", "g4", "Qg6", "Nxe6", "fxe6", "Bg5"], "t": "비숍을 b6으로", "u": [1109, 21]},
+"1116": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "d2d4", "e5d4", "f1c4", "g8f6", "e1g1", "f8c5", "e4e5", "d7d5", "e5f6", "d5c4", "f1e1", "c8e6", "f3g5", "d8d5", "b1c3", "d5f5", "c3e4", "e8c8", "g5e6", "f7e6", "g2g4", "f5e5", "f6g7", "h8g8", "c1h6", "d4d3", "c2c3", "d3d2", "e1e2", "c5b6", "g1g2"], "s": ["e4", "e5", "Nf3", "Nc6", "d4", "exd4", "Bc4", "Nf6", "O-O", "Bc5", "e5", "d5", "exf6", "dxc4", "Re1+", "Be6", "Ng5", "Qd5", "Nc3", "Qf5", "Nce4", "O-O-O", "Nxe6", "fxe6", "g4", "Qe5", "fxg7", "Rhg8", "Bh6", "d3", "c3", "d2", "Re2", "Bb6", "Kg2"], "t": "마셜과 타라시의 대국", "u": [1109, 21]},
+"1117": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "d2d4", "e5d4", "f1c4", "g8f6", "e1g1", "f8c5", "e4e5", "d7d5", "e5f6", "d5c4", "f1e1", "c8e6", "f3g5", "d8d5", "b1c3", "d5f5", "c3e4", "c5f8", "g2g4", "f5g4", "d1g4", "e6g4", "f6g7", "f8g7", "e4f6", "e8f8", "f6g4", "h7h5"], "s": ["e4", "e5", "Nf3", "Nc6", "d4", "exd4", "Bc4", "Nf6", "O-O", "Bc5", "e5", "d5", "exf6", "dxc4", "Re1+", "Be6", "Ng5", "Qd5", "Nc3", "Qf5", "Nce4", "Bf8", "g4", "Qxg4+", "Qxg4", "Bxg4", "fxg7", "Bxg7", "Nf6+", "Kf8", "Nxg4", "h5"], "t": "반박하려다 반격을 받다", "u": [1109, 22]},
+"1118": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "d2d4", "e5d4", "f1c4", "g8f6", "e1g1", "f8c5", "e4e5", "d7d5", "e5f6", "d5c4", "f1e1", "c8e6", "f3g5", "d8d5", "b1c3", "d5f5", "c3e4", "c5f8", "g5f7", "e8f7", "e4g5", "f7g8", "g5e6", "f5c2"], "s": ["e4", "e5", "Nf3", "Nc6", "d4", "exd4", "Bc4", "Nf6", "O-O", "Bc5", "e5", "d5", "exf6", "dxc4", "Re1+", "Be6", "Ng5", "Qd5", "Nc3", "Qf5", "Nce4", "Bf8", "Nxf7", "Kxf7", "Ng5+", "Kg8", "Nxe6", "Qxc2"], "t": "퀸으로 폰을 잡으면", "u": [1109, 27]},
+"1119": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "c2c3", "g8f6", "d2d4", "f6e4", "d4d5", "c6b8", "f3e5", "f8c5", "e5d3", "c5b6", "f1e2", "e8g8", "e1g1", "d7d6", "b1d2", "e4d2"], "s": ["e4", "e5", "Nf3", "Nc6", "c3", "Nf6", "d4", "Nxe4", "d5", "Nb8", "Nxe5", "Bc5", "Nd3", "Bb6", "Be2", "O-O", "O-O", "d6", "Nd2", "Nxd2"], "t": "잉글리시 오프닝"},
+"1120": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "c2c3", "g8f6", "d2d4", "f6e4", "d4d5", "c6b8", "f1d3", "e4c5"], "s": ["e4", "e5", "Nf3", "Nc6", "c3", "Nf6", "d4", "Nxe4", "d5", "Nb8", "Bd3", "Nc5"], "t": "비숍을 먼저 전개하면", "u": [1119, 10]},
+"1121": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "c2c3", "g8f6", "d2d4", "e5d4", "e4e5", "f6d5", "c3d4", "f8b4", "b1d2", "d7d6"], "s": ["e4", "e5", "Nf3", "Nc6", "c3", "Nf6", "d4", "exd4", "e5", "Nd5", "cxd4", "Bb4+", "Nbd2", "d6"], "t": "흑이 d폰을 잡으면", "u": [1119, 7]},
+"1122": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "c2c3", "g8f6", "d2d4", "e5d4", "c3d4", "d7d5"], "s": ["e4", "e5", "Nf3", "Nc6", "c3", "Nf6", "d4", "exd4", "cxd4", "d5"], "t": "백이 바로 되잡으면", "u": [1121, 8]},
+"1123": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "c2c3", "g8f6", "d2d4", "e5d4", "e4e5", "f6e4", "d1e2", "f7f5", "e5f6", "d7d5", "f3d2", "d8f6", "f2f3", "d4d3", "e2e3", "f6g5"], "s": ["e4", "e5", "Nf3", "Nc6", "c3", "Nf6", "d4", "exd4", "e5", "Ne4", "Qe2", "f5", "exf6", "d5", "Nfd2", "Qxf6", "f3", "d3", "Qe3", "Qg5"], "t": "나이트가 전진하면", "u": [1121, 9]},
+"1124": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "c2c3", "g8f6", "d2d4", "e5d4", "e4e5", "f6d5", "c3d4", "d7d6", "b1c3", "c8e6", "f1b5", "f8e7", "e5d6", "c7d6"], "s": ["e4", "e5", "Nf3", "Nc6", "c3", "Nf6", "d4", "exd4", "e5", "Nd5", "cxd4", "d6", "Nc3", "Be6", "Bb5", "Be7", "exd6", "cxd6"], "t": "d폰부터 움직이면", "u": [1121, 11]},
+"1125": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "b1c3", "g8f6", "f1c4", "f6e4", "d1h5", "e4d6", "h5e5", "d8e7"], "s": ["e4", "e5", "Nc3", "Nf6", "Bc4", "Nxe4", "Qh5", "Nd6", "Qxe5+", "Qe7"], "t": "비엔나 오프닝"},
+"1126": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "b1c3", "g8f6", "f1c4", "f6e4", "c4f7", "e8f7", "c3e4", "d7d5"], "s": ["e4", "e5", "Nc3", "Nf6", "Bc4", "Nxe4", "Bxf7+", "Kxf7", "Nxe4", "d5"], "t": "비숍 희생", "u": [1125, 6]},
+"1127": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "b1c3", "g8f6", "f1c4", "f6e4", "c3e4", "d7d5", "c4d3", "d5e4", "d3e4", "b8d7"], "s": ["e4", "e5", "Nc3", "Nf6", "Bc4", "Nxe4", "Nxe4", "d5", "Bd3", "dxe4", "Bxe4", "Nd7"], "t": "나이트를 잡으면", "u": [1125, 6]},
+"1128": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "b1c3", "g8f6", "f1c4", "f6e4", "d1h5", "e4d6", "c4b3", "f8e7"], "s": ["e4", "e5", "Nc3", "Nf6", "Bc4", "Nxe4", "Qh5", "Nd6", "Bb3", "Be7"], "t": "백 비숍을 물리면", "u": [1125, 8]},
+"1129": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "b1c3", "g8f6", "f1c4", "f6e4", "d1h5", "e4d6", "c4b3", "b8c6", "c3b5", "g7g6", "h5f3", "f7f5", "f3d5", "d8e7", "b5c7", "e8d8", "c7a8", "b7b6"], "s": ["e4", "e5", "Nc3", "Nf6", "Bc4", "Nxe4", "Qh5", "Nd6", "Bb3", "Nc6", "Nb5", "g6", "Qf3", "f5", "Qd5", "Qe7", "Nxc7+", "Kd8", "Nxa8", "b6"], "t": "흑의 공격", "u": [1128, 9]},
+"1130": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "b1c3", "g8f6", "g2g3", "d7d5", "e4d5", "f6d5", "f1g2", "d5c3", "b2c3", "b8c6"], "s": ["e4", "e5", "Nc3", "Nf6", "g3", "d5", "exd5", "Nxd5", "Bg2", "Nxc3", "bxc3", "Nc6"], "t": "미제스 변형", "u": [1125, 4]},
+"1131": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "b1c3", "g8f6", "g2g3", "d7d5", "e4d5", "f6d5", "g1e2", "b8c6", "f1g2", "c8e6", "e1g1", "d8d7"], "s": ["e4", "e5", "Nc3", "Nf6", "g3", "d5", "exd5", "Nxd5", "Nge2", "Nc6", "Bg2", "Be6", "O-O", "Qd7"], "t": "퀸사이드 캐슬링을 준비하다", "u": [1130, 8]},
+"1132": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "b1c3", "g8f6", "f2f4", "d7d5", "f4e5", "f6e4", "d1f3", "b8c6", "f1b5", "e4c3", "b2c3", "d8h4", "g2g3", "h4e4", "f3e4", "d5e4"], "s": ["e4", "e5", "Nc3", "Nf6", "f4", "d5", "fxe5", "Nxe4", "Qf3", "Nc6", "Bb5", "Nxc3", "bxc3", "Qh4+", "g3", "Qe4+", "Qxe4", "dxe4"], "t": "킹 폰을 몰아내다", "u": [1125, 4]},
+"1133": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "b1c3", "g8f6", "f2f4", "d7d5", "f4e5", "f6e4", "d1f3", "b8c6", "c3e4", "c6d4"], "s": ["e4", "e5", "Nc3", "Nf6", "f4", "d5", "fxe5", "Nxe4", "Qf3", "Nc6", "Nxe4", "Nd4"], "t": "흑의 역습", "u": [1132, 10]},
+"1134": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "b1c3", "g8f6", "f2f4", "d7d5", "f4e5", "f6e4", "d1f3", "b8c6", "f1b5", "e4c3", "b2c3", "f8e7", "d2d4", "e8g8", "b5d3", "f7f6", "f3h5", "g7g6", "d3g6", "h7g6"], "s": ["e4", "e5", "Nc3", "Nf6", "f4", "d5", "fxe5", "Nxe4", "Qf3", "Nc6", "Bb5", "Nxc3", "bxc3", "Be7", "d4", "O-O", "Bd3", "f6", "Qh5", "g6", "Bxg6", "hxg6"], "t": "퍼페추얼 체크로 비기는 변형", "u": [1132, 13]},
+"1135": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "d2d4", "e5d4", "f3d4", "g8f6", "b1c3", "f8b4", "d4c6", "b7c6", "f1d3", "d7d5", "e4d5", "c6d5", "e1g1", "e8g8", "c1g5", "c7c6", "d1f3", "b4e7", "f1e1", "f8e8", "f3g3", "f6h5", "g3h4", "e7g5", "h4h5", "h7h6"], "s": ["e4", "e5", "Nf3", "Nc6", "d4", "exd4", "Nxd4", "Nf6", "Nc3", "Bb4", "Nxc6", "bxc6", "Bd3", "d5", "exd5", "cxd5", "O-O", "O-O", "Bg5", "c6", "Qf3", "Be7", "Rfe1", "Re8", "Qg3", "Nh5", "Qh4", "Bxg5", "Qxh5", "h6"], "t": "스카치 오프닝"},
+"1136": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "d2d4", "e5d4", "f3d4", "g8f6", "b1c3", "f8b4", "f2f3", "e8g8"], "s": ["e4", "e5", "Nf3", "Nc6", "d4", "exd4", "Nxd4", "Nf6", "Nc3", "Bb4", "f3", "O-O"], "t": "약한 폰 수", "u": [1135, 10]},
+"1137": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "d2d4", "e5d4", "f3d4", "g8f6", "b1c3", "f8b4", "d4c6", "b7c6", "d1d4", "d8e7", "f2f3", "c6c5", "d4f2", "e8g8", "c1d2", "d7d5"], "s": ["e4", "e5", "Nf3", "Nc6", "d4", "exd4", "Nxd4", "Nf6", "Nc3", "Bb4", "Nxc6", "bxc6", "Qd4", "Qe7", "f3", "c5", "Qf2", "O-O", "Bd2", "d5"], "t": "퀸으로 중앙을 지키면", "u": [1135, 12]},
+"1138": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "d2d4", "e5d4", "f3d4", "g8f6", "b1c3", "f8b4", "d4c6", "b7c6", "f1d3", "d7d5", "e4e5", "f6g4", "e1g1", "b4c5", "h2h3", "g4f2", "f1e1", "d8f6", "d1e2", "e8g8", "e2f2", "f6f2", "g1h1", "c8h3", "g2h3", "f2f3", "h1h2", "c5d6"], "s": ["e4", "e5", "Nf3", "Nc6", "d4", "exd4", "Nxd4", "Nf6", "Nc3", "Bb4", "Nxc6", "bxc6", "Bd3", "d5", "e5", "Ng4", "O-O", "Bc5", "h3", "Nxf2", "Re1", "Qf6", "Qe2", "O-O", "Qxf2", "Qxf2+", "Kh1", "Bxh3", "gxh3", "Qf3+", "Kh2", "Bd6"], "t": "성급한 전진", "u": [1135, 14]},
+"1139": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "d2d4", "e5d4", "f3d4", "g8f6", "b1c3", "f8b4", "d4c6", "b7c6", "f1d3", "d7d5", "e4e5", "f6g4", "e1g1", "b4c5", "c1f4", "g7g5", "f4g3", "h7h5", "h2h3", "h5h4", "g3h2", "g4h2", "g1h2", "c5d4", "d1e2", "g5g4", "h3g4", "d8g5"], "s": ["e4", "e5", "Nf3", "Nc6", "d4", "exd4", "Nxd4", "Nf6", "Nc3", "Bb4", "Nxc6", "bxc6", "Bd3", "d5", "e5", "Ng4", "O-O", "Bc5", "Bf4", "g5", "Bg3", "h5", "h3", "h4", "Bh2", "Nxh2", "Kxh2", "Bd4", "Qe2", "g4", "hxg4", "Qg5"], "t": "비숍을 전개해도", "u": [1138, 18]},
+"1140": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "d2d4", "e5d4", "f3d4", "g8f6", "d4c6", "b7c6", "f1d3", "d7d5", "d1e2", "f8e7", "e4e5", "f6d7", "e1g1", "e8g8", "f2f4", "f7f5"], "s": ["e4", "e5", "Nf3", "Nc6", "d4", "exd4", "Nxd4", "Nf6", "Nxc6", "bxc6", "Bd3", "d5", "Qe2", "Be7", "e5", "Nd7", "O-O", "O-O", "f4", "f5"], "t": "흑의 캐슬링을 늦추다", "u": [1135, 8]},
+"1141": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "d2d4", "e5d4", "f3d4", "g8f6", "d4c6", "b7c6", "e4e5", "d8e7", "d1e2", "f6d5", "c2c4", "c8a6", "f2f4", "e7b4"], "s": ["e4", "e5", "Nf3", "Nc6", "d4", "exd4", "Nxd4", "Nf6", "Nxc6", "bxc6", "e5", "Qe7", "Qe2", "Nd5", "c4", "Ba6", "f4", "Qb4+"], "t": "기습이 실패하는 이유", "u": [1140, 10]},
+"1142": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "d2d4", "e5d4", "f3d4", "g8f6", "d4c6", "b7c6", "f1d3", "d7d5", "d1e2", "f8e7", "e4e5", "f6d7", "e5e6", "d7f6"], "s": ["e4", "e5", "Nf3", "Nc6", "d4", "exd4", "Nxd4", "Nf6", "Nxc6", "bxc6", "Bd3", "d5", "Qe2", "Be7", "e5", "Nd7", "e6", "Nf6"], "t": "e폰을 더 밀면", "u": [1140, 16]},
+"1143": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "d2d4", "e5d4", "f3d4", "f8c5", "c1e3", "d8f6", "c2c3", "g8e7", "f1e2", "d7d5", "e2f3", "c5d4", "c3d4", "d5e4"], "s": ["e4", "e5", "Nf3", "Nc6", "d4", "exd4", "Nxd4", "Bc5", "Be3", "Qf6", "c3", "Nge7", "Be2", "d5", "Bf3", "Bxd4", "cxd4", "dxe4"], "t": "곧바로 비숍을 내다", "u": [1135, 7]},
+"1144": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "d2d4", "e5d4", "f3d4", "f8c5", "d4f5", "d7d5", "f5g7", "e8f8", "g7f5", "d5e4", "d1d8", "c6d8", "f5g3", "f7f5"], "s": ["e4", "e5", "Nf3", "Nc6", "d4", "exd4", "Nxd4", "Bc5", "Nf5", "d5", "Nxg7+", "Kf8", "Nf5", "dxe4", "Qxd8+", "Nxd8", "Ng3", "f5"], "t": "무모한 나이트 출격", "u": [1143, 8]},
+"1145": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "d2d4", "e5d4", "f3d4", "f8c5", "c1e3", "d8f6", "d4b5", "c5e3", "f2e3", "f6h4", "g2g3", "h4d8", "d1g4", "e8f8", "g4f4", "d7d6", "f1c4", "g8f6", "e1g1", "h7h5", "b1c3", "c6e5", "c4b3", "c7c6", "b5d4", "h5h4"], "s": ["e4", "e5", "Nf3", "Nc6", "d4", "exd4", "Nxd4", "Bc5", "Be3", "Qf6", "Nb5", "Bxe3", "fxe3", "Qh4+", "g3", "Qd8", "Qg4", "Kf8", "Qf4", "d6", "Bc4", "Nf6", "O-O", "h5", "N1c3", "Ne5", "Bb3", "c6", "Nd4", "h4"], "t": "블루멘펠트 변형", "u": [1143, 10]},
+"1146": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "d2d4", "e5d4", "f3d4", "f8c5", "c1e3", "d8f6", "c2c3", "g8e7", "f1c4", "c6e5"], "s": ["e4", "e5", "Nf3", "Nc6", "d4", "exd4", "Nxd4", "Bc5", "Be3", "Qf6", "c3", "Nge7", "Bc4", "Ne5"], "t": "백 비숍을 c4에 놓으면", "u": [1143, 12]},
+"1147": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "d2d4", "e5d4", "f3d4", "f8c5", "c1e3", "d8f6", "c2c3", "g8e7", "d1d2", "d7d5", "d4b5", "c5e3", "d2e3", "e8g8", "b1d2", "c8e6"], "s": ["e4", "e5", "Nf3", "Nc6", "d4", "exd4", "Nxd4", "Bc5", "Be3", "Qf6", "c3", "Nge7", "Qd2", "d5", "Nb5", "Bxe3", "Qxe3", "O-O", "Nd2", "Be6"], "t": "파울센 변형", "u": [1143, 12]},
+"1148": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "d2d4", "e5d4", "f3d4", "f8c5", "c1e3", "d8f6", "c2c3", "g8e7", "d1d2", "d7d5", "d4b5", "c5e3", "d2e3", "e8g8", "b5c7", "a8b8", "c7d5", "e7d5", "e4d5", "c6b4"], "s": ["e4", "e5", "Nf3", "Nc6", "d4", "exd4", "Nxd4", "Bc5", "Be3", "Qf6", "c3", "Nge7", "Qd2", "d5", "Nb5", "Bxe3", "Qxe3", "O-O", "Nxc7", "Rb8", "Nxd5", "Nxd5", "exd5", "Nb4"], "t": "c7 폰을 잡으면", "u": [1147, 18]},
+"1149": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "d2d4", "e5d4", "f3d4", "f8c5", "c1e3", "d8f6", "c2c3", "g8e7", "d1d2", "d7d5", "d4b5", "c5e3", "d2e3", "e8g8", "b5c7", "a8b8", "b1d2", "d5e4", "d2e4", "f6e5", "c7b5", "e7f5", "e3e2", "a7a6", "b5a3", "b7b5"], "s": ["e4", "e5", "Nf3", "Nc6", "d4", "exd4", "Nxd4", "Bc5", "Be3", "Qf6", "c3", "Nge7", "Qd2", "d5", "Nb5", "Bxe3", "Qxe3", "O-O", "Nxc7", "Rb8", "Nd2", "dxe4", "Nxe4", "Qe5", "Nb5", "Nf5", "Qe2", "a6", "Na3", "b5"], "t": "나이트를 먼저 전개하면", "u": [1148, 20]},
+"1150": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "d2d4", "e5d4", "f1c4", "f8c5", "c2c3", "d4c3", "b1c3", "d7d6", "c1g5", "d8d7", "d1d2", "h7h6", "g5h4", "g8e7", "e1c1", "e7g6", "h4g3", "a7a6", "c3d5", "b7b5", "c4b3", "c8b7", "c1b1", "e8c8", "d1c1"], "s": ["e4", "e5", "Nf3", "Nc6", "d4", "exd4", "Bc4", "Bc5", "c3", "dxc3", "Nxc3", "d6", "Bg5", "Qd7", "Qd2", "h6", "Bh4", "Nge7", "O-O-O", "Ng6", "Bg3", "a6", "Nd5", "b5", "Bb3", "Bb7", "Kb1", "O-O-O", "Rc1"], "t": "폰을 되찾지 않는 변형", "u": [1135, 6]},
+"1151": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "d2d4", "e5d4", "f1c4", "f8c5", "f3g5", "g8h6", "g5f7", "h6f7", "c4f7", "e8f7", "d1h5", "g7g6", "h5c5", "d7d5", "e4d5", "h8e8", "e1f1", "b7b6"], "s": ["e4", "e5", "Nf3", "Nc6", "d4", "exd4", "Bc4", "Bc5", "Ng5", "Nh6", "Nxf7", "Nxf7", "Bxf7+", "Kxf7", "Qh5+", "g6", "Qxc5", "d5", "exd5", "Re8+", "Kf1", "b6"], "t": "섣부른 나이트 공격", "u": [1150, 8]},
+"1152": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "d2d4", "e5d4", "f1c4", "f8c5", "c2c3", "g8f6"], "s": ["e4", "e5", "Nf3", "Nc6", "d4", "exd4", "Bc4", "Bc5", "c3", "Nf6"], "t": "주오코 피아노로", "u": [1150, 9]},
+"1153": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "f2f4", "e5f4", "g1f3", "g7g5", "h2h4", "g5g4", "f3e5", "d7d5", "d2d4", "g8f6", "c1f4", "f6e4", "b1d2", "c8e6", "d2e4", "d5e4", "e5g4", "f8d6"], "s": ["e4", "e5", "f4", "exf4", "Nf3", "g5", "h4", "g4", "Ne5", "d5", "d4", "Nf6", "Bxf4", "Nxe4", "Nd2", "Be6", "Nxe4", "dxe4", "Nxg4", "Bd6"], "t": "키제리츠키 갬빗"},
+"1154": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "f2f4", "e5f4", "g1f3", "g7g5", "h2h4", "g5g4", "f3e5", "d7d5", "d2d4", "g8f6", "c1f4", "f6e4", "b1d2", "c8e6", "d2e4", "d5e4", "f1c4", "e6c4", "e5c4", "b8c6", "d4d5", "c6b4", "c4e3", "f8c5", "a2a3", "c5e3", "f4e3", "b4d5", "d1d4", "e8g8", "e3h6", "d8f6", "d4f6", "d5f6", "h6f8", "g8f8", "h1f1", "f6d5"], "s": ["e4", "e5", "f4", "exf4", "Nf3", "g5", "h4", "g4", "Ne5", "d5", "d4", "Nf6", "Bxf4", "Nxe4", "Nd2", "Be6", "Nxe4", "dxe4", "Bc4", "Bxc4", "Nxc4", "Nc6", "d5", "Nb4", "Ne3", "Bc5", "a3", "Bxe3", "Bxe3", "Nxd5", "Qd4", "O-O", "Bh6", "Qf6", "Qxf6", "Nxf6", "Bxf8", "Kxf8", "Rf1", "Nd5"], "t": "두 폰과 교환 우세", "u": [1153, 18]},
+"1155": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "f2f4", "e5f4", "g1f3", "g7g5", "h2h4", "g5g4", "f3e5", "d7d5", "d2d4", "g8f6", "c1f4", "f6e4", "b1d2", "c8e6", "d2e4", "d5e4", "f1c4", "e6c4", "e5c4", "b8c6", "d4d5", "c6b4", "c4e3", "f8c5", "a2a3", "c5e3", "f4e3", "b4d5", "d1d4", "e8g8", "e3h6", "d8f6", "d4f6", "d5f6", "h6f8", "g8f8", "h1f1", "f8e7"], "s": ["e4", "e5", "f4", "exf4", "Nf3", "g5", "h4", "g4", "Ne5", "d5", "d4", "Nf6", "Bxf4", "Nxe4", "Nd2", "Be6", "Nxe4", "dxe4", "Bc4", "Bxc4", "Nxc4", "Nc6", "d5", "Nb4", "Ne3", "Bc5", "a3", "Bxe3", "Bxe3", "Nxd5", "Qd4", "O-O", "Bh6", "Qf6", "Qxf6", "Nxf6", "Bxf8", "Kxf8", "Rf1", "Ke7"], "t": "킹이 중앙으로", "u": [1154, 39]},
+"1156": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "f2f4", "e5f4", "g1f3", "g7g5", "h2h4", "g5g4", "f3e5", "d7d5", "d2d4", "g8f6", "c1f4", "f6e4", "b1d2", "c8e6", "d2e4", "d5e4", "f1c4", "e6c4", "e5c4", "b8c6", "c2c3", "d8d5", "c4e3", "d5b5", "d1b3", "b5b3", "a2b3", "f8d6", "f4d6", "c7d6", "e3g4", "f7f5", "g4e3", "c6e7"], "s": ["e4", "e5", "f4", "exf4", "Nf3", "g5", "h4", "g4", "Ne5", "d5", "d4", "Nf6", "Bxf4", "Nxe4", "Nd2", "Be6", "Nxe4", "dxe4", "Bc4", "Bxc4", "Nxc4", "Nc6", "c3", "Qd5", "Ne3", "Qb5", "Qb3", "Qxb3", "axb3", "Bd6", "Bxd6", "cxd6", "Nxg4", "f5", "Ne3", "Ne7"], "t": "퀸을 교환하는 변형", "u": [1154, 22]},
+"1157": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "f2f4", "e5f4", "g1f3", "g7g5", "h2h4", "g5g4", "f3e5", "f8g7", "d2d4", "g8f6", "f1c4", "d7d5", "e4d5", "f6h5", "b1c3", "e8g8", "c3e2", "c7c5", "c2c3", "c5d4", "c3d4", "b8d7"], "s": ["e4", "e5", "f4", "exf4", "Nf3", "g5", "h4", "g4", "Ne5", "Bg7", "d4", "Nf6", "Bc4", "d5", "exd5", "Nh5", "Nc3", "O-O", "Ne2", "c5", "c3", "cxd4", "cxd4", "Nd7"], "t": "비숍을 g7에 놓는 수비", "u": [1153, 9]},
+"1158": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "f2f4", "e5f4", "g1f3", "g7g5", "h2h4", "g5g4", "f3e5", "f8g7", "d2d4", "g8f6", "f1c4", "d7d5", "e4d5", "f6h5", "b1c3", "e8g8", "e5g4", "h5g3", "h1h2", "d8e7", "g4e5", "g7e5"], "s": ["e4", "e5", "f4", "exf4", "Nf3", "g5", "h4", "g4", "Ne5", "Bg7", "d4", "Nf6", "Bc4", "d5", "exd5", "Nh5", "Nc3", "O-O", "Nxg4", "Ng3", "Rh2", "Qe7+", "Ne5", "Bxe5"], "t": "나이트로 폰을 잡으면", "u": [1157, 18]},
+"1159": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "f2f4", "e5f4", "g1f3", "g7g5", "h2h4", "g5g4", "f3e5", "f8g7", "d2d4", "g8f6", "f1c4", "d7d5", "e4d5", "f6h5", "b1c3", "e8g8", "c3e2", "c7c5", "d5c6", "b8c6"], "s": ["e4", "e5", "f4", "exf4", "Nf3", "g5", "h4", "g4", "Ne5", "Bg7", "d4", "Nf6", "Bc4", "d5", "exd5", "Nh5", "Nc3", "O-O", "Ne2", "c5", "dxc6", "Nxc6"], "t": "앙파상으로 잡으면", "u": [1157, 20]},
+"1160": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "f2f4", "e5f4", "g1f3", "g7g5", "h2h4", "g5g4", "f3e5", "f8g7", "d2d4", "g8f6", "f1c4", "d7d5", "e4d5", "f6h5", "b1c3", "e8g8", "c3e2", "c7c5", "e2f4", "h5f4", "c1f4", "c5d4", "d1d4", "b8c6", "e5c6", "b7c6"], "s": ["e4", "e5", "f4", "exf4", "Nf3", "g5", "h4", "g4", "Ne5", "Bg7", "d4", "Nf6", "Bc4", "d5", "exd5", "Nh5", "Nc3", "O-O", "Ne2", "c5", "Nxf4", "Nxf4", "Bxf4", "cxd4", "Qxd4", "Nc6", "Nxc6", "bxc6"], "t": "백 퀸이 중앙으로", "u": [1157, 20]},
+"1161": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "f2f4", "e5f4", "g1f3", "g7g5", "h2h4", "g5g4", "f3g5", "h7h6", "g5f7", "e8f7", "d2d4", "d7d5", "c1f4", "g8f6", "b1c3", "c8e6", "d1d3", "b8c6", "e1c1", "d5e4", "c3e4", "f6e4", "d3e4", "d8d5"], "s": ["e4", "e5", "f4", "exf4", "Nf3", "g5", "h4", "g4", "Ng5", "h6", "Nxf7", "Kxf7", "d4", "d5", "Bxf4", "Nf6", "Nc3", "Be6", "Qd3", "Nc6", "O-O-O", "dxe4", "Nxe4", "Nxe4", "Qxe4", "Qd5"], "t": "알가이어 갬빗", "u": [1153, 8]},
+"1162": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "f2f4", "e5f4", "g1f3", "g7g5", "h2h4", "g5g4", "f3g5", "h7h6", "g5f7", "e8f7", "d1g4", "g8f6", "g4f4", "f8d6"], "s": ["e4", "e5", "f4", "exf4", "Nf3", "g5", "h4", "g4", "Ng5", "h6", "Nxf7", "Kxf7", "Qxg4", "Nf6", "Qxf4", "Bd6"], "t": "폰을 잡으러 다니면", "u": [1161, 12]},
+"1163": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "f2f4", "e5f4", "g1f3", "g7g5", "h2h4", "g5g4", "f3g5", "h7h6", "g5f7", "e8f7", "d2d4", "d7d5", "c1f4", "g8f6", "b1c3", "c8e6", "d1d3", "b8c6", "e1c1", "d5e4", "d3e3", "c6e7"], "s": ["e4", "e5", "f4", "exf4", "Nf3", "g5", "h4", "g4", "Ng5", "h6", "Nxf7", "Kxf7", "d4", "d5", "Bxf4", "Nf6", "Nc3", "Be6", "Qd3", "Nc6", "O-O-O", "dxe4", "Qe3", "Ne7"], "t": "퀸을 e3으로", "u": [1161, 22]},
+"1164": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "f2f4", "e5f4", "g1f3", "g7g5", "f1c4", "f8g7", "h2h4", "h7h6", "d2d4", "d7d6", "c2c3", "b8c6", "e1g1", "d8f6", "g2g3", "c8h3"], "s": ["e4", "e5", "f4", "exf4", "Nf3", "g5", "Bc4", "Bg7", "h4", "h6", "d4", "d6", "c3", "Nc6", "O-O", "Qf6", "g3", "Bh3"], "t": "필리도르의 수비", "u": [1153, 6]},
+"1165": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "f2f4", "e5f4", "g1f3", "g7g5", "f1c4", "f8g7", "h2h4", "h7h6", "d2d4", "d7d6", "c2c3", "b8c6", "e1g1", "d8f6", "e4e5", "d6e5", "d4e5", "f6g6"], "s": ["e4", "e5", "f4", "exf4", "Nf3", "g5", "Bc4", "Bg7", "h4", "h6", "d4", "d6", "c3", "Nc6", "O-O", "Qf6", "e5", "dxe5", "dxe5", "Qg6"], "t": "e폰으로 공격하면", "u": [1164, 16]},
+"1166": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "f2f4", "e5f4", "g1f3", "g7g5", "f1c4", "f8g7", "h2h4", "h7h6", "d2d4", "d7d6", "b1c3", "b8c6", "c3e2", "d8f6"], "s": ["e4", "e5", "f4", "exf4", "Nf3", "g5", "Bc4", "Bg7", "h4", "h6", "d4", "d6", "Nc3", "Nc6", "Ne2", "Qf6"], "t": "퀸 쪽 나이트를 전개하면", "u": [1164, 12]},
+"1167": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "f2f4", "e5f4", "g1f3", "g7g5", "f1c4", "f8g7", "e1g1", "d7d6", "d2d4", "b8c6", "c2c3", "h7h6", "g2g3", "g5g4", "f3h4", "f4f3", "b1d2", "g8e7", "d2f3"], "s": ["e4", "e5", "f4", "exf4", "Nf3", "g5", "Bc4", "Bg7", "O-O", "d6", "d4", "Nc6", "c3", "h6", "g3", "g4", "Nh4", "f3", "Nd2", "Nge7", "Ndxf3"], "t": "치고린의 공격", "u": [1164, 8]},
+"1168": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "f2f4", "e5f4", "g1f3", "g7g5", "f1c4", "f8g7", "e1g1", "d7d6", "d2d4", "b8c6", "c2c3", "h7h6", "g2g3", "g5g4", "f3h4", "f4f3", "b1d2", "g8f6"], "s": ["e4", "e5", "f4", "exf4", "Nf3", "g5", "Bc4", "Bg7", "O-O", "d6", "d4", "Nc6", "c3", "h6", "g3", "g4", "Nh4", "f3", "Nd2", "Nf6"], "t": "나이트가 f6으로 가면", "u": [1167, 19]},
+"1169": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "f2f4", "e5f4", "g1f3", "g7g5", "f1c4", "f8g7", "e1g1", "d7d6", "d2d4", "h7h6", "c2c3", "g8e7", "g2g3", "g5g4", "f3h4", "f4f3", "h2h3", "h6h5", "c1g5"], "s": ["e4", "e5", "f4", "exf4", "Nf3", "g5", "Bc4", "Bg7", "O-O", "d6", "d4", "h6", "c3", "Ne7", "g3", "g4", "Nh4", "f3", "h3", "h5", "Bg5"], "t": "빠른 캐슬링을 준비하면", "u": [1167, 11]},
+"1170": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "f2f4", "e5f4", "g1f3", "g7g5", "f1c4", "g5g4", "f3e5", "d8h4", "e1f1", "b8c6", "d2d4", "c6e5", "d4e5", "f8c5", "d1e1", "h4e1", "f1e1", "g8e7", "c1f4", "e7g6", "g2g3", "c5d4"], "s": ["e4", "e5", "f4", "exf4", "Nf3", "g5", "Bc4", "g4", "Ne5", "Qh4+", "Kf1", "Nc6", "d4", "Nxe5", "dxe5", "Bc5", "Qe1", "Qxe1+", "Kxe1", "Ne7", "Bxf4", "Ng6", "g3", "Bd4"], "t": "살비오 갬빗"},
+"1171": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "f2f4", "e5f4", "g1f3", "g7g5", "f1c4", "g5g4", "f3e5", "d8h4", "e1f1", "b8c6", "e5f7", "f8c5", "d1e1", "g4g3", "f7h8", "c5f2", "e1d1", "g8f6"], "s": ["e4", "e5", "f4", "exf4", "Nf3", "g5", "Bc4", "g4", "Ne5", "Qh4+", "Kf1", "Nc6", "Nxf7", "Bc5", "Qe1", "g3", "Nxh8", "Bf2", "Qd1", "Nf6"], "t": "룩을 잡으러 가면", "u": [1170, 12]},
+"1172": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "f2f4", "e5f4", "g1f3", "g7g5", "f1c4", "g5g4", "f3e5", "d8h4", "e1f1", "b8c6", "d2d4", "c6e5", "d4e5", "f8c5", "d1e1", "g4g3"], "s": ["e4", "e5", "f4", "exf4", "Nf3", "g5", "Bc4", "g4", "Ne5", "Qh4+", "Kf1", "Nc6", "d4", "Nxe5", "dxe5", "Bc5", "Qe1", "g3"], "t": "폰으로 공격을 밀어붙이면", "u": [1170, 17]},
+"1173": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "f2f4", "e5f4", "g1f3", "g7g5", "f1c4", "g5g4", "f3e5", "d8h4", "e1f1", "b8c6", "d2d4", "c6e5", "d4e5", "f8c5", "d1e1", "h4e1", "f1e1", "g8e7", "c1f4", "e7g6", "g2g3", "c5d4", "b1c3", "g6e5", "c3b5", "e5c4"], "s": ["e4", "e5", "f4", "exf4", "Nf3", "g5", "Bc4", "g4", "Ne5", "Qh4+", "Kf1", "Nc6", "d4", "Nxe5", "dxe5", "Bc5", "Qe1", "Qxe1+", "Kxe1", "Ne7", "Bxf4", "Ng6", "g3", "Bd4", "Nc3", "Nxe5", "Nb5", "Nxc4"], "t": "나이트를 내면", "u": [1170, 24]},
+"1174": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "f2f4", "e5f4", "g1f3", "g7g5", "f1c4", "g5g4", "f3e5", "d8h4", "e1f1", "b8c6", "d2d4", "c6e5", "d4e5", "f8c5", "d1e1", "h4e1", "f1e1", "g8e7", "c1f4", "e7g6", "g2g3", "c5d4", "c2c3", "d4e5", "h1f1", "f7f6"], "s": ["e4", "e5", "f4", "exf4", "Nf3", "g5", "Bc4", "g4", "Ne5", "Qh4+", "Kf1", "Nc6", "d4", "Nxe5", "dxe5", "Bc5", "Qe1", "Qxe1+", "Kxe1", "Ne7", "Bxf4", "Ng6", "g3", "Bd4", "c3", "Bxe5", "Rf1", "f6"], "t": "c폰을 움직이면", "u": [1170, 24]},
+"1175": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "f2f4", "e5f4", "g1f3", "g7g5", "f1c4", "g5g4", "f3e5", "d8h4", "e1f1", "b8c6", "d2d4", "c6e5", "d4e5", "f8c5", "d1e1", "h4e1", "f1e1", "g8e7", "c1f4", "e7g6", "h1f1", "g6f4", "f1f4", "c5e3"], "s": ["e4", "e5", "f4", "exf4", "Nf3", "g5", "Bc4", "g4", "Ne5", "Qh4+", "Kf1", "Nc6", "d4", "Nxe5", "dxe5", "Bc5", "Qe1", "Qxe1+", "Kxe1", "Ne7", "Bxf4", "Ng6", "Rf1", "Nxf4", "Rxf4", "Be3"], "t": "룩을 f1에 놓으면", "u": [1170, 22]},
+"1176": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "f2f4", "e5f4", "g1f3", "g7g5", "f1c4", "g5g4", "e1g1", "g4f3", "d1f3", "d8f6", "e4e5", "f6e5", "d2d3", "f8h6", "b1c3", "g8e7", "c1d2", "b8c6", "a1e1", "e5f5", "c3d5", "e8d8", "f3e2", "f5e6", "e2f2", "e6g4"], "s": ["e4", "e5", "f4", "exf4", "Nf3", "g5", "Bc4", "g4", "O-O", "gxf3", "Qxf3", "Qf6", "e5", "Qxe5", "d3", "Bh6", "Nc3", "Ne7", "Bd2", "Nbc6", "Rae1", "Qf5", "Nd5", "Kd8", "Qe2", "Qe6", "Qf2", "Qg4"], "t": "무치오 갬빗", "u": [1170, 8]},
+"1177": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "f2f4", "e5f4", "g1f3", "g7g5", "f1c4", "g5g4", "e1g1", "g4f3", "d1f3", "d8f6", "e4e5", "f6e5", "d2d3", "f8h6", "b1c3", "g8e7", "c1d2", "b8c6", "a1e1", "e5f5", "e1e4", "e8g8"], "s": ["e4", "e5", "f4", "exf4", "Nf3", "g5", "Bc4", "g4", "O-O", "gxf3", "Qxf3", "Qf6", "e5", "Qxe5", "d3", "Bh6", "Nc3", "Ne7", "Bd2", "Nbc6", "Rae1", "Qf5", "Re4", "O-O"], "t": "룩으로 공격하면", "u": [1176, 22]},
+"1178": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "f2f4", "e5f4", "g1f3", "g7g5", "f1c4", "g5g4", "e1g1", "g4f3", "d1f3", "d8f6", "e4e5", "f6e5", "d2d3", "f8h6", "b1c3", "g8e7", "c1d2", "b8c6", "a1e1", "e5f5", "c3d5", "e8d8", "f3e2", "e7d5", "c4d5", "f5d5", "d2c3"], "s": ["e4", "e5", "f4", "exf4", "Nf3", "g5", "Bc4", "g4", "O-O", "gxf3", "Qxf3", "Qf6", "e5", "Qxe5", "d3", "Bh6", "Nc3", "Ne7", "Bd2", "Nbc6", "Rae1", "Qf5", "Nd5", "Kd8", "Qe2", "Nxd5", "Bxd5", "Qxd5", "Bc3"], "t": "백의 의도", "u": [1176, 25]},
+"1179": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "f2f4", "e5f4", "g1f3", "f8e7", "f1c4", "e7h4", "e1f1", "d7d6", "d2d4", "c8g4", "b1c3", "b8c6", "c1f4", "h4e7", "h2h3", "g4h5", "g2g4", "h5g6", "d4d5", "c6b8", "f3d4", "e7g5", "d1d2", "d8f6", "d4f5"], "s": ["e4", "e5", "f4", "exf4", "Nf3", "Be7", "Bc4", "Bh4+", "Kf1", "d6", "d4", "Bg4", "Nc3", "Nc6", "Bxf4", "Be7", "h3", "Bh5", "g4", "Bg6", "d5", "Nb8", "Nd4", "Bg5", "Qd2", "Qf6", "Nf5"], "t": "커닝햄 갬빗"},
+"1180": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "f2f4", "e5f4", "f1c4", "d8h4", "e1f1", "d7d5", "c4d5", "g7g5", "b1c3", "f8g7", "d2d4", "g8e7", "g1f3", "h4h5", "h2h4", "h7h6", "d1d3", "c7c6", "d5b3", "c8g4", "e4e5", "e7f5", "c3e4", "b8d7", "f1g1", "g4f3", "g2f3", "e8c8"], "s": ["e4", "e5", "f4", "exf4", "Bc4", "Qh4+", "Kf1", "d5", "Bxd5", "g5", "Nc3", "Bg7", "d4", "Ne7", "Nf3", "Qh5", "h4", "h6", "Qd3", "c6", "Bb3", "Bg4", "e5", "Nf5", "Ne4", "Nd7", "Kg1", "Bxf3", "gxf3", "O-O-O"], "t": "킹 비숍 갬빗"},
+"1181": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "f2f4", "e5f4", "f1c4", "d8h4", "e1f1", "g7g5", "b1c3", "f8g7", "d2d4", "g8e7", "g2g3", "f4g3", "f1g2", "h4h6", "h2g3", "h6g6", "g1f3", "h7h6", "c3d5", "e7d5", "e4d5", "e8g8", "d5d6", "g6d6", "c1g5", "h6g5", "d1d3", "f8e8", "d3h7", "g8f8", "c4f7"], "s": ["e4", "e5", "f4", "exf4", "Bc4", "Qh4+", "Kf1", "g5", "Nc3", "Bg7", "d4", "Ne7", "g3", "fxg3", "Kg2", "Qh6", "hxg3", "Qg6", "Nf3", "h6", "Nd5", "Nxd5", "exd5", "O-O", "d6", "Qxd6", "Bxg5", "hxg5", "Qd3", "Re8", "Qh7+", "Kf8", "Bxf7"], "t": "흑이 g폰부터 밀면", "u": [1180, 7]},
+"1182": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "f2f4", "e5f4", "f1c4", "d8h4", "e1f1", "g7g5", "b1c3", "f8g7", "d2d4", "d7d6", "e4e5", "d6e5", "c3d5"], "s": ["e4", "e5", "f4", "exf4", "Bc4", "Qh4+", "Kf1", "g5", "Nc3", "Bg7", "d4", "d6", "e5", "dxe5", "Nd5"], "t": "중앙에서의 반격", "u": [1181, 11]},
+"1183": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "f2f4", "e5f4", "f1c4", "d8h4", "e1f1", "d7d5", "e4d5"], "s": ["e4", "e5", "f4", "exf4", "Bc4", "Qh4+", "Kf1", "d5", "exd5"], "t": "폰으로 되잡으면", "u": [1180, 8]},
+"1184": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "f2f4", "e5f4", "f1c4", "d8h4", "e1f1", "d7d5", "c4d5", "g7g5", "g2g3", "c8h3"], "s": ["e4", "e5", "f4", "exf4", "Bc4", "Qh4+", "Kf1", "d5", "Bxd5", "g5", "g3", "Bh3+"], "t": "비숍의 체크", "u": [1180, 10]},
+"1185": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "f2f4", "e5f4", "f1c4", "d8h4", "e1f1", "d7d5", "c4d5", "g7g5", "b1c3", "f8g7", "d2d4", "g8e7", "g1f3", "h4h5", "h2h4", "h7h6", "d1d3", "c7c6", "d5b3", "c8g4", "e4e5", "e7f5", "c3e4", "b8d7", "f1g1", "g4f3", "g2f3", "e8c8", "h4g5", "h5g6", "b3f7", "d7e5"], "s": ["e4", "e5", "f4", "exf4", "Bc4", "Qh4+", "Kf1", "d5", "Bxd5", "g5", "Nc3", "Bg7", "d4", "Ne7", "Nf3", "Qh5", "h4", "h6", "Qd3", "c6", "Bb3", "Bg4", "e5", "Nf5", "Ne4", "Nd7", "Kg1", "Bxf3", "gxf3", "O-O-O", "hxg5", "Qg6", "Bxf7", "Nxe5"], "t": "g폰을 잡으면", "u": [1180, 30]},
+"1186": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "f2f4", "e5f4", "f1c4", "d8h4", "e1f1", "d7d5", "c4d5", "g7g5", "b1c3", "f8g7", "d2d4", "g8e7", "g1f3", "h4h5", "h2h4", "h7h6", "d1d3", "c7c6", "d5b3", "c8g4", "e4e5", "e7f5", "c3e4", "b8d7", "f1g1", "g4f3", "g2f3", "e8c8", "e4d6", "f5d6", "e5d6", "h5g6", "d3g6", "g7d4"], "s": ["e4", "e5", "f4", "exf4", "Bc4", "Qh4+", "Kf1", "d5", "Bxd5", "g5", "Nc3", "Bg7", "d4", "Ne7", "Nf3", "Qh5", "h4", "h6", "Qd3", "c6", "Bb3", "Bg4", "e5", "Nf5", "Ne4", "Nd7", "Kg1", "Bxf3", "gxf3", "O-O-O", "Nd6+", "Nxd6", "exd6", "Qg6", "Qxg6", "Bxd4+"], "t": "나이트로 체크하면", "u": [1180, 30]},
+"1187": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "f2f4", "e5f4", "f1c4", "b8c6", "g1f3", "g8f6", "b1c3", "f8b4", "e4e5", "f6g4", "c3d5", "e8g8", "d5b4", "c6b4", "d2d4", "d7d5", "c4b3", "f7f6"], "s": ["e4", "e5", "f4", "exf4", "Bc4", "Nc6", "Nf3", "Nf6", "Nc3", "Bb4", "e5", "Ng4", "Nd5", "O-O", "Nxb4", "Nxb4", "d4", "d5", "Bb3", "f6"], "t": "전개에 힘쓰는 흑", "u": [1180, 5]},
+"1188": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "f2f4", "e5f4", "f1c4", "b8c6", "g1f3", "g8f6", "b1c3", "f8b4", "e1g1", "e8g8", "d2d3", "b4c3", "b2c3", "d7d5", "e4d5", "f6d5", "c4d5", "d8d5", "c1f4", "d5c5", "g1h1", "c5c3", "f4c7", "c8g4"], "s": ["e4", "e5", "f4", "exf4", "Bc4", "Nc6", "Nf3", "Nf6", "Nc3", "Bb4", "O-O", "O-O", "d3", "Bxc3", "bxc3", "d5", "exd5", "Nxd5", "Bxd5", "Qxd5", "Bxf4", "Qc5+", "Kh1", "Qxc3", "Bxc7", "Bg4"], "t": "백이 일찍 캐슬링하면", "u": [1187, 10]},
+"1189": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "f2f4", "f8c5", "g1f3", "d7d6", "c2c3", "g8f6", "d2d4", "e5d4", "c3d4", "c5b4", "c1d2", "b4d2", "b1d2", "d6d5", "e4e5", "f6g4", "f1d3", "f7f5"], "s": ["e4", "e5", "f4", "Bc5", "Nf3", "d6", "c3", "Nf6", "d4", "exd4", "cxd4", "Bb4+", "Bd2", "Bxd2+", "Nbxd2", "d5", "e5", "Ng4", "Bd3", "f5"], "t": "킹스 갬빗 디클라인드"},
+"1190": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "f2f4", "f8c5", "g1f3", "d7d6", "b1c3", "b8c6", "f1c4", "g8f6", "d2d3", "c8e6", "c3d5", "c6d4", "f4e5", "d6e5", "c1g5", "c7c6", "d5f6", "g7f6", "g5h4", "e6c4", "d3c4", "h8g8"], "s": ["e4", "e5", "f4", "Bc5", "Nf3", "d6", "Nc3", "Nc6", "Bc4", "Nf6", "d3", "Be6", "Nd5", "Nd4", "fxe5", "dxe5", "Bg5", "c6", "Nxf6+", "gxf6", "Bh4", "Bxc4", "dxc4", "Rg8"], "t": "전초 기지를 지킬 수 있을까", "u": [1189, 6]},
+"1191": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "f2f4", "f8c5", "g1f3", "d7d6", "b1c3", "b8c6", "f1c4", "g8f6", "d2d3", "c8e6", "c3d5", "c6d4", "f4e5", "d6e5", "c1g5", "c7c6", "d5f6", "g7f6", "c4e6", "d4e6", "g5h4", "h8g8", "g2g3", "g8g6"], "s": ["e4", "e5", "f4", "Bc5", "Nf3", "d6", "Nc3", "Nc6", "Bc4", "Nf6", "d3", "Be6", "Nd5", "Nd4", "fxe5", "dxe5", "Bg5", "c6", "Nxf6+", "gxf6", "Bxe6", "Nxe6", "Bh4", "Rg8", "g3", "Rg6"], "t": "먼저 비숍을 잡으면", "u": [1190, 20]},
+"1192": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "f2f4", "d7d5", "e4d5", "e5e4", "d2d3", "g8f6", "d3e4", "f6e4", "g1f3", "f8c5", "d1e2", "c8f5", "b1c3", "d8e7"], "s": ["e4", "e5", "f4", "d5", "exd5", "e4", "d3", "Nf6", "dxe4", "Nxe4", "Nf3", "Bc5", "Qe2", "Bf5", "Nc3", "Qe7"], "t": "팔크베어 카운터갬빗"},
+"1193": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "f2f4", "d7d5", "e4d5", "e5f4"], "s": ["e4", "e5", "f4", "d5", "exd5", "exf4"], "t": "흑이 폰을 잡으면", "u": [1192, 5]},
+"1194": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "f2f4", "d7d5", "e4d5", "e5e4", "d2d3", "g8f6", "d3e4", "f6e4", "g1f3", "f8c5", "d1e2", "c8f5", "g2g4", "e8g8", "g4f5", "d8d5", "c1e3", "b8c6", "e3c5", "d5c5"], "s": ["e4", "e5", "f4", "d5", "exd5", "e4", "d3", "Nf6", "dxe4", "Nxe4", "Nf3", "Bc5", "Qe2", "Bf5", "g4", "O-O", "gxf5", "Qxd5", "Be3", "Nc6", "Bxc5", "Qxc5"], "t": "흑 룩의 활약", "u": [1192, 14]},
+"1195": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "f2f4", "d7d5", "e4d5", "e5e4", "b1c3", "g8f6", "d1e2", "f8d6", "d2d3", "e8g8", "d3e4", "f6e4", "c3e4", "f8e8", "e2f3", "c8f5", "f1d3", "f5e4", "d3e4", "f7f5", "g1e2", "f5e4"], "s": ["e4", "e5", "f4", "d5", "exd5", "e4", "Nc3", "Nf6", "Qe2", "Bd6", "d3", "O-O", "dxe4", "Nxe4", "Nxe4", "Re8", "Qf3", "Bf5", "Bd3", "Bxe4", "Bxe4", "f5", "Ne2", "fxe4"], "t": "전진한 폰을 계속 공격한다", "u": [1192, 6]},
+"1196": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "d2d4", "e5d4", "c2c3", "d4c3", "f1c4", "g8f6", "b1c3", "b8c6", "g1e2", "f8e7", "e1g1", "d7d6", "f2f4", "e8g8", "h2h3", "a7a6", "g2g4", "b7b5", "c4b3", "c6a5", "b3c2", "c7c6"], "s": ["e4", "e5", "d4", "exd4", "c3", "dxc3", "Bc4", "Nf6", "Nxc3", "Nc6", "Nge2", "Be7", "O-O", "d6", "f4", "O-O", "h3", "a6", "g4", "b5", "Bb3", "Na5", "Bc2", "c6"], "t": "대니시 갬빗"},
+"1197": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "d2d4", "e5d4", "c2c3", "d4c3", "f1c4", "g8f6", "b1c3", "b8c6", "g1e2", "f8c5", "e1g1", "d7d6", "g1h1", "e8g8"], "s": ["e4", "e5", "d4", "exd4", "c3", "dxc3", "Bc4", "Nf6", "Nxc3", "Nc6", "Nge2", "Bc5", "O-O", "d6", "Kh1", "O-O"], "t": "킹 비숍을 공격에 쓰면", "u": [1196, 11]},
+"1198": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "f1c4", "f8c5", "c2c3", "g8f6", "d2d4", "e5d4", "c3d4", "c5b4", "c1d2", "b4d2", "b1d2", "d7d5", "e4d5", "f6d5", "e1g1", "e8g8", "f1e1", "c6e7", "a1c1", "c7c6", "h2h3"], "s": ["e4", "e5", "Nf3", "Nc6", "Bc4", "Bc5", "c3", "Nf6", "d4", "exd4", "cxd4", "Bb4+", "Bd2", "Bxd2+", "Nbxd2", "d5", "exd5", "Nxd5", "O-O", "O-O", "Re1", "Nce7", "Rc1", "c6", "h3"], "t": "주오코 피아노"},
+"1199": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "f1c4", "f8c5", "d2d3", "g8f6", "b1c3", "d7d6", "c1e3", "c8g4", "h2h3", "g4e6", "c4b3", "h7h6", "e1g1"], "s": ["e4", "e5", "Nf3", "Nc6", "Bc4", "Bc5", "d3", "Nf6", "Nc3", "d6", "Be3", "Bg4", "h3", "Be6", "Bb3", "h6", "O-O"], "t": "조용한 전개", "u": [1198, 6]},
+"1200": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "f1c4", "f8c5", "c2c3", "d8e7", "e1g1", "d7d6", "d2d4", "c5b6", "b1a3", "g8f6", "c4d5"], "s": ["e4", "e5", "Nf3", "Nc6", "Bc4", "Bc5", "c3", "Qe7", "O-O", "d6", "d4", "Bb6", "Na3", "Nf6", "Bd5"], "t": "e폰을 지키면", "u": [1198, 7]},
+"1201": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "f1c4", "f8c5", "c2c3", "g8f6", "d2d4", "e5d4", "c3d4", "c5b4", "c1d2", "f6e4", "d2b4", "c6b4", "c4f7", "e8f7", "d1b3", "d7d5", "b3b4", "h8e8", "e1g1", "f7g8", "b1c3"], "s": ["e4", "e5", "Nf3", "Nc6", "Bc4", "Bc5", "c3", "Nf6", "d4", "exd4", "cxd4", "Bb4+", "Bd2", "Nxe4", "Bxb4", "Nxb4", "Bxf7+", "Kxf7", "Qb3+", "d5", "Qxb4", "Re8", "O-O", "Kg8", "Nc3"], "t": "흑 킹이 쫓기는 변형", "u": [1198, 13]},
+"1202": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "f1c4", "f8c5", "c2c3", "g8f6", "d2d4", "e5d4", "c3d4", "c5b4", "c1d2", "b4d2", "b1d2", "f6e4", "d4d5", "e4d2", "d1d2", "c6e7", "d5d6", "c7d6", "e1g1"], "s": ["e4", "e5", "Nf3", "Nc6", "Bc4", "Bc5", "c3", "Nf6", "d4", "exd4", "cxd4", "Bb4+", "Bd2", "Bxd2+", "Nbxd2", "Nxe4", "d5", "Nxd2", "Qxd2", "Ne7", "d6", "cxd6", "O-O"], "t": "흑의 약한 퀸 폰 둘", "u": [1198, 15]},
+"1203": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "f1c4", "f8c5", "c2c3", "g8f6", "d2d4", "e5d4", "c3d4", "c5b4", "b1c3", "f6e4", "e1g1", "b4c3", "d4d5", "c3f6", "f1e1", "c6e7", "e1e4", "d7d6", "c1g5", "f6g5", "f3g5", "e8g8", "g5h7", "g8h7", "d1h5", "h7g8", "e4h4", "f7f5", "h5h7", "g8f7", "h4h6", "f8g8", "a1e1", "d8f8", "c4b5", "g8h8", "h7h8", "g7h6", "h8h7", "f7f6", "e1e7", "f8e7", "h7h6"], "s": ["e4", "e5", "Nf3", "Nc6", "Bc4", "Bc5", "c3", "Nf6", "d4", "exd4", "cxd4", "Bb4+", "Nc3", "Nxe4", "O-O", "Bxc3", "d5", "Bf6", "Re1", "Ne7", "Rxe4", "d6", "Bg5", "Bxg5", "Nxg5", "O-O", "Nxh7", "Kxh7", "Qh5+", "Kg8", "Rh4", "f5", "Qh7+", "Kf7", "Rh6", "Rg8", "Re1", "Qf8", "Bb5", "Rh8", "Qxh8", "gxh6", "Qh7+", "Kf6", "Rxe7", "Qxe7", "Qxh6+"], "t": "묄러 어택", "u": [1198, 12]},
+"1204": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "f1c4", "f8c5", "c2c3", "g8f6", "d2d4", "e5d4", "c3d4", "c5b4", "b1c3", "f6e4", "e1g1", "e4c3", "b2c3", "b4c3", "d1b3", "c3a1", "c4f7", "e8f8", "c1g5", "c6e7", "f3e5", "a1d4", "f7g6"], "s": ["e4", "e5", "Nf3", "Nc6", "Bc4", "Bc5", "c3", "Nf6", "d4", "exd4", "cxd4", "Bb4+", "Nc3", "Nxe4", "O-O", "Nxc3", "bxc3", "Bxc3", "Qb3", "Bxa1", "Bxf7+", "Kf8", "Bg5", "Ne7", "Ne5", "Bxd4", "Bg6"], "t": "오래된 변형", "u": [1203, 15]},
+"1205": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "f1c4", "f8c5", "c2c3", "g8f6", "d2d4", "e5d4", "c3d4", "c5b4", "b1c3", "f6e4", "e1g1", "e4c3", "b2c3", "b4c3", "d1b3", "c3a1", "c4f7", "e8f8", "c1g5", "c6e7", "f3e5", "d7d5", "b3f3", "c8f5", "f7e6"], "s": ["e4", "e5", "Nf3", "Nc6", "Bc4", "Bc5", "c3", "Nf6", "d4", "exd4", "cxd4", "Bb4+", "Nc3", "Nxe4", "O-O", "Nxc3", "bxc3", "Bxc3", "Qb3", "Bxa1", "Bxf7+", "Kf8", "Bg5", "Ne7", "Ne5", "d5", "Qf3", "Bf5", "Be6"], "t": "흑이 중앙을 밀면", "u": [1204, 25]},
+"1206": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "f1c4", "f8c5", "c2c3", "g8f6", "d2d4", "e5d4", "c3d4", "c5b4", "b1c3", "f6e4", "e1g1", "e4c3", "b2c3", "d7d5", "c3b4", "d5c4", "f1e1", "c6e7", "d1e2", "c8e6", "f3g5", "d8d7", "g5e6", "f7e6", "e2c4", "e7d5", "a2a4", "e8g8", "c1d2"], "s": ["e4", "e5", "Nf3", "Nc6", "Bc4", "Bc5", "c3", "Nf6", "d4", "exd4", "cxd4", "Bb4+", "Nc3", "Nxe4", "O-O", "Nxc3", "bxc3", "d5", "cxb4", "dxc4", "Re1+", "Ne7", "Qe2", "Be6", "Ng5", "Qd7", "Nxe6", "fxe6", "Qxc4", "Nd5", "a4", "O-O", "Bd2"], "t": "균형 잡힌 엔드게임", "u": [1203, 15]},
+"1207": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "f1c4", "f8c5", "c2c3", "g8f6", "d2d4", "e5d4", "c3d4", "c5b4", "b1c3", "f6e4", "e1g1", "b4c3", "d4d5", "c6e5", "b2c3", "e5c4", "d1d4", "f7f5", "d4c4", "d7d6", "f3d4", "e8g8", "f2f3", "e4c5", "f1e1", "g8h8"], "s": ["e4", "e5", "Nf3", "Nc6", "Bc4", "Bc5", "c3", "Nf6", "d4", "exd4", "cxd4", "Bb4+", "Nc3", "Nxe4", "O-O", "Bxc3", "d5", "Ne5", "bxc3", "Nxc4", "Qd4", "f5", "Qxc4", "d6", "Nd4", "O-O", "f3", "Nc5", "Re1", "Kh8"], "t": "중앙의 나이트", "u": [1203, 17]},
+"1208": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "f1c4", "f8c5", "c2c3", "g8f6", "d2d4", "e5d4", "c3d4", "c5b4", "b1c3", "f6e4", "e1g1", "b4c3", "d4d5", "c3f6", "f1e1", "c6e7", "e1e4", "e8g8", "d5d6", "c7d6", "c1f4", "f6b2", "f4d6", "e7f5", "d6f8", "b2a1", "d1d5", "f5h6", "f8e7"], "s": ["e4", "e5", "Nf3", "Nc6", "Bc4", "Bc5", "c3", "Nf6", "d4", "exd4", "cxd4", "Bb4+", "Nc3", "Nxe4", "O-O", "Bxc3", "d5", "Bf6", "Re1", "Ne7", "Rxe4", "O-O", "d6", "cxd6", "Bf4", "Bxb2", "Bxd6", "Nf5", "Bxf8", "Bxa1", "Qd5", "Nh6", "Be7"], "t": "흑이 서둘러 캐슬링하면", "u": [1203, 21]},
+"1209": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "f1c4", "f8c5", "c2c3", "g8f6", "d2d4", "e5d4", "c3d4", "c5b4", "b1c3", "f6e4", "e1g1", "b4c3", "d4d5", "c3f6", "f1e1", "c6e7", "e1e4", "e8g8", "d5d6", "c7d6", "c1f4", "f6b2", "f4d6", "e7f5", "d6f8", "d7d5", "d1d5"], "s": ["e4", "e5", "Nf3", "Nc6", "Bc4", "Bc5", "c3", "Nf6", "d4", "exd4", "cxd4", "Bb4+", "Nc3", "Nxe4", "O-O", "Bxc3", "d5", "Bf6", "Re1", "Ne7", "Rxe4", "O-O", "d6", "cxd6", "Bf4", "Bxb2", "Bxd6", "Nf5", "Bxf8", "d5", "Qxd5"], "t": "퀸으로 폰을 잡는다", "u": [1208, 29]},
+"1210": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "f1c4", "f8c5", "c2c3", "g8f6", "d2d4", "e5d4", "c3d4", "c5b4", "b1c3", "f6e4", "e1g1", "b4c3", "d4d5", "c3f6", "f1e1", "c6e7", "e1e4", "e8g8", "d5d6", "c7d6", "c1f4", "f6e5", "f3e5", "d6e5", "d1d6", "e7f5", "d6e5", "d7d6", "e5b5"], "s": ["e4", "e5", "Nf3", "Nc6", "Bc4", "Bc5", "c3", "Nf6", "d4", "exd4", "cxd4", "Bb4+", "Nc3", "Nxe4", "O-O", "Bxc3", "d5", "Bf6", "Re1", "Ne7", "Rxe4", "O-O", "d6", "cxd6", "Bf4", "Be5", "Nxe5", "dxe5", "Qd6", "Nf5", "Qxe5", "d6", "Qb5"], "t": "더 나은 엔드게임", "u": [1208, 25]},
+"1211": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "f1c4", "f8c5", "c2c3", "g8f6", "d2d4", "e5d4", "c3d4", "c5b4", "b1c3", "f6e4", "e1g1", "b4c3", "d4d5", "c3f6", "f1e1", "c6e7", "e1e4", "e8g8", "d5d6", "c7d6", "c1f4", "d6d5", "c4d5", "f6b2", "a1b1", "e7d5", "d1d5", "b2a3", "b1b3", "a3e7", "b3e3"], "s": ["e4", "e5", "Nf3", "Nc6", "Bc4", "Bc5", "c3", "Nf6", "d4", "exd4", "cxd4", "Bb4+", "Nc3", "Nxe4", "O-O", "Bxc3", "d5", "Bf6", "Re1", "Ne7", "Rxe4", "O-O", "d6", "cxd6", "Bf4", "d5", "Bxd5", "Bxb2", "Rb1", "Nxd5", "Qxd5", "Ba3", "Rb3", "Be7", "Rbe3"], "t": "퀸 룩의 전환", "u": [1208, 25]},
+"1212": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "f1c4", "f8c5", "c2c3", "g8f6", "d2d4", "e5d4", "c3d4", "c5b4", "b1c3", "f6e4", "e1g1", "b4c3", "d4d5", "c3f6", "f1e1", "c6e7", "e1e4", "d7d6", "c1g5", "f6g5", "f3g5", "c8f5", "d1f3"], "s": ["e4", "e5", "Nf3", "Nc6", "Bc4", "Bc5", "c3", "Nf6", "d4", "exd4", "cxd4", "Bb4+", "Nc3", "Nxe4", "O-O", "Bxc3", "d5", "Bf6", "Re1", "Ne7", "Rxe4", "d6", "Bg5", "Bxg5", "Nxg5", "Bf5", "Qf3"], "t": "비숍을 전개하면", "u": [1203, 25]},
+"1213": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "f1c4", "f8c5", "c2c3", "g8f6", "d2d4", "e5d4", "c3d4", "c5b4", "b1c3", "f6e4", "e1g1", "b4c3", "d4d5", "c3f6", "f1e1", "c6e7", "e1e4", "d7d6", "c1g5", "f6g5", "f3g5", "e8g8", "g5h7", "c8f5", "e4h4", "e7g6", "h4h5"], "s": ["e4", "e5", "Nf3", "Nc6", "Bc4", "Bc5", "c3", "Nf6", "d4", "exd4", "cxd4", "Bb4+", "Nc3", "Nxe4", "O-O", "Bxc3", "d5", "Bf6", "Re1", "Ne7", "Rxe4", "d6", "Bg5", "Bxg5", "Nxg5", "O-O", "Nxh7", "Bf5", "Rh4", "Ng6", "Rh5"], "t": "나이트를 잡지 않으면", "u": [1203, 27]},
+"1214": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "f1c4", "f8c5", "b2b4", "c5b4", "c2c3", "b4c5", "e1g1", "d7d6", "d2d4", "e5d4", "c3d4", "c5b6", "d4d5", "c6a5", "c1b2", "g8e7", "c4d3", "e8g8"], "s": ["e4", "e5", "Nf3", "Nc6", "Bc4", "Bc5", "b4", "Bxb4", "c3", "Bc5", "O-O", "d6", "d4", "exd4", "cxd4", "Bb6", "d5", "Na5", "Bb2", "Ne7", "Bd3", "O-O"], "t": "에번스 갬빗"},
+"1215": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "f1c4", "f8c5", "b2b4", "c5b6", "b4b5", "c6a5", "f3e5", "g8h6", "d2d4", "d7d6", "c1h6", "d6e5", "h6g7", "h8g8", "c4f7", "e8f7", "g7e5", "d8g5"], "s": ["e4", "e5", "Nf3", "Nc6", "Bc4", "Bc5", "b4", "Bb6", "b5", "Na5", "Nxe5", "Nh6", "d4", "d6", "Bxh6", "dxe5", "Bxg7", "Rg8", "Bxf7+", "Kxf7", "Bxe5", "Qg5"], "t": "갬빗을 거절하면", "u": [1214, 7]},
+"1216": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "f1c4", "f8c5", "b2b4", "c5b6", "b4b5", "c6a5", "c4e2", "d7d5", "e4d5", "e5e4"], "s": ["e4", "e5", "Nf3", "Nc6", "Bc4", "Bc5", "b4", "Bb6", "b5", "Na5", "Be2", "d5", "exd5", "e4"], "t": "나이트를 가두려는 시도", "u": [1215, 10]},
+"1217": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "f1c4", "f8c5", "b2b4", "c5b4", "c2c3", "b4c5", "e1g1", "d7d6", "d2d4", "e5d4", "c3d4", "c5b6", "d4d5", "c6e5", "f3e5", "d6e5", "c1a3"], "s": ["e4", "e5", "Nf3", "Nc6", "Bc4", "Bc5", "b4", "Bxb4", "c3", "Bc5", "O-O", "d6", "d4", "exd4", "cxd4", "Bb6", "d5", "Ne5", "Nxe5", "dxe5", "Ba3"], "t": "중앙으로 나이트가 나오면", "u": [1214, 17]},
+"1218": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "f1c4", "f8c5", "b2b4", "c5b4", "c2c3", "b4c5", "e1g1", "d7d6", "d2d4", "e5d4", "c3d4", "c5b6", "b1c3", "c6a5", "c1g5", "f7f6", "g5f4", "a5c4", "d1a4"], "s": ["e4", "e5", "Nf3", "Nc6", "Bc4", "Bc5", "b4", "Bxb4", "c3", "Bc5", "O-O", "d6", "d4", "exd4", "cxd4", "Bb6", "Nc3", "Na5", "Bg5", "f6", "Bf4", "Nxc4", "Qa4+"], "t": "중앙에 자리 잡는 백", "u": [1214, 16]},
+"1219": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "f1c4", "f8c5", "b2b4", "c5b4", "c2c3", "b4c5", "e1g1", "d7d6", "d2d4", "e5d4", "c3d4", "c5b6", "b1c3", "g8f6", "e4e5", "d6e5", "c1a3"], "s": ["e4", "e5", "Nf3", "Nc6", "Bc4", "Bc5", "b4", "Bxb4", "c3", "Bc5", "O-O", "d6", "d4", "exd4", "cxd4", "Bb6", "Nc3", "Nf6", "e5", "dxe5", "Ba3"], "t": "킹 나이트를 먼저 전개하면", "u": [1218, 17]},
+"1220": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "f1c4", "f8c5", "b2b4", "c5b4", "c2c3", "b4c5", "e1g1", "d7d6", "d2d4", "e5d4", "c3d4", "c5b6", "c1b2", "g8e7", "f3g5", "d6d5", "e4d5", "c6a5", "d5d6", "a5c4", "d6e7", "d8d5", "b1c3", "c4b2", "c3d5", "b2d1", "f1d1", "h7h6"], "s": ["e4", "e5", "Nf3", "Nc6", "Bc4", "Bc5", "b4", "Bxb4", "c3", "Bc5", "O-O", "d6", "d4", "exd4", "cxd4", "Bb6", "Bb2", "Nge7", "Ng5", "d5", "exd5", "Na5", "d6", "Nxc4", "dxe7", "Qd5", "Nc3", "Nxb2", "Nxd5", "Nxd1", "Rfxd1", "h6"], "t": "비숍을 먼저 전개하면", "u": [1214, 16]},
+"1221": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "f1c4", "f8c5", "b2b4", "c5b4", "c2c3", "b4c5", "e1g1", "d7d6", "d2d4", "c5b6", "d4e5", "d6e5", "d1d8", "c6d8", "f3e5"], "s": ["e4", "e5", "Nf3", "Nc6", "Bc4", "Bc5", "b4", "Bxb4", "c3", "Bc5", "O-O", "d6", "d4", "Bb6", "dxe5", "dxe5", "Qxd8+", "Nxd8", "Nxe5"], "t": "폰을 돌려주는 방어", "u": [1214, 13]},
+"1222": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "f1c4", "f8c5", "b2b4", "c5b4", "c2c3", "b4a5", "d2d4", "d7d6", "d1b3", "d8d7"], "s": ["e4", "e5", "Nf3", "Nc6", "Bc4", "Bc5", "b4", "Bxb4", "c3", "Ba5", "d4", "d6", "Qb3", "Qd7"], "t": "f7을 겨누는 백", "u": [1214, 9]},
+"1223": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "f1c4", "f8c5", "b2b4", "c5b4", "c2c3", "b4a5", "d2d4", "e5d4", "e1g1", "d4c3", "d1b3", "d8f6", "e4e5", "f6g6", "b1c3", "g8e7", "c1a3", "b7b5", "c3b5", "a8b8", "b3a4"], "s": ["e4", "e5", "Nf3", "Nc6", "Bc4", "Bc5", "b4", "Bxb4", "c3", "Ba5", "d4", "exd4", "O-O", "dxc3", "Qb3", "Qf6", "e5", "Qg6", "Nxc3", "Nge7", "Ba3", "b5", "Nxb5", "Rb8", "Qa4"], "t": "흑 퀸을 쫓는다", "u": [1222, 11]},
+"1224": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "f1c4", "f8c5", "b2b4", "c5b4", "c2c3", "b4a5", "d2d4", "e5d4", "e1g1", "d4c3", "d1b3", "d8f6", "e4e5", "f6g6", "b1c3", "g8e7", "c1a3", "d7d6", "e5d6", "c7d6", "a1d1", "e8g8"], "s": ["e4", "e5", "Nf3", "Nc6", "Bc4", "Bc5", "b4", "Bxb4", "c3", "Ba5", "d4", "exd4", "O-O", "dxc3", "Qb3", "Qf6", "e5", "Qg6", "Nxc3", "Nge7", "Ba3", "d6", "exd6", "cxd6", "Rad1", "O-O"], "t": "d폰의 전진", "u": [1223, 21]},
+"1225": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "f1c4", "f8c5", "b2b4", "c5b4", "c2c3", "b4a5", "d2d4", "e5d4", "e1g1", "d4c3", "d1b3", "d8f6", "e4e5", "f6g6", "b1c3", "g8e7", "c1a3", "a5c3", "b3c3", "b7b6", "f1d1", "c8b7", "a1c1", "c6a5", "c4d3", "g6h5", "c3c7", "b7f3", "d3e2"], "s": ["e4", "e5", "Nf3", "Nc6", "Bc4", "Bc5", "b4", "Bxb4", "c3", "Ba5", "d4", "exd4", "O-O", "dxc3", "Qb3", "Qf6", "e5", "Qg6", "Nxc3", "Nge7", "Ba3", "Bxc3", "Qxc3", "b6", "Rfd1", "Bb7", "Rac1", "Na5", "Bd3", "Qh5", "Qxc7", "Bxf3", "Be2"], "t": "캐슬링을 포기하면", "u": [1223, 21]},
+"1226": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "b1c3", "g8f6", "f1b5", "a7a6", "b5c6", "d7c6", "d2d4", "e5d4", "d1d4", "d8d4", "f3d4", "f8b4", "f2f3"], "s": ["e4", "e5", "Nf3", "Nc6", "Nc3", "Nf6", "Bb5", "a6", "Bxc6", "dxc6", "d4", "exd4", "Qxd4", "Qxd4", "Nxd4", "Bb4", "f3"], "t": "포 나이츠 게임"},
+"1227": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "b1c3", "g8f6", "f1b5", "a7a6", "b5a4", "f8e7"], "s": ["e4", "e5", "Nf3", "Nc6", "Nc3", "Nf6", "Bb5", "a6", "Ba4", "Be7"], "t": "비숍을 물리면", "u": [1226, 8]},
+"1228": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "b1c3", "g8f6", "f1b5", "a7a6", "b5c6", "d7c6", "f3e5", "f6e4", "c3e4", "d8d4", "e1g1", "d4e5", "d2d4", "e5f5", "f1e1", "c8e6", "c1g5", "h7h6", "g5h4", "f8d6", "g2g4", "f5a5", "e4d6", "c7d6", "f2f4", "g7g5", "f4f5", "g5h4", "f5e6", "f7e6", "e1e6", "e8d7", "d1e2", "a8e8", "a1e1", "a5e1"], "s": ["e4", "e5", "Nf3", "Nc6", "Nc3", "Nf6", "Bb5", "a6", "Bxc6", "dxc6", "Nxe5", "Nxe4", "Nxe4", "Qd4", "O-O", "Qxe5", "d4", "Qf5", "Re1", "Be6", "Bg5", "h6", "Bh4", "Bd6", "g4", "Qa5", "Nxd6+", "cxd6", "f4", "g5", "f5", "gxh4", "fxe6", "fxe6", "Rxe6+", "Kd7", "Qe2", "Rae8", "Re1", "Qxe1+"], "t": "킹 폰을 잡으면", "u": [1226, 10]},
+"1229": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "b1c3", "g8f6", "f1b5", "a7a6", "b5c6", "d7c6", "f3e5", "f6e4", "c3e4", "d8d4", "e1g1", "d4e5", "d2d4", "e5f5", "f1e1", "c8e6", "c1g5", "h7h6", "d1d3", "e8d7"], "s": ["e4", "e5", "Nf3", "Nc6", "Nc3", "Nf6", "Bb5", "a6", "Bxc6", "dxc6", "Nxe5", "Nxe4", "Nxe4", "Qd4", "O-O", "Qxe5", "d4", "Qf5", "Re1", "Be6", "Bg5", "h6", "Qd3", "Kd7"], "t": "허공을 치는 수", "u": [1228, 22]},
+"1230": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "b1c3", "g8f6", "f1b5", "a7a6", "b5c6", "d7c6", "f3e5", "f6e4", "c3e4", "d8d4", "e1g1", "d4e5", "d2d4", "e5f5", "f1e1", "c8e6", "c1g5", "h7h6", "g5h4", "g7g5", "h4g3", "e8c8", "g3e5", "h8g8", "e4f6", "g8g6", "g2g4"], "s": ["e4", "e5", "Nf3", "Nc6", "Nc3", "Nf6", "Bb5", "a6", "Bxc6", "dxc6", "Nxe5", "Nxe4", "Nxe4", "Qd4", "O-O", "Qxe5", "d4", "Qf5", "Re1", "Be6", "Bg5", "h6", "Bh4", "g5", "Bg3", "O-O-O", "Be5", "Rg8", "Nf6", "Rg6", "g4"], "t": "흑의 성급한 전진", "u": [1228, 23]},
+"1231": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "b1c3", "g8f6", "f1b5", "a7a6", "b5c6", "d7c6", "d2d4", "f8b4", "d4e5", "d8d1", "e1d1", "b4c3", "e5f6", "c3f6", "c2c3"], "s": ["e4", "e5", "Nf3", "Nc6", "Nc3", "Nf6", "Bb5", "a6", "Bxc6", "dxc6", "d4", "Bb4", "dxe5", "Qxd1+", "Kxd1", "Bxc3", "exf6", "Bxf6", "c3"], "t": "비숍으로 핀을 걸면", "u": [1226, 11]},
+"1232": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "b1c3", "g8f6", "f1b5", "f8b4", "e1g1", "e8g8", "d2d3", "d7d6", "c1g5", "b4c3", "b2c3", "d8e7", "f1e1", "c6d8", "d3d4", "d8e6", "g5c1", "c7c6", "b5f1", "e7c7", "g2g3", "f8d8"], "s": ["e4", "e5", "Nf3", "Nc6", "Nc3", "Nf6", "Bb5", "Bb4", "O-O", "O-O", "d3", "d6", "Bg5", "Bxc3", "bxc3", "Qe7", "Re1", "Nd8", "d4", "Ne6", "Bc1", "c6", "Bf1", "Qc7", "g3", "Rd8"], "t": "대칭형 방어", "u": [1226, 7]},
+"1233": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "b1c3", "g8f6", "f1b5", "f8b4", "e1g1", "e8g8", "d2d3", "d7d6", "c1g5", "c8g4", "c3d5", "c6d4", "d5b4", "d4b5", "b4d5", "b5d4", "d1d2", "d4f3", "g2f3", "g4f3", "h2h3", "g8h8", "g1h2", "f8g8", "f1g1", "c7c6", "d5f6", "g7f6", "g5h4", "g8g6", "d2e3", "f3h5", "f2f4"], "s": ["e4", "e5", "Nf3", "Nc6", "Nc3", "Nf6", "Bb5", "Bb4", "O-O", "O-O", "d3", "d6", "Bg5", "Bg4", "Nd5", "Nd4", "Nxb4", "Nxb5", "Nd5", "Nd4", "Qd2", "Nxf3+", "gxf3", "Bxf3", "h3", "Kh8", "Kh2", "Rg8", "Rg1", "c6", "Nxf6", "gxf6", "Bh4", "Rg6", "Qe3", "Bh5", "f4"], "t": "백을 너무 오래 따라 두면", "u": [1232, 13]},
+"1234": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "b1c3", "g8f6", "f1b5", "f8b4", "e1g1", "e8g8", "d2d3", "d7d6", "c1g5", "b4c3", "b2c3", "c6e7", "f3h4"], "s": ["e4", "e5", "Nf3", "Nc6", "Nc3", "Nf6", "Bb5", "Bb4", "O-O", "O-O", "d3", "d6", "Bg5", "Bxc3", "bxc3", "Ne7", "Nh4"], "t": "백의 지속적인 공격", "u": [1232, 15]},
+"1235": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "b1c3", "g8f6", "f1b5", "f8b4", "e1g1", "e8g8", "d2d3", "d7d6", "c1g5", "c6e7", "f3h4", "c7c6", "b5c4", "f6e8", "f2f4", "b4c3", "b2c3", "d6d5", "c4b3", "f7f6", "f4e5", "f6g5", "f1f8", "g8f8", "d1f3", "f8g8", "a1f1", "e8c7", "f3f7", "g8h8", "f7f8", "d8f8", "f1f8", "e7g8", "e4d5", "c6d5", "h4f3", "c8e6", "f8a8", "c7a8", "f3g5", "a8c7", "g5e6", "c7e6", "b3d5"], "s": ["e4", "e5", "Nf3", "Nc6", "Nc3", "Nf6", "Bb5", "Bb4", "O-O", "O-O", "d3", "d6", "Bg5", "Ne7", "Nh4", "c6", "Bc4", "Ne8", "f4", "Bxc3", "bxc3", "d5", "Bb3", "f6", "fxe5", "fxg5", "Rxf8+", "Kxf8", "Qf3+", "Kg8", "Rf1", "Nc7", "Qf7+", "Kh8", "Qf8+", "Qxf8", "Rxf8+", "Ng8", "exd5", "cxd5", "Nf3", "Be6", "Rxa8", "Nxa8", "Nxg5", "Nc7", "Nxe6", "Nxe6", "Bxd5"], "t": "슐레히터와 두라스", "u": [1232, 13]},
+"1236": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "b1c3", "g8f6", "f1b5", "c6d4", "f3e5", "d8e7", "f2f4", "d4b5", "c3b5", "d7d6", "e5f3", "e7e4", "e1f2", "f6g4", "f2g1"], "s": ["e4", "e5", "Nf3", "Nc6", "Nc3", "Nf6", "Bb5", "Nd4", "Nxe5", "Qe7", "f4", "Nxb5", "Nxb5", "d6", "Nf3", "Qxe4+", "Kf2", "Ng4+", "Kg1"], "t": "루빈스타인의 개선", "u": [1226, 7]},
+"1237": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "b1c3", "g8f6", "f1b5", "c6d4", "f3e5", "f8c5", "b5e2", "d7d5", "e5d3", "c5b6", "e4e5", "f6e4", "e1g1", "c7c6", "c3a4"], "s": ["e4", "e5", "Nf3", "Nc6", "Nc3", "Nf6", "Bb5", "Nd4", "Nxe5", "Bc5", "Be2", "d5", "Nd3", "Bb6", "e5", "Ne4", "O-O", "c6", "Na4"], "t": "비숍을 먼저 전개하면", "u": [1236, 9]},
+"1238": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "b1c3", "g8f6", "f1b5", "c6d4", "f3e5", "d8e7", "f2f4", "d4b5", "c3b5", "d7d6", "e5f3", "e7e4", "e1f2", "f6g4", "f2g3", "e4g6"], "s": ["e4", "e5", "Nf3", "Nc6", "Nc3", "Nf6", "Bb5", "Nd4", "Nxe5", "Qe7", "f4", "Nxb5", "Nxb5", "d6", "Nf3", "Qxe4+", "Kf2", "Ng4+", "Kg3", "Qg6"], "t": "보골류보프의 모험", "u": [1236, 18]},
+"1239": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "b1c3", "g8f6", "f1b5", "f8b4", "e1g1", "e8g8", "d2d3", "b4c3", "b2c3", "d7d5", "b5c6", "b7c6", "f3e5", "d8d6", "c1f4", "f8e8", "d1f3", "d5e4", "d3e4", "e8e5", "a1d1", "c8g4", "f3g3", "f6e4", "g3g4", "d6e6"], "s": ["e4", "e5", "Nf3", "Nc6", "Nc3", "Nf6", "Bb5", "Bb4", "O-O", "O-O", "d3", "Bxc3", "bxc3", "d5", "Bxc6", "bxc6", "Nxe5", "Qd6", "Bf4", "Re8", "Qf3", "dxe4", "dxe4", "Rxe5", "Rad1", "Bg4", "Qg3", "Nxe4", "Qxg4", "Qe6"], "t": "스베노니우스의 변형", "u": [1232, 11]},
+"1240": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "b1c3", "g8f6", "f1b5", "f8b4", "e1g1", "e8g8", "d2d3", "b4c3", "b2c3", "d7d5", "b5c6", "b7c6", "f3e5", "d8d6", "c1f4", "f8e8", "e4d5", "e8e5", "d3d4", "e5e1", "f4d6", "e1d1", "f1d1", "c7d6", "d5c6", "c8a6", "a1b1", "a8c8", "d4d5", "a6c4", "c6c7", "f6e8", "b1b8", "c4a6"], "s": ["e4", "e5", "Nf3", "Nc6", "Nc3", "Nf6", "Bb5", "Bb4", "O-O", "O-O", "d3", "Bxc3", "bxc3", "d5", "Bxc6", "bxc6", "Nxe5", "Qd6", "Bf4", "Re8", "exd5", "Rxe5", "d4", "Re1", "Bxd6", "Rxd1", "Rfxd1", "cxd6", "dxc6", "Ba6", "Rab1", "Rc8", "d5", "Bc4", "c7", "Ne8", "Rb8", "Ba6"], "t": "백이 폰을 잡으면", "u": [1239, 20]},
+"1241": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "b1c3", "g8f6", "f1b5", "f8b4", "e1g1", "e8g8", "d2d3", "b4c3", "b2c3", "d7d5", "b5c6", "b7c6", "f3e5", "d8d6", "c1f4", "f8e8", "d1f3", "d5e4", "d3e4", "e8e5", "f1d1", "c8g4", "f3g3", "g4d1", "f4e5", "d6d2"], "s": ["e4", "e5", "Nf3", "Nc6", "Nc3", "Nf6", "Bb5", "Bb4", "O-O", "O-O", "d3", "Bxc3", "bxc3", "d5", "Bxc6", "bxc6", "Nxe5", "Qd6", "Bf4", "Re8", "Qf3", "dxe4", "dxe4", "Rxe5", "Rfd1", "Bg4", "Qg3", "Bxd1", "Bxe5", "Qd2"], "t": "킹 룩이 자리를 비우면", "u": [1239, 24]},
+"1242": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "b1c3", "g8f6", "f1b5", "f8b4", "e1g1", "e8g8", "d2d3", "b4c3", "b2c3", "d7d5", "b5c6", "b7c6", "f3e5", "d8d6", "c1f4", "f8e8", "d1f3", "d5e4", "d3e4", "e8e5", "a1d1", "c8g4", "d1d6"], "s": ["e4", "e5", "Nf3", "Nc6", "Nc3", "Nf6", "Bb5", "Bb4", "O-O", "O-O", "d3", "Bxc3", "bxc3", "d5", "Bxc6", "bxc6", "Nxe5", "Qd6", "Bf4", "Re8", "Qf3", "dxe4", "dxe4", "Rxe5", "Rad1", "Bg4", "Rxd6"], "t": "쉽게 무승부가 되는 길", "u": [1239, 26]},
+"1243": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "b1c3", "g8f6", "f1b5", "a7a6", "b5a4", "f8c5"], "s": ["e4", "e5", "Nf3", "Nc6", "Nc3", "Nf6", "Bb5", "a6", "Ba4", "Bc5"], "t": "비숍을 c5로 전개하면", "u": [1227, 9]},
+"1244": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "f1b5", "d7d6", "d2d4", "c8d7", "b1c3", "g8f6", "b5c6", "d7c6", "d1d3", "e5d4", "f3d4", "c6d7", "h2h3", "f8e7", "c1e3", "e8g8"], "s": ["e4", "e5", "Nf3", "Nc6", "Bb5", "d6", "d4", "Bd7", "Nc3", "Nf6", "Bxc6", "Bxc6", "Qd3", "exd4", "Nxd4", "Bd7", "h3", "Be7", "Be3", "O-O"], "t": "루이 로페스"},
+"1245": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "f1b5", "d7d6", "d2d4", "c8d7", "b5c6", "d7c6", "d4e5", "c6e4"], "s": ["e4", "e5", "Nf3", "Nc6", "Bb5", "d6", "d4", "Bd7", "Bxc6", "Bxc6", "dxe5", "Bxe4"], "t": "곧장 나이트를 잡으면", "u": [1244, 8]},
+"1246": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "f1b5", "d7d6", "d2d4", "c8d7", "b1c3", "g8f6", "b5c6", "d7c6", "d1d3", "e5d4", "f3d4", "g7g6", "d4c6", "b7c6", "d3a6", "d8d7", "a6b7"], "s": ["e4", "e5", "Nf3", "Nc6", "Bb5", "d6", "d4", "Bd7", "Nc3", "Nf6", "Bxc6", "Bxc6", "Qd3", "exd4", "Nxd4", "g6", "Nxc6", "bxc6", "Qa6", "Qd7", "Qb7"], "t": "퀸사이드의 위협", "u": [1244, 15]},
+"1247": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "f1b5", "d7d6", "d2d4", "c8d7", "b1c3", "g8f6", "b5c6", "d7c6", "d1d3", "e5d4", "f3d4", "f8e7", "d4f5", "e8g8", "c1g5", "f8e8", "e1c1", "e7f8"], "s": ["e4", "e5", "Nf3", "Nc6", "Bb5", "d6", "d4", "Bd7", "Nc3", "Nf6", "Bxc6", "Bxc6", "Qd3", "exd4", "Nxd4", "Be7", "Nf5", "O-O", "Bg5", "Re8", "O-O-O", "Bf8"], "t": "비숍을 e7로 전개하면", "u": [1244, 15]},
+"1248": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "f1b5", "f7f5", "b1c3", "g8f6", "e4f5", "e5e4", "f3g5", "c6d4", "d2d3"], "s": ["e4", "e5", "Nf3", "Nc6", "Bb5", "f5", "Nc3", "Nf6", "exf5", "e4", "Ng5", "Nd4", "d3"], "t": "f폰으로 반격", "u": [1244, 5]},
+"1249": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "f1b5", "f7f5", "e4f5", "e5e4"], "s": ["e4", "e5", "Nf3", "Nc6", "Bb5", "f5", "exf5", "e4"], "t": "곧바로 폰을 잡으면", "u": [1248, 6]},
+"1250": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "f1b5", "g8f6", "e1g1", "f6e4", "d2d4", "f8e7", "d1e2", "e4d6", "b5c6", "b7c6", "d4e5", "d6b7", "b1c3", "e8g8", "f1e1", "b7c5", "f3d4", "c5e6", "c1e3", "e6d4", "e3d4", "c6c5", "d4e3", "d7d5", "e5d6", "e7d6", "c3e4", "c8b7", "e4d6", "c7d6", "a1d1", "d8f6", "c2c4", "f8e8", "e2g4", "e8e6"], "s": ["e4", "e5", "Nf3", "Nc6", "Bb5", "Nf6", "O-O", "Nxe4", "d4", "Be7", "Qe2", "Nd6", "Bxc6", "bxc6", "dxe5", "Nb7", "Nc3", "O-O", "Re1", "Nc5", "Nd4", "Ne6", "Be3", "Nxd4", "Bxd4", "c5", "Be3", "d5", "exd6", "Bxd6", "Ne4", "Bb7", "Nxd6", "cxd6", "Rad1", "Qf6", "c4", "Rfe8", "Qg4", "Re6"], "t": "나이트로 e4를 공격한다", "u": [1244, 5]},
+"1251": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "f1b5", "g8f6", "e1g1", "f6e4", "d2d4", "e5d4", "f1e1"], "s": ["e4", "e5", "Nf3", "Nc6", "Bb5", "Nf6", "O-O", "Nxe4", "d4", "exd4", "Re1"], "t": "흑이 d4 폰을 잡으면", "u": [1250, 9]},
+"1252": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "f1b5", "g8f6", "e1g1", "f6e4", "d2d4", "f8e7", "d1e2", "e4d6", "b5c6", "d7c6", "d4e5", "d6f5", "f1d1", "c8d7", "e5e6", "f7e6", "f3e5"], "s": ["e4", "e5", "Nf3", "Nc6", "Bb5", "Nf6", "O-O", "Nxe4", "d4", "Be7", "Qe2", "Nd6", "Bxc6", "dxc6", "dxe5", "Nf5", "Rd1", "Bd7", "e6", "fxe6", "Ne5"], "t": "d폰으로 되잡으면", "u": [1250, 13]},
+"1253": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "f1b5", "g8f6", "e1g1", "f6e4", "d2d4", "f8e7", "d1e2", "e4d6", "b5c6", "b7c6", "d4e5", "d6b7", "b1c3", "e8g8", "f1e1", "b7c5", "f3d4", "c5e6", "c1e3", "e6d4", "e3d4", "d7d5", "c3a4"], "s": ["e4", "e5", "Nf3", "Nc6", "Bb5", "Nf6", "O-O", "Nxe4", "d4", "Be7", "Qe2", "Nd6", "Bxc6", "bxc6", "dxe5", "Nb7", "Nc3", "O-O", "Re1", "Nc5", "Nd4", "Ne6", "Be3", "Nxd4", "Bxd4", "d5", "Na4"], "t": "더블 폰을 막는 수", "u": [1250, 25]},
+"1254": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "f1b5", "g8f6", "e1g1", "f6e4", "d2d4", "f8e7", "d1e2", "e4d6", "b5c6", "b7c6", "d4e5", "d6b7", "b1c3", "e8g8", "f1e1", "b7c5", "f3d4", "c5e6", "c1e3", "e6d4", "e3d4", "c6c5", "d4e3", "d7d5", "e5d6", "e7d6", "c3e4", "d6h2", "g1h2", "d8h4"], "s": ["e4", "e5", "Nf3", "Nc6", "Bb5", "Nf6", "O-O", "Nxe4", "d4", "Be7", "Qe2", "Nd6", "Bxc6", "bxc6", "dxe5", "Nb7", "Nc3", "O-O", "Re1", "Nc5", "Nd4", "Ne6", "Be3", "Nxd4", "Bxd4", "c5", "Be3", "d5", "exd6", "Bxd6", "Ne4", "Bxh2+", "Kxh2", "Qh4+"], "t": "비숍 희생", "u": [1250, 31]},
+"1255": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "f1b5", "g8f6", "e1g1", "f6e4", "d2d4", "f8e7", "d1e2", "e4d6", "b5c6", "b7c6", "d4e5", "d6b7", "b1c3", "e8g8", "f1e1", "b7c5", "f3d4", "c5e6", "c1e3", "e6d4", "e3d4", "c6c5", "d4e3", "d7d5", "e5d6", "e7d6", "c3e4", "c8b7", "e3c5", "d6c5", "e4c5", "b7g2", "g1g2", "d8g5"], "s": ["e4", "e5", "Nf3", "Nc6", "Bb5", "Nf6", "O-O", "Nxe4", "d4", "Be7", "Qe2", "Nd6", "Bxc6", "bxc6", "dxe5", "Nb7", "Nc3", "O-O", "Re1", "Nc5", "Nd4", "Ne6", "Be3", "Nxd4", "Bxd4", "c5", "Be3", "d5", "exd6", "Bxd6", "Ne4", "Bb7", "Bxc5", "Bxc5", "Nxc5", "Bxg2", "Kxg2", "Qg5+"], "t": "c폰을 잡으면", "u": [1250, 32]},
+"1256": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "f1b5", "g8f6", "e1g1", "f6e4", "d2d4", "f8e7", "d1e2", "e4d6", "b5c6", "b7c6", "d4e5", "d6b7", "b1c3", "e8g8", "f1e1", "b7c5", "f3d4", "c5e6", "c1e3", "e6d4", "e3d4", "c6c5", "d4e3", "d7d5", "e5d6", "e7d6", "c3e4", "c8b7", "e4d6", "c7d6", "a1d1", "d8f6", "c2c4", "f8e8", "e2g4", "e8e6", "e3g5", "e6e1", "d1e1", "f6b2", "g4d7", "h7h6"], "s": ["e4", "e5", "Nf3", "Nc6", "Bb5", "Nf6", "O-O", "Nxe4", "d4", "Be7", "Qe2", "Nd6", "Bxc6", "bxc6", "dxe5", "Nb7", "Nc3", "O-O", "Re1", "Nc5", "Nd4", "Ne6", "Be3", "Nxd4", "Bxd4", "c5", "Be3", "d5", "exd6", "Bxd6", "Ne4", "Bb7", "Nxd6", "cxd6", "Rad1", "Qf6", "c4", "Rfe8", "Qg4", "Re6", "Bg5", "Rxe1+", "Rxe1", "Qxb2", "Qd7", "h6"], "t": "비숍이 퀸을 공격하면", "u": [1250, 40]},
+"1257": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "f1b5", "g8f6", "e1g1", "f6e4", "d2d4", "f8e7", "d1e2", "e4d6", "b5c6", "b7c6", "d4e5", "d6b7", "b1c3", "e8g8", "f1e1", "b7c5", "f3d4", "c5e6", "c1e3", "e6d4", "e3d4", "c6c5", "d4e3", "d7d5", "e5d6", "e7d6", "c3e4", "c8b7", "e4d6", "c7d6", "a1d1", "d8f6", "c2c4", "f8e8", "e2g4", "e8e6", "e3f4", "a8e8"], "s": ["e4", "e5", "Nf3", "Nc6", "Bb5", "Nf6", "O-O", "Nxe4", "d4", "Be7", "Qe2", "Nd6", "Bxc6", "bxc6", "dxe5", "Nb7", "Nc3", "O-O", "Re1", "Nc5", "Nd4", "Ne6", "Be3", "Nxd4", "Bxd4", "c5", "Be3", "d5", "exd6", "Bxd6", "Ne4", "Bb7", "Nxd6", "cxd6", "Rad1", "Qf6", "c4", "Rfe8", "Qg4", "Re6", "Bf4", "Rae8"], "t": "비숍을 f4로 두면", "u": [1250, 40]},
+"1258": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "f1b5", "g8f6", "b1c3"], "s": ["e4", "e5", "Nf3", "Nc6", "Bb5", "Nf6", "Nc3"], "t": "포 나이츠 게임으로 합류", "u": [1250, 6]},
+"1259": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "f1b5", "a7a6", "b5a4", "g8f6", "b1c3", "f8c5", "f3e5", "c6e5", "d2d4", "c5d6", "d4e5", "d6e5", "c3e2"], "s": ["e4", "e5", "Nf3", "Nc6", "Bb5", "a6", "Ba4", "Nf6", "Nc3", "Bc5", "Nxe5", "Nxe5", "d4", "Bd6", "dxe5", "Bxe5", "Ne2"], "t": "비숍의 의도를 묻는 수", "u": [1244, 5]},
+"1260": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "f1b5", "a7a6", "b5a4", "g8f6", "b1c3", "f8c5", "f3e5", "c6e5", "d2d4", "c5d6", "f2f4", "e5c4", "e4e5", "e8g8", "e1g1", "b7b5", "a4b3", "c8b7", "e5d6", "c7d6", "f4f5", "h7h6"], "s": ["e4", "e5", "Nf3", "Nc6", "Bb5", "a6", "Ba4", "Nf6", "Nc3", "Bc5", "Nxe5", "Nxe5", "d4", "Bd6", "f4", "Nc4", "e5", "O-O", "O-O", "b5", "Bb3", "Bb7", "exd6", "cxd6", "f5", "h6"], "t": "과감한 폰 전진", "u": [1259, 14]},
+"1261": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "f1b5", "a7a6", "b5a4", "g8f6", "b1c3", "f8e7", "e1g1", "b7b5", "a4b3", "d7d6", "a2a4", "a8b8", "a4b5", "a6b5", "h2h3"], "s": ["e4", "e5", "Nf3", "Nc6", "Bb5", "a6", "Ba4", "Nf6", "Nc3", "Be7", "O-O", "b5", "Bb3", "d6", "a4", "Rb8", "axb5", "axb5", "h3"], "t": "흑의 안전한 전개", "u": [1259, 9]},
+"1262": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "f1b5", "a7a6", "b5a4", "g8f6", "b1c3", "f8e7", "a4c6", "d7c6", "f3e5", "f6e4"], "s": ["e4", "e5", "Nf3", "Nc6", "Bb5", "a6", "Ba4", "Nf6", "Nc3", "Be7", "Bxc6", "dxc6", "Nxe5", "Nxe4"], "t": "준비 없는 공격", "u": [1261, 10]},
+"1263": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "f1b5", "a7a6", "b5a4", "g8f6", "b1c3", "f8e7", "e1g1", "b7b5", "a4b3", "d7d6", "a2a4", "c8g4", "a4b5", "c6d4", "a1a6", "a8c8", "d2d3"], "s": ["e4", "e5", "Nf3", "Nc6", "Bb5", "a6", "Ba4", "Nf6", "Nc3", "Be7", "O-O", "b5", "Bb3", "d6", "a4", "Bg4", "axb5", "Nd4", "Rxa6", "Rc8", "d3"], "t": "성급한 핀", "u": [1261, 15]},
+"1264": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "f1b5", "a7a6", "b5a4", "g8f6", "b1c3", "f8e7", "e1g1", "b7b5", "a4b3", "d7d6", "a2a4", "b5b4", "c3d5", "f6e4", "d2d4", "e8g8", "f1e1", "e4f6", "d5e7", "d8e7", "c1g5"], "s": ["e4", "e5", "Nf3", "Nc6", "Bb5", "a6", "Ba4", "Nf6", "Nc3", "Be7", "O-O", "b5", "Bb3", "d6", "a4", "b4", "Nd5", "Nxe4", "d4", "O-O", "Re1", "Nf6", "Nxe7+", "Qxe7", "Bg5"], "t": "백의 중기물이 활약하면", "u": [1261, 15]},
+"1265": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "f1b5", "a7a6", "b5a4", "g8f6", "e1g1", "f6e4", "d2d4", "b7b5", "a4b3", "d7d5", "d4e5", "c8e6", "c2c3", "f8e7", "b1d2", "e8g8", "b3c2", "f7f5", "e5f6", "e4f6", "f3d4"], "s": ["e4", "e5", "Nf3", "Nc6", "Bb5", "a6", "Ba4", "Nf6", "O-O", "Nxe4", "d4", "b5", "Bb3", "d5", "dxe5", "Be6", "c3", "Be7", "Nbd2", "O-O", "Bc2", "f5", "exf6", "Nxf6", "Nd4"], "t": "루이 로페스의 오픈 변형", "u": [1259, 8]},
+"1266": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "f1b5", "a7a6", "b5a4", "g8f6", "e1g1", "f6e4", "d2d4", "b7b5", "a4b3", "d7d5", "a2a4", "c6d4", "f3d4", "e5d4", "a4b5", "f8c5", "c2c3", "e8g8", "c3d4", "c5b6"], "s": ["e4", "e5", "Nf3", "Nc6", "Bb5", "a6", "Ba4", "Nf6", "O-O", "Nxe4", "d4", "b5", "Bb3", "d5", "a4", "Nxd4", "Nxd4", "exd4", "axb5", "Bc5", "c3", "O-O", "cxd4", "Bb6"], "t": "슐레히터의 응수", "u": [1265, 14]},
+"1267": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "f1b5", "a7a6", "b5a4", "g8f6", "e1g1", "f6e4", "d2d4", "b7b5", "a4b3", "d7d5", "a2a4", "c6d4", "f3d4", "e5d4", "d1d4", "c8e6"], "s": ["e4", "e5", "Nf3", "Nc6", "Bb5", "a6", "Ba4", "Nf6", "O-O", "Nxe4", "d4", "b5", "Bb3", "d5", "a4", "Nxd4", "Nxd4", "exd4", "Qxd4", "Be6"], "t": "퀸으로 잡으면", "u": [1266, 18]},
+"1268": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "f1b5", "a7a6", "b5a4", "g8f6", "e1g1", "f6e4", "d2d4", "b7b5", "a4b3", "d7d5", "d4e5", "c8e6", "c2c3", "f8e7", "b1d2", "e4c5", "b3c2", "d5d4", "d2e4"], "s": ["e4", "e5", "Nf3", "Nc6", "Bb5", "a6", "Ba4", "Nf6", "O-O", "Nxe4", "d4", "b5", "Bb3", "d5", "dxe5", "Be6", "c3", "Be7", "Nbd2", "Nc5", "Bc2", "d4", "Ne4"], "t": "중앙의 주도권", "u": [1265, 19]},
+"1269": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "f1b5", "a7a6", "b5a4", "g8f6", "e1g1", "f6e4", "d2d4", "b7b5", "a4b3", "d7d5", "d4e5", "c8e6", "c2c3", "f8e7", "f1e1", "e8g8", "f3d4", "c6e5", "f2f3", "e7d6", "f3e4", "e6g4", "d1d2", "d8h4", "h2h3", "c7c5", "e1e3", "c5d4", "c3d4", "e5c4", "b3c4", "d5c4", "e4e5", "d6c7", "h3g4", "c7b6", "d2d1", "a8d8", "e3e4", "f7f5", "e5f6", "f8e8"], "s": ["e4", "e5", "Nf3", "Nc6", "Bb5", "a6", "Ba4", "Nf6", "O-O", "Nxe4", "d4", "b5", "Bb3", "d5", "dxe5", "Be6", "c3", "Be7", "Re1", "O-O", "Nd4", "Nxe5", "f3", "Bd6", "fxe4", "Bg4", "Qd2", "Qh4", "h3", "c5", "Re3", "cxd4", "cxd4", "Nc4", "Bxc4", "dxc4", "e5", "Bc7", "hxg4", "Bb6", "Qd1", "Rad8", "Re4", "f5", "exf6", "Rfe8"], "t": "브레슬라우 변형", "u": [1265, 18]},
+"1270": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "f1b5", "a7a6", "b5a4", "g8f6", "e1g1", "f6e4", "d2d4", "b7b5", "a4b3", "d7d5", "d4e5", "c8e6", "c2c3", "f8e7", "f1e1", "e8g8", "f3d4", "d8d7", "d4e6"], "s": ["e4", "e5", "Nf3", "Nc6", "Bb5", "a6", "Ba4", "Nf6", "O-O", "Nxe4", "d4", "b5", "Bb3", "d5", "dxe5", "Be6", "c3", "Be7", "Re1", "O-O", "Nd4", "Qd7", "Nxe6"], "t": "수세로 돌아서면", "u": [1269, 21]},
+"1271": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "f1b5", "a7a6", "b5a4", "g8f6", "e1g1", "f6e4", "d2d4", "b7b5", "a4b3", "d7d5", "d4e5", "c8e6", "c2c3", "f8e7", "f1e1", "e8g8", "f3d4", "c6a5", "b3c2", "c7c5", "d4e6", "f7e6", "c2e4", "d5e4", "b1d2", "e4e3", "e1e3", "e7g5", "e3e1", "g5d2", "d1d2"], "s": ["e4", "e5", "Nf3", "Nc6", "Bb5", "a6", "Ba4", "Nf6", "O-O", "Nxe4", "d4", "b5", "Bb3", "d5", "dxe5", "Be6", "c3", "Be7", "Re1", "O-O", "Nd4", "Na5", "Bc2", "c5", "Nxe6", "fxe6", "Bxe4", "dxe4", "Nd2", "e3", "Rxe3", "Bg5", "Re1", "Bxd2", "Qxd2"], "t": "가장자리로 나이트를 보내면", "u": [1269, 21]},
+"1272": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "f1b5", "a7a6", "b5a4", "g8f6", "e1g1", "f6e4", "d2d4", "b7b5", "a4b3", "d7d5", "d4e5", "c8e6", "c2c3", "f8e7", "f1e1", "e8g8", "f3d4", "c6e5", "f2f3", "e7d6", "c1f4", "c7c5", "f4e5", "c5d4", "e5d4", "e4c5", "b1d2"], "s": ["e4", "e5", "Nf3", "Nc6", "Bb5", "a6", "Ba4", "Nf6", "O-O", "Nxe4", "d4", "b5", "Bb3", "d5", "dxe5", "Be6", "c3", "Be7", "Re1", "O-O", "Nd4", "Nxe5", "f3", "Bd6", "Bf4", "c5", "Bxe5", "cxd4", "Bxd4", "Nc5", "Nd2"], "t": "휴전 제의", "u": [1269, 24]},
+"1273": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "f1b5", "a7a6", "b5a4", "g8f6", "e1g1", "f6e4", "d2d4", "b7b5", "a4b3", "d7d5", "d4e5", "c8e6", "c2c3", "f8e7", "f1e1", "e8g8", "f3d4", "c6e5", "f2f3", "e7d6", "c1f4", "c7c5", "f4e5", "d6e5", "f3e4", "c5d4", "e4d5"], "s": ["e4", "e5", "Nf3", "Nc6", "Bb5", "a6", "Ba4", "Nf6", "O-O", "Nxe4", "d4", "b5", "Bb3", "d5", "dxe5", "Be6", "c3", "Be7", "Re1", "O-O", "Nd4", "Nxe5", "f3", "Bd6", "Bf4", "c5", "Bxe5", "Bxe5", "fxe4", "cxd4", "exd5"], "t": "비숍을 잡으면", "u": [1272, 27]},
+"1274": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "f1b5", "a7a6", "b5a4", "g8f6", "e1g1", "f6e4", "d2d4", "b7b5", "a4b3", "d7d5", "d4e5", "c8e6", "c2c3", "f8e7", "f1e1", "e8g8", "f3d4", "c6e5", "f2f3", "e7d6", "f3e4", "e6g4", "d1d2", "d8h4", "h2h3", "c7c5", "d2f2", "h4f2", "g1f2", "g4d7", "d4f5", "d7f5", "e4f5", "e5d3", "f2f1", "d3e1", "f1e1", "f8e8", "e1f2", "e8e5"], "s": ["e4", "e5", "Nf3", "Nc6", "Bb5", "a6", "Ba4", "Nf6", "O-O", "Nxe4", "d4", "b5", "Bb3", "d5", "dxe5", "Be6", "c3", "Be7", "Re1", "O-O", "Nd4", "Nxe5", "f3", "Bd6", "fxe4", "Bg4", "Qd2", "Qh4", "h3", "c5", "Qf2", "Qxf2+", "Kxf2", "Bd7", "Nf5", "Bxf5", "exf5", "Nd3+", "Kf1", "Nxe1", "Kxe1", "Rfe8+", "Kf2", "Re5"], "t": "루빈스타인의 분석", "u": [1269, 30]},
+"1275": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "e7e5", "g1f3", "b8c6", "f1b5", "a7a6", "b5a4", "g8f6", "e1g1", "d7d6", "f1e1", "b7b5", "a4b3", "c6a5", "d2d4", "a5b3", "a2b3", "c8b7", "c1g5"], "s": ["e4", "e5", "Nf3", "Nc6", "Bb5", "a6", "Ba4", "Nf6", "O-O", "d6", "Re1", "b5", "Bb3", "Na5", "d4", "Nxb3", "axb3", "Bb7", "Bg5"], "t": "d폰을 먼저 밀면", "u": [1265, 9]},
+"1292": {"f": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", "n": 0, "m": ["e2e4", "g8f6", "e4e5", "f6d5", "c2c4", "d5b6", "d2d4", "d7d6", "f2f4", "d6e5", "f4e5", "e7e6", "b1c3"], "s": ["e4", "Nf6", "e5", "Nd5", "c4", "Nb6", "d4", "d6", "f4", "dxe5", "fxe5", "e6", "Nc3"], "t": "흑이 e폰을 밀면", "u": [18, 11]},
+"39": {"f": "rnbqkb1r/pp2pppp/2p2n2/8/3PN3/8/PPP2PPP/R1BQKBNR w KQkq - 1 5", "n": 8, "m": ["e4c3"], "s": ["Nc3"], "u": [38, 3], "t": "나이트를 물리는 변형"},
+"59": {"f": "rnbqkbnr/ppp2ppp/4p3/3p4/3PP3/2N5/PPP2PPP/R1BQKBNR b KQkq - 1 3", "n": 5, "m": ["d5e4"], "s": ["dxe4"], "u": [57, 5], "t": "흑이 먼저 교환하면"}
 }
