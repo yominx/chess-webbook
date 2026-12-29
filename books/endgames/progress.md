@@ -1,20 +1,31 @@
 # 베르거 『엔드게임의 이론과 실제』 번역 진행 기록
 
 - 요한 베르거(1845–1933), 1890년 라이프치히 Veit & Comp. 독일어 초판, 본문 416쪽.
-- [표제지](https://books.google.com/books?id=h1tAAAAAYAAJ&pg=PP11) · [하버드대 소장본](https://babel.hathitrust.org/cgi/pt?id=hvd.hn51ya) · [HathiTrust 권리 기록](https://catalog.hathitrust.org/api/volumes/full/oclc/4524921.json)에서 hvd.hn51ya는 pd로 분류된다.
-- 책의 원문 링크는 인쇄 쪽 N에 Google Books PA{N}을 사용한다. 새 구간의 시작과 끝에서 인쇄 쪽을 대조한다.
+- **작업에 쓰는 스캔: 바이에른 주립도서관(BSB) 소장본 [bsb11611555](https://www.digitale-sammlungen.de/en/view/bsb11611555?page=15). 인쇄 N쪽 = 스캔 N+14.** 쪽 그림은 `https://api.digitale-sammlungen.de/iiif/image/v2/bsb11611555_00028/full/full/0/default.jpg`(14쪽)처럼 IIIF 주소로 받는다. 로그인 없이 열린다.
+- 다른 소장본: [Google Books](https://books.google.com/books?id=h1tAAAAAYAAJ&pg=PP11), [HathiTrust hvd.hn51ya](https://babel.hathitrust.org/cgi/pt?id=hvd.hn51ya)(둘 다 자동 내려받기를 막는다). 책의 원문 링크는 인쇄 쪽 N에 Google Books PA{N}을 쓴다.
 
-| 인쇄 쪽 | 장 파일 | 번역 | 원문 대조 | 기보 검사 | 엔진 검사 |
+| 인쇄 쪽 | 장 파일 | 번역 | 원문 대조 | 기보 검사 | 테이블베이스 확인 |
 |---|---|---|---|---|---|
-| 1–6 | 00-intro.md | 서론 일부 발췌 | 기존 소개에 소장본 대조 명시 | 통과 | 별도 기록 없음 |
-| 7–8 | — | 미수록 | 내용 확인 필요 | — | — |
-| 9–13 | 01-queen.md, 02-rook.md | 제1부 개관 및 §1–2 발췌 | 기존 소개에 소장본 대조 명시 | 통과 | 별도 기록 없음 |
-| 14–416 | — | 미수록 | §3 시작 위치 확인 필요 | — | — |
+| 1–6 | 00-intro.md | 있음(문자 인식본과 견주어 빠진 문단 없음) | 기존 소개에 하버드본 대조 명시 | 통과 | 하지 않음 |
+| 7–9 | 00-intro.md | 완역 | BSB 쪽 그림 | 통과 | 도해 VIII |
+| 9–13 | 01-queen.md, 02-rook.md | 있음(위와 같음) | 기존 소개에 하버드본 대조 명시 | 통과 | 하지 않음 |
+| 13–24 | 03-bishops.md, 04-bishop-knight.md, 05-knights.md | 완역 | BSB 쪽 그림 | 통과 | 도해 5–14 |
+| 24–28 | 06-free-pawn.md | 완역 | BSB 쪽 그림 | 통과 | 도해 17과 도해 18·21의 결말 |
+| 28–42 | 07-king-pawn.md, 08-two-pawns.md, 09-pawn-and-piece.md | 완역 | BSB 쪽 그림 | 통과 | 도해 22–42 |
+| 43–416 | — | 미수록 | 문자 인식본만 있음(original/ocr.txt) | — | — |
+
+테이블베이스 확인은 각 도해의 첫 국면(과 역주에 적은 국면)의 승패를 lichess 테이블베이스로 본 것이다. 본문의 수 하나하나를 엔진으로 검토하지는 않았다.
+
+## 저자와 결론이 다른 곳(역주에 적음)
+
+- 도해 6: 흑 차례의 최선은 1...Kc6이 아니라 1...Kc4(한 수 차이).
+- 도해 18: 나이트로 승격해도 10.Nb2!로 백이 이긴다(저자는 무승부).
+- 도해 21: 룩으로 승격한 뒤 5...Nc4면 무승부(저자는 백 승).
+- 도해 26 f: 폰이 e3이면 백이 먼저 두어도 무승부(저자는 백 승).
 
 ## 다음 작업
 
-1. 순서대로 완역할 때는 00-intro.md 끝을 [6쪽](https://books.google.com/books?id=h1tAAAAAYAAJ&pg=PA6)과 먼저 대조한다. [7쪽](https://books.google.com/books?id=h1tAAAAAYAAJ&pg=PA7)과 8쪽에서 본문과 빈 면을 구별하고 앞 구간의 빠진 문단까지 확인한다.
-2. 제1부를 먼저 이어갈 때는 [13쪽](https://books.google.com/books?id=h1tAAAAAYAAJ&pg=PA13)의 룩 절 끝과 [14쪽](https://books.google.com/books?id=h1tAAAAAYAAJ&pg=PA14)을 확인한다. 서론은 로마 숫자 introI–introVII, 제1부는 g1–g4를 쓴다.
-3. 현재 마지막 그림 g4는 기보 6에 연결된다. lines/endgames.json에는 1–45번이 있으므로 추가 직전에 다시 확인한다. 원서에서 생략한 상대 응수를 예시로 보충할 때는 그 사실을 표시한다.
-
-기존 발췌본은 build.py --check와 tools/check_moves.py를 통과했다. 이번 기록 작성 때 원문 재대조와 화면 검사는 하지 않았다.
+1. 제2부(퀸이 주역인 엔드게임)는 43쪽에서 시작한다. 새 장 파일은 `10-`부터, 도해는 g43, 기보는 `lines/endgames.json`의 마지막 번호 다음을 쓴다. 추가 직전에 다시 확인한다.
+2. 도해 번호는 원서 번호와 같다(서론은 로마 숫자 introI–introVIII). 원서가 참조하는 뒤쪽 도해(서론의 제99번, 제253번, 제293번 등)는 옮긴 뒤 링크를 단다.
+3. 원서가 상대 응수를 ‘아무 수나’로 적은 곳은 재생을 위해 한 가지 예를 골랐고, 본문에는 그 수를 적지 않았다.
+4. `original/`의 장별 파일과 `ocr.txt`는 교정 전이다.

@@ -1,5 +1,11 @@
 # 원문: Theorie und Praxis der Endspiele
 
-- J. Berger, *Theorie und Praxis der Endspiele* (Leipzig: Veit & Comp., 1890)
-- **원문의 글을 아직 확보하지 못했습니다.** 스캔은 [Google Books](https://books.google.com/books?id=h1tAAAAAYAAJ&pg=PP11)와 [HathiTrust](https://babel.hathitrust.org/cgi/pt?id=hvd.hn51ya)에서 볼 수 있지만 두 곳 모두 자동으로 내려받을 수 없습니다. 사람이 PDF를 받아 두면 문자로 옮길 수 있습니다.
-- 인터넷에 공개된 현대 영어 번역판(Chessage)은 이용 조건이 붙어 있고 원문도 아니므로 넣지 않습니다.
+- J. Berger, *Theorie und Praxis der Endspiele. Ein Handbuch für Schachfreunde* (Leipzig: Veit & Comp., 1890), 초판
+- 스캔: 바이에른 주립도서관 https://www.digitale-sammlungen.de/en/view/bsb11611555?page=15 (인쇄 N쪽 = 스캔 N+14)
+- 담긴 범위: 장별 파일은 1–42쪽, `ocr.txt`는 본문 전체(1–416쪽)
+- **아직 교정하지 않았습니다.** 장별 파일(`NN-*.md`)과 `ocr.txt` 모두 스캔을 자동으로 읽은 글이라 오자와 잘못 읽은 기보가 있습니다. 인용하거나 번역할 때는 스캔과 대조하세요. 특히 체크(†)와 메이트 표시, 두 단으로 짠 기보의 순서가 자주 틀립니다.
+- `NN-*.md`: `chapters/`와 같은 장, 도해 번호, 쪽 표시로 나눈 글입니다. 머리 정보의 `ocr = true`가 교정 전이라는 표시이고, 교정을 마친 장에서는 지웁니다. 도해는 한국어판의 국면을 썼고, 도해가 들어가는 자리는 자동으로 맞춘 것이라 앞뒤로 조금 어긋날 수 있습니다.
+- `ocr.txt`: 인식 결과를 원서 쪽마다 나눈 것입니다. 체스판 그림은 지우고 인식했으므로 도해의 국면은 들어 있지 않습니다.
+- 뺀 것: 표제지와 머리말, 차례(로마 숫자 쪽), 도서관 표시
+- 이용 조건: 책은 저작권 보호 기간이 끝났습니다. 도서관은 스캔 그림에 [NoC-NC](https://rightsstatements.org/vocab/NoC-NC/1.0/)(저작권 없음, 비상업적 이용) 표시를 붙였습니다. 여기에는 스캔 그림이나 도서관의 문자 인식본을 넣지 않고, 그림에서 직접 읽은 글만 넣었습니다.
+- 인터넷에 공개된 현대 영어 번역판(Chessage)은 이용 조건이 붙어 있고 원문도 아니므로 쓰지 않았습니다.
