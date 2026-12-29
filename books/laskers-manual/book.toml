@@ -1,0 +1,61 @@
+title = "라스커의 체스 교본"
+description = "엠마누엘 라스커의 『체스 교본』(1927). 지금은 95–374쪽을 영어 원문으로 싣고, 수를 누르면 체스판이 열립니다. 한국어 번역 준비 중."
+pages = 374
+key = "lm"
+page_attrs = true
+site = "https://yominx.github.io/chess-webbook/"
+og_image = "og-index.png"
+og_alt = "체스 고전 웹북"
+
+[source]
+credit = "Emanuel Lasker, <i>Lasker’s Manual of Chess</i> (New York: E. P. Dutton, 1927)"
+link = "https://archive.org/details/bwb_S0-CIH-670"
+page_link = "https://archive.org/details/bwb_S0-CIH-670/page/n{n}/mode/1up"
+page_offset = 29
+label = "원서 스캔"
+show_pages = true
+
+[[output]]
+file = "laskers-manual.html"
+title = "라스커의 체스 교본 — 라스커 (1/3, 번역 준비 중)"
+first_page = 1
+last_page = 121
+chapters = [
+  "00-title.md",
+  "01-p001-094.md",
+  "02-ruy-lopez.md",
+  "03-half-open-games.md",
+  "04-closed-openings.md",
+]
+
+[[output]]
+file = "laskers-manual-2.html"
+title = "라스커의 체스 교본 — 라스커 (2/3, 번역 준비 중)"
+first_page = 122
+last_page = 290
+chapters = [
+  "05-combination.md",
+  "06-zugzwang.md",
+  "07-promotion.md",
+  "08-position-play.md",
+  "09-history-of-planning.md",
+  "10-steinitz.md",
+  "11-lasting-advantages.md",
+  "12-attack.md",
+  "13-defence.md",
+  "14-co-operation.md",
+  "15-value-of-points.md",
+  "16-balanced-positions.md",
+  "17-proportion.md",
+]
+
+[[output]]
+file = "laskers-manual-3.html"
+title = "라스커의 체스 교본 — 라스커 (3/3, 번역 준비 중)"
+first_page = 291
+last_page = 374
+chapters = [
+  "18-aesthetic-effect.md",
+  "19-games.md",
+  "20-final-reflections.md",
+]
