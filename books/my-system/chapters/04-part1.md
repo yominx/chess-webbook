@@ -1,11 +1,6 @@
 +++
 title = "제1부 기본 요소"
 page = 14
-
-[source]
-credit = "Aron Nimzowitsch, <i>My System</i>, trans. Philip Hereford (New York: Harcourt, Brace, 1930)"
-link = "https://archive.org/details/mysystemchesstre0000aron"
-label = "영어 원문(1930년판)"
 +++
 
 [[page 14]]

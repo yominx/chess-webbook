@@ -1,11 +1,6 @@
 +++
 title = "처음 세 장의 예시 대국"
 page = 85
-
-[source]
-credit = "Aron Nimzowitsch, <i>My System</i>, trans. Philip Hereford (New York: Harcourt, Brace, 1930)"
-link = "https://archive.org/details/mysystemchesstre0000aron"
-label = "영어 원문(1930년판)"
 +++
 
 [[page 85]]
@@ -710,7 +705,7 @@ fen: r3kb1r/pp3ppp/4p3/3n4/3N4/4P3/PP1B1PPP/R3K2R
 
 ::: board #g56 line=370.0 w=21.38
 fen: 3r4/pp1rk1pp/n3pp2/8/2RN1P2/4P3/PP2K1PP/2R5
-**21...f6 직후**
+21...f6 직후. 흑은 ...e5를 두려 한다. 이것은 위협인가? 아니라면 합당한 기다리는 수를 찾아라.
 :::
 
 [22.a4!](m:345.43) {#t1176 .m}
@@ -825,7 +820,7 @@ fen: 2rr2k1/pq2pp1p/1p3bp1/8/3P1P2/2P2R2/PB4PP/R3Q2K
 
 ::: board #g59 line=389.0 w=21.38
 fen: 1r4k1/p2bqpp1/1rp2n1p/2Np4/R7/1PQBP3/P4PPP/2R3K1
-**22.Ra4 직후**
+님조비치 – 상담 팀 대국의 포지션, 22.Ra4 직후
 :::
 
 백이 포지션에서 뚜렷하게 유리하다. {#t1222 .sm}

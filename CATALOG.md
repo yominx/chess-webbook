@@ -9,7 +9,7 @@ chessage.com 사이트맵(2026년 12월 28일)에 나온 책 34종의 저작권 
 | 책 | 저자 | 원문 |
 |---|---|---|
 | Chess Fundamentals | 카파블랑카(1942년 사망) | 1934년 머리말 수록판. 미국에서는 1934년 추가분의 상태가 불확실 |
-| My System | 님조비치(1935년 사망) | [1930년 영어판](https://archive.org/details/mysystemchesstre0000aron)(역자 1937년 사망)으로 교체 중. 나머지 장은 nimzowitsch.net 독일어 전사본이며, 사이트가 개인적·비상업적 이용을 조건으로 둠 |
+| My System | 님조비치(1935년 사망) | [1930년 영어판](https://archive.org/details/mysystemchesstre0000aron)(역자 1937년 사망)에서 새로 번역 |
 | Common Sense in Chess | 엠마누엘 라스커(1941년 사망) | 1896년 런던 초판 스캔 |
 | My Chess Career | 카파블랑카(1942년 사망), 머리말 J. 뒤 몽(1956년 사망) | 1920년판 본문(1966년 도버판에 다시 실린 것). 체르네프의 새 글은 제외 |
 | The Middle Game in Chess | 즈노스코보롭스키(1954년 사망), 번역 J. 뒤 몽(1956년 사망), 교정 P. W. 서전트(1952년 사망) | 1922년 초판의 1930년 쇄 스캔. 1938년 이후 개정판은 쓰지 않음 |

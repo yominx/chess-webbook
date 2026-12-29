@@ -1,11 +1,6 @@
 +++
 title = "제4장 통과한 폰"
 page = 117
-
-[source]
-credit = "Aron Nimzowitsch, <i>My System</i>, trans. Philip Hereford (New York: Harcourt, Brace, 1930)"
-link = "https://archive.org/details/mysystemchesstre0000aron"
-label = "영어 원문(1930년판)"
 +++
 
 [[page 117]]
@@ -271,7 +266,7 @@ fen: 6rk/1bpq2rp/p3B3/2p1Pp2/1P1p1p2/Q3B1R1/P1P3PP/3R3K
 
 ::: board #g67 line=537.0 w=16.59
 fen: 3r2k1/p2r1pp1/7p/1p6/1P2qP2/PQ1n2P1/2R2B1P/5RK1
-**도해 52a** 약한 흰색 칸들
+**도해 52a** 타르타코버 – 라스커 상트페테르부르크, 1909년 · 백의 약한 지점들
 :::
 
 [[page 131]]
@@ -346,7 +341,7 @@ fen: 8/2k5/2r5/2P5/1K1Qb3/8/8/8
 
 ::: board #g71 line=539.0 w=15.76
 fen: 8/2k5/2r5/2P5/1K1Qb1p1/6P1/8/8
-**도해 54a** 흑 차례. 봉쇄 기물이 버텨 낼 수 있을까?
+**도해 54a** 흑 차례. 봉쇄 기물이 버틸 수 있을까?
 :::
 
 이렇게 해서 c6 룩의 무게가 크게 늘어 무승부가 불가피해 보인다. 전초기지를 연구할 때에도 비슷한 상태를 보였다. 여기서도 마찬가지로 봉쇄 기물은 자신에게서보다 후방의 나라와 맺은 전략적 연락에서 힘을 얻는다. 보호가 모자라거나 불완전한 봉쇄 기물은 뜨겁게 밀어붙이는 적 기물들에 맞서 버티지 못한다. 쫓겨 달아나거나, 잡히거나, 싸움에서 밀려난다. 그러면 앞길이 막혀 있던 폰이 다시 전진한다. {#t1399}

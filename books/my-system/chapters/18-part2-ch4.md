@@ -1,11 +1,6 @@
 +++
 title = "제4장 강한 지점을 체계적으로 과잉보호하는 법과 약한 폰이나 지점을 없애는 법"
 page = 420
-
-[source]
-credit = "Aron Nimzowitsch, <i>My System</i>, trans. Philip Hereford (New York: Harcourt, Brace, 1930)"
-link = "https://archive.org/details/mysystemchesstre0000aron"
-label = "영어 원문(1930년판)"
 +++
 
 [[page 420]]
@@ -188,7 +183,7 @@ fen: r2qr1k1/pp1b1ppp/3b1nn1/3pp3/8/1P1P1NP1/PBRNPPBP/Q1R3K1
 
 ::: board #g241 line=1568.0 w=17.06
 fen: r3nbk1/3n1ppp/2R1p3/1q1pP3/1p1P1P2/pP4P1/P1QN2BP/2B3K1
-**23.Bc1 직후**
+23.Bc1 직후. 흑은 익스체인지 희생으로 적진에 밀고 들어가 단단히 지켜진 a2 폰을 딴다. 어떻게?
 :::
 
 여기서는 [23.Bf1](m:1567.1)을 끼워 넣는 것이 꼭 필요했다. {#t4408 .sm}
@@ -304,7 +299,7 @@ fen: 6k1/1r3p1p/6p1/1b1p4/1p1N2PP/4PP2/1P6/1KR5
 
 ::: board #g245 line=1584.0 w=20.09
 fen: 2r4r/np1bkppp/p3p3/2RpP3/1P1P1P2/P2BK3/4N1PP/7R
-**도해 183a** 타라시 – 바르트만 뉘른베르크, 1883년 · 21.Rc5 직후
+**도해 183a** 타라시 – 바르트만. 21.Rc5 직후
 :::
 
 흑은 여기서 [21...Rc6](m:1584.1)를 두었고 다음과 같이 이어졌다. {#t4458}

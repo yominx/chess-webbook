@@ -1,11 +1,6 @@
 +++
 title = "제3장 7랭크와 8랭크"
 page = 64
-
-[source]
-credit = "Aron Nimzowitsch, <i>My System</i>, trans. Philip Hereford (New York: Harcourt, Brace, 1930)"
-link = "https://archive.org/details/mysystemchesstre0000aron"
-label = "영어 원문(1930년판)"
 +++
 
 [[page 64]]
@@ -209,7 +204,7 @@ fen: 7k/R5p1/4r3/1P6/8/1Q5b/3r4/7K
 
 ::: board #g41 line=205.0 w=21.38
 fen: 8/p2R2p1/5p1p/r6P/3Pk3/6P1/5K2/8
-**도해 32a** 타라시 – 라스커 베를린, 1918년
+**도해 32a** 타라시–라스커, 베를린, 1918년
 :::
 
 [1...Ra2+](m:205.1) [2.Kg1?](m:205.2) {#t693 .m}

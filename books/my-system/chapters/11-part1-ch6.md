@@ -1,11 +1,6 @@
 +++
 title = "제6장 엔드게임 전략의 요소"
 page = 182
-
-[source]
-credit = "Aron Nimzowitsch, <i>My System</i>, trans. Philip Hereford (New York: Harcourt, Brace, 1930)"
-link = "https://archive.org/details/mysystemchesstre0000aron"
-label = "영어 원문(1930년판)"
 +++
 
 [[page 182]]

@@ -1,11 +1,6 @@
 +++
 title = "제2장 더블 폰과 억제"
 page = 342
-
-[source]
-credit = "Aron Nimzowitsch, <i>My System</i>, trans. Philip Hereford (New York: Harcourt, Brace, 1930)"
-link = "https://archive.org/details/mysystemchesstre0000aron"
-label = "영어 원문(1930년판)"
 +++
 
 [[page 342]]
@@ -525,7 +520,7 @@ fen: 5rk1/pbq3pp/1p1bpr2/1B1p1p2/2pP1P2/2P1PR2/PP1BQ1PP/4R2K
 
 ::: board #g209 line=1272.0 w=14.93
 fen: r7/1p3kp1/2b1pp2/2P4p/p2R1P2/P3B1PP/1P3K2/8
-**도해 154a** 폰 고트샬 – 님조비치 하노버, 1926년 · 28.h3 직후
+**도해 154a** 폰 고트샬 – 님조비치, 하노버, 1926년. 28.h3 직후
 :::
 
 이 포지션에서 흑은 [...Kg6](m:1272.1)–f5에 이은 [...e5](m:1274.1)로 킹사이드의 폰 다수를 활용하려 했다. 그러나 [28...Kg6](m:1275.1)에는 백이 [29.g4](m:1275.2)를 둘 것이다. 그래서 나는 ‘불가사의한’ 룩 수를 골랐다(엔드게임에서조차 이런 수가 가능하다!). {#t3692}

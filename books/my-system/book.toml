@@ -11,9 +11,9 @@ og_alt = "나의 시스템 — 님조비치"
 
 # 각 장 끝에 표시하는 원문 출처
 [source]
-credit = "Aaron Nimzowitsch, <i>Mein System</i> (Berlin: Bernhard Kagan, 1925–1927)"
-link = "https://nimzowitsch.net/mein-system.html"
-label = "독일어 전사본(nimzowitsch.net)"
+credit = "Aron Nimzowitsch, <i>My System</i>, trans. Philip Hereford (New York: Harcourt, Brace, 1930)"
+link = "https://archive.org/details/mysystemchesstre0000aron"
+label = "영어 원문(1930년판)"
 show_pages = false
 
 [[output]]
@@ -58,11 +58,7 @@ chapters = [
   "17-part2-ch3.md",  # 제3장 고립 퀸 폰과 그 자손들
   "18-part2-ch4.md",  # 제4장 강한 지점을 체계적으로 과잉보호하는 법과 약한 폰이나 지점을 없애는 법
   "19-part2-ch5.md",  # 제5장 적의 약점을 겨냥한 기동. 양 날개에서의 합동 공격
-  "20-appendix-1.md",  # 추록 1911~1914년 체스 혁명의 역사에 관하여
-  "21-appendix-2.md",  # 2. 혁명적 명제들
-  "22-appendix-3.md",  # 3. 혁명적 이론이 혁명적 실전으로 옮겨지다. 관념적 퀸스 갬빗의 시조가 되는 대국
-  "23-appendix-4.md",  # 4. 그 밖의 역사적 싸움들
-  "24-appendix-5.md",  # 5. 1914년부터 1926년까지 체스 혁명의 확충과 발전
+  "20-historic-games.md",  # 새로운 생각이 처음 나타난 대국들
   "25-diagram-index.md",  # 도해 찾아보기
   "26-colophon.md",  # 판본과 출처
 ]

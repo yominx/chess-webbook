@@ -1,11 +1,6 @@
 +++
 title = "제2장 오픈 파일"
 page = 41
-
-[source]
-credit = "Aron Nimzowitsch, <i>My System</i>, trans. Philip Hereford (New York: Harcourt, Brace, 1930)"
-link = "https://archive.org/details/mysystemchesstre0000aron"
-label = "영어 원문(1930년판)"
 +++
 
 [[page 41]]
@@ -52,7 +47,7 @@ fen: r1bqk2r/ppp2ppp/2np1n2/2b1p3/2B1P3/2NPBN2/PPP2PPP/R2QK2R
 
 ::: board #g15 line=116.0 w=21.24
 fen: r4rk1/pb2ppbp/1p2q1p1/2pn4/3n1P2/3PNN2/PPP3PP/R1BBQR1K
-**도해 15a** 토머스 – 알레킨 바덴바덴, 1925년
+**도해 15a** 토머스–알레킨, 바덴바덴, 1925년
 :::
 
 흑 나이트들은 중앙에 자리 잡았고, 백은 어쩔 수 없이 교환한다. {#t457}

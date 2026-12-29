@@ -1,11 +1,6 @@
 +++
 title = "제3장 고립 퀸 폰과 그 자손들"
 page = 389
-
-[source]
-credit = "Aron Nimzowitsch, <i>My System</i>, trans. Philip Hereford (New York: Harcourt, Brace, 1930)"
-link = "https://archive.org/details/mysystemchesstre0000aron"
-label = "영어 원문(1930년판)"
 +++
 
 [[page 389]]
@@ -41,7 +36,7 @@ fen: r2q1rk1/pb2bppp/1p2pn2/8/1nBP4/2N1BN2/PP2QPPP/R2R2K1
 
 ::: board #g221 line=1536.0 w=18.55 x=c5:1,d5:2,e5:1
 fen: 8/pp3ppp/4p3/8/3P4/8/PP3PPP/8
-**도해 162a** 고립 퀸 폰의 개략도. 1은 백의 전초기지, 2는 흑의 전초기지다.
+**도해 162a** 고립 퀸 폰의 골격 도해. 1 = 백의 전초기지, 2 = 흑의 전초기지.
 :::
 
 [[page 391]]
@@ -513,7 +508,7 @@ fen: 3r3r/ppp1bk1p/5p2/6p1/3p2b1/P2P4/1PPNNPPP/R3R1K1
 
 ::: board #g235 line=1486.27 w=21.38
 fen: r7/5k2/3bb1r1/1pp2pp1/p2p3p/P2P1P2/1PPNR1PP/1N2R1K1
-**38.N3d2 직후**
+38.N3d2 직후. 가두기가 이루어졌고, 이제 돌파가 뒤따른다.
 :::
 
 (이제 돌파가 뒤따르는데, 논리적으로 놀랄 것은 전혀 없다. 우리가 알고 있듯이 흑은 뚜렷한 질적 다수를 갖고 있기 때문이다. 이 포지션에 백 e4 폰과 흑 e5 폰을 더해 상상해 보면 더욱 분명히 드러날 것이다. 여기서는 백 나이트들의 비참한 위치와 넓은 마찰면, 곧 네 폰의 전선 덕분에 돌파의 가능성이 더욱 커진다.) {#t4219}
