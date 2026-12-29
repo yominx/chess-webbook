@@ -4,12 +4,6 @@ page = 43
 ocr = true
 +++
 
-[[page 43]]
-
-Stände der Springer ursprünglich auf einem. schwarzen Felde, so würde wieder Schwarz am Zuge remis machen, Weiß am Zuge gewinnen.
-
-Ein Läufer, gleichviel von welcher Farbe, vermöchte dem feindlichen König stets entweder c7 oder c8 zu nehmen und dem weißen König den Zug Ka8—b8 oder b7 zu ermöglichen.
-
 ## Zweiter Abschnitt. Die Dame gegen verschiedene Steine.
 
 Allgemeine Übersicht.

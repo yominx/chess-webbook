@@ -183,3 +183,9 @@ Das Beispiel Nr. 42 beleuchtet noch einen anderen Fall, in welchem der Springer 
 Weiß am Zuge kann nicht gewinnen, weil der Springer und der König gleichmäßig die Farbe wechseln und der Springer daher den König nicht von c7 und c8 vertreiben kann. Es ist gleichgiltig, auf welchem weißen Felde des Brettes der Springer ursprünglich steht.
 
 Schwarz am Zuge verliert, weil nach 1. .... Kc8—ec7 2. Sh5ö—f6 Kc7—c8 3. Sf6—e8 oder d5 das Feld c7 gedeckt ist und der weiße König freigegeben werden muß.
+
+[[page 43]]
+
+Stände der Springer ursprünglich auf einem. schwarzen Felde, so würde wieder Schwarz am Zuge remis machen, Weiß am Zuge gewinnen.
+
+Ein Läufer, gleichviel von welcher Farbe, vermöchte dem feindlichen König stets entweder c7 oder c8 zu nehmen und dem weißen König den Zug Ka8—b8 oder b7 zu ermöglichen.
