@@ -201,7 +201,7 @@ def front_matter(path):
 
 def source_line(cfg, meta, rows):
     """장 끝에 붙이는 원문 출처."""
-    s = cfg["source"]
+    s = cfg["source"] | meta.get("source", {})  # 장마다 대본이 다르면 머리 정보의 [source] 가 우선
     pages, link = "", s["link"]
     if s.get("show_pages"):
         first = meta["page"]

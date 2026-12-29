@@ -96,7 +96,7 @@ fen: rnbqkbnr/ppp1pppp/8/3p4/4P3/8/PPPP1PPP/RNBQKBNR
 
 ## 원문 출처
 
-`book.toml` 의 `[source]` 에 적은 내용이 모든 장의 끝과 책 소개에 표시됩니다. 원문 스캔이 있으면 `page_link` 로 그 장이 시작하는 쪽을 바로 엽니다. `[source]` 가 없으면 생성되지 않습니다.
+`book.toml` 의 `[source]` 에 적은 내용이 모든 장의 끝과 책 소개에 표시됩니다. 원문 스캔이 있으면 `page_link` 로 그 장이 시작하는 쪽을 바로 엽니다. `[source]` 가 없으면 생성되지 않습니다. 장마다 대본이 다르면 그 장의 머리 정보에 `[source]` 를 적습니다.
 
 ## 원문 보관
 

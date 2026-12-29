@@ -15,6 +15,8 @@ page = 494
 
 ### 번역 대본과 대조 자료 {#t5181}
 
+아래 설명은 아직 독일어 전사본을 대본으로 쓰는 장에 해당한다. 머리말과 제1부 제1장부터는 보호기간이 끝난 1930년 영어판(Philip Hereford 옮김, Harcourt, Brace)에서 AI(Claude)가 새로 옮기고 있으며, 바뀐 장은 장 끝의 원문 출처로 알 수 있다. {#t5181a .sm}
+
 빌프리트 크레버스가 운영하는 nimzowitsch.net의 독일어 전사본을 기준으로 삼았다. 제1부와 제2부, 추록을 원문의 순서에 따라 옮겼다. 웹사이트의 자료 목록 에는 1965년판도 올라 있으나 웹 전사 전체가 어느 인쇄본을 따랐는지는 확인되지 않았다. {#t5182 .sm}
 
 기준 원문 https://nimzowitsch.net/mein-system.html 서지 에드워드 윈터, Nimzowitsch’s My System, chesshistory.com/winter/extra/mysystem.html 필립 헤리퍼드가 옮긴 My System(미국판, 1930)과 그 현대 기보판(Chessage Classics, 2026), 독일어 기보 자료 Partien aus Mein System을 수순과 도해의 대조에 이용했다. 독일어 문장이 끊기거나 뜻이 불분명한 곳에서는 옛 영어 번역의 해당 구절을 참고했다. {#t5183 .sm}
