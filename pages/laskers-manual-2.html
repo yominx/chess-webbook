@@ -37,16 +37,22 @@ button:disabled{cursor:default}
 
 .language{position:relative;display:flex;align-items:center;flex:none;height:44px}
 .language::after{content:"";position:absolute;right:11px;width:6px;height:6px;border:solid currentColor;border-width:0 1.6px 1.6px 0;transform:translateY(-2px) rotate(45deg);pointer-events:none}
-#language{appearance:none;width:88px;height:36px;padding:0 22px 0 9px;border-radius:18px;border:1px solid #ffffff42;background:#ffffff14;color:inherit;font:600 14px var(--sans);letter-spacing:.02em;cursor:pointer}
-#language:hover{background:#ffffff25}
+#top #language{display:flex;align-items:center;gap:5px;min-height:36px;width:88px;height:36px;padding:0 22px 0 9px;border-radius:18px;border:1px solid #ffffff42;background:#ffffff14;color:inherit;font:600 14px var(--sans);letter-spacing:.02em;cursor:pointer;-webkit-tap-highlight-color:transparent}
+#top #language:hover{background:#ffffff25}
 #language:focus-visible{outline:2px solid #f3e3a0;outline-offset:2px}
-#language option{background:var(--paper);color:var(--ink)}
-#language option:disabled{color:var(--mute)}
+#language svg,#languages svg{width:21px;height:16px;flex:none}
+#languages{position:absolute;top:calc(100% + 8px);right:0;width:148px;padding:5px;border:1px solid var(--line);border-radius:12px;background:var(--paper);color:var(--ink);box-shadow:0 6px 20px #0003;font:600 14px var(--sans)}
+#languages [role=option]{display:flex;align-items:center;gap:10px;padding:0 10px;height:44px;border-radius:8px;cursor:pointer}
+#languages [aria-selected=true]{background:var(--chip);color:var(--acc)}
+#languages [aria-selected=true]::after{content:"";margin-left:auto;width:5px;height:10px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg)}
+#languages [aria-disabled=true]{color:var(--mute);cursor:default}
+#languages [aria-disabled=true]::after{content:"준비 중";margin-left:auto;font-size:12px}
+#language:focus-visible + #languages .active,#languages [aria-disabled=false]:hover{outline:1px solid var(--rule);outline-offset:-1px}
 #book .ch[lang="en"]{word-break:normal}
 @media(max-width:480px){
  #top{padding-inline:4px;gap:1px}
  #top h1{margin-inline:1px}
- #language{width:79px;padding-inline:7px 17px;font-size:13px}
+ #top #language{width:79px;gap:4px;padding-inline:7px 17px;font-size:13px}
  .language::after{right:9px}
 }
 @media(max-width:375px){
@@ -273,14 +279,49 @@ body.small-card #list{display:none}
 <button id="prev" aria-label="이전 장" title="이전 장">◀</button>
 <button id="pgbtn" aria-label="쪽 이동" title="쪽 이동"><span id="pgn">1</span><span class="tot"> / 374</span></button>
 <button id="next" aria-label="다음 장" title="다음 장">▶</button>
-<label class="language">
-<select id="language" aria-label="본문 언어" title="본문 언어">
-<option value="original">📖 원문</option>
-<option value="en">🇺🇸 EN</option>
-<option value="ko" selected>🇰🇷 KO</option>
-</select>
-</label>
-<button id="prefbtn" aria-label="보기 설정" title="보기 설정">⚙</button>
+<div class="language">
+<svg width="0" height="0" aria-hidden="true" style="position:absolute">
+  <symbol id="icon-original" viewBox="0 0 24 18">
+    <path d="M12 4Q8 1 1 2v13q6-1 11 2 5-3 11-2V2q-7-1-11 2v13" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="icon-ko" viewBox="-36 -24 72 48">
+    <path fill="white" d="M-36-24h72v48h-72z"/>
+    <g transform="rotate(33.69)">
+      <circle r="12" fill="#0047a0"/>
+      <path fill="#cd2e3a" d="M-12 0a12 12 0 0 1 24 0 6 6 0 0 0-12 0 6 6 0 0 1-12 0"/>
+      <path stroke="black" stroke-width="2" d="M-25-6v12m3-12v12m3-12v12M19-6v5.5m0 1v5.5M22-6v5.5m0 1v5.5M25-6v5.5m0 1v5.5"/>
+    </g>
+    <path transform="rotate(-33.69)" stroke="black" stroke-width="2" d="M-25-6v12M-22-6v5.5m0 1v5.5M-19-6v12M19-6v5.5m0 1v5.5M22-6v12M25-6v5.5m0 1v5.5"/>
+  </symbol>
+  <symbol id="icon-en" viewBox="0 0 247 130">
+    <path fill="#b31942" d="M0 0h247v130H0z"/>
+    <path stroke="white" stroke-width="10" d="M0 15h247M0 35h247M0 55h247M0 75h247M0 95h247M0 115h247"/>
+    <path fill="#0a3161" d="M0 0h99v70H0z"/>
+    <g fill="white">
+      <defs><g id="us-five">
+        <path id="us-star" d="M0-4 2.35 3.24-3.8-1.24H3.8L-2.35 3.24Z"/>
+        <use href="#us-star" x="16.5"/><use href="#us-star" x="33"/><use href="#us-star" x="49.5"/><use href="#us-star" x="66"/>
+      </g>
+      <g id="us-six"><use href="#us-five"/><use href="#us-star" x="82.5"/></g>
+      <g id="us-pair"><use href="#us-six" x="8.25" y="7"/><use href="#us-five" x="16.5" y="14"/></g>
+      </defs><use href="#us-pair"/><use href="#us-pair" y="14"/><use href="#us-pair" y="28"/><use href="#us-pair" y="42"/><use href="#us-six" x="8.25" y="63"/>
+    </g>
+  </symbol>
+</svg>
+<button id="language" role="combobox" aria-label="본문 언어" aria-controls="languages" aria-expanded="false">
+<svg aria-hidden="true"><use href="#icon-ko"/></svg><span>KO</span>
+</button>
+<div id="languages" role="listbox" aria-label="본문 언어" hidden>
+<div id="lang-original" role="option" data-value="original"><svg aria-hidden="true"><use href="#icon-original"/></svg>원문</div>
+<div id="lang-en" role="option" data-value="en"><svg aria-hidden="true"><use href="#icon-en"/></svg>EN</div>
+<div id="lang-ko" role="option" data-value="ko"><svg aria-hidden="true"><use href="#icon-ko"/></svg>KO</div>
+</div>
+</div>
+<button id="prefbtn" aria-label="보기 설정" title="보기 설정"><svg width="20" height="20" viewBox="-12 -12 24 24" aria-hidden="true" style="vertical-align:middle">
+<g stroke="currentColor" fill="none" stroke-width="3.5">
+<circle r="6.6"/><path d="M0-11v4M0 7v4M-11 0h4M7 0h4"/>
+<path transform="rotate(45)" d="M0-11v4M0 7v4M-11 0h4M7 0h4"/>
+</g></svg></button>
 </header>
 <div id="jump" role="dialog" aria-label="쪽 이동"><input id="jin" type="number" min="1" max="374" inputmode="numeric" aria-label="쪽 번호"><button id="jgo">이동</button></div>
 <div id="prefs" role="dialog" aria-label="보기 설정">
@@ -2045,7 +2086,35 @@ let ci=-1,page=1;
 const editions=JSON.parse($('#editions').textContent);
 const language=$('#language'),langKey=META.key+'-language';
 let preferred=store.get(langKey)||'ko';
-const langLabels=Array.from(language.options,o=>o.textContent);
+const languages=$('#languages'),options=[...languages.children];
+function highlightLanguage(option){
+ for(const o of options)o.classList.toggle('active',o===option);
+ if(option)language.setAttribute('aria-activedescendant',option.id);
+ else language.removeAttribute('aria-activedescendant')
+}
+function toggleLanguages(open){
+ languages.hidden=!open;
+ language.setAttribute('aria-expanded',String(open));
+ highlightLanguage(open?languages.querySelector('[aria-selected=true]'):null)
+}
+language.onclick=()=>toggleLanguages(languages.hidden);
+document.addEventListener('click',e=>{if(!e.target.closest('.language'))toggleLanguages(false)});
+document.addEventListener('focusin',e=>{if(!e.target.closest('.language'))toggleLanguages(false)});
+languages.onmousedown=e=>e.preventDefault();
+languages.onclick=e=>chooseLanguage(e.target.closest('[role=option]'));
+language.onkeydown=e=>{
+ if(e.key==='Tab'){toggleLanguages(false);return}
+ if(!['ArrowDown','ArrowUp','Home','End','Escape','Enter',' '].includes(e.key))return;
+ e.preventDefault();
+ if(e.key==='Escape'){toggleLanguages(false);return}
+ if(languages.hidden){toggleLanguages(true);return}
+ const active=languages.querySelector('.active');
+ if(e.key==='Enter'||e.key===' '){chooseLanguage(active);return}
+ const available=options.filter(o=>o.getAttribute('aria-disabled')==='false');
+ const i=available.indexOf(active),n=available.length;
+ const next=e.key==='Home'?0:e.key==='End'?n-1:(i+(e.key==='ArrowDown'?1:n-1))%n;
+ highlightLanguage(available[next])
+};
 function languageFor(k){
  const edition=editions[k];
  if(!edition)return 'ko';
@@ -2057,10 +2126,16 @@ function updateLanguage(k){
  const edition=editions[k];
  const translated=!edition||edition.translated&&(META.translatedThrough==null||page<=META.translatedThrough);
  const enabled=[!!edition,!!edition&&META.sourceLanguage==='en',translated];
- Array.from(language.options).forEach((o,i)=>{
-  o.disabled=!enabled[i];o.textContent=langLabels[i]+(enabled[i]?'':' · 준비 중')
- });
  language.value=!translated&&preferred!=='original'?'en':languageFor(k);
+ options.forEach((o,i)=>{
+  o.setAttribute('aria-disabled',String(!enabled[i]));
+  o.setAttribute('aria-selected',String(o.dataset.value===language.value))
+ });
+ const selected=languages.querySelector('[aria-selected=true]');
+ language.querySelector('use').setAttribute('href','#icon-'+language.value);
+ language.querySelector('span').textContent=selected.textContent;
+ language.setAttribute('aria-label','본문 언어, '+selected.textContent);
+ if(!languages.hidden)highlightLanguage(selected);
  language.title=!translated?'한국어 번역 준비 중 · 영어 원문 표시':'본문 언어';
  const title=language.value==='ko'?CHAPTERS[k].t:edition.title;
  $('#chtitle').textContent=title;document.title=title+' — '+META.title
@@ -2083,17 +2158,20 @@ function applyLanguage(){
  }
  markers=[...document.querySelectorAll('.pg')]
 }
-language.addEventListener('change',()=>{
+function chooseLanguage(option){
+ if(!option||option.getAttribute('aria-disabled')==='true')return;
+ toggleLanguages(false);language.focus({preventScroll:true});
+ if(option.dataset.value===language.value)return;
  const ch=chs[ci],pos=page;
  const near=Array.from(ch.querySelectorAll('figure.dg')).find(f=>{
   const r=f.getBoundingClientRect();return r.top>=HB&&r.top<innerHeight/2
  });
- preferred=language.value;store.set(langKey,preferred);closePop();
+ preferred=option.dataset.value;store.set(langKey,preferred);closePop();
  applyLanguage();updateLanguage(ci);drawFigs(ch);
  const m=near&&document.getElementById(near.id)||ch.querySelector('#p'+pos);
  if(m)(m.closest('.pgb')||m).scrollIntoView({block:'start'});
  else scrollTo(0,0)
-});
+}
 
 function drawFig(f){const lab={};(f.dataset.x||'').split(',').forEach(p=>{const [q,v]=p.split(':');if(v)lab[q]=v});
  let bd=f.querySelector(':scope>.bd');if(!bd){bd=document.createElement('div');f.prepend(bd)}
@@ -2139,7 +2217,7 @@ $('#book').addEventListener('click',e=>{
  const a=e.target.closest('a[href^="#"]');if(a){e.preventDefault();go(a.getAttribute('href').slice(1),true);return}
  const f=e.target.closest('figure.dg[data-l]');if(f){showBoard(+f.dataset.l,+f.dataset.i,f);return}});
 document.addEventListener('keydown',e=>{
- if(e.target.matches('input,select')||e.altKey||e.ctrlKey||e.metaKey)return;
+ if(e.target.matches('input,select,#language')||e.altKey||e.ctrlKey||e.metaKey)return;
  if($('#pop').classList.contains('open')){if(e.key=='ArrowRight'){showBoard(cur.li,cur.i+1);e.preventDefault();return}if(e.key=='ArrowLeft'){showBoard(cur.li,cur.i-1);e.preventDefault();return}if(e.key=='Escape'){closePop();return}}
  if(e.key=='Escape'){closeToc();$('#jump').classList.remove('on');$('#prefs').classList.remove('on');return}
  if(e.key=='ArrowRight'&&ci<NCH-1){showCh(ci+1,true);e.preventDefault()}
