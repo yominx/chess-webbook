@@ -11,6 +11,7 @@ og_alt = "나의 시스템 — 님조비치"
 
 # 각 장 끝에 표시하는 원문 출처
 [source]
+language = "en"
 credit = "Aron Nimzowitsch, <i>My System</i>, trans. Philip Hereford (New York: Harcourt, Brace, 1930)"
 link = "https://archive.org/details/mysystemchesstre0000aron"
 label = "영어 원문(1930년판)"

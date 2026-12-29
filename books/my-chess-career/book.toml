@@ -11,6 +11,7 @@ og_alt = "나의 체스 인생 — 카파블랑카"
 
 # 각 장 끝에 표시하는 원문 출처
 [source]
+language = "en"
 credit = "J. R. Capablanca, <i>My Chess Career</i> (London: G. Bell and Sons; New York: Macmillan, 1920)"
 link = "https://archive.org/details/chessage-my-chess-career"
 label = "영어 원문(Chessage 공개판)"

@@ -239,3 +239,4 @@ body.small-card #list{display:none}
 /* ---------- 장 끝의 원문 출처 ---------- */
 #book p.src{margin:2.6em 0 0;padding-top:.8em;border-top:1px solid var(--line);font:.82em/1.6 var(--sans);color:var(--mute);text-indent:0;text-align:left}
 #book p.src a{color:var(--acc)}
+#book p.ocr-note{margin:0 0 1.6em;padding:.7em .9em;border:1px solid var(--line);border-radius:8px;font:.82em/1.6 var(--sans);color:var(--mute);text-indent:0;text-align:left}
