@@ -1,0 +1,731 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>체스의 기술: 미들게임 편 — 메이슨 (번역 중)</title>
+<meta name="description" content="제임스 메이슨의 『체스의 기술』 제2부 167–194쪽. 실전에서 뽑은 콤비네이션 26가지를 체스판에서 따라갑니다.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/noto-serif-kr@5/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/noto-serif-kr@5/700.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/noto-sans-kr@5/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/noto-sans-kr@5/700.css">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#f4f1ea,#0f1312);--paper:light-dark(#fffefb,#171c1a);--ink:light-dark(#191d1c,#e4e9e6);
+--mute:light-dark(#5f6b67,#9aa7a2);--head:light-dark(#425d57,#a9c2bb);--acc:light-dark(#214f49,#8cc7bb);
+--rule:light-dark(#8aaba3,#3d5751);--line:light-dark(#dfe3df,#2a3230);--chip:light-dark(#edf3f1,#1f2a27);
+--mv:light-dark(#214f49,#9fd6c9);--mvbg:light-dark(#e6efec,#1d2b28);--hl:light-dark(#f3e3a0,#6b5d22);
+--bar:light-dark(#214f49,#1d3a35);--btn:light-dark(#214f49,#2c6158);
+--lt:#f5ecd9;--dk:#80a49d;--hlL:#eddb8f;--hlD:#bdbd73;--warn:light-dark(#a3412a,#f08a6a);
+--serif:"Noto Serif KR","Noto Serif CJK KR","Nanum Myeongjo","AppleMyungjo",serif;
+--sans:"Noto Sans KR","Noto Sans CJK KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+--mono:Consolas,"Cascadia Mono","Malgun Gothic",monospace;
+--hb:52px;--fs:18px;--measure:36em;--cw:340px}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:calc(var(--hb) + 16px)}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--serif);-webkit-text-size-adjust:100%}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+button:disabled{cursor:default}
+
+/* ---------- top bar ---------- */
+#top{position:fixed;top:0;left:0;right:0;height:var(--hb);z-index:10;display:flex;align-items:center;gap:4px;padding:4px 8px;background:var(--bar);color:#f3f7f5;font-family:var(--sans)}
+#top h1{font:600 16px/1.2 var(--sans);margin:0 4px;flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#top button{min-width:44px;min-height:44px;border-radius:10px;font-size:17px}
+#top button:hover:not(:disabled),#top button:focus-visible{background:rgba(255,255,255,.14)}
+#top button:disabled{opacity:.35}
+#pgbtn{font:600 15px var(--sans)!important;padding:0 10px!important;background:rgba(255,255,255,.12)!important;font-variant-numeric:tabular-nums}
+
+/* ---------- reading column ---------- */
+#book{position:relative;max-width:calc(var(--measure) + 32px);margin:0 auto;padding:calc(var(--hb) + 28px) 16px 40px;font-size:var(--fs);line-height:1.8}
+body.wide{--measure:46em}
+.ch{display:none}.ch.on{display:block}
+#book p{margin:0;text-indent:1em}
+#book p.cont,#book p.m,#book p.sm,#book p.note,#book h2+p,#book h3+p,#book figure+p,#book .pgb+p{text-indent:0}
+#book h2{font:700 1.9em/1.3 var(--serif);margin:1.2em 0 .6em}
+#book h3{font:700 1.15em/1.45 var(--sans);color:var(--acc);margin:1.6em 0 .5em}
+#book p.m{font-weight:700;margin:.6em 0 .15em}
+#book p.sm{font-size:.94em;line-height:1.7;margin:.35em 0 .35em .15em;padding-left:.75em;border-left:2px solid var(--rule)}
+#book p.note{font:.86em/1.6 var(--sans);color:var(--mute);margin:.1em 0 .6em}
+.mv{color:var(--mv);background:var(--mvbg);border-radius:.22em;padding:0 .1em;cursor:pointer;text-decoration:none;white-space:nowrap;font-weight:inherit}
+.mv:hover,.mv:focus-visible{outline:2px solid var(--mv);outline-offset:1px}
+.mv.on{background:var(--hl);color:var(--ink);box-shadow:0 0 0 2px var(--hl)}
+.mv.na{color:inherit;background:none;border-bottom:1px dotted var(--mute);border-radius:0;padding:0;cursor:help}
+.mv.bad{color:var(--warn);background:none;border-bottom:1px dotted var(--warn);border-radius:0;cursor:help}
+a.xr{color:var(--acc);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.18em;text-decoration-color:var(--rule)}
+sup.fr{font:600 .68em var(--sans);line-height:0}sup.fr a{color:var(--acc);text-decoration:none;padding:0 1px}
+.fns{border-top:1px solid var(--rule);margin:1em 0 1.2em;padding-top:.4em;font-size:.82em;line-height:1.6;color:var(--mute)}
+.fns p{margin:0 0 .25em!important;text-indent:0!important}.fns a{color:var(--acc);text-decoration:none;font-weight:600}
+
+/* page markers: in the margin on wide screens, a small divider / pill on narrow ones */
+.pg{font:600 12px/1 var(--sans);color:var(--mute);font-variant-numeric:tabular-nums;text-indent:0;white-space:nowrap}
+.pgb{display:flex;align-items:center;gap:.6em;margin:1.2em 0 .8em}
+.pgb::before,.pgb::after{content:"";flex:1;border-top:1px dashed var(--line)}
+.pgb .pg::before{content:"p. "}
+p .pg{display:inline-block;padding:1px 5px;margin:0 .15em;border:1px solid var(--line);border-radius:6px;vertical-align:.15em;font-size:11px}
+@media (min-width:900px){
+ .pgb{display:block;height:0;margin:0}.pgb::before,.pgb::after{display:none}
+ .pg,p .pg{position:absolute;left:-56px;width:44px;text-align:right;border:0;padding:0;margin:0;vertical-align:baseline;font-size:12px}
+ .pgb .pg{margin-top:.35em}.pgb .pg::before{content:""}
+}
+.flash{animation:flash 1.6s ease-out}
+@keyframes flash{0%,30%{background:var(--hl);box-shadow:0 0 0 6px var(--hl)}100%{background:transparent;box-shadow:none}}
+
+/* figures */
+figure.dg{margin:1em auto;width:min(100%,var(--w,21em));cursor:pointer;text-align:center}
+figure.dg .bd{width:100%;aspect-ratio:1}
+figure.dg:not([data-l]){cursor:default}
+figure.dg .bd svg{width:100%;display:block;border:1.2px solid #191d1c}
+.bd.ph{background:repeating-conic-gradient(var(--lt) 0 25%,var(--dk) 0 50%) 0 0/25% 25%;border:1.2px solid #191d1c}
+figure.dg figcaption{font:.84em/1.5 var(--sans);color:var(--mute);margin-top:.45em;text-align:center}
+figure.dg figcaption b{color:var(--ink);margin-right:.35em}
+figure.pair{display:inline-block;vertical-align:top;width:min(100%,var(--w));margin:.8em 0}
+figure.pair.first{margin-left:max(0px,calc((100% - 2 * var(--w) - 1.6em) / 2));margin-right:1.2em}
+figure.side{width:100%;display:flex;align-items:center;gap:1.2em}
+figure.side>.bd{width:var(--w);flex:none}
+figure.side figcaption{text-align:left;margin:0;flex:1}
+@media (max-width:560px){figure.pair.first{margin-right:0}figure.pair{display:block;margin:.8em auto}figure.side{flex-direction:column}figure.side>.bd{width:min(100%,var(--w))}figure.side figcaption{text-align:center}}
+
+/* TextBoard */
+.tb{display:grid;grid-template-columns:repeat(8,1fr);grid-template-rows:repeat(8,1fr);aspect-ratio:1;background:#000;border-left:1px solid #4a4a4a;border-top:1px solid #4a4a4a;font-family:var(--mono);container-type:inline-size;width:100%}
+.tb>span{display:flex;align-items:center;justify-content:center;border-right:1px solid #4a4a4a;border-bottom:1px solid #4a4a4a;color:#fff;font-size:7cqw;line-height:1;position:relative}
+.tb>span.b{color:#9aa0a6}
+.tb>span.h{background:#1c2b40;outline:2px solid #4c8bf5;outline-offset:-3px}
+.tb>span.ln{border-bottom:3px solid #f3e3a0}
+.tb>span.dt::after{content:"";position:absolute;right:-5px;top:-5px;width:9px;height:9px;border-radius:50%;background:#f3e3a0;z-index:1}
+.tb>span.lab{color:#f3e3a0;font-weight:700}
+.tb>span>i{position:absolute;font-style:normal;font-size:2.4cqw;color:#9aa0a6}
+.tb>span>i.r{left:3px;top:2px}.tb>span>i.f{right:3px;bottom:2px}
+
+/* special pages */
+.sp.cover{text-align:center;margin:0 0 1em}
+.sp.cover img{max-width:100%;max-height:78vh;display:inline-block;border-radius:4px;box-shadow:0 6px 30px rgba(0,0,0,.18)}
+.sp.title{text-align:center;padding:3em 0}.sp.title p{text-indent:0!important}.sp.title h2{font-size:2.4em!important;margin:.2em 0!important}
+.sp.title h3{color:var(--ink)!important}.sp.title p.sm{border:0!important;padding:0!important;margin:0!important}
+.sp.part{text-align:center;padding:3em 0 2em}.sp.part h2{font-size:2.3em!important;margin:.2em 0!important}
+.toc{display:flex;align-items:baseline;gap:.5em;text-decoration:none;color:var(--ink);padding:.15em 0;line-height:1.5}
+.toc span{flex:1}.toc i{font-style:normal;font:600 .86em var(--serif);color:var(--acc);font-variant-numeric:tabular-nums}
+.toc.l0{font:700 1.02em/1.5 var(--serif);margin-top:.6em}.toc.l1{font:700 .92em/1.5 var(--sans);color:var(--acc);margin-top:.45em}
+.toc.l2{font-size:.88em;padding-left:1.1em}
+a.toc:hover span{text-decoration:underline;text-decoration-color:var(--rule)}
+.toc-h{margin-top:.3em!important}
+.ix-h{font:700 .95em var(--sans)!important;color:var(--acc);margin:1.1em 0 .4em!important}
+.ix{display:flex;flex-wrap:wrap;gap:.35em}
+.chip{display:inline-flex;gap:.35em;align-items:baseline;padding:.25em .55em;border-radius:.45em;background:var(--chip);color:var(--ink);text-decoration:none;font:.8em var(--sans)}
+.chip b{font-weight:600;color:var(--acc)}.chip i{font-style:normal;color:var(--mute);font-size:.92em}
+
+/* chapter footer navigation */
+.chnav{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:3em 0 1em;font-family:var(--sans)}
+.chnav button{border:1px solid var(--line);border-radius:12px;padding:12px 14px;text-align:left;background:var(--paper);min-height:64px}
+.chnav button:hover{border-color:var(--rule)}
+.chnav button.nx{text-align:right;grid-column:2}
+.chnav small{display:block;color:var(--mute);font-size:12px;margin-bottom:2px}
+.chnav b{font-weight:600;font-size:14.5px;color:var(--acc)}
+
+/* ---------- drawers & dialogs ---------- */
+#scrim{position:fixed;inset:0;background:rgba(0,0,0,.35);z-index:30;display:none}#scrim.on{display:block}
+#toc{position:fixed;top:0;bottom:0;left:0;width:min(400px,88vw);background:var(--paper);z-index:31;transform:translateX(-105%);transition:transform .2s ease;display:flex;flex-direction:column;font-family:var(--sans);box-shadow:4px 0 24px rgba(0,0,0,.2)}
+#toc.on{transform:none}
+#toc header{display:flex;align-items:center;gap:8px;padding:10px 12px;border-bottom:1px solid var(--line)}
+#toc header b{flex:1;font-size:16px}
+#toc header button{min-width:44px;min-height:44px;border-radius:10px;font-size:18px}
+#toc ol{list-style:none;margin:0;padding:6px 0 40px;overflow:auto;flex:1}
+#toc li a{display:flex;gap:10px;align-items:baseline;padding:9px 16px;color:var(--ink);text-decoration:none;font-size:14.5px;line-height:1.45}
+#toc li a span{flex:1}#toc li a i{font-style:normal;color:var(--mute);font-size:13px;font-variant-numeric:tabular-nums}
+#toc li.l0 a{font-weight:700;font-size:15px}#toc li.l1 a{padding-left:30px}#toc li.l2 a{padding-left:44px;font-size:13.5px;color:var(--mute)}
+#toc li a.cur{background:var(--chip);box-shadow:inset 3px 0 0 var(--acc)}
+#jump,#prefs{position:fixed;top:calc(var(--hb) + 8px);z-index:32;background:var(--paper);border-radius:14px;box-shadow:0 10px 40px rgba(0,0,0,.25);display:none;font-family:var(--sans)}
+#jump{left:50%;transform:translateX(-50%);padding:14px;gap:8px;align-items:center}
+#jump.on{display:flex}
+#jump input{width:96px;font:600 18px var(--sans);padding:8px 10px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);text-align:center}
+#jump button{min-height:44px;padding:0 14px;border-radius:10px;background:var(--btn);color:#fff;font-weight:600}
+#prefs{right:10px;padding:6px 14px;flex-direction:column;width:min(320px,calc(100vw - 20px))}
+#prefs.on{display:flex}
+.prow{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 0;font-size:14px}
+.prow+.prow{border-top:1px solid var(--line)}
+.prow small{display:block;color:var(--mute);font-size:11.5px;line-height:1.4;margin-top:2px}
+.prow input[type=checkbox]{width:20px;height:20px;flex:none;accent-color:var(--btn)}
+.step{display:flex;align-items:center;gap:6px}
+.step button{width:36px;height:36px;border-radius:9px;background:var(--chip);font-size:18px}
+.step b{min-width:2.2em;text-align:center;font-variant-numeric:tabular-nums}
+.step button:disabled{opacity:.35}
+.seg{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:4px;background:var(--chip);border-radius:10px;padding:3px}
+.seg button{min-height:34px;padding:0 10px;border-radius:8px;font:600 13px var(--sans);color:var(--ink)}
+.seg button[aria-pressed="true"]{background:var(--btn);color:#fff}
+
+/* ---------- board popup (resizable: --cw) ---------- */
+#pop{position:fixed;inset:auto 0 0 0;z-index:20;display:none;justify-content:center;pointer-events:none}
+#pop.open{display:flex}
+/* Clamp against the popup's own size as the move list and viewport change. */
+#pop.floating{inset:0 auto auto 0;transform:translate(
+ clamp(0px,var(--px),100vw - 100%),clamp(var(--hb),var(--py),var(--view-height,100vh) - 100%))}
+#pop.floating #card{border-radius:16px;animation:none}
+#ptitle,#board{cursor:grab;touch-action:none;user-select:none;-webkit-user-select:none}
+#card.dragging,#card.dragging *{cursor:grabbing}
+@supports(height:100dvh){
+ #pop{--view-height:100dvh}
+}
+#card{container-type:inline-size;pointer-events:auto;position:relative;background:var(--paper);border:1px solid var(--line);border-radius:16px 16px 0 0;box-shadow:0 -8px 30px rgba(0,0,0,.25);width:min(var(--cw),100vw);
+ padding:10px 12px calc(12px + env(safe-area-inset-bottom));font-family:var(--sans);max-height:calc(var(--view-height,100vh) - var(--hb) - 8px);display:flex;flex-direction:column;gap:8px;overflow:auto}
+@media(min-width:960px){#pop{inset:auto 24px 24px auto}#card{border-radius:16px}}
+@media(prefers-reduced-motion:no-preference){#card{animation:up .18s ease-out}@keyframes up{from{transform:translateY(20px);opacity:0}}}
+#grip{position:absolute;left:0;top:0;width:22px;height:22px;cursor:nwse-resize;touch-action:none;z-index:1;
+ background:linear-gradient(135deg,var(--rule) 0 2px,transparent 2px 5px,var(--rule) 5px 7px,transparent 7px) 5px 5px/10px 10px no-repeat;opacity:.7}
+#grip:hover{opacity:1}
+#ptop{display:flex;align-items:flex-start;gap:4px;padding-left:8px}
+#ptitle{flex:1;overflow-wrap:anywhere}
+#pmove>span,#ptop button,#ctl button{white-space:nowrap}
+#pmove{font:700 20px/1.2 var(--serif);display:flex;align-items:center;gap:3px 10px;flex-wrap:wrap}
+#pturn{font:500 13px var(--sans);color:var(--mute);display:inline-flex;align-items:center;gap:5px}
+#pturn::before{content:"";width:11px;height:11px;border-radius:50%;border:1.5px solid var(--ink);background:#fff}
+#pturn.b::before{background:var(--ink)}
+#psub{font:12.5px/1.45 var(--sans);color:var(--head);margin-top:2px}
+#ptop button{min-width:34px;min-height:34px;border-radius:9px;background:var(--chip);font-size:16px}
+#up{display:none!important}#up.show{display:inline-block!important;font-size:12.5px!important;padding:0 8px}
+#board>svg{width:100%;display:block;border-radius:3px;border:1.2px solid #191d1c}
+#fxn{display:none;font-size:13px;color:var(--warn)}#fxn.show{display:block}
+#ctl{display:grid;grid-template-columns:1fr 1.4fr 1.4fr 1fr;gap:6px}
+#ctl button{min-height:40px;border-radius:10px;background:var(--chip);border:1px solid var(--rule);color:var(--acc);font:600 14px var(--sans)}
+#ctl button:disabled{opacity:.35}
+#back{min-height:40px;border-radius:10px;background:var(--btn);color:#fff;font:600 14px var(--sans);display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1.2}
+#back small{font-weight:400;font-size:11.5px;opacity:.85}
+#back:disabled{opacity:.4}
+#list{max-height:18vh;overflow:auto;font:15px/2 var(--serif);border-top:1px solid var(--line);padding-top:6px}
+#list .lab{font:700 12.5px var(--sans);color:var(--acc);margin-right:6px}
+#list b{font-weight:400;cursor:pointer;padding:1px 4px;border-radius:4px;white-space:nowrap}
+#list b.on{background:var(--hl);font-weight:700}
+#list i{font-style:normal;color:var(--mute);margin-left:4px}
+#list b.ins{font-style:italic;opacity:.65}
+.note{font-size:13.5px;color:var(--mute);font-family:var(--sans)}
+/* Use the popup's content width, including while the grip is moving. */
+@container (max-width:390px){
+ #ptop{flex-wrap:wrap;padding-left:0}
+ #ptitle{flex:0 0 100%;padding-left:10px}
+ #pmove{font-size:18px;justify-content:space-between}
+ #psub{word-break:keep-all}
+ #ptop button{flex:1;min-width:0}
+ #up.show{flex:1.6;padding:0}
+}
+@container (max-width:230px){
+ #pmove{font-size:16px;gap:3px 5px}
+ #pturn,#psub{font-size:12px}
+ #ctl{grid-template-columns:1fr 1.7fr 1.7fr 1fr;gap:3px}
+ #ctl button{font-size:12px}
+ #ptop{gap:3px}
+}
+body.small-card #list{display:none}
+@media (max-width:440px){#top h1{font-size:15px}#top button{min-width:38px}.tot{display:none}}
+@media print{#top,#pop,#toc,#scrim,#jump,#prefs,.chnav{display:none!important}.ch{display:block!important}#book{padding-top:0}}
+
+#top a#home{min-width:44px;min-height:44px;border-radius:10px;font-size:20px;display:inline-flex;align-items:center;justify-content:center;color:inherit;text-decoration:none}
+#top a#home:hover,#top a#home:focus-visible{background:rgba(255,255,255,.14)}
+/* ---------- 장 끝의 원문 출처 ---------- */
+#book p.src{margin:2.6em 0 0;padding-top:.8em;border-top:1px solid var(--line);font:.82em/1.6 var(--sans);color:var(--mute);text-indent:0;text-align:left}
+#book p.src a{color:var(--acc)}
+</style>
+<!--head-meta-->
+<link rel="icon" type="image/png" sizes="32x32" href="data:image/png;base64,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">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<meta name="theme-color" content="#1d3a35">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="체스 고전 웹북">
+<meta property="og:url" content="https://yominx.github.io/chess-webbook/pages/art-of-chess-middlegame.html">
+<meta property="og:title" content="체스의 기술: 미들게임 편 — 메이슨 (번역 중)">
+<meta property="og:description" content="제임스 메이슨의 『체스의 기술』 제2부 167–194쪽. 실전에서 뽑은 콤비네이션 26가지를 체스판에서 따라갑니다.">
+<meta property="og:image" content="https://yominx.github.io/chess-webbook/assets/og-index.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="체스 고전 웹북">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="체스의 기술: 미들게임 편 — 메이슨 (번역 중)">
+<meta name="twitter:description" content="제임스 메이슨의 『체스의 기술』 제2부 167–194쪽. 실전에서 뽑은 콤비네이션 26가지를 체스판에서 따라갑니다.">
+<meta name="twitter:image" content="https://yominx.github.io/chess-webbook/assets/og-index.png">
+<!--/head-meta-->
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><!-- Chess pieces by Colin M.L. Burnett (Cburnett), used under the BSD license. See LICENSES/chess-pieces-BSD.txt --><defs><symbol id="pK" viewBox="0 0 45 45"><g class="white king" fill="none" fill-rule="evenodd" stroke="#000" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22.5 11.63V6M20 8h5" stroke-linejoin="miter" /><path d="M22.5 25s4.5-7.5 3-10.5c0 0-1-2.5-3-2.5s-3 2.5-3 2.5c-1.5 3 3 10.5 3 10.5" fill="#fff" stroke-linecap="butt" stroke-linejoin="miter" /><path d="M11.5 37c5.5 3.5 15.5 3.5 21 0v-7s9-4.5 6-10.5c-4-6.5-13.5-3.5-16 4V27v-3.5c-3.5-7.5-13-10.5-16-4-3 6 5 10 5 10V37z" fill="#fff" /><path d="M11.5 30c5.5-3 15.5-3 21 0m-21 3.5c5.5-3 15.5-3 21 0m-21 3.5c5.5-3 15.5-3 21 0" /></g></symbol><symbol id="pQ" viewBox="0 0 45 45"><g class="white queen" fill="#fff" fill-rule="evenodd" stroke="#000" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 12a2 2 0 1 1-4 0 2 2 0 1 1 4 0zM24.5 7.5a2 2 0 1 1-4 0 2 2 0 1 1 4 0zM41 12a2 2 0 1 1-4 0 2 2 0 1 1 4 0zM16 8.5a2 2 0 1 1-4 0 2 2 0 1 1 4 0zM33 9a2 2 0 1 1-4 0 2 2 0 1 1 4 0z" /><path d="M9 26c8.5-1.5 21-1.5 27 0l2-12-7 11V11l-5.5 13.5-3-15-3 15-5.5-14V25L7 14l2 12zM9 26c0 2 1.5 2 2.5 4 1 1.5 1 1 .5 3.5-1.5 1-1.5 2.5-1.5 2.5-1.5 1.5.5 2.5.5 2.5 6.5 1 16.5 1 23 0 0 0 1.5-1 0-2.5 0 0 .5-1.5-1-2.5-.5-2.5-.5-2 .5-3.5 1-2 2.5-2 2.5-4-8.5-1.5-18.5-1.5-27 0z" stroke-linecap="butt" /><path d="M11.5 30c3.5-1 18.5-1 22 0M12 33.5c6-1 15-1 21 0" fill="none" /></g></symbol><symbol id="pR" viewBox="0 0 45 45"><g class="white rook" fill="#fff" fill-rule="evenodd" stroke="#000" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 39h27v-3H9v3zM12 36v-4h21v4H12zM11 14V9h4v2h5V9h5v2h5V9h4v5" stroke-linecap="butt" /><path d="M34 14l-3 3H14l-3-3" /><path d="M31 17v12.5H14V17" stroke-linecap="butt" stroke-linejoin="miter" /><path d="M31 29.5l1.5 2.5h-20l1.5-2.5" /><path d="M11 14h23" fill="none" stroke-linejoin="miter" /></g></symbol><symbol id="pB" viewBox="0 0 45 45"><g class="white bishop" fill="none" fill-rule="evenodd" stroke="#000" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><g fill="#fff" stroke-linecap="butt"><path d="M9 36c3.39-.97 10.11.43 13.5-2 3.39 2.43 10.11 1.03 13.5 2 0 0 1.65.54 3 2-.68.97-1.65.99-3 .5-3.39-.97-10.11.46-13.5-1-3.39 1.46-10.11.03-13.5 1-1.354.49-2.323.47-3-.5 1.354-1.94 3-2 3-2zM15 32c2.5 2.5 12.5 2.5 15 0 .5-1.5 0-2 0-2 0-2.5-2.5-4-2.5-4 5.5-1.5 6-11.5-5-15.5-11 4-10.5 14-5 15.5 0 0-2.5 1.5-2.5 4 0 0-.5.5 0 2zM25 8a2.5 2.5 0 1 1-5 0 2.5 2.5 0 1 1 5 0z" /></g><path d="M17.5 26h10M15 30h15m-7.5-14.5v5M20 18h5" stroke-linejoin="miter" /></g></symbol><symbol id="pN" viewBox="0 0 45 45"><g class="white knight" fill="none" fill-rule="evenodd" stroke="#000" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M 22,10 C 32.5,11 38.5,18 38,39 L 15,39 C 15,30 25,32.5 23,18" style="fill:#ffffff; stroke:#000000;" /><path d="M 24,18 C 24.38,20.91 18.45,25.37 16,27 C 13,29 13.18,31.34 11,31 C 9.958,30.06 12.41,27.96 11,28 C 10,28 11.19,29.23 10,30 C 9,30 5.997,31 6,26 C 6,24 12,14 12,14 C 12,14 13.89,12.1 14,10.5 C 13.27,9.506 13.5,8.5 13.5,7.5 C 14.5,6.5 16.5,10 16.5,10 L 18.5,10 C 18.5,10 19.28,8.008 21,7 C 22,7 22,10 22,10" style="fill:#ffffff; stroke:#000000;" /><path d="M 9.5 25.5 A 0.5 0.5 0 1 1 8.5,25.5 A 0.5 0.5 0 1 1 9.5 25.5 z" style="fill:#000000; stroke:#000000;" /><path d="M 15 15.5 A 0.5 1.5 0 1 1 14,15.5 A 0.5 1.5 0 1 1 15 15.5 z" transform="matrix(0.866,0.5,-0.5,0.866,9.693,-5.173)" style="fill:#000000; stroke:#000000;" /></g></symbol><symbol id="pP" viewBox="0 0 45 45"><g class="white pawn"><path d="M22.5 9c-2.21 0-4 1.79-4 4 0 .89.29 1.71.78 2.38C17.33 16.5 16 18.59 16 21c0 2.03.94 3.84 2.41 5.03-3 1.06-7.41 5.55-7.41 13.47h23c0-7.92-4.41-12.41-7.41-13.47 1.47-1.19 2.41-3 2.41-5.03 0-2.41-1.33-4.5-3.28-5.62.49-.67.78-1.49.78-2.38 0-2.21-1.79-4-4-4z" fill="#fff" stroke="#000" stroke-width="1.5" stroke-linecap="round" /></g></symbol><symbol id="pk" viewBox="0 0 45 45"><g class="black king" fill="none" fill-rule="evenodd" stroke="#000" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22.5 11.63V6" stroke-linejoin="miter" /><path d="M22.5 25s4.5-7.5 3-10.5c0 0-1-2.5-3-2.5s-3 2.5-3 2.5c-1.5 3 3 10.5 3 10.5" fill="#000" stroke-linecap="butt" stroke-linejoin="miter" /><path d="M11.5 37c5.5 3.5 15.5 3.5 21 0v-7s9-4.5 6-10.5c-4-6.5-13.5-3.5-16 4V27v-3.5c-3.5-7.5-13-10.5-16-4-3 6 5 10 5 10V37z" fill="#000" /><path d="M20 8h5" stroke-linejoin="miter" /><path d="M32 29.5s8.5-4 6.03-9.65C34.15 14 25 18 22.5 24.5l.01 2.1-.01-2.1C20 18 9.906 14 6.997 19.85c-2.497 5.65 4.853 9 4.853 9M11.5 30c5.5-3 15.5-3 21 0m-21 3.5c5.5-3 15.5-3 21 0m-21 3.5c5.5-3 15.5-3 21 0" stroke="#fff" /></g></symbol><symbol id="pq" viewBox="0 0 45 45"><g class="black queen" fill="#000" fill-rule="evenodd" stroke="#000" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><g fill="#000" stroke="none"><circle cx="6" cy="12" r="2.75" /><circle cx="14" cy="9" r="2.75" /><circle cx="22.5" cy="8" r="2.75" /><circle cx="31" cy="9" r="2.75" /><circle cx="39" cy="12" r="2.75" /></g><path d="M9 26c8.5-1.5 21-1.5 27 0l2.5-12.5L31 25l-.3-14.1-5.2 13.6-3-14.5-3 14.5-5.2-13.6L14 25 6.5 13.5 9 26zM9 26c0 2 1.5 2 2.5 4 1 1.5 1 1 .5 3.5-1.5 1-1.5 2.5-1.5 2.5-1.5 1.5.5 2.5.5 2.5 6.5 1 16.5 1 23 0 0 0 1.5-1 0-2.5 0 0 .5-1.5-1-2.5-.5-2.5-.5-2 .5-3.5 1-2 2.5-2 2.5-4-8.5-1.5-18.5-1.5-27 0z" stroke-linecap="butt" /><path d="M11 38.5a35 35 1 0 0 23 0" fill="none" stroke-linecap="butt" /><path d="M11 29a35 35 1 0 1 23 0M12.5 31.5h20M11.5 34.5a35 35 1 0 0 22 0M10.5 37.5a35 35 1 0 0 24 0" fill="none" stroke="#fff" /></g></symbol><symbol id="pr" viewBox="0 0 45 45"><g class="black rook" fill="#000" fill-rule="evenodd" stroke="#000" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 39h27v-3H9v3zM12.5 32l1.5-2.5h17l1.5 2.5h-20zM12 36v-4h21v4H12z" stroke-linecap="butt" /><path d="M14 29.5v-13h17v13H14z" stroke-linecap="butt" stroke-linejoin="miter" /><path d="M14 16.5L11 14h23l-3 2.5H14zM11 14V9h4v2h5V9h5v2h5V9h4v5H11z" stroke-linecap="butt" /><path d="M12 35.5h21M13 31.5h19M14 29.5h17M14 16.5h17M11 14h23" fill="none" stroke="#fff" stroke-width="1" stroke-linejoin="miter" /></g></symbol><symbol id="pb" viewBox="0 0 45 45"><g class="black bishop" fill="none" fill-rule="evenodd" stroke="#000" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 36c3.39-.97 10.11.43 13.5-2 3.39 2.43 10.11 1.03 13.5 2 0 0 1.65.54 3 2-.68.97-1.65.99-3 .5-3.39-.97-10.11.46-13.5-1-3.39 1.46-10.11.03-13.5 1-1.354.49-2.323.47-3-.5 1.354-1.94 3-2 3-2zm6-4c2.5 2.5 12.5 2.5 15 0 .5-1.5 0-2 0-2 0-2.5-2.5-4-2.5-4 5.5-1.5 6-11.5-5-15.5-11 4-10.5 14-5 15.5 0 0-2.5 1.5-2.5 4 0 0-.5.5 0 2zM25 8a2.5 2.5 0 1 1-5 0 2.5 2.5 0 1 1 5 0z" fill="#000" stroke-linecap="butt" /><path d="M17.5 26h10M15 30h15m-7.5-14.5v5M20 18h5" stroke="#fff" stroke-linejoin="miter" /></g></symbol><symbol id="pn" viewBox="0 0 45 45"><g class="black knight" fill="none" fill-rule="evenodd" stroke="#000" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M 22,10 C 32.5,11 38.5,18 38,39 L 15,39 C 15,30 25,32.5 23,18" style="fill:#000000; stroke:#000000;" /><path d="M 24,18 C 24.38,20.91 18.45,25.37 16,27 C 13,29 13.18,31.34 11,31 C 9.958,30.06 12.41,27.96 11,28 C 10,28 11.19,29.23 10,30 C 9,30 5.997,31 6,26 C 6,24 12,14 12,14 C 12,14 13.89,12.1 14,10.5 C 13.27,9.506 13.5,8.5 13.5,7.5 C 14.5,6.5 16.5,10 16.5,10 L 18.5,10 C 18.5,10 19.28,8.008 21,7 C 22,7 22,10 22,10" style="fill:#000000; stroke:#000000;" /><path d="M 9.5 25.5 A 0.5 0.5 0 1 1 8.5,25.5 A 0.5 0.5 0 1 1 9.5 25.5 z" style="fill:#ececec; stroke:#ececec;" /><path d="M 15 15.5 A 0.5 1.5 0 1 1 14,15.5 A 0.5 1.5 0 1 1 15 15.5 z" transform="matrix(0.866,0.5,-0.5,0.866,9.693,-5.173)" style="fill:#ececec; stroke:#ececec;" /><path d="M 24.55,10.4 L 24.1,11.85 L 24.6,12 C 27.75,13 30.25,14.49 32.5,18.75 C 34.75,23.01 35.75,29.06 35.25,39 L 35.2,39.5 L 37.45,39.5 L 37.5,39 C 38,28.94 36.62,22.15 34.25,17.66 C 31.88,13.17 28.46,11.02 25.06,10.5 L 24.55,10.4 z " style="fill:#ececec; stroke:none;" /></g></symbol><symbol id="pp" viewBox="0 0 45 45"><g class="black pawn"><path d="M22.5 9c-2.21 0-4 1.79-4 4 0 .89.29 1.71.78 2.38C17.33 16.5 16 18.59 16 21c0 2.03.94 3.84 2.41 5.03-3 1.06-7.41 5.55-7.41 13.47h23c0-7.92-4.41-12.41-7.41-13.47 1.47-1.19 2.41-3 2.41-5.03 0-2.41-1.33-4.5-3.28-5.62.49-.67.78-1.49.78-2.38 0-2.21-1.79-4-4-4z" fill="#000" stroke="#000" stroke-width="1.5" stroke-linecap="round" /></g></symbol></defs></svg>
+<header id="top">
+<a id="home" href="../index.html" title="책 목록" aria-label="책 목록">⌂</a>
+<button id="tocbtn" aria-label="목차">☰</button>
+<h1 id="chtitle">체스의 기술: 미들게임 편</h1>
+<button id="prev" aria-label="이전 장" title="이전 장">◀</button>
+<button id="pgbtn" aria-label="쪽 이동" title="쪽 이동"><span id="pgn">1</span><span class="tot"> / 194</span></button>
+<button id="next" aria-label="다음 장" title="다음 장">▶</button>
+<button id="prefbtn" aria-label="보기 설정" title="보기 설정">⚙</button>
+</header>
+<div id="jump" role="dialog" aria-label="쪽 이동"><input id="jin" type="number" min="1" max="194" inputmode="numeric" aria-label="쪽 번호"><button id="jgo">이동</button></div>
+<div id="prefs" role="dialog" aria-label="보기 설정">
+<div class="prow"><span>글자 크기</span><div class="step"><button id="fsm" aria-label="글자 작게">−</button><b id="fsv">18</b><button id="fsp" aria-label="글자 크게">+</button></div></div>
+<div class="prow"><span>본문 폭</span><div class="seg" id="segw"><button data-v="n">보통</button><button data-v="w">넓게</button></div></div>
+<label class="prow"><span>TextBoard · 보드 기물을 문자로 표시<small>백의 기물은 알파벳 대문자로, 흑의 기물은 소문자로 표시합니다.<br>그림 로딩이 부담될 때 사용하세요.</small></span><input type="checkbox" id="txt"></label>
+</div>
+<main id="book">
+<section class="ch" id="ch0" data-k="0" data-p0="167">
+<div class="sp title" data-p="167"><h2>체스의 기술: 미들게임 편</h2><p>The Art of Chess, Book II: The Middle Game</p><h3>제임스 메이슨 지음</h3><p>레오폴트 호퍼 개정</p><p>1898년 초판 · 1913년 제4판</p><p class="sm">한국어판</p></div>
+<p class="src">원문 출처: James Mason, <i>The Art of Chess</i>, 4th ed., rev. (Philadelphia: David McKay, 1913), Book II, 167쪽 · <a href="https://archive.org/details/artofchess00maso/page/n186/mode/1up" target="_blank" rel="noopener">원서 스캔 보기</a></p>
+<nav class="chnav" aria-label="장 이동"></nav>
+</section>
+<section class="ch" id="ch1" data-k="1" data-p0="167">
+<div class="pgb"><span class="pg" id="p167" data-p="167">167</span></div>
+<h2 data-p="167" id="t1">미들게임</h2>
+<p data-p="167" id="t2">체스판에서 벌어지는 더 큰 일, 적어도 더 인상 깊은 일은 분명 미들게임이라 부르는 동안에 일어난다. 엔딩과 오프닝 사이에 모호하고 들쭉날쭉하게 펼쳐진 이 넓은 영역에서 승부가 대개 결정된다. 콤비네이션이 곧바로 메이트를 이루거나, 결국 같은 뜻이 되는 다른 손실을 입혀 확실하게 또는 사실상 승부를 가른다. 그런데 하나는 다른 하나가 겹치고 얽힌 것이므로, 미들게임의 솜씨는 엔딩의 솜씨에서 논리적으로 자연스럽게 따라 나온다. 곧 우리가 이미 살펴본 것과 같은, 대문자로 쓸 만한 여러 형태의 엔딩에 대한 솜씨다. 미들게임의 콤비네이션이 곧바로 메이트로 끝나는 일은 실전에서, 적어도 체스를 아는 사람끼리는 예외다. 뒤따를 법한 엔딩을 마음에 두고, 그것을 앞선 콤비네이션을 판단하는 기준으로 삼아야 한다. 많은 콤비네이션이 곧바로 지는 까닭도, 때로 같은 방식으로 이기는 까닭도 여기에 있다. 불리한 엔딩에서 꼼짝없이 말라 죽는 일과는 관계없이 그렇게 되며, 그때 엔딩은 물론 오지도 않는다. 전개에서의 작은 실수나 뒤에 내린 잘못된 판단 따위가 "류트 안의 작은 금"이 되기도 한다. 그 느리지만 <span class="pg" id="p168" data-p="168">168</span> 틀림없이 치명적인 작용을 막을 가장 그럴듯한 방법은 지나치게 위험해 보이는 콤비네이션일 수도 있다. 끈질기고 체계적인 <em>수비</em>로 싸움을 크게 늘릴 수는 있어도, 마지막 패배를 피할 희망은 가장 적다. 반면 아마 올바르지 않더라도 힘찬 <em>공격</em> 콤비네이션으로 대담하게 싸움의 운을 시험하면, 적어도 그보다 나쁜 결과가 나올 수는 없다.</p>
+<p data-p="168" id="t3">다음에 드는 뛰어난 미들게임 콤비네이션의 예에서는, 처음 국면이 모두 이미 충분히 기울어 있어서 승부를 어느 정도 결정하는 특정한 작전을 허용하거나 부른다. 완전히 대등한 국면에서는 어느 쪽도 자기만이 이기는 공격을 할 수 있다고 정당하게 주장할 수 없기 때문이다. 그런 국면에서 공격 콤비네이션으로 그런 주장을 펴면 올바를 수 없다. 그러나 대등한 국면이니 알맞은 수비가 있다는 주장은 물론 옳고 반박할 수 없다. 이미 있는 우세에 바탕을 두지 않은 공격은 실패해야 한다는 것이 규칙이다.</p>
+<p data-p="168" id="t4">미들게임의 콤비네이션을 주의 깊게 공부하는 일의 값어치는 거의 말할 필요도 없다. "국면을 판단하는 힘"을 길러 주는 훌륭한 훈련이며, 체스판에서 최고 수준의 상대와 두는 연습을 대신할 가장 좋은 방법이다. 어설픈 연습보다 훨씬 낫다. 어설픈 연습은 수준 낮은 두기 버릇으로 이어지는데, 이 버릇은 쉽게 들지만 버리기는 (버릴 수 있다면) 아주 어렵다. 끝으로 오프닝을 제대로 이해하고 음미하는 데도 콤비네이션을 잘 아는 것이 정말 <em>없어서는 안 될 조건</em>이다.</p>
+<p class="src">원문 출처: James Mason, <i>The Art of Chess</i>, 4th ed., rev. (Philadelphia: David McKay, 1913), Book II, 167–168쪽 · <a href="https://archive.org/details/artofchess00maso/page/n186/mode/1up" target="_blank" rel="noopener">원서 스캔 보기</a></p>
+<nav class="chnav" aria-label="장 이동"></nav>
+</section>
+<section class="ch" id="ch2" data-k="2" data-p0="169">
+<div class="pgb"><span class="pg" id="p169" data-p="169">169</span></div>
+<h2 data-p="169" id="t5">콤비네이션 1</h2>
+<h3 data-p="169" id="t6">먼저 폰을 깨뜨리기</h3>
+<figure data-p="169" id="g1" style="--w:16.00em" class="dg" data-l="1" data-i="0" data-f="1r6/R2bk1pp/1pp5/3pPp2/1P1P4/2N1P3/6PP/6K1"><figcaption><b>도해 1</b> 백이 이긴다. 백 차례</figcaption></figure>
+<p data-p="169" id="t7">퀸 폰 오프닝에서.</p>
+<p data-p="169" id="t8" class="m"><a class="mv" data-l="1" data-i="1">1.b5!</a> <a class="mv" data-l="1" data-i="2">cxb5</a> <a class="mv" data-l="1" data-i="3">2.Nxd5+</a> <a class="mv" data-l="1" data-i="4">Kd8</a> <a class="mv" data-l="1" data-i="5">3.Nf4</a> <a class="mv" data-l="1" data-i="6">Rc8</a> <a class="mv" data-l="1" data-i="7">4.d5</a> <a class="mv" data-l="1" data-i="8">Rc4</a> <a class="mv" data-l="1" data-i="9">5.d6!</a> <a class="mv" data-l="1" data-i="10">Rxf4</a> <a class="mv" data-l="1" data-i="11">6.Ra8+</a> <a class="mv" data-l="1" data-i="12">Bc8</a> <a class="mv" data-l="1" data-i="13">7.e6!</a> <a class="mv" data-l="1" data-i="14">Rc4</a> <a class="mv" data-l="1" data-i="15">8.d7</a> <a class="mv" data-l="1" data-i="16">b4</a> <a class="mv" data-l="1" data-i="17">9.dxc8=Q+</a> <a class="mv" data-l="1" data-i="18">Rxc8</a> <a class="mv" data-l="1" data-i="19">10.e7+</a></p>
+<p data-p="169" id="t9">백이 이긴다.</p>
+<p data-p="169" id="t10">흑은 어떻게 두어도 폰 하나나 둘을 잃을 수밖에 없어 형편이 나쁘다. e폰이 아주 강하고, d폰까지 자유로워지면 사실상 백이 이긴 국면이다. 때맞춘 1.b5가 승리로 가는 가장 짧은 길이다. 다만 <a class="mv" data-l="27" data-i="1">1.Na4</a>로도 더 천천히 이길 수 있다.</p>
+<div class="pgb"><span class="pg" id="p170" data-p="170">170</span></div>
+<h3 data-p="170" id="t11">함정이 되돌아오다</h3>
+<figure data-p="170" id="g2" style="--w:16.00em" class="dg" data-l="2" data-i="0" data-f="7k/ppp3rp/3r4/3n1p2/3P1p2/P4P2/1P3B1P/4RR1K"><figcaption><b>도해 2</b> 흑이 이겼다. 백 차례</figcaption></figure>
+<p data-p="170" id="t12">스카치 게임에서. 흑이 이겼다.</p>
+<p data-p="170" id="t13" class="m"><a class="mv" data-l="2" data-i="1">1.Re5</a> <a class="mv" data-l="2" data-i="2">Ne3</a> <a class="mv" data-l="2" data-i="3">2.d5?</a> <a class="mv" data-l="2" data-i="4">Kg8!</a> <a class="mv" data-l="2" data-i="5">3.Re1</a> <a class="mv" data-l="2" data-i="6">Rxd5</a> <a class="mv" data-l="2" data-i="7">4.Re8+</a> <a class="mv" data-l="2" data-i="8">Kf7</a> <a class="mv" data-l="2" data-i="9">5.Bxe3</a> <a class="mv" data-l="2" data-i="10">Kxe8</a> <a class="mv" data-l="2" data-i="11">6.Bxf4+</a> <a class="mv" data-l="2" data-i="12">Re7</a> <a class="mv" data-l="2" data-i="13">7.Rc1</a> <a class="mv" data-l="2" data-i="14">c5</a> <a class="mv" data-l="2" data-i="15">8.Rc2</a> <a class="mv" data-l="2" data-i="16">Rd4!</a> <a class="mv" data-l="2" data-i="17">9.Bb8</a> <a class="mv" data-l="2" data-i="18">b6</a> <a class="mv" data-l="2" data-i="19">10.Kg2</a> <a class="mv" data-l="2" data-i="20">f4</a></p>
+<p data-p="170" id="t14">흑이 쉽게 이긴다.</p>
+<p data-p="170" id="t15">2.d5는 함정 성격의 수였다. <a class="mv" data-l="28" data-i="1">2...Nxf1</a>이면 백이 세 수 만에 메이트했을 것이고, <a class="mv" data-l="29" data-i="1">2...Rxd5</a>면 흑이 익스체인지를 잃었을 것이다. 그러나 백은 <a class="mv" data-l="30" data-i="1">2.Bxe3</a> <a class="mv" data-l="30" data-i="2">fxe3</a> <a class="mv" data-l="30" data-i="3">3.Rxe3</a>에 이어 Re2를 두고, 그 뒤의 룩과 폰 엔딩에서 비길 가능성을 바라보아야 옳았다. <a class="mv" data-l="31" data-i="1">4.R1xe3</a>라면 <a class="mv" data-l="32" data-i="1">4...fxe3</a> <a class="mv" data-l="32" data-i="2">5.Rxd5</a> <a class="mv" data-l="32" data-i="3">exf2</a>로, 흑이 룩 교환을 강요한 뒤 폰 국면에서 이긴다.</p>
+<div class="pgb"><span class="pg" id="p171" data-p="171">171</span></div>
+<h3 data-p="171" id="t16">갇힌 킹을 이용하기</h3>
+<figure data-p="171" id="g3" style="--w:16.00em" class="dg" data-l="3" data-i="0" data-f="4rk2/r3n1p1/1p3n1p/pP2Np2/2P5/1B3P2/6PP/R2R2K1"><figcaption><b>도해 3</b> 백이 이긴다. 백 차례</figcaption></figure>
+<p data-p="171" id="t17">루이 로페즈에서.</p>
+<p data-p="171" id="t18" class="m"><a class="mv" data-l="3" data-i="1">1.c5!</a> <a class="mv" data-l="3" data-i="2">bxc5</a> <a class="mv" data-l="3" data-i="3">2.Rd6!</a> <a class="mv" data-l="3" data-i="4">Rb8</a> <a class="mv" data-l="3" data-i="5">3.Rad1</a> <a class="mv" data-l="3" data-i="6">Raa8</a> <a class="mv" data-l="3" data-i="7">4.b6</a> <a class="mv" data-l="3" data-i="8">a4</a> <a class="mv" data-l="3" data-i="9">5.Bxa4</a> <a class="mv" data-l="3" data-i="10">Kg8</a> <a class="mv" data-l="3" data-i="11">6.Nc6</a> <a class="mv" data-l="3" data-i="12">Nxc6</a> <a class="mv" data-l="3" data-i="13">7.Bxc6</a> <a class="mv" data-l="3" data-i="14">Ne8</a> <a class="mv" data-l="3" data-i="15">8.b7!</a> <a class="mv" data-l="3" data-i="16">Ra7</a> <a class="mv" data-l="3" data-i="17">9.Rd8</a></p>
+<p data-p="171" id="t19">백이 이긴다.</p>
+<p data-p="171" id="t20">백은 상대 킹의 위태로운 처지를 가장 잘 이용한다. 적어도 5수까지는 그렇다. 그때는 <a class="mv" data-l="33" data-i="1">5.Bc4</a>로 킹을 계속 붙잡아 두는 것이 더 강했을 수도 있다. 그러면 6.b7로 적어도 기물 하나를 얻는 위협이 생기기 때문이다.</p>
+<div class="pgb"><span class="pg" id="p172" data-p="172">172</span></div>
+<h3 data-p="172" id="t21">h파일의 두 룩</h3>
+<figure data-p="172" id="g4" style="--w:16.00em" class="dg" data-l="4" data-i="0" data-f="3rr3/2b1n3/p1b3k1/1p1p2Pp/3B4/2P1NBP1/PP3K2/3RR3"><figcaption><b>도해 4</b> 백이 이긴다. 백 차례</figcaption></figure>
+<p data-p="172" id="t22">백이 이긴다.</p>
+<p data-p="172" id="t23" class="m"><a class="mv" data-l="4" data-i="1">1.Rh1</a> <a class="mv" data-l="4" data-i="2">Kxg5</a> <a class="mv" data-l="4" data-i="3">2.Rxh5+</a> <a class="mv" data-l="4" data-i="4">Kg6</a> <a class="mv" data-l="4" data-i="5">3.Rdh1</a> <a class="mv" data-l="4" data-i="6">Ng8</a> <a class="mv" data-l="4" data-i="7">4.Rh7!</a> <a class="mv" data-l="4" data-i="8">Re7</a> <a class="mv" data-l="4" data-i="9">5.R1h6+</a> <a class="mv" data-l="4" data-i="10">Nxh6</a> <a class="mv" data-l="4" data-i="11">6.Rxe7</a></p>
+<p data-p="172" id="t24">기물 하나를 얻고 대국도 이긴다.</p>
+<p data-p="172" id="t25">분명히 흑에게 크게 불리한 국면이었지만, 지는 방식이 인상적이다.</p>
+<div class="pgb"><span class="pg" id="p173" data-p="173">173</span></div>
+<h3 data-p="173" id="t26">에번스 갬빗의 킹 사냥</h3>
+<figure data-p="173" id="g5" style="--w:16.00em" class="dg" data-l="5" data-i="0" data-f="r5r1/1ppb1k2/1p1p2Np/5n1P/6p1/8/P4PP1/1RB1R1K1"><figcaption><b>도해 5</b> 백이 이겼다. 백 차례</figcaption></figure>
+<p data-p="173" id="t27">에번스 갬빗이며 백이 이겼다.</p>
+<p data-p="173" id="t28" class="m"><a class="mv" data-l="5" data-i="1">1.Bxh6!</a> <a class="mv" data-l="5" data-i="2">Bc6</a> <a class="mv" data-l="5" data-i="3">2.Rb4!</a> <a class="mv" data-l="5" data-i="4">Nxh6?</a> <a class="mv" data-l="5" data-i="5">3.Rf4+</a> <a class="mv" data-l="5" data-i="6">Kg7</a> <a class="mv" data-l="5" data-i="7">4.Re7+</a> <a class="mv" data-l="5" data-i="8">Nf7</a> <a class="mv" data-l="5" data-i="9">5.Rexf7+</a> <a class="mv" data-l="5" data-i="10">Kh6</a> <a class="mv" data-l="5" data-i="11">6.Ne7!</a> <a class="mv" data-l="5" data-i="12">Rge8</a> <a class="mv" data-l="5" data-i="13">7.R4f6+</a> <a class="mv" data-l="5" data-i="14">Kg5</a> <a class="mv" data-l="5" data-i="15">8.Rg6+</a> <a class="mv" data-l="5" data-i="16">Kh4</a> <a class="mv" data-l="5" data-i="17">9.Nf5+</a> <a class="mv" data-l="5" data-i="18">Kxh5</a> <a class="mv" data-l="5" data-i="19">10.Rfg7!</a></p>
+<p data-p="173" id="t29">네 수 안에 메이트한다.</p>
+<p data-p="173" id="t30">흑은 비숍을 잡지 말고 <a class="mv" data-l="34" data-i="1">2...Ra4</a>로 교환을 걸었어야 했는데 그 기회를 놓쳤다. <a class="mv" data-l="35" data-i="1">7...Kxh5</a>면 두 수 만에 메이트가 이어진다.<sup class="fr"><a href="#fn173-1" id="fr173-1">[1]</a></sup></p>
+<aside class="fns" data-p="173"><p id="fn173-1"><a href="#fr173-1">[1]</a> 역주. Stockfish 19로 검토하면 1.Bxh6에는 1...Rxa2가 흑에게 크게 유리하다. 1...Bc6 2.Rb4 뒤 2...Nxh6를 두어도 아직 거의 대등하며, 본문의 결과는 그 뒤 3...Kg7이 나빠서 나왔다(3...Nf5가 나음). 엔진 평가는 증명된 결과가 아니다.</p></aside>
+<div class="pgb"><span class="pg" id="p174" data-p="174">174</span></div>
+<h3 data-p="174" id="t31">갇힌 나이트</h3>
+<figure data-p="174" id="g6" style="--w:16.00em" class="dg" data-l="6" data-i="0" data-f="r3kb1N/4n1p1/p1p1b2p/1p2P3/4p3/1P6/1PP2PPP/R1B1R1K1"><figcaption><b>도해 6</b> 백이 이긴다. 백 차례</figcaption></figure>
+<p data-p="174" id="t32">갇힌 나이트가 문제다.</p>
+<p data-p="174" id="t33" class="m"><a class="mv" data-l="6" data-i="1">1.Rd1!</a> <a class="mv" data-l="6" data-i="2">g5</a> <a class="mv" data-l="6" data-i="3">2.Rd6</a> <a class="mv" data-l="6" data-i="4">Bf5</a> <a class="mv" data-l="6" data-i="5">3.g4!</a> <a class="mv" data-l="6" data-i="6">Bh7</a> <a class="mv" data-l="6" data-i="7">4.h4</a> <a class="mv" data-l="6" data-i="8">Bg7</a> <a class="mv" data-l="6" data-i="9">5.h5!</a> <a class="mv" data-l="6" data-i="10">Nc8!</a> <a class="mv" data-l="6" data-i="11">6.Rxc6</a> <a class="mv" data-l="6" data-i="12">Bxh8</a> <a class="mv" data-l="6" data-i="13">7.Rxh6</a> <a class="mv" data-l="6" data-i="14">Ra7</a> <a class="mv" data-l="6" data-i="15">8.Be3</a> <a class="mv" data-l="6" data-i="16">Rd7</a> <a class="mv" data-l="6" data-i="17">9.Raxa6</a> <a class="mv" data-l="6" data-i="18">Kf8</a> <a class="mv" data-l="6" data-i="19">10.Ra8</a> <a class="mv" data-l="6" data-i="20">Rc7</a> <a class="mv" data-l="6" data-i="21">11.Rxh7!</a> <a class="mv" data-l="6" data-i="22">Rxh7</a> <a class="mv" data-l="6" data-i="23">12.Rxc8+</a></p>
+<p data-p="174" id="t34">백이 이긴다.</p>
+<p data-p="174" id="t35">양쪽 모두 훌륭하게 두었지만 국면이 흑에게 불리했다. 결과가 증명하듯, 나이트를 에워싸고 끊어 놓은 대가를 치르지 않을 수 없었다. 첫수 Rd1에 이은 Rd6는 백이 국면을 판단하는 힘을 보여 준다.</p>
+<div class="pgb"><span class="pg" id="p175" data-p="175">175</span></div>
+<h3 data-p="175" id="t36">모피의 끝내기 돌파</h3>
+<figure data-p="175" id="g7" style="--w:16.00em" class="dg" data-l="7" data-i="0" data-f="1R1N4/3bk1p1/r2p4/2pP1p2/4pP1p/P3P3/6PP/6K1"><figcaption><b>도해 7</b> 하르비츠(백) – 모피(흑). 흑 차례</figcaption></figure>
+<p data-p="175" id="t37">흑(모피)이 두어 이긴다.</p>
+<p data-p="175" id="t38" class="m"><a class="mv" data-l="7" data-i="1">1...c4!</a> <a class="mv" data-l="7" data-i="2">2.Kf2</a> <a class="mv" data-l="7" data-i="3">c3</a> <a class="mv" data-l="7" data-i="4">3.Ke2</a> <a class="mv" data-l="7" data-i="5">Rxa3</a> <a class="mv" data-l="7" data-i="6">4.Nc6+</a> <a class="mv" data-l="7" data-i="7">Bxc6</a> <a class="mv" data-l="7" data-i="8">5.dxc6</a> <a class="mv" data-l="7" data-i="9">c2!</a> <a class="mv" data-l="7" data-i="10">6.Kd2</a> <a class="mv" data-l="7" data-i="11">Rc3!</a> <a class="mv" data-l="7" data-i="12">7.Kc1</a> <a class="mv" data-l="7" data-i="13">Rxc6</a> <a class="mv" data-l="7" data-i="14">8.Rb3</a> <a class="mv" data-l="7" data-i="15">Kf6</a> <a class="mv" data-l="7" data-i="16">9.Ra3</a> <a class="mv" data-l="7" data-i="17">g5</a> <a class="mv" data-l="7" data-i="18">10.g3</a> <a class="mv" data-l="7" data-i="19">hxg3</a> <a class="mv" data-l="7" data-i="20">11.hxg3</a> <a class="mv" data-l="7" data-i="21">gxf4</a> <a class="mv" data-l="7" data-i="22">12.gxf4</a> <a class="mv" data-l="7" data-i="23">Kg6</a> <a class="mv" data-l="7" data-i="24">13.Ra5</a> <a class="mv" data-l="7" data-i="25">Rc5</a> <a class="mv" data-l="7" data-i="26">14.Ra6</a> <a class="mv" data-l="7" data-i="27">Rc3</a> <a class="mv" data-l="7" data-i="28">15.Rxd6+</a> <a class="mv" data-l="7" data-i="29">Kh5</a> <a class="mv" data-l="7" data-i="30">16.Rd2</a> <a class="mv" data-l="7" data-i="31">Kg4</a> <a class="mv" data-l="7" data-i="32">17.Rg2+</a> <a class="mv" data-l="7" data-i="33">Kf3</a> <a class="mv" data-l="7" data-i="34">18.Rg5</a> <a class="mv" data-l="7" data-i="35">Rc5</a> <a class="mv" data-l="7" data-i="36">19.Rh5</a> <a class="mv" data-l="7" data-i="37">Kxe3</a> <a class="mv" data-l="7" data-i="38">20.Rh4</a> <a class="mv" data-l="7" data-i="39">Kf3</a></p>
+<p data-p="175" id="t39">쉽게 이긴다.</p>
+<p data-p="175" id="t40">훌륭한 솜씨다. 폰을 곧장 밀고 나가는 진행에 6...Rc3라는 놀라운 수가 더해져, 체스 역사 전체에서 견줄 것이 없는 이런 종류의 본보기가 되었다. (모피와 하르비츠의 매치, 파리, 1858년)</p>
+<div class="pgb"><span class="pg" id="p176" data-p="176">176</span></div>
+<h3 data-p="176" id="t41">룩을 잡지 않았어야 했다</h3>
+<figure data-p="176" id="g8" style="--w:16.00em" class="dg" data-l="8" data-i="0" data-f="5rk1/p5pp/1pbNp3/4P3/1r3P2/1P2p1P1/P6P/R2R2K1"><figcaption><b>도해 8</b> 흑이 이겼다. 흑 차례</figcaption></figure>
+<p data-p="176" id="t42">프렌치 디펜스에서 흑이 이겼다.</p>
+<p data-p="176" id="t43" class="m"><a class="mv" data-l="8" data-i="1">1...g5</a> <a class="mv" data-l="8" data-i="2">2.Rac1</a> <a class="mv" data-l="8" data-i="3">e2!</a> <a class="mv" data-l="8" data-i="4">3.Re1</a> <a class="mv" data-l="8" data-i="5">Bf3</a> <a class="mv" data-l="8" data-i="6">4.Rc3</a> <a class="mv" data-l="8" data-i="7">Bg4</a> <a class="mv" data-l="8" data-i="8">5.Rd3!</a> <a class="mv" data-l="8" data-i="9">gxf4!</a> <a class="mv" data-l="8" data-i="10">6.a3</a> <a class="mv" data-l="8" data-i="11">fxg3!</a> <a class="mv" data-l="8" data-i="12">7.axb4?</a> <a class="mv" data-l="8" data-i="13">Rf1+!</a> <a class="mv" data-l="8" data-i="14">8.Rxf1</a> <a class="mv" data-l="8" data-i="15">gxh2+!</a> <a class="mv" data-l="8" data-i="16">9.Kg2</a> <a class="mv" data-l="8" data-i="17">exf1=Q+</a></p>
+<p data-p="176" id="t44">흑이 이긴다.</p>
+<p data-p="176" id="t45">백은 룩을 얻는 데만 마음을 쏟았다. 그러나 7수에서 룩을 잡지 말고 그냥 Rxg3를 두었으면 게임을 구했을 것이다. <a class="mv" data-l="36" data-i="1">7.Rxg3</a> <a class="mv" data-l="36" data-i="2">Rd4</a> <a class="mv" data-l="36" data-i="3">8.Rxe2</a> 따위다. 또는 <a class="mv" data-l="37" data-i="1">7.hxg3</a> <a class="mv" data-l="37" data-i="2">Rf1+</a> <a class="mv" data-l="37" data-i="3">8.Rxf1</a> <a class="mv" data-l="37" data-i="4">exf1=Q+</a> <a class="mv" data-l="37" data-i="5">9.Kxf1</a> <a class="mv" data-l="37" data-i="6">Bh3+</a> <a class="mv" data-l="37" data-i="7">10.Kf2</a> <a class="mv" data-l="37" data-i="8">Rg4</a> <a class="mv" data-l="37" data-i="9">11.Ne8</a> 따위가 아마 더 유리했을 것이다.<sup class="fr"><a href="#fn176-1" id="fr176-1">[1]</a></sup></p>
+<aside class="fns" data-p="176"><p id="fn176-1"><a href="#fr176-1">[1]</a> 역주. Stockfish 19로 검토하면 7.Rxg3와 7.hxg3는 모두 거의 대등하다.</p></aside>
+<div class="pgb"><span class="pg" id="p177" data-p="177">177</span></div>
+<h3 data-p="177" id="t46">열린 파일</h3>
+<figure data-p="177" id="g9" style="--w:16.00em" class="dg" data-l="9" data-i="0" data-f="2kr3r/pp4p1/2q1p3/2ppP2p/3P4/2P1Q3/P1P3PP/1R3RK1"><figcaption><b>도해 9</b> 백이 이긴다. 백 차례</figcaption></figure>
+<p data-p="177" id="t47">비엔나 게임에서 열린 파일이 흑에게 불리하게 작용한다.</p>
+<p data-p="177" id="t48" class="m"><a class="mv" data-l="9" data-i="1">1.Rf7!</a> <a class="mv" data-l="9" data-i="2">Rd7</a> <a class="mv" data-l="9" data-i="3">2.Rbf1</a> <a class="mv" data-l="9" data-i="4">Rhd8</a> <a class="mv" data-l="9" data-i="5">3.Qg5</a> <a class="mv" data-l="9" data-i="6">cxd4</a> <a class="mv" data-l="9" data-i="7">4.cxd4</a> <a class="mv" data-l="9" data-i="8">Rxf7</a> <a class="mv" data-l="9" data-i="9">5.Rxf7</a> <a class="mv" data-l="9" data-i="10">Qxc2</a> <a class="mv" data-l="9" data-i="11">6.Rf1!</a> <a class="mv" data-l="9" data-i="12">Qh7</a> <a class="mv" data-l="9" data-i="13">7.Qe7</a> <a class="mv" data-l="9" data-i="14">Qh6</a> <a class="mv" data-l="9" data-i="15">8.h3!</a> <a class="mv" data-l="9" data-i="16">h4</a> <a class="mv" data-l="9" data-i="17">9.Kh2</a> <a class="mv" data-l="9" data-i="18">Qe3</a> <a class="mv" data-l="9" data-i="19">10.Qxe6+</a> <a class="mv" data-l="9" data-i="20">Rd7</a> <a class="mv" data-l="9" data-i="21">11.Rf3!</a> <a class="mv" data-l="9" data-i="22">Qe1</a> <a class="mv" data-l="9" data-i="23">12.Qf5</a> <a class="mv" data-l="9" data-i="24">Kc7</a> <a class="mv" data-l="9" data-i="25">13.Qc2+</a> <a class="mv" data-l="9" data-i="26">Kd8</a> <a class="mv" data-l="9" data-i="27">14.Qc5</a></p>
+<p data-p="177" id="t49">백이 이긴다.</p>
+<p data-p="177" id="t50">5...Qxc2는 힘의 균형을 지키려는 위험한 시도였다. 그러지 않으면 킹사이드 폰이 백의 손아귀에 들어갔다. 그러나 이렇게 잡아서 백의 국면상 우세가 더 커졌고, 훌륭한 6.Rf1 뒤로는 제대로 버틸 수 없었다. 흑은 연속 체크나 다른 우연을 바라며 둘 수밖에 없었는데, 그런 일이 일어나지 않았으니 결과는 하나뿐이었다. 8수나 9수에 흑이 ...Rd7을 두면 백이 두 수 만에 메이트할 수 있다는 점도 눈여겨볼 만하다.<sup class="fr"><a href="#fn177-1" id="fr177-1">[1]</a></sup></p>
+<aside class="fns" data-p="177"><p id="fn177-1"><a href="#fr177-1">[1]</a> 역주. Stockfish 19로 검토하면 처음 국면은 거의 대등하고, 5...Qxc2 대신 5...Qc3를 두었으면 균형이 유지된다. '백이 이긴다'는 말은 실전의 결과로 읽는 편이 알맞다.</p></aside>
+<div class="pgb"><span class="pg" id="p178" data-p="178">178</span></div>
+<h3 data-p="178" id="t51">뜻밖의 비숍 체크</h3>
+<figure data-p="178" id="g10" style="--w:16.00em" class="dg" data-l="10" data-i="0" data-f="5rk1/pp3p2/4pP2/2bpN2p/4qB1P/P5PK/8/3Q4"><figcaption><b>도해 10</b> 흑이 이긴다. 흑 차례</figcaption></figure>
+<p data-p="178" id="t52">프렌치 디펜스에서.</p>
+<p data-p="178" id="t53" class="m"><a class="mv" data-l="10" data-i="1">1...Qf5+</a> <a class="mv" data-l="10" data-i="2">2.Kh2</a> <a class="mv" data-l="10" data-i="3">Rc8</a> <a class="mv" data-l="10" data-i="4">3.Qc1?</a> <a class="mv" data-l="10" data-i="5">Bg1+!</a></p>
+<p data-p="178" id="t54">흑이 이긴다.</p>
+<p data-p="178" id="t55"><a class="mv" data-l="38" data-i="1">3...Bg1+</a> <a class="mv" data-l="38" data-i="2">4.Qxg1</a>이면 <a class="mv" data-l="39" data-i="1">4...Rc2+</a>에 퀸으로 막아야 하고, 그러지 않으면 두 수 만에 메이트가 이어지기 때문이다. 백은 얼마 동안 기물을 내주며 공격을 이어 왔지만 이때는 힘이 다했고, 마지막 패배를 피할 전망도 밝지 않았다. 그러나 퀸을 움직인 이 수가 파국을 앞당겼다. 어쨌든 흑은 익스체인지와 폰 둘이 앞서 있어 결국 이겼을 것이다.</p>
+<div class="pgb"><span class="pg" id="p179" data-p="179">179</span></div>
+<h3 data-p="179" id="t56">막힌 국면을 뚫기</h3>
+<figure data-p="179" id="g11" style="--w:16.00em" class="dg" data-l="11" data-i="0" data-f="4r3/k2r4/1p3p2/pRpPpNp1/P1P1PnPp/5R1P/1P6/5K2"><figcaption><b>도해 11</b> 백이 이긴다. 백 차례</figcaption></figure>
+<p data-p="179" id="t57">언뜻 꽉 막힌 국면이다. 그러나 백은 뚫고 나갈 길을 찾아낸다.</p>
+<p data-p="179" id="t58" class="m"><a class="mv" data-l="11" data-i="1">1.b4!</a> <a class="mv" data-l="11" data-i="2">axb4</a> <a class="mv" data-l="11" data-i="3">2.a5</a> <a class="mv" data-l="11" data-i="4">Rb8</a> <a class="mv" data-l="11" data-i="5">3.Rb3</a> <a class="mv" data-l="11" data-i="6">Rc7?</a> <a class="mv" data-l="11" data-i="7">4.Rb1!</a> <a class="mv" data-l="11" data-i="8">Rd7</a> <a class="mv" data-l="11" data-i="9">5.Ra1</a> <a class="mv" data-l="11" data-i="10">Rbb7</a> <a class="mv" data-l="11" data-i="11">6.axb6+</a> <a class="mv" data-l="11" data-i="12">Kb8</a> <a class="mv" data-l="11" data-i="13">7.Ra6</a> <a class="mv" data-l="11" data-i="14">Rd8</a> <a class="mv" data-l="11" data-i="15">8.Rxc5</a> <a class="mv" data-l="11" data-i="16">Nxh3</a> <a class="mv" data-l="11" data-i="17">9.Rca5</a> <a class="mv" data-l="11" data-i="18">Kc8</a> <a class="mv" data-l="11" data-i="19">10.c5</a> <a class="mv" data-l="11" data-i="20">b3</a> <a class="mv" data-l="11" data-i="21">11.c6</a> <a class="mv" data-l="11" data-i="22">b2</a></p>
+<p data-p="179" id="t59">백이 두 수 만에 메이트한다.</p>
+<p data-p="179" id="t60">훌륭하게 두었다. 다만 흑은 3...Rc7에서 조금 잘못했다. 4.Rb1!에 응수하여 <a class="mv" data-l="40" data-i="1">4...bxa5</a>를 이으면 메이트를 당하기 때문이다. c7의 룩이 킹을 가로막아 달아날 길을 모두 끊는다.<sup class="fr"><a href="#fn179-1" id="fr179-1">[1]</a></sup></p>
+<aside class="fns" data-p="179"><p id="fn179-1"><a href="#fr179-1">[1]</a> 역주. Stockfish 19로 검토하면 처음 국면은 거의 대등하다. 3...Rc7이 결정적인 실수이며 3...Rbb7이면 흑이 버틸 수 있다.</p></aside>
+<div class="pgb"><span class="pg" id="p180" data-p="180">180</span></div>
+<h3 data-p="180" id="t61">대각선의 위험</h3>
+<figure data-p="180" id="g12" style="--w:16.00em" class="dg" data-l="12" data-i="0" data-f="7k/1r1bq2p/4p3/3pPp2/p1pN1P2/P1P1Q2P/1P4R1/6K1"><figcaption><b>도해 12</b> 백이 이긴다. 백 차례</figcaption></figure>
+<p data-p="180" id="t62">프렌치 디펜스에서 백이 이긴다.</p>
+<p data-p="180" id="t63" class="m"><a class="mv" data-l="12" data-i="1">1.Nxf5!</a> <a class="mv" data-l="12" data-i="2">Qf8</a> <a class="mv" data-l="12" data-i="3">2.Nd6</a> <a class="mv" data-l="12" data-i="4">Rb8</a> <a class="mv" data-l="12" data-i="5">3.Qa7!</a> <a class="mv" data-l="12" data-i="6">Re8</a> <a class="mv" data-l="12" data-i="7">4.Qxd7</a></p>
+<p data-p="180" id="t64">흑은 대각선에서 자기 킹에 체크가 올 위험을 헤아리지 못했다. 이를테면 <a class="mv" data-l="41" data-i="1">1...exf5</a> <a class="mv" data-l="41" data-i="2">2.e6!</a>이면 그런 체크가 위협이 된다. 3.Qa7 뒤에는 기물을 잃는다. <a class="mv" data-l="42" data-i="1">3...Rd8</a>이면 <a class="mv" data-l="43" data-i="1">4.Qc7</a>이고, Qxd8에 이은 치명적인 Nf7+를 위협하기 때문이다.</p>
+<div class="pgb"><span class="pg" id="p181" data-p="181">181</span></div>
+<h3 data-p="181" id="t65">잡지 않는 룩</h3>
+<figure data-p="181" id="g13" style="--w:16.00em" class="dg" data-l="13" data-i="0" data-f="6k1/2p4q/Q1p1r3/3pP1p1/5rp1/5p1P/PPP2P2/3RR1K1"><figcaption><b>도해 13</b> 흑이 이긴다. 백 차례</figcaption></figure>
+<p data-p="181" id="t66">주오코 피아노에서 흑의 공격을 막을 수 없는 국면이다.</p>
+<p data-p="181" id="t67" class="m"><a class="mv" data-l="13" data-i="1">1.Rxd5</a> <a class="mv" data-l="13" data-i="2">Rf8!</a> <a class="mv" data-l="13" data-i="3">2.Rd4</a> <a class="mv" data-l="13" data-i="4">Qxh3</a> <a class="mv" data-l="13" data-i="5">3.Qf1</a> <a class="mv" data-l="13" data-i="6">Qh5</a> <a class="mv" data-l="13" data-i="7">4.Qc4</a> <a class="mv" data-l="13" data-i="8">g3!</a></p>
+<p data-p="181" id="t68">흑이 이길 수밖에 없다.</p>
+<p data-p="181" id="t69">물론 <a class="mv" data-l="44" data-i="1">1...cxd5</a>면 백이 체크하면서 룩을 잡아 좋은 게임이 된다. 백에게 치명적인 것은 ...g3이며, ...Rh6를 막으려면 4.Qc4가 꼭 필요하다. 룩을 잡지 않음으로써 흑은 상대에게 아무 방법도 남겨 두지 않는다. 퀸의 도움을 받아 공격을 이어 가기만 하면 성공한다. 분명히 <a class="mv" data-l="45" data-i="1">4...g3</a> <a class="mv" data-l="45" data-i="2">5.Qxe6+</a> <a class="mv" data-l="45" data-i="3">Kh8</a>이면 백이 아무리 잘 두어도 곧 메이트가 이어진다.</p>
+<div class="pgb"><span class="pg" id="p182" data-p="182">182</span></div>
+<h3 data-p="182" id="t70">콜리슈의 조용한 수</h3>
+<figure data-p="182" id="g14" style="--w:16.00em" class="dg" data-l="14" data-i="0" data-f="8/p4ppk/7p/8/P1PQbPPb/1P5P/3BK3/4N2q"><figcaption><b>도해 14</b> 노이만(백) – 콜리슈(흑). 흑 차례</figcaption></figure>
+<p data-p="182" id="t71">루이 로페즈에서. (노이만 대 콜리슈, 파리, 1867년)</p>
+<p data-p="182" id="t72" class="m"><a class="mv" data-l="14" data-i="1">1...f5!</a> <a class="mv" data-l="14" data-i="2">2.gxf5?</a> <a class="mv" data-l="14" data-i="3">Qh2+</a> <a class="mv" data-l="14" data-i="4">3.Kd1</a> <a class="mv" data-l="14" data-i="5">Bxe1</a> <a class="mv" data-l="14" data-i="6">4.Kxe1</a> <a class="mv" data-l="14" data-i="7">Qh1+</a> <a class="mv" data-l="14" data-i="8">5.Ke2</a> <a class="mv" data-l="14" data-i="9">Qf3+</a> <a class="mv" data-l="14" data-i="10">6.Ke1</a> <a class="mv" data-l="14" data-i="11">Bd3!</a></p>
+<p data-p="182" id="t73">흑이 이긴다.</p>
+<p data-p="182" id="t74">1...f5의 첫째 목적은 Qxe4+를 막는 것이다. 그 체크는 흑이 3...Bxe1을 둘 무렵의 계획을 크게 방해할 것이기 때문이다. 백은 이를 꿰뚫어 보지 못했다. 이상한 일도 아니다. 옆의 체스판에 몰려든 참가자들조차 백이 f폰을 잡은 뒤에는 콜리슈가 졌다고 단념했다. 노이만은 실제로 무승부를 제안했고, 그 제안이 나왔을 때 호퍼 씨가 그 자리에 있었다. 아름다운 콤비네이션이다. 콜리슈가 둔 것 가운데서도 손꼽히게 훌륭하다. <a class="mv" data-l="46" data-i="1">2.Qe3</a>라면 비겼을 것이다.</p>
+<div class="pgb"><span class="pg" id="p183" data-p="183">183</span></div>
+<h3 data-p="183" id="t75">비숍을 버려 폰을 달리게 하기</h3>
+<figure data-p="183" id="g15" style="--w:16.00em" class="dg" data-l="15" data-i="0" data-f="5b1k/7p/6p1/1p1b1p2/1PpPpP1B/2P1P2P/3Q3K/q2N4"><figcaption><b>도해 15</b> 1.Nf2?를 두면 흑이 이긴다. 백 차례</figcaption></figure>
+<p data-p="183" id="t76">비정규 오프닝에서. 백은 희생을 허용하는 실수를 한다.</p>
+<p data-p="183" id="t77" class="m"><a class="mv" data-l="15" data-i="1">1.Nf2?</a> <a class="mv" data-l="15" data-i="2">Bxb4!</a> <a class="mv" data-l="15" data-i="3">2.cxb4</a> <a class="mv" data-l="15" data-i="4">c3</a> <a class="mv" data-l="15" data-i="5">3.Qe2</a> <a class="mv" data-l="15" data-i="6">Bc4</a></p>
+<p data-p="183" id="t78">흑이 이긴다.</p>
+<p data-p="183" id="t79">분명히 <a class="mv" data-l="47" data-i="1">3...Bc4</a> <a class="mv" data-l="47" data-i="2">4.Qc2</a>면 <a class="mv" data-l="48" data-i="1">4...Qb2</a> 따위가 있다. 어느 경우든 흑 폰이 퀸이 된다. 백은 킹을 움직여 비길 수 있었으며, 그 이상을 하려고 애쓰지 말았어야 했다. 판은 상대가 지배했지만, 알맞게 수비했다면 상대도 아무것도 이룰 수 없었을 것이다.</p>
+<div class="pgb"><span class="pg" id="p184" data-p="184">184</span></div>
+<h3 data-p="184" id="t80">기물을 얻으면 지는 국면</h3>
+<figure data-p="184" id="g16" style="--w:16.00em" class="dg" data-l="16" data-i="0" data-f="2rq2k1/5ppp/3p4/p1pN4/2QnP3/1P3P2/P5PP/3R3K"><figcaption><b>도해 16</b> 백이 이긴다. 백 차례</figcaption></figure>
+<p data-p="184" id="t81">루이 로페즈에서.</p>
+<p data-p="184" id="t82" class="m"><a class="mv" data-l="16" data-i="1">1.Rxd4!</a> <a class="mv" data-l="16" data-i="2">cxd4</a> <a class="mv" data-l="16" data-i="3">2.Ne7+!</a> <a class="mv" data-l="16" data-i="4">Qxe7</a> <a class="mv" data-l="16" data-i="5">3.Qxc8+</a> <a class="mv" data-l="16" data-i="6">Qf8</a> <a class="mv" data-l="16" data-i="7">4.Qxf8+</a> <a class="mv" data-l="16" data-i="8">Kxf8</a> <a class="mv" data-l="16" data-i="9">5.Kg1</a> <a class="mv" data-l="16" data-i="10">Ke7</a> <a class="mv" data-l="16" data-i="11">6.Kf2</a> <a class="mv" data-l="16" data-i="12">d5</a> <a class="mv" data-l="16" data-i="13">7.e5</a> <a class="mv" data-l="16" data-i="14">Ke6</a> <a class="mv" data-l="16" data-i="15">8.Ke2</a> <a class="mv" data-l="16" data-i="16">Kxe5</a> <a class="mv" data-l="16" data-i="17">9.Kd3</a></p>
+<p data-p="184" id="t83">백이 이긴다.</p>
+<p data-p="184" id="t84">여기서 <a class="mv" data-l="49" data-i="1">2.Qxc8</a>로 기물을 얻으면 흑 폰이 퀸이 되어 게임을 잃는다는 점에 주의하라. 마지막 국면은 살펴볼 만하다. 당장은 흑이 폰 하나 많지만, 퀸사이드에서 백에게 통과폰이 생길 전망이 있어 패배를 피할 수 없다.</p>
+<div class="pgb"><span class="pg" id="p185" data-p="185">185</span></div>
+<h3 data-p="185" id="t85">잘 자리 잡은 나이트</h3>
+<figure data-p="185" id="g17" style="--w:16.00em" class="dg" data-l="17" data-i="0" data-f="6k1/1pp3p1/1p1p2r1/4pq2/2P1Nn1Q/P1P2P2/1P5P/6RK"><figcaption><b>도해 17</b> 흑이 이겼다. 흑 차례</figcaption></figure>
+<p data-p="185" id="t86">흑이 이겼다.</p>
+<p data-p="185" id="t87" class="m"><a class="mv" data-l="17" data-i="1">1...Nh3</a> <a class="mv" data-l="17" data-i="2">2.Rg3?</a> <a class="mv" data-l="17" data-i="3">Qxf3+!</a> <a class="mv" data-l="17" data-i="4">3.Rg2</a> <a class="mv" data-l="17" data-i="5">Qxg2#</a></p>
+<p data-p="185" id="t88">백은 압박을 받고 있었고 전체적으로 국면이 좋지 않았다. 가장 큰 까닭은 f4에 잘 자리 잡은 흑의 나이트였다. 그러나 그렇게 갑자기 무너질 까닭은 없었다. 물론 <a class="mv" data-l="50" data-i="1">2.Rxg6</a>나 <a class="mv" data-l="51" data-i="1">2.Rf1</a>이면 똑같이 ...Qxf3+로 메이트가 된다. 바른 수비는 <a class="mv" data-l="52" data-i="1">2.Qd8+</a>였다. 그러면 <a class="mv" data-l="53" data-i="1">2...Kh7</a> <a class="mv" data-l="53" data-i="2">3.Qh4+</a> <a class="mv" data-l="53" data-i="3">Rh6</a> <a class="mv" data-l="53" data-i="4">4.Qg4</a>로 아직 게임이 남는다. <a class="mv" data-l="54" data-i="1">2.Qd8+</a> <a class="mv" data-l="54" data-i="2">Kf7</a>은 이기려는 목적에는 분명히 쓸모없는 것보다 더 나쁘고, 퀸으로 막으면 교환되어 곧바로 포위가 풀린다.</p>
+<div class="pgb"><span class="pg" id="p186" data-p="186">186</span></div>
+<h3 data-p="186" id="t89">조용한 룩의 수</h3>
+<figure data-p="186" id="g18" style="--w:16.00em" class="dg" data-l="18" data-i="0" data-f="8/p1Q1b3/6nk/5B1p/1p3p2/1P2r1P1/5K2/8"><figcaption><b>도해 18</b> 흑이 이긴다. 흑 차례</figcaption></figure>
+<p data-p="186" id="t90">흑이 이긴다.</p>
+<p data-p="186" id="t91" class="m"><a class="mv" data-l="18" data-i="1">1...Rc3!</a> <a class="mv" data-l="18" data-i="2">2.Qb7</a> <a class="mv" data-l="18" data-i="3">fxg3+</a> <a class="mv" data-l="18" data-i="4">3.Ke1</a> <a class="mv" data-l="18" data-i="5">g2!</a> <a class="mv" data-l="18" data-i="6">4.Qxg2</a> <a class="mv" data-l="18" data-i="7">Rc1+</a> <a class="mv" data-l="18" data-i="8">5.Kd2</a> <a class="mv" data-l="18" data-i="9">Bg5+</a></p>
+<p data-p="186" id="t92">흑이 이긴다.</p>
+<p data-p="186" id="t93">백은 방금 g3를 두었다. 틀림없이 체크를 막거나, ...Rxb3로 폰을 잡으면 기물을 얻으려던 것이다. 그러나 g3 대신 스스로 메이트를 위협하는 Qc6를 두고, 비숍이 체크하면 그때 폰으로 막아 비겼어야 했다.</p>
+<div class="pgb"><span class="pg" id="p187" data-p="187">187</span></div>
+<h3 data-p="187" id="t94">룩 둘과 나이트 대 퀸과 룩</h3>
+<figure data-p="187" id="g19" style="--w:16.00em" class="dg" data-l="19" data-i="0" data-f="r7/3q1k1p/2p2p2/p1Pp2p1/Pp1P2P1/1P2RN1P/5PK1/4R3"><figcaption><b>도해 19</b> 백이 이긴다. 백 차례</figcaption></figure>
+<p data-p="187" id="t95">힘을 합친 룩 둘과 나이트가 퀸과 룩을 넉넉히 이긴다. 프렌치 디펜스에서.</p>
+<p data-p="187" id="t96" class="m"><a class="mv" data-l="19" data-i="1">1.Nh2</a> <a class="mv" data-l="19" data-i="2">h5?</a> <a class="mv" data-l="19" data-i="3">2.gxh5!</a> <a class="mv" data-l="19" data-i="4">Rf8</a> <a class="mv" data-l="19" data-i="5">3.Ng4</a> <a class="mv" data-l="19" data-i="6">Qd8</a> <a class="mv" data-l="19" data-i="7">4.Nh6+</a> <a class="mv" data-l="19" data-i="8">Kg7</a> <a class="mv" data-l="19" data-i="9">5.Nf5+</a> <a class="mv" data-l="19" data-i="10">Kh8</a> <a class="mv" data-l="19" data-i="11">6.Re7</a> <a class="mv" data-l="19" data-i="12">Rg8</a> <a class="mv" data-l="19" data-i="13">7.Ra7</a></p>
+<p data-p="187" id="t97">일곱째 줄에 룩을 겹쳐 쉽게 이긴다.</p>
+<p data-p="187" id="t98">흑의 1...h5는 나이트가 f5로 오지 못하게 하려는 시도로는 쓸모가 없었다. 폰이 h4까지 가더라도 나이트는 e3를 거쳐 들어올 수 있기 때문이다. 흑의 큰 잘못은 그전에 ...g5를 둔 것이다. 나이트가 f5에 있고 맞공격이 전혀 없으므로, 흑의 퀸과 룩은 맞선 병력에 완전히 눌린다. 사실 퀸은 움직임이 묶이면 가치가 거의 룩 하나만큼 줄어든다.<sup class="fr"><a href="#fn187-1" id="fr187-1">[1]</a></sup></p>
+<aside class="fns" data-p="187"><p id="fn187-1"><a href="#fr187-1">[1]</a> 역주. Stockfish 19로 검토하면 1.Nh2 뒤에도 1...Rh8이면 거의 대등하다. 백이 이기는 국면이 된 것은 1...h5 때문이다.</p></aside>
+<div class="pgb"><span class="pg" id="p188" data-p="188">188</span></div>
+<h3 data-p="188" id="t99">추케르토르트를 무너뜨린 공격</h3>
+<figure data-p="188" id="g20" style="--w:16.00em" class="dg" data-l="20" data-i="0" data-f="5r1k/1pp3pB/1p2b2p/4q3/8/2P4P/PPQ3P1/3R2K1"><figcaption><b>도해 20</b> 추케르토르트(백) – 괴링(흑). 흑 차례</figcaption></figure>
+<p data-p="188" id="t100">비엔나 게임에서. 1878년 파리와 1883년 런던 등에서 우승한 이름난 J. H. 추케르토르트 박사가, 1877년 라이프치히에서 당시 독일의 가장 뛰어난 기사 가운데 하나였던 C. 괴링 교수에게 희생된 대국이다. 반쯤 위태로운 백 비숍이 흑에게 출발점을 준다.</p>
+<p data-p="188" id="t101" class="m"><a class="mv" data-l="20" data-i="1">1...Bxh3!</a> <a class="mv" data-l="20" data-i="2">2.gxh3</a> <a class="mv" data-l="20" data-i="3">Qg3+</a> <a class="mv" data-l="20" data-i="4">3.Kh1</a> <a class="mv" data-l="20" data-i="5">Qxh3+</a> <a class="mv" data-l="20" data-i="6">4.Kg1</a> <a class="mv" data-l="20" data-i="7">Qg4+</a> <a class="mv" data-l="20" data-i="8">5.Kh1</a> <a class="mv" data-l="20" data-i="9">Qh5+</a> <a class="mv" data-l="20" data-i="10">6.Kg2</a> <a class="mv" data-l="20" data-i="11">Qg5+</a> <a class="mv" data-l="20" data-i="12">7.Kh2</a> <a class="mv" data-l="20" data-i="13">Rf4!</a> <a class="mv" data-l="20" data-i="14">8.Rd4</a> <a class="mv" data-l="20" data-i="15">Rf3</a> <a class="mv" data-l="20" data-i="16">9.Qg2</a> <a class="mv" data-l="20" data-i="17">Qe5+</a> <a class="mv" data-l="20" data-i="18">10.Kg1</a> <a class="mv" data-l="20" data-i="19">Qe1+</a> <a class="mv" data-l="20" data-i="20">11.Kh2</a> <a class="mv" data-l="20" data-i="21">Rf2</a> <a class="mv" data-l="20" data-i="22">12.Be4</a> <a class="mv" data-l="20" data-i="23">Rxg2+</a> <a class="mv" data-l="20" data-i="24">13.Kxg2</a> <a class="mv" data-l="20" data-i="25">g5!</a> <a class="mv" data-l="20" data-i="26">14.Kf3</a> <a class="mv" data-l="20" data-i="27">Kg7</a> <a class="mv" data-l="20" data-i="28">15.Rd7+</a> <a class="mv" data-l="20" data-i="29">Kf6</a> <a class="mv" data-l="20" data-i="30">16.Rh7</a> <a class="mv" data-l="20" data-i="31">h5</a></p>
+<p data-p="188" id="t102">백이 기권했다.</p>
+<p data-p="188" id="t103">여기서 17수에 룩이나 비숍으로 폰을 잡으면 그 기물을 잃고, 그러지 않아도 가망이 없다. 백은 폰 하나를 내주고 첫 체크를 막아 비기기를 노리는 편이 나았다.<sup class="fr"><a href="#fn188-1" id="fr188-1">[1]</a></sup> 한편 흑은 6...Qg5+로 자기의 d8을 꼭 지켜 놓은 다음에야 본문처럼 룩을 효과적으로 쓸 수 있었다.</p>
+<aside class="fns" data-p="188"><p id="fn188-1"><a href="#fr188-1">[1]</a> 역주. Stockfish 19로 검토하면 3.Qg2로 막아도 3...Qe3+에 이어 h7의 비숍을 잡아 흑이 크게 유리하다.</p></aside>
+<div class="pgb"><span class="pg" id="p189" data-p="189">189</span></div>
+<h3 data-p="189" id="t104">킹 앞의 폰을 부수기</h3>
+<figure data-p="189" id="g21" style="--w:16.00em" class="dg" data-l="21" data-i="0" data-f="4rrk1/pppq1pp1/5P1p/4P3/3p4/2PB1Q2/PP4PP/4bRK1"><figcaption><b>도해 21</b> 백이 이긴다. 백 차례</figcaption></figure>
+<p data-p="189" id="t105">먼저 두는 쪽이 이긴다.</p>
+<p data-p="189" id="t106" class="m"><a class="mv" data-l="21" data-i="1">1.Bf5!</a> <a class="mv" data-l="21" data-i="2">Re6</a> <a class="mv" data-l="21" data-i="3">2.Qg4</a> <a class="mv" data-l="21" data-i="4">g6</a> <a class="mv" data-l="21" data-i="5">3.Bxg6</a> <a class="mv" data-l="21" data-i="6">fxg6</a> <a class="mv" data-l="21" data-i="7">4.Qxg6+</a> <a class="mv" data-l="21" data-i="8">Kh8</a> <a class="mv" data-l="21" data-i="9">5.Qxh6+</a> <a class="mv" data-l="21" data-i="10">Kg8</a> <a class="mv" data-l="21" data-i="11">6.Qg6+</a> <a class="mv" data-l="21" data-i="12">Kh8</a> <a class="mv" data-l="21" data-i="13">7.Rf5</a> <a class="mv" data-l="21" data-i="14">Rxe5</a> <a class="mv" data-l="21" data-i="15">8.Rxe5</a> <a class="mv" data-l="21" data-i="16">Rf7</a> <a class="mv" data-l="21" data-i="17">9.Rh5+</a> <a class="mv" data-l="21" data-i="18">Rh7</a> <a class="mv" data-l="21" data-i="19">10.f7</a></p>
+<p data-p="189" id="t107"><a class="mv" data-l="55" data-i="1">1...Qc6</a>면 <a class="mv" data-l="56" data-i="1">2.Qg4</a> <a class="mv" data-l="56" data-i="2">g6</a> <a class="mv" data-l="56" data-i="3">3.Bxg6</a> <a class="mv" data-l="56" data-i="4">Kh8</a> <a class="mv" data-l="56" data-i="5">4.Be4</a> <a class="mv" data-l="56" data-i="6">Rg8</a> <a class="mv" data-l="56" data-i="7">5.Qf5</a> 따위다. 또는 <a class="mv" data-l="57" data-i="1">1...Qc6</a> <a class="mv" data-l="57" data-i="2">2.Qg4</a> <a class="mv" data-l="57" data-i="3">g5</a> <a class="mv" data-l="57" data-i="4">3.Qh5</a> 따위로 이긴다.</p>
+<p data-p="189" id="t108">어느 경우든 백의 공격은 이긴다. 흑 킹의 진형이 완전히 무너지는 것을 피할 수 없다.</p>
+<div class="pgb"><span class="pg" id="p190" data-p="190">190</span></div>
+<h3 data-p="190" id="t109">퀸사이드 캐슬링의 대가</h3>
+<figure data-p="190" id="g22" style="--w:16.00em" class="dg" data-l="22" data-i="0" data-f="2kr3r/5ppp/p1PR4/1p6/q7/1n2B1P1/5PBP/4Q1K1"><figcaption><b>도해 22</b> 백이 이긴다. 백 차례</figcaption></figure>
+<p data-p="190" id="t110">흑은 신중하지 못하게 퀸사이드로 캐슬링하여, 그쪽 폰이 전진한 탓에 진형이 무너졌다. 백은 이렇게 이긴다.</p>
+<p data-p="190" id="t111" class="m"><a class="mv" data-l="22" data-i="1">1.Bh3+</a> <a class="mv" data-l="22" data-i="2">Kc7</a> <a class="mv" data-l="22" data-i="3">2.Bf4!</a> <a class="mv" data-l="22" data-i="4">Rxd6</a> <a class="mv" data-l="22" data-i="5">3.Qe7+</a> <a class="mv" data-l="22" data-i="6">Kb6</a> <a class="mv" data-l="22" data-i="7">4.Bxd6!</a> <a class="mv" data-l="22" data-i="8">Qa1+</a> <a class="mv" data-l="22" data-i="9">5.Bf1</a> <a class="mv" data-l="22" data-i="10">Kxc6</a> <a class="mv" data-l="22" data-i="11">6.Be5</a> <a class="mv" data-l="22" data-i="12">Qc1</a> <a class="mv" data-l="22" data-i="13">7.Qc7+</a> <a class="mv" data-l="22" data-i="14">Kd5</a> <a class="mv" data-l="22" data-i="15">8.Qd6+</a> <a class="mv" data-l="22" data-i="16">Ke4</a> <a class="mv" data-l="22" data-i="17">9.f3+</a> <a class="mv" data-l="22" data-i="18">Kf5!</a> <a class="mv" data-l="22" data-i="19">10.g4+</a> <a class="mv" data-l="22" data-i="20">Kg5</a> <a class="mv" data-l="22" data-i="21">11.h4+</a> <a class="mv" data-l="22" data-i="22">Kxh4</a> <a class="mv" data-l="22" data-i="23">12.Bg3+</a> <a class="mv" data-l="22" data-i="24">Kg5</a> <a class="mv" data-l="22" data-i="25">13.Qe5+</a> <a class="mv" data-l="22" data-i="26">Kg6</a> <a class="mv" data-l="22" data-i="27">14.Qf5+</a></p>
+<p data-p="190" id="t112">다음은 15.Qh5#이다.</p>
+<p data-p="190" id="t113">아마 더 나은 수비는 없었을 것이다. <a class="mv" data-l="58" data-i="1">9...Kxf3</a>면 메이트가 아니더라도 곧 퀸을 잃는다. <a class="mv" data-l="59" data-i="1">10.Qd5+</a> <a class="mv" data-l="59" data-i="2">Kg4</a> <a class="mv" data-l="59" data-i="3">11.h3+</a> 따위다.</p>
+<div class="pgb"><span class="pg" id="p191" data-p="191">191</span></div>
+<h3 data-p="191" id="t114">필즈베리가 파일을 열다</h3>
+<figure data-p="191" id="g23" style="--w:16.00em" class="dg" data-l="23" data-i="0" data-f="5rk1/1pr1qnp1/p2p1p1p/2pPpP1Q/4N1PP/1P2P3/1PP3R1/5RK1"><figcaption><b>도해 23</b> 필즈베리(백) – 쇼월터(흑). 백 차례</figcaption></figure>
+<p data-p="191" id="t115">다가올 일이 미리 그림자를, 그것도 꽤 크게 드리우는 국면이다. 백의 기물은 공격하기 좋게 놓여 있어, 수비하는 폰에 틈만 낼 수 있으면 성공한다. 주오코 피아노이며, 1897년 뉴욕에서 열린 필즈베리와 쇼월터의 매치 대국이다.</p>
+<p data-p="191" id="t116" class="m"><a class="mv" data-l="23" data-i="1">1.Kh1!</a> <a class="mv" data-l="23" data-i="2">c4</a> <a class="mv" data-l="23" data-i="3">2.Rfg1</a> <a class="mv" data-l="23" data-i="4">cxb3</a> <a class="mv" data-l="23" data-i="5">3.cxb3</a> <a class="mv" data-l="23" data-i="6">Rfc8</a> <a class="mv" data-l="23" data-i="7">4.g5!</a> <a class="mv" data-l="23" data-i="8">hxg5</a> <a class="mv" data-l="23" data-i="9">5.hxg5</a> <a class="mv" data-l="23" data-i="10">Nxg5</a> <a class="mv" data-l="23" data-i="11">6.Rxg5!</a> <a class="mv" data-l="23" data-i="12">fxg5</a> <a class="mv" data-l="23" data-i="13">7.Nxg5</a> <a class="mv" data-l="23" data-i="14">g6</a> <a class="mv" data-l="23" data-i="15">8.Qxg6+</a> <a class="mv" data-l="23" data-i="16">Qg7</a> <a class="mv" data-l="23" data-i="17">9.Qe6+</a> <a class="mv" data-l="23" data-i="18">Kh8</a> <a class="mv" data-l="23" data-i="19">10.Rg3!</a> <a class="mv" data-l="23" data-i="20">Rc1+</a> <a class="mv" data-l="23" data-i="21">11.Kg2</a> <a class="mv" data-l="23" data-i="22">R8c2+</a> <a class="mv" data-l="23" data-i="23">12.Kf3</a> <a class="mv" data-l="23" data-i="24">Rf1+</a> <a class="mv" data-l="23" data-i="25">13.Ke4</a> <a class="mv" data-l="23" data-i="26">Rh1</a> <a class="mv" data-l="23" data-i="27">14.Qe8+</a></p>
+<p data-p="191" id="t117">두 수 만에 메이트한다.</p>
+<p data-p="191" id="t118">4.g5!에서 생기는 치명적인 틈은 막기 어려웠다. 그래서 제대로 된 수비에 참여하지 못한 흑의 룩들은 제 나름의 길을 간다. 두 사람은 틀림없이 얼마 전부터 이런 결말이 나올 듯하다고 생각했고, 그 과정에서 어떤 빈틈이나 우연이 생겨 공격을 무력하게 하거나 완전한 실패로 바꾸지 않을까 하는 물음도 함께 품었을 것이다.</p>
+<div class="pgb"><span class="pg" id="p192" data-p="192">192</span></div>
+<h3 data-p="192" id="t119">쓸모없는 비숍</h3>
+<figure data-p="192" id="g24" style="--w:16.00em" class="dg" data-l="24" data-i="0" data-f="4r1k1/pp4pp/4q1b1/6P1/1Pp4P/2P1p1Q1/PB3rP1/2RR2K1"><figcaption><b>도해 24</b> 흑이 이긴다. 백 차례</figcaption></figure>
+<p data-p="192" id="t120">흑이 이긴다.</p>
+<p data-p="192" id="t121" class="m"><a class="mv" data-l="24" data-i="1">1.Ba3?</a> <a class="mv" data-l="24" data-i="2">Rxa2</a> <a class="mv" data-l="24" data-i="3">2.Rd6</a> <a class="mv" data-l="24" data-i="4">Qf7</a> <a class="mv" data-l="24" data-i="5">3.Rf1</a> <a class="mv" data-l="24" data-i="6">Qxf1+!</a> <a class="mv" data-l="24" data-i="7">4.Kxf1</a> <a class="mv" data-l="24" data-i="8">e2+</a> <a class="mv" data-l="24" data-i="9">5.Ke1</a> <a class="mv" data-l="24" data-i="10">Ra1+</a> <a class="mv" data-l="24" data-i="11">6.Bc1</a> <a class="mv" data-l="24" data-i="12">Rxc1+</a></p>
+<p data-p="192" id="t122">다음 수에 메이트한다.<sup class="fr"><a href="#fn192-1" id="fr192-1">[1]</a></sup></p>
+<p data-p="192" id="t123">백에게는 쓸모없는 비숍과 흩어진 폰뿐이다. 반면 흑은 필요하면 비숍이 지원할 수 있는 통과폰과 깊이 들어온 룩의 위협적인 태세로 강하다. 1.Ba3 뒤에는 비숍을 곧 지킬 수 없게 되어 가망이 거의 없었다. <a class="mv" data-l="60" data-i="1">2.Ra1</a> <a class="mv" data-l="60" data-i="2">e2!</a> <a class="mv" data-l="60" data-i="3">3.Re1</a> <a class="mv" data-l="60" data-i="4">Rxa1</a> 따위다. 싸움을 제대로 늘릴 방법은 비굴한 <a class="mv" data-l="61" data-i="1">1.Ba1</a>뿐이었다. 그러나 그때도 <a class="mv" data-l="62" data-i="1">1...Be4</a>가 결정적이었을 것이다.</p>
+<aside class="fns" data-p="192"><p id="fn192-1"><a href="#fr192-1">[1]</a> 역주. 7.Rd1로 한 수 늦출 수 있다. 7...exd1=Q+ 8.Kf2 Qe2#이다.</p></aside>
+<div class="pgb"><span class="pg" id="p193" data-p="193">193</span></div>
+<h3 data-p="193" id="t124">퀸을 꾀어내기</h3>
+<figure data-p="193" id="g25" style="--w:16.00em" class="dg" data-l="25" data-i="0" data-f="4R3/1pp2p1n/1p4qk/4QR1p/1P2P1rP/1BP3P1/P2r4/5K2"><figcaption><b>도해 25</b> 백이 이긴다. 백 차례</figcaption></figure>
+<p data-p="193" id="t125">주오코 피아노에서 나온 훌륭한 콤비네이션이다.</p>
+<p data-p="193" id="t126" class="m"><a class="mv" data-l="25" data-i="1">1.Rg8!</a> <a class="mv" data-l="25" data-i="2">Qxg8</a> <a class="mv" data-l="25" data-i="3">2.Rxh5+</a> <a class="mv" data-l="25" data-i="4">Kg6</a> <a class="mv" data-l="25" data-i="5">3.Qf5+</a> <a class="mv" data-l="25" data-i="6">Kg7</a> <a class="mv" data-l="25" data-i="7">4.Qxg4+</a> <a class="mv" data-l="25" data-i="8">Kh8</a> <a class="mv" data-l="25" data-i="9">5.Qf4</a> <a class="mv" data-l="25" data-i="10">Qd8</a> <a class="mv" data-l="25" data-i="11">6.Bd5</a> <a class="mv" data-l="25" data-i="12">Rb2</a> <a class="mv" data-l="25" data-i="13">7.Qxf7</a></p>
+<p data-p="193" id="t127">백이 이긴다.</p>
+<p data-p="193" id="t128">백은 <a class="mv" data-l="63" data-i="1">1.Rh8</a>로도 이길 수 있었다. 다음 수에 룩을 옮기거나 Rxh7+를 두는 따위의 위협이 있다.</p>
+<div class="pgb"><span class="pg" id="p194" data-p="194">194</span></div>
+<h3 data-p="194" id="t129">룩을 버려 퀸을 얻기</h3>
+<figure data-p="194" id="g26" style="--w:16.00em" class="dg" data-l="26" data-i="0" data-f="2k4r/pbp5/4n3/2p1Ppp1/2Pp1PpP/1P3qP1/PR5K/2B2QR1"><figcaption><b>도해 26</b> 흑이 이긴다. 흑 차례</figcaption></figure>
+<p data-p="194" id="t130">투 나이츠 디펜스에서 흑이 이긴다.</p>
+<p data-p="194" id="t131" class="m"><a class="mv" data-l="26" data-i="1">1...Rxh4+!</a> <a class="mv" data-l="26" data-i="2">2.gxh4</a> <a class="mv" data-l="26" data-i="3">g3+</a> <a class="mv" data-l="26" data-i="4">3.Rxg3</a> <a class="mv" data-l="26" data-i="5">Qxf1</a></p>
+<p data-p="194" id="t132">흑은 기물 하나만큼의 이득을 얻는다.</p>
+<p data-p="194" id="t133">또는 <a class="mv" data-l="64" data-i="1">1...gxh4</a> <a class="mv" data-l="64" data-i="2">2.Qxf3</a> <a class="mv" data-l="64" data-i="3">hxg3+</a> 따위도 있다. 백의 국면은 나쁘고, 지는 길이 여럿이다.</p>
+<p class="src">원문 출처: James Mason, <i>The Art of Chess</i>, 4th ed., rev. (Philadelphia: David McKay, 1913), Book II, 169–194쪽 · <a href="https://archive.org/details/artofchess00maso/page/n188/mode/1up" target="_blank" rel="noopener">원서 스캔 보기</a></p>
+<nav class="chnav" aria-label="장 이동"></nav>
+</section>
+</main>
+<div id="scrim"></div>
+<nav id="toc" aria-label="목차"><header><b>목차</b><button id="tocx" aria-label="닫기">✕</button></header><ol></ol></nav>
+<div id="pop"><div id="card" role="dialog" aria-label="체스판">
+<div id="grip" title="끌어서 크기 조절" aria-hidden="true"></div>
+<div id="ptop"><div id="ptitle" title="제목이나 체스판을 끌어서 이동"><div id="pmove"><span></span><span id="pturn"></span></div><div id="psub"></div></div>
+<button id="zm" title="판 작게" aria-label="판 작게">−</button><button id="zp" title="판 크게" aria-label="판 크게">+</button>
+<button id="up" title="갈라진 수순에서 본선으로">↩ 본선</button><button id="flip" title="판 뒤집기" aria-label="판 뒤집기">⇅</button><button id="x" title="닫기" aria-label="닫기">✕</button></div>
+<div id="board"></div><div id="fxn"></div>
+<div id="ctl"><button id="b0" aria-label="처음">⏮</button><button id="b1">◀ 이전</button><button id="b2">다음 ▶</button><button id="b3" aria-label="끝">⏭</button></div>
+<button id="back">↩ 본문으로<small id="backp"></small></button>
+<div id="list"></div>
+</div></div>
+<script type="application/json" id="bookmeta">{"title": "체스의 기술: 미들게임 편", "np": 194, "key": "acm", "files": [{"f": "art-of-chess-middlegame.html", "k": [0, 1, 2], "p0": 167, "p1": 194}], "me": 0, "xref": {}}</script>
+<script type="application/json" id="lines">{"1":{"f":"1r6/R2bk1pp/1pp5/3pPp2/1P1P4/2N1P3/6PP/6K1 w - - 0 1","n":0,"m":["b4b5","c6b5","c3d5","e7d8","d5f4","b8c8","d4d5","c8c4","d5d6","c4f4","a7a8","d7c8","e5e6","f4c4","d6d7","b5b4","d7c8q","c4c8","e6e7"],"s":["b5","cxb5","Nxd5+","Kd8","Nf4","Rc8","d5","Rc4","d6","Rxf4","Ra8+","Bc8","e6","Rc4","d7","b4","dxc8=Q+","Rxc8","e7+"],"t":"퀸 폰 오프닝: 1.b5!"},"2":{"f":"7k/ppp3rp/3r4/3n1p2/3P1p2/P4P2/1P3B1P/4RR1K w - - 0 1","n":0,"m":["e1e5","d5e3","d4d5","h8g8","f1e1","d6d5","e5e8","g8f7","f2e3","f7e8","e3f4","g7e7","e1c1","c7c5","c1c2","d5d4","f4b8","b7b6","h1g2","f5f4"],"s":["Re5","Ne3","d5","Kg8","Re1","Rxd5","Re8+","Kf7","Bxe3","Kxe8","Bxf4+","Re7","Rc1","c5","Rc2","Rd4","Bb8","b6","Kg2","f4"],"t":"스카치 게임: 2.d5?"},"3":{"f":"4rk2/r3n1p1/1p3n1p/pP2Np2/2P5/1B3P2/6PP/R2R2K1 w - - 0 1","n":0,"m":["c4c5","b6c5","d1d6","e8b8","a1d1","a7a8","b5b6","a5a4","b3a4","f8g8","e5c6","e7c6","a4c6","f6e8","b6b7","a8a7","d6d8"],"s":["c5","bxc5","Rd6","Rb8","Rad1","Raa8","b6","a4","Bxa4","Kg8","Nc6","Nxc6","Bxc6","Ne8","b7","Ra7","Rd8"],"t":"루이 로페즈: 1.c5!"},"4":{"f":"3rr3/2b1n3/p1b3k1/1p1p2Pp/3B4/2P1NBP1/PP3K2/3RR3 w - - 0 1","n":0,"m":["e1h1","g6g5","h1h5","g5g6","d1h1","e7g8","h5h7","e8e7","h1h6","g8h6","h7e7"],"s":["Rh1","Kxg5","Rxh5+","Kg6","Rdh1","Ng8","Rh7","Re7","R1h6+","Nxh6","Rxe7"],"t":"h파일로 쳐들어가기"},"5":{"f":"r5r1/1ppb1k2/1p1p2Np/5n1P/6p1/8/P4PP1/1RB1R1K1 w - - 0 1","n":0,"m":["c1h6","d7c6","b1b4","f5h6","b4f4","f7g7","e1e7","h6f7","e7f7","g7h6","g6e7","g8e8","f4f6","h6g5","f6g6","g5h4","e7f5","h4h5","f7g7"],"s":["Bxh6","Bc6","Rb4","Nxh6","Rf4+","Kg7","Re7+","Nf7","Rexf7+","Kh6","Ne7","Rge8","R4f6+","Kg5","Rg6+","Kh4","Nf5+","Kxh5","Rfg7"],"t":"에번스 갬빗: 1.Bxh6!"},"6":{"f":"r3kb1N/4n1p1/p1p1b2p/1p2P3/4p3/1P6/1PP2PPP/R1B1R1K1 w - - 0 1","n":0,"m":["e1d1","g7g5","d1d6","e6f5","g2g4","f5h7","h2h4","f8g7","h4h5","e7c8","d6c6","g7h8","c6h6","a8a7","c1e3","a7d7","a1a6","e8f8","a6a8","d7c7","h6h7","c7h7","a8c8"],"s":["Rd1","g5","Rd6","Bf5","g4","Bh7","h4","Bg7","h5","Nc8","Rxc6","Bxh8","Rxh6","Ra7","Be3","Rd7","Raxa6","Kf8","Ra8","Rc7","Rxh7","Rxh7","Rxc8+"],"t":"구석의 나이트"},"7":{"f":"1R1N4/3bk1p1/r2p4/2pP1p2/4pP1p/P3P3/6PP/6K1 b - - 0 1","n":1,"m":["c5c4","g1f2","c4c3","f2e2","a6a3","d8c6","d7c6","d5c6","c3c2","e2d2","a3c3","d2c1","c3c6","b8b3","e7f6","b3a3","g7g5","g2g3","h4g3","h2g3","g5f4","g3f4","f6g6","a3a5","c6c5","a5a6","c5c3","a6d6","g6h5","d6d2","h5g4","d2g2","g4f3","g2g5","c3c5","g5h5","f3e3","h5h4","e3f3"],"s":["c4","Kf2","c3","Ke2","Rxa3","Nc6+","Bxc6","dxc6","c2","Kd2","Rc3","Kc1","Rxc6","Rb3","Kf6","Ra3","g5","g3","hxg3","hxg3","gxf4","gxf4","Kg6","Ra5","Rc5","Ra6","Rc3","Rxd6+","Kh5","Rd2","Kg4","Rg2+","Kf3","Rg5","Rc5","Rh5","Kxe3","Rh4","Kf3"],"t":"하르비츠 – 모피, 파리 1858"},"8":{"f":"5rk1/p5pp/1pbNp3/4P3/1r3P2/1P2p1P1/P6P/R2R2K1 b - - 0 1","n":1,"m":["g7g5","a1c1","e3e2","d1e1","c6f3","c1c3","f3g4","c3d3","g5f4","a2a3","f4g3","a3b4","f8f1","e1f1","g3h2","g1g2","e2f1q"],"s":["g5","Rac1","e2","Re1","Bf3","Rc3","Bg4","Rd3","gxf4","a3","fxg3","axb4","Rf1+","Rxf1","gxh2+","Kg2","exf1=Q+"],"t":"프렌치 디펜스: 룩을 미끼로"},"9":{"f":"2kr3r/pp4p1/2q1p3/2ppP2p/3P4/2P1Q3/P1P3PP/1R3RK1 w - - 0 1","n":0,"m":["f1f7","d8d7","b1f1","h8d8","e3g5","c5d4","c3d4","d7f7","f1f7","c6c2","f7f1","c2h7","g5e7","h7h6","h2h3","h5h4","g1h2","h6e3","e7e6","d8d7","f1f3","e3e1","e6f5","c8c7","f5c2","c7d8","c2c5"],"s":["Rf7","Rd7","Rbf1","Rhd8","Qg5","cxd4","cxd4","Rxf7","Rxf7","Qxc2","Rf1","Qh7","Qe7","Qh6","h3","h4","Kh2","Qe3","Qxe6+","Rd7","Rf3","Qe1","Qf5","Kc7","Qc2+","Kd8","Qc5"],"t":"비엔나 게임: 열린 파일"},"10":{"f":"5rk1/pp3p2/4pP2/2bpN2p/4qB1P/P5PK/8/3Q4 b - - 0 1","n":1,"m":["e4f5","h3h2","f8c8","d1c1","c5g1"],"s":["Qf5+","Kh2","Rc8","Qc1","Bg1+"],"t":"프렌치 디펜스: 3...Bg1+!"},"11":{"f":"4r3/k2r4/1p3p2/pRpPpNp1/P1P1PnPp/5R1P/1P6/5K2 w - - 0 1","n":0,"m":["b2b4","a5b4","a4a5","e8b8","f3b3","d7c7","b3b1","c7d7","b1a1","b8b7","a5b6","a7b8","a1a6","d7d8","b5c5","f4h3","c5a5","b8c8","c4c5","b4b3","c5c6","b3b2"],"s":["b4","axb4","a5","Rb8","Rb3","Rc7","Rb1","Rd7","Ra1","Rbb7","axb6+","Kb8","Ra6","Rd8","Rxc5","Nxh3","Rca5","Kc8","c5","b3","c6","b2"],"t":"막힌 국면: 1.b4!"},"12":{"f":"7k/1r1bq2p/4p3/3pPp2/p1pN1P2/P1P1Q2P/1P4R1/6K1 w - - 0 1","n":0,"m":["d4f5","e7f8","f5d6","b7b8","e3a7","b8e8","a7d7"],"s":["Nxf5","Qf8","Nd6","Rb8","Qa7","Re8","Qxd7"],"t":"프렌치 디펜스: 1.Nxf5!"},"13":{"f":"6k1/2p4q/Q1p1r3/3pP1p1/5rp1/5p1P/PPP2P2/3RR1K1 w - - 0 1","n":0,"m":["d1d5","f4f8","d5d4","h7h3","a6f1","h3h5","f1c4","g4g3"],"s":["Rxd5","Rf8","Rd4","Qxh3","Qf1","Qh5","Qc4","g3"],"t":"주오코 피아노: 막을 수 없는 공격"},"14":{"f":"8/p4ppk/7p/8/P1PQbPPb/1P5P/3BK3/4N2q b - - 0 1","n":1,"m":["f7f5","g4f5","h1h2","e2d1","h4e1","d1e1","h2h1","e1e2","h1f3","e2e1","e4d3"],"s":["f5","gxf5","Qh2+","Kd1","Bxe1","Kxe1","Qh1+","Ke2","Qf3+","Ke1","Bd3"],"t":"노이만 – 콜리슈, 파리 1867"},"15":{"f":"5b1k/7p/6p1/1p1b1p2/1PpPpP1B/2P1P2P/3Q3K/q2N4 w - - 0 1","n":0,"m":["d1f2","f8b4","c3b4","c4c3","d2e2","d5c4"],"s":["Nf2","Bxb4","cxb4","c3","Qe2","Bc4"],"t":"비정규 오프닝: 1...Bxb4!"},"16":{"f":"2rq2k1/5ppp/3p4/p1pN4/2QnP3/1P3P2/P5PP/3R3K w - - 0 1","n":0,"m":["d1d4","c5d4","d5e7","d8e7","c4c8","e7f8","c8f8","g8f8","h1g1","f8e7","g1f2","d6d5","e4e5","e7e6","f2e2","e6e5","e2d3"],"s":["Rxd4","cxd4","Ne7+","Qxe7","Qxc8+","Qf8","Qxf8+","Kxf8","Kg1","Ke7","Kf2","d5","e5","Ke6","Ke2","Kxe5","Kd3"],"t":"루이 로페즈: 1.Rxd4!"},"17":{"f":"6k1/1pp3p1/1p1p2r1/4pq2/2P1Nn1Q/P1P2P2/1P5P/6RK b - - 0 1","n":1,"m":["f4h3","g1g3","f5f3","g3g2","f3g2"],"s":["Nh3","Rg3","Qxf3+","Rg2","Qxg2#"],"t":"f4의 나이트"},"18":{"f":"8/p1Q1b3/6nk/5B1p/1p3p2/1P2r1P1/5K2/8 b - - 0 1","n":1,"m":["e3c3","c7b7","f4g3","f2e1","g3g2","b7g2","c3c1","e1d2","e7g5"],"s":["Rc3","Qb7","fxg3+","Ke1","g2","Qxg2","Rc1+","Kd2","Bg5+"],"t":"1...Rc3!"},"19":{"f":"r7/3q1k1p/2p2p2/p1Pp2p1/Pp1P2P1/1P2RN1P/5PK1/4R3 w - - 0 1","n":0,"m":["f3h2","h7h5","g4h5","a8f8","h2g4","d7d8","g4h6","f7g7","h6f5","g7h8","e3e7","f8g8","e7a7"],"s":["Nh2","h5","gxh5","Rf8","Ng4","Qd8","Nh6+","Kg7","Nf5+","Kh8","Re7","Rg8","Ra7"],"t":"프렌치 디펜스: f5로 가는 나이트"},"20":{"f":"5r1k/1pp3pB/1p2b2p/4q3/8/2P4P/PPQ3P1/3R2K1 b - - 0 1","n":1,"m":["e6h3","g2h3","e5g3","g1h1","g3h3","h1g1","h3g4","g1h1","g4h5","h1g2","h5g5","g2h2","f8f4","d1d4","f4f3","c2g2","g5e5","h2g1","e5e1","g1h2","f3f2","h7e4","f2g2","h2g2","g7g5","g2f3","h8g7","d4d7","g7f6","d7h7","h6h5"],"s":["Bxh3","gxh3","Qg3+","Kh1","Qxh3+","Kg1","Qg4+","Kh1","Qh5+","Kg2","Qg5+","Kh2","Rf4","Rd4","Rf3","Qg2","Qe5+","Kg1","Qe1+","Kh2","Rf2","Be4","Rxg2+","Kxg2","g5","Kf3","Kg7","Rd7+","Kf6","Rh7","h5"],"t":"추케르토르트 – 괴링, 라이프치히 1877"},"21":{"f":"4rrk1/pppq1pp1/5P1p/4P3/3p4/2PB1Q2/PP4PP/4bRK1 w - - 0 1","n":0,"m":["d3f5","e8e6","f3g4","g7g6","f5g6","f7g6","g4g6","g8h8","g6h6","h8g8","h6g6","g8h8","f1f5","e6e5","f5e5","f8f7","e5h5","f7h7","f6f7"],"s":["Bf5","Re6","Qg4","g6","Bxg6","fxg6","Qxg6+","Kh8","Qxh6+","Kg8","Qg6+","Kh8","Rf5","Rxe5","Rxe5","Rf7","Rh5+","Rh7","f7"],"t":"1.Bf5!"},"22":{"f":"2kr3r/5ppp/p1PR4/1p6/q7/1n2B1P1/5PBP/4Q1K1 w - - 0 1","n":0,"m":["g2h3","c8c7","e3f4","d8d6","e1e7","c7b6","f4d6","a4a1","h3f1","b6c6","d6e5","a1c1","e7c7","c6d5","c7d6","d5e4","f2f3","e4f5","g3g4","f5g5","h2h4","g5h4","e5g3","h4g5","d6e5","g5g6","e5f5"],"s":["Bh3+","Kc7","Bf4","Rxd6","Qe7+","Kb6","Bxd6","Qa1+","Bf1","Kxc6","Be5","Qc1","Qc7+","Kd5","Qd6+","Ke4","f3+","Kf5","g4+","Kg5","h4+","Kxh4","Bg3+","Kg5","Qe5+","Kg6","Qf5+"],"t":"끌려 나온 킹"},"23":{"f":"5rk1/1pr1qnp1/p2p1p1p/2pPpP1Q/4N1PP/1P2P3/1PP3R1/5RK1 w - - 0 1","n":0,"m":["g1h1","c5c4","f1g1","c4b3","c2b3","f8c8","g4g5","h6g5","h4g5","f7g5","g2g5","f6g5","e4g5","g7g6","h5g6","e7g7","g6e6","g8h8","g1g3","c7c1","h1g2","c8c2","g2f3","c1f1","f3e4","f1h1","e6e8"],"s":["Kh1","c4","Rfg1","cxb3","cxb3","Rfc8","g5","hxg5","hxg5","Nxg5","Rxg5","fxg5","Nxg5","g6","Qxg6+","Qg7","Qe6+","Kh8","Rg3","Rc1+","Kg2","R8c2+","Kf3","Rf1+","Ke4","Rh1","Qe8+"],"t":"필즈베리 – 쇼월터, 뉴욕 1897"},"24":{"f":"4r1k1/pp4pp/4q1b1/6P1/1Pp4P/2P1p1Q1/PB3rP1/2RR2K1 w - - 0 1","n":0,"m":["b2a3","f2a2","d1d6","e6f7","c1f1","f7f1","g1f1","e3e2","f1e1","a2a1","a3c1","a1c1"],"s":["Ba3","Rxa2","Rd6","Qf7","Rf1","Qxf1+","Kxf1","e2+","Ke1","Ra1+","Bc1","Rxc1+"],"t":"1.Ba3?의 결과"},"25":{"f":"4R3/1pp2p1n/1p4qk/4QR1p/1P2P1rP/1BP3P1/P2r4/5K2 w - - 0 1","n":0,"m":["e8g8","g6g8","f5h5","h6g6","e5f5","g6g7","f5g4","g7h8","g4f4","g8d8","b3d5","d2b2","f4f7"],"s":["Rg8","Qxg8","Rxh5+","Kg6","Qf5+","Kg7","Qxg4+","Kh8","Qf4","Qd8","Bd5","Rb2","Qxf7"],"t":"주오코 피아노: 1.Rg8!"},"26":{"f":"2k4r/pbp5/4n3/2p1Ppp1/2Pp1PpP/1P3qP1/PR5K/2B2QR1 b - - 0 1","n":1,"m":["h8h4","g3h4","g4g3","g1g3","f3f1"],"s":["Rxh4+","gxh4","g3+","Rxg3","Qxf1"],"t":"투 나이츠 디펜스: 1...Rxh4+!"},"27":{"f":"1r6/R2bk1pp/1pp5/3pPp2/1P1P4/2N1P3/6PP/6K1 w - - 0 1","n":0,"m":["c3a4"],"s":["Na4"],"t":"퀸 폰 오프닝: 1.b5!","u":[1,0]},"28":{"f":"7k/ppp3rp/3r4/3PRp2/5p2/P3nP2/1P3B1P/5R1K b - - 0 2","n":3,"m":["e3f1"],"s":["Nxf1"],"t":"스카치 게임: 2.d5?","u":[2,3]},"29":{"f":"7k/ppp3rp/3r4/3PRp2/5p2/P3nP2/1P3B1P/5R1K b - - 0 2","n":3,"m":["d6d5"],"s":["Rxd5"],"t":"스카치 게임: 2.d5?","u":[2,3]},"30":{"f":"7k/ppp3rp/3r4/4Rp2/3P1p2/P3nP2/1P3B1P/5R1K w - - 2 2","n":2,"m":["f2e3","f4e3","e5e3"],"s":["Bxe3","fxe3","Rxe3"],"t":"스카치 게임: 2.d5?","u":[2,2]},"31":{"f":"6k1/ppp3rp/8/3rRp2/5p2/P3nP2/1P3B1P/4R2K w - - 0 4","n":6,"m":["e1e3"],"s":["R1xe3"],"t":"스카치 게임: 2.d5?","u":[2,6]},"32":{"f":"6k1/ppp3rp/8/3rRp2/5p2/P3RP2/1P3B1P/7K b - - 0 4","n":7,"m":["f4e3","e5d5","e3f2"],"s":["fxe3","Rxd5","exf2"],"t":"스카치 게임: 2.d5?","u":[31,1]},"33":{"f":"rr3k2/4n1p1/1P1R1n1p/2p1Np2/p7/1B3P2/6PP/3R2K1 w - - 0 5","n":8,"m":["b3c4"],"s":["Bc4"],"t":"루이 로페즈: 1.c5!","u":[3,8]},"34":{"f":"r5r1/1pp2k2/1pbp2NB/5n1P/1R4p1/8/P4PP1/4R1K1 b - - 2 2","n":3,"m":["a8a4"],"s":["Ra4"],"t":"에번스 갬빗: 1.Bxh6!","u":[5,3]},"35":{"f":"r3r3/1pp1NR2/1pbp1R1k/7P/6p1/8/P4PP1/6K1 b - - 4 7","n":13,"m":["h6h5"],"s":["Kxh5"],"t":"에번스 갬빗: 1.Bxh6!","u":[5,13]},"36":{"f":"5rk1/p6p/1p1Np3/4P3/1r4b1/PP1R2p1/4p2P/4R1K1 w - - 0 7","n":12,"m":["d3g3","b4d4","e1e2"],"s":["Rxg3","Rd4","Rxe2"],"t":"프렌치 디펜스: 룩을 미끼로","u":[8,11]},"37":{"f":"5rk1/p6p/1p1Np3/4P3/1r4b1/PP1R2p1/4p2P/4R1K1 w - - 0 7","n":12,"m":["h2g3","f8f1","e1f1","e2f1q","g1f1","g4h3","f1f2","b4g4","d6e8"],"s":["hxg3","Rf1+","Rxf1","exf1=Q+","Kxf1","Bh3+","Kf2","Rg4","Ne8"],"t":"프렌치 디펜스: 룩을 미끼로","u":[8,11]},"38":{"f":"2r3k1/pp3p2/4pP2/2bpNq1p/5B1P/P5P1/7K/2Q5 b - - 4 3","n":5,"m":["c5g1","c1g1"],"s":["Bg1+","Qxg1"],"t":"프렌치 디펜스: 3...Bg1+!","u":[10,4]},"39":{"f":"2r3k1/pp3p2/4pP2/3pNq1p/5B1P/P5P1/7K/6Q1 b - - 0 4","n":7,"m":["c8c2"],"s":["Rc2+"],"t":"프렌치 디펜스: 3...Bg1+!","u":[38,2]},"40":{"f":"1r6/k1r5/1p3p2/PRpPpNp1/1pP1PnPp/7P/8/1R3K2 b - - 4 4","n":7,"m":["b6a5"],"s":["bxa5"],"t":"막힌 국면: 1.b4!","u":[11,7]},"41":{"f":"7k/1r1bq2p/4p3/3pPN2/p1p2P2/P1P1Q2P/1P4R1/6K1 b - - 0 1","n":1,"m":["e6f5","e5e6"],"s":["exf5","e6"],"t":"프렌치 디펜스: 1.Nxf5!","u":[12,1]},"42":{"f":"1r3q1k/Q2b3p/3Np3/3pP3/p1p2P2/P1P4P/1P4R1/6K1 b - - 4 3","n":5,"m":["b8d8"],"s":["Rd8"],"t":"프렌치 디펜스: 1.Nxf5!","u":[12,5]},"43":{"f":"3r1q1k/Q2b3p/3Np3/3pP3/p1p2P2/P1P4P/1P4R1/6K1 w - - 5 4","n":6,"m":["a7c7"],"s":["Qc7"],"t":"프렌치 디펜스: 1.Nxf5!","u":[42,1]},"44":{"f":"6k1/2p4q/Q1p1r3/3RP1p1/5rp1/5p1P/PPP2P2/4R1K1 b - - 0 1","n":1,"m":["c6d5"],"s":["cxd5"],"t":"주오코 피아노: 막을 수 없는 공격","u":[13,1]},"45":{"f":"5rk1/2p5/2p1r3/4P1pq/2QR2p1/5p2/PPP2P2/4R1K1 b - - 3 4","n":7,"m":["g4g3","c4e6","g8h8"],"s":["g3","Qxe6+","Kh8"],"t":"주오코 피아노: 막을 수 없는 공격","u":[13,7]},"46":{"f":"8/p5pk/7p/5p2/P1PQbPPb/1P5P/3BK3/4N2q w - - 0 2","n":2,"m":["d4e3"],"s":["Qe3"],"t":"노이만 – 콜리슈, 파리 1867","u":[14,1]},"47":{"f":"7k/7p/6p1/1p1b1p2/1P1PpP1B/2p1P2P/4QN1K/q7 b - - 1 3","n":5,"m":["d5c4","e2c2"],"s":["Bc4","Qc2"],"t":"비정규 오프닝: 1...Bxb4!","u":[15,5]},"48":{"f":"7k/7p/6p1/1p3p2/1PbPpP1B/2p1P2P/2Q2N1K/q7 b - - 3 4","n":7,"m":["a1b2"],"s":["Qb2"],"t":"비정규 오프닝: 1...Bxb4!","u":[47,2]},"49":{"f":"2rq2k1/5ppp/3p4/p2N4/2QpP3/1P3P2/P5PP/7K w - - 0 2","n":2,"m":["c4c8"],"s":["Qxc8"],"t":"루이 로페즈: 1.Rxd4!","u":[16,2]},"50":{"f":"6k1/1pp3p1/1p1p2r1/4pq2/2P1N2Q/P1P2P1n/1P5P/6RK w - - 1 2","n":2,"m":["g1g6"],"s":["Rxg6"],"t":"f4의 나이트","u":[17,1]},"51":{"f":"6k1/1pp3p1/1p1p2r1/4pq2/2P1N2Q/P1P2P1n/1P5P/6RK w - - 1 2","n":2,"m":["g1f1"],"s":["Rf1"],"t":"f4의 나이트","u":[17,1]},"52":{"f":"6k1/1pp3p1/1p1p2r1/4pq2/2P1N2Q/P1P2P1n/1P5P/6RK w - - 1 2","n":2,"m":["h4d8"],"s":["Qd8+"],"t":"f4의 나이트","u":[17,1]},"53":{"f":"3Q2k1/1pp3p1/1p1p2r1/4pq2/2P1N3/P1P2P1n/1P5P/6RK b - - 2 2","n":3,"m":["g8h7","d8h4","g6h6","h4g4"],"s":["Kh7","Qh4+","Rh6","Qg4"],"t":"f4의 나이트","u":[52,1]},"54":{"f":"6k1/1pp3p1/1p1p2r1/4pq2/2P1N2Q/P1P2P1n/1P5P/6RK w - - 1 2","n":2,"m":["h4d8","g8f7"],"s":["Qd8+","Kf7"],"t":"f4의 나이트","u":[17,1]},"55":{"f":"4rrk1/pppq1pp1/5P1p/4PB2/3p4/2P2Q2/PP4PP/4bRK1 b - - 1 1","n":1,"m":["d7c6"],"s":["Qc6"],"t":"1.Bf5!","u":[21,1]},"56":{"f":"4rrk1/ppp2pp1/2q2P1p/4PB2/3p4/2P2Q2/PP4PP/4bRK1 w - - 2 2","n":2,"m":["f3g4","g7g6","f5g6","g8h8","g6e4","f8g8","g4f5"],"s":["Qg4","g6","Bxg6","Kh8","Be4","Rg8","Qf5"],"t":"1.Bf5!","u":[55,1]},"57":{"f":"4rrk1/pppq1pp1/5P1p/4PB2/3p4/2P2Q2/PP4PP/4bRK1 b - - 1 1","n":1,"m":["d7c6","f3g4","g7g5","g4h5"],"s":["Qc6","Qg4","g5","Qh5"],"t":"1.Bf5!","u":[21,1]},"58":{"f":"7r/5ppp/p2Q4/1p2B3/4k3/1n3PP1/7P/2q2BK1 b - - 0 9","n":17,"m":["e4f3"],"s":["Kxf3"],"t":"끌려 나온 킹","u":[22,17]},"59":{"f":"7r/5ppp/p2Q4/1p2B3/8/1n3kP1/7P/2q2BK1 w - - 0 10","n":18,"m":["d6d5","f3g4","h2h3"],"s":["Qd5+","Kg4","h3+"],"t":"끌려 나온 킹","u":[58,1]},"60":{"f":"4r1k1/pp4pp/4q1b1/6P1/1Pp4P/B1P1p1Q1/r5P1/2RR2K1 w - - 0 2","n":2,"m":["c1a1","e3e2","d1e1","a2a1"],"s":["Ra1","e2","Re1","Rxa1"],"t":"1.Ba3?의 결과","u":[24,2]},"61":{"f":"4r1k1/pp4pp/4q1b1/6P1/1Pp4P/2P1p1Q1/PB3rP1/2RR2K1 w - - 0 1","n":0,"m":["b2a1"],"s":["Ba1"],"t":"1.Ba3?의 결과","u":[24,0]},"62":{"f":"4r1k1/pp4pp/4q1b1/6P1/1Pp4P/2P1p1Q1/P4rP1/B1RR2K1 b - - 1 1","n":1,"m":["g6e4"],"s":["Be4"],"t":"1.Ba3?의 결과","u":[61,1]},"63":{"f":"4R3/1pp2p1n/1p4qk/4QR1p/1P2P1rP/1BP3P1/P2r4/5K2 w - - 0 1","n":0,"m":["e8h8"],"s":["Rh8"],"t":"주오코 피아노: 1.Rg8!","u":[25,0]},"64":{"f":"2k4r/pbp5/4n3/2p1Ppp1/2Pp1PpP/1P3qP1/PR5K/2B2QR1 b - - 0 1","n":1,"m":["g5h4","f1f3","h4g3"],"s":["gxh4","Qxf3","hxg3+"],"t":"투 나이츠 디펜스: 1...Rxh4+!","u":[26,0]}}</script>
+<script type="application/json" id="outline">[{"t": "표지", "p": 167, "l": 0, "h": "ch0", "f": 0}, {"t": "미들게임", "p": 167, "l": 0, "h": "t1", "f": 0}, {"t": "콤비네이션 1", "p": 169, "l": 0, "h": "t5", "f": 0}, {"t": "먼저 폰을 깨뜨리기", "p": 169, "l": 1, "h": "t6", "f": 0}, {"t": "함정이 되돌아오다", "p": 170, "l": 1, "h": "t11", "f": 0}, {"t": "갇힌 킹을 이용하기", "p": 171, "l": 1, "h": "t16", "f": 0}, {"t": "h파일의 두 룩", "p": 172, "l": 1, "h": "t21", "f": 0}, {"t": "에번스 갬빗의 킹 사냥", "p": 173, "l": 1, "h": "t26", "f": 0}, {"t": "갇힌 나이트", "p": 174, "l": 1, "h": "t31", "f": 0}, {"t": "모피의 끝내기 돌파", "p": 175, "l": 1, "h": "t36", "f": 0}, {"t": "룩을 잡지 않았어야 했다", "p": 176, "l": 1, "h": "t41", "f": 0}, {"t": "열린 파일", "p": 177, "l": 1, "h": "t46", "f": 0}, {"t": "뜻밖의 비숍 체크", "p": 178, "l": 1, "h": "t51", "f": 0}, {"t": "막힌 국면을 뚫기", "p": 179, "l": 1, "h": "t56", "f": 0}, {"t": "대각선의 위험", "p": 180, "l": 1, "h": "t61", "f": 0}, {"t": "잡지 않는 룩", "p": 181, "l": 1, "h": "t65", "f": 0}, {"t": "콜리슈의 조용한 수", "p": 182, "l": 1, "h": "t70", "f": 0}, {"t": "비숍을 버려 폰을 달리게 하기", "p": 183, "l": 1, "h": "t75", "f": 0}, {"t": "기물을 얻으면 지는 국면", "p": 184, "l": 1, "h": "t80", "f": 0}, {"t": "잘 자리 잡은 나이트", "p": 185, "l": 1, "h": "t85", "f": 0}, {"t": "조용한 룩의 수", "p": 186, "l": 1, "h": "t89", "f": 0}, {"t": "룩 둘과 나이트 대 퀸과 룩", "p": 187, "l": 1, "h": "t94", "f": 0}, {"t": "추케르토르트를 무너뜨린 공격", "p": 188, "l": 1, "h": "t99", "f": 0}, {"t": "킹 앞의 폰을 부수기", "p": 189, "l": 1, "h": "t104", "f": 0}, {"t": "퀸사이드 캐슬링의 대가", "p": 190, "l": 1, "h": "t109", "f": 0}, {"t": "필즈베리가 파일을 열다", "p": 191, "l": 1, "h": "t114", "f": 0}, {"t": "쓸모없는 비숍", "p": 192, "l": 1, "h": "t119", "f": 0}, {"t": "퀸을 꾀어내기", "p": 193, "l": 1, "h": "t124", "f": 0}, {"t": "룩을 버려 퀸을 얻기", "p": 194, "l": 1, "h": "t129", "f": 0}]</script>
+<script type="application/json" id="chapters">[{"t": "표지", "p": 167}, {"t": "미들게임", "p": 167}, {"t": "콤비네이션 1", "p": 169}]</script>
+<script>
+(()=>{
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const LINES=JSON.parse(document.getElementById('lines').textContent);
+const OUTLINE=JSON.parse(document.getElementById('outline').textContent);
+const CHAPTERS=JSON.parse(document.getElementById('chapters').textContent);
+const META=JSON.parse(document.getElementById('bookmeta').textContent);
+const NP=META.np,root=document.documentElement,PK=META.key+'-page';
+const FILES=META.files||[{f:'',k:CHAPTERS0(),p0:1,p1:META.np}],ME=META.me||0,NCH=JSON.parse(document.getElementById('chapters').textContent).length;
+function CHAPTERS0(){return JSON.parse(document.getElementById('chapters').textContent).map((c,k)=>k)}
+function fileOfCh(k){return FILES.find(F=>F.k.includes(k))}
+function fileOfPage(n){let t=FILES[0];for(const F of FILES)if(F.p0<=n)t=F;return t}
+function away(F,hash){if(!F||F===FILES[ME])return false;location.href=F.f+(hash?'#'+hash:'');return true}
+let cur=null,flip=false,srcEl=null;
+const store={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
+
+// ---------- reading prefs ----------
+const mobile=matchMedia('(max-width:767px), (max-width:959px) and (pointer:coarse)');
+const fontKey=()=>mobile.matches?'wb-fs-mobile':'wb-fs-desktop';
+const minFont=()=>mobile.matches?8:14;
+function readingSize(){
+ const saved=Number(store.get(fontKey())||store.get('wb-fs'));
+ return Math.max(minFont(),Math.min(26,saved||(mobile.matches?12:18)));
+}
+let fs=readingSize(),wide=store.get('wb-wide')=='1',textPref=store.get('wb-text')=='1';
+function applyPrefs(){root.style.setProperty('--fs',fs+'px');document.body.classList.toggle('wide',wide);$('#fsv').textContent=fs;
+ $('#fsm').disabled=fs<=minFont();$('#fsp').disabled=fs>=26;
+ document.querySelectorAll('#segw button').forEach(b=>b.setAttribute('aria-pressed',(b.dataset.v=='w')==wide));
+ $('#txt').checked=textPref}
+
+// ---------- chess ----------
+function parseFen(f){const b={};const r=f.split(' ')[0].split('/');for(let y=0;y<8;y++){let x=0;for(const c of r[y]){if(/\d/.test(c))x+=+c;else{b['abcdefgh'[x]+(8-y)]=c;x++}}}return b}
+function apply(b,u){if(u=='0000')return b;b={...b};const f=u.slice(0,2),t=u.slice(2,4),p=b[f];delete b[f];
+ if(p&&/[pP]/.test(p)&&f[0]!=t[0]&&!b[t]){delete b[t[0]+f[1]]}
+ if(p&&/[kK]/.test(p)&&Math.abs(f.charCodeAt(0)-t.charCodeAt(0))==2){const r=t[1];if(t[0]=='g'){b['f'+r]=b['h'+r];delete b['h'+r]}else{b['d'+r]=b['a'+r];delete b['a'+r]}}
+ b[t]=u.length>4?(p==p.toUpperCase()?u[4].toUpperCase():u[4]):p;return b}
+const SYM={K:'pK',Q:'pQ',R:'pR',B:'pB',N:'pN',P:'pP',k:'pk',q:'pq',r:'pr',b:'pb',n:'pn',p:'pp'};
+function svg(b,last,fl,coords,lab,draw){let s='<svg viewBox="0 0 360 360" xmlns="http://www.w3.org/2000/svg" role="img">';
+ for(let y=0;y<8;y++)for(let x=0;x<8;x++){const fx=fl?7-x:x,fy=fl?7-y:y,sq='abcdefgh'[fx]+(8-fy);const dark=(x+y)%2==1;
+  const hl=last&&(last.slice(0,2)==sq||last.slice(2,4)==sq);
+  s+=`<rect x="${x*45}" y="${y*45}" width="45" height="45" fill="${hl?(dark?'var(--hlD)':'var(--hlL)'):(dark?'var(--dk)':'var(--lt)')}"/>`;
+  if(b[sq])s+=`<use href="#${SYM[b[sq]]}" x="${x*45}" y="${y*45}" width="45" height="45"/>`;
+  if(lab&&lab[sq])s+=`<text x="${x*45+22.5}" y="${y*45+31}" text-anchor="middle" font-size="24" font-weight="700" fill="#191d1c" font-family="sans-serif">${esc(lab[sq])}</text>`;
+  if(coords){if(x==0)s+=`<text x="2.5" y="${y*45+11}" font-size="9.5" fill="${dark?'var(--lt)':'#4d6b65'}" font-family="sans-serif">${8-fy}</text>`;
+   if(y==7)s+=`<text x="${x*45+37.5}" y="356.5" font-size="9.5" fill="${dark?'var(--lt)':'#4d6b65'}" font-family="sans-serif">${'abcdefgh'[fx]}</text>`}}
+// marks drawn on otherwise empty teaching diagrams (도해 1 경계선, 도해 2 중앙): line / box / dot
+ if(draw&&draw.includes('line'))s+='<line x1="0" y1="180" x2="360" y2="180" stroke="#191d1c" stroke-width="4"/>';
+ if(draw&&draw.includes('box'))s+='<rect x="135" y="135" width="90" height="90" fill="none" stroke="#191d1c" stroke-width="4"/>';
+ if(draw&&draw.includes('dot'))s+='<circle cx="180" cy="180" r="7" fill="#191d1c"/>';
+ if(draw)s+=marks(draw,fl);
+ return s+'</svg>'}
+// general marks, square to square: l-a1-h8 line, a-d4-h8 arrow, r-c3-f6 outline, h-c3-f6 hatching, o-d4-2 circle (radius in squares)
+function marks(draw,fl){const P=q=>{const x='abcdefgh'.indexOf(q[0]),y=8-q[1];return[(fl?7-x:x)*45+22.5,(fl?7-y:y)*45+22.5]};let s='';
+ for(const d of draw){const [k,a,b]=d.split('-');if(!b)continue;const [x,y]=P(a);
+  if(k=='o'){s+=`<circle cx="${x}" cy="${y}" r="${b*45}" fill="none" stroke="#191d1c" stroke-width="2.5"/>`;continue}
+  const [u,v]=P(b);
+  if(k=='l'||k=='a')s+=`<line x1="${x}" y1="${y}" x2="${u}" y2="${v}" stroke="#191d1c" stroke-width="2.5"/>`;
+  if(k=='a'){const w=Math.atan2(v-y,u-x);s+=`<path d="M${[0,.42,-.42].map(e=>e?`${(u-13*Math.cos(w+e)).toFixed(1)} ${(v-13*Math.sin(w+e)).toFixed(1)}`:`${u} ${v}`).join('L')}Z" fill="#191d1c"/>`}
+  if(k=='r'||k=='h'){const X=Math.min(x,u)-22.5,Y=Math.min(y,v)-22.5,W=Math.abs(x-u)+45,H=Math.abs(y-v)+45;
+   if(k=='h'){let p='';for(let i=9;i<W;i+=9)p+=`M${X+i} ${Y}v${H}`;for(let i=9;i<H;i+=9)p+=`M${X} ${Y+i}h${W}`;s+=`<path d="${p}" stroke="#191d1c" stroke-width=".8" opacity=".55" fill="none"/>`}
+   else s+=`<rect x="${X}" y="${Y}" width="${W}" height="${H}" fill="none" stroke="#191d1c" stroke-width="2.5"/>`}}
+ return s}
+// Same position as a text grid: uppercase = white, lowercase = black.
+function tboard(b,last,fl,coords,lab,draw){let s='<div class="tb" role="img" aria-label="텍스트 체스판">';
+ for(let y=0;y<8;y++)for(let x=0;x<8;x++){const fx=fl?7-x:x,fy=fl?7-y:y,sq='abcdefgh'[fx]+(8-fy);
+  const hl=last&&(last.slice(0,2)==sq||last.slice(2,4)==sq);const p=b[sq],l=lab&&lab[sq];
+  const cls=[hl?'h':'',p&&p==p.toLowerCase()?'b':'',l&&!p?'lab':'',draw&&draw.includes('line')&&fy==3?'ln':'',draw&&draw.includes('dot')&&sq=='d4'?'dt':''].filter(Boolean).join(' ');
+  // one outline around d4-e5: inset edges on the outer sides of the four squares
+  let st='';if(draw&&draw.includes('box')&&'de'.includes(sq[0])&&'45'.includes(sq[1])){const e=[];if(sq[1]=='5')e.push('inset 0 3px 0 #f3e3a0');if(sq[1]=='4')e.push('inset 0 -3px 0 #f3e3a0');if(sq[0]=='d')e.push('inset 3px 0 0 #f3e3a0');if(sq[0]=='e')e.push('inset -3px 0 0 #f3e3a0');st=` style="box-shadow:${e.join(',')}"`}
+  let c=l&&!p?esc(l):(p||'');
+  if(coords){if(x==0)c+=`<i class="r">${8-fy}</i>`;if(y==7)c+=`<i class="f">${'abcdefgh'[fx]}</i>`}
+  s+=`<span${cls?` class="${cls}"`:''}${st}>${c}</span>`}
+ return s+'</div>'}
+const boardHtml=(...a)=>textPref?tboard(...a):svg(...a);
+function pos(L,i){if(!L.p)L.p=[parseFen(L.f)];while(L.p.length<=i)L.p.push(apply(L.p[L.p.length-1],L.m[L.p.length-1]));return L.p[i]}
+function numFor(L,k){const ply=L.n+k,mn=Math.floor(ply/2)+1;return ply%2?mn+'...':mn+'.'}
+
+// ---------- page of any element: the last page marker before it ----------
+const markers=[...document.querySelectorAll('.pg')];
+function pageOf(el){if(!el)return null;let lo=0,hi=markers.length-1,ans=null;
+ while(lo<=hi){const mid=(lo+hi)>>1,m=markers[mid];
+  if(m===el||m.compareDocumentPosition(el)&Node.DOCUMENT_POSITION_FOLLOWING){ans=+m.dataset.p;lo=mid+1}else hi=mid-1}
+ return ans}
+
+// ---------- board popup ----------
+const HB=52;
+let cw=+store.get('wb-cw')||0;
+function defaultCw(){return Math.round(Math.max(220,Math.min(320,innerHeight*.34)))}
+function fitCw(){// keep the whole card on screen: board + ~230px of header, buttons and move list
+ const maxW=Math.min(innerWidth,Math.max(220,innerHeight-HB-230+24));
+ const w=Math.max(200,Math.min(cw||defaultCw(),maxW,640));
+ root.style.setProperty('--cw',w+'px');document.body.classList.toggle('small-card',w<250);return w}
+function showBoard(li,i,el){const L=LINES[li];if(!L)return;i=Math.max(0,Math.min(i,L.m.length));cur={li,i};if(el)srcEl=el;
+ fitCw();
+ $('#board').innerHTML=boardHtml(pos(L,i),i?L.m[i-1]:null,flip,true);
+ $('#pmove').firstChild.textContent=i?numFor(L,i-1)+L.s[i-1]:'시작 국면';
+ const t=$('#pturn');const w=(L.n+i)%2==0;t.textContent=w?'백 차례':'흑 차례';t.className=w?'':'b';
+ $('#psub').textContent=L.t||'';
+ $('#b0').disabled=$('#b1').disabled=i==0;$('#b2').disabled=$('#b3').disabled=i==L.m.length;
+ $('#up').classList.toggle('show',L.u!=null);
+ let h='<span class="lab">수순</span>';for(let k=0;k<L.m.length;k++){const ply=L.n+k;if(ply%2==0||k==0)h+=` <i>${numFor(L,k)}</i>`;const ins=L.x&&L.x.includes(k);
+  h+=`<b data-k="${k+1}" class="${k+1==i?'on':''}${ins?' ins':''}"${ins?' title="본문에 적히지 않았지만 앞뒤 수순에 맞는 수가 이것뿐이라 넣었어요"':(L.m[k]=='0000'?' title="본문이 이 수를 건너뛰고 다음 수로 넘어가요"':'')}>${esc(L.s[k])}</b> `}
+ $('#list').innerHTML=L.m.length?h:'<span class="note">이 국면에서 이어지는 수가 본문에 없어요.</span>';
+ const on=$('#list b.on');if(on)on.scrollIntoView({block:'nearest'});
+ document.querySelectorAll('.mv.on').forEach(e=>e.classList.remove('on'));
+ const m=document.querySelector(`.mv[data-l="${li}"][data-i="${i}"]`)||null;if(m)m.classList.add('on');
+ const anchor=m||srcEl;const pg=pageOf(anchor);
+ $('#back').disabled=!anchor;$('#backp').textContent=pg?`본문 ${pg}쪽`:'';
+ const fx=$('#fxn');if(m&&m.dataset.fx){fx.textContent=`본문의 ${m.textContent}는 이 국면에서 둘 수 없어서 ${m.dataset.fx}로 읽었어요.`;fx.classList.add('show')}else fx.classList.remove('show');
+ $('#pop').classList.add('open')}
+function closePop(){$('#pop').classList.remove('open');document.querySelectorAll('.mv.on').forEach(e=>e.classList.remove('on'))}
+function resizeCard(w){cw=Math.round(w);store.set('wb-cw',cw);if(cur)showBoard(cur.li,cur.i);else fitCw()}
+$('#list').addEventListener('click',e=>{const k=e.target.dataset.k;if(k)showBoard(cur.li,+k)});
+$('#b0').onclick=()=>showBoard(cur.li,0);$('#b1').onclick=()=>showBoard(cur.li,cur.i-1);$('#b2').onclick=()=>showBoard(cur.li,cur.i+1);$('#b3').onclick=()=>showBoard(cur.li,1e9);
+$('#back').onclick=()=>{const m=document.querySelector('.mv.on')||srcEl;if(m)reveal(m)};
+$('#up').onclick=()=>{const L=LINES[cur.li];if(L.u!=null)showBoard(L.u[0],L.u[1])};
+$('#flip').onclick=()=>{flip=!flip;showBoard(cur.li,cur.i)};
+$('#zm').onclick=()=>resizeCard(fitCw()-40);$('#zp').onclick=()=>resizeCard(fitCw()+40);
+$('#x').onclick=closePop;
+// The board and title move the popup. Only the corner grip changes its size.
+(()=>{
+ const pop=$('#pop'),card=$('#card'),grip=$('#grip');
+ let drag=null;
+ function position(x,y){
+  pop.style.setProperty('--px',x+'px');
+  pop.style.setProperty('--py',y+'px');
+  pop.classList.add('floating');
+ }
+ card.addEventListener('pointerdown',e=>{
+  if(drag||!e.isPrimary||e.button!==0||!e.target.closest('#grip,#ptitle,#board'))return;
+  e.preventDefault();
+  const rect=card.getBoundingClientRect();
+  drag={id:e.pointerId,x:e.clientX,y:e.clientY,rect,resize:e.target===grip};
+  card.setPointerCapture(e.pointerId);
+  if(!drag.resize)card.classList.add('dragging');
+ });
+ card.addEventListener('pointermove',e=>{
+  if(drag?.id!==e.pointerId)return;
+  const dx=e.clientX-drag.x,dy=e.clientY-drag.y,r=drag.rect;
+  if(!drag.resize){
+   position(r.left+dx,r.top+dy);
+   return;
+  }
+  // A centered popup grows on both sides. A floating one keeps its opposite corner.
+  const floating=pop.classList.contains('floating');
+  const horizontal=-dx*(floating||innerWidth>=960?1:2);
+  cw=Math.round(r.width+(Math.abs(horizontal)>Math.abs(dy)?horizontal:-dy));
+  cw=fitCw();
+  if(floating)position(r.right-card.offsetWidth,r.bottom-card.offsetHeight);
+ });
+ card.addEventListener('lostpointercapture',e=>{
+  if(drag?.id!==e.pointerId)return;
+  const resize=drag.resize;
+  drag=null;
+  card.classList.remove('dragging');
+  if(resize)resizeCard(cw);
+ });
+})();
+
+// ---------- chapters ----------
+const chs={};document.querySelectorAll('.ch').forEach(c=>chs[+c.dataset.k]=c);
+let ci=-1,page=1;
+function drawFig(f){const lab={};(f.dataset.x||'').split(',').forEach(p=>{const [q,v]=p.split(':');if(v)lab[q]=v});
+ let bd=f.querySelector(':scope>.bd');if(!bd){bd=document.createElement('div');f.prepend(bd)}
+ bd.className='bd';bd.innerHTML=boardHtml(parseFen(f.dataset.f),null,false,true,lab,(f.dataset.draw||'').split(','));f.dataset.mode=textPref?'t':'s'}
+function drawFigs(ch){const mode=textPref?'t':'s';ch.querySelectorAll('figure.dg').forEach(f=>{if(f.dataset.mode!=mode)drawFig(f)})}
+document.querySelectorAll('figure.dg').forEach(f=>{const ph=document.createElement('div');ph.className='bd ph';f.prepend(ph)});
+function chNav(k){const nav=chs[k].querySelector('.chnav');if(nav.dataset.done)return;nav.dataset.done=1;
+ const b=(j,cls,lab)=>j<0||j>=NCH?'':`<button class="${cls}" data-go="${j}"><small>${lab}</small><b>${esc(CHAPTERS[j].t)}</b></button>`;
+ nav.innerHTML=b(k-1,'pv','◀ 이전 장')+b(k+1,'nx','다음 장 ▶')}
+function showCh(k,top){k=Math.max(0,Math.min(NCH-1,k));if(!chs[k]){away(fileOfCh(k),'ch'+k);return}if(k!=ci){
+ Object.entries(chs).forEach(([j,c])=>c.classList.toggle('on',+j==k));ci=k;drawFigs(chs[k]);chNav(k);
+ $('#chtitle').textContent=CHAPTERS[k].t;document.title=CHAPTERS[k].t+' — '+META.title;
+ $('#prev').disabled=k==0;$('#next').disabled=k==NCH-1}
+ if(top){scrollTo(0,0);setPage(CHAPTERS[k].p)}}
+function setPage(p){if(!p||p==page)return;page=p;$('#pgn').textContent=p;store.set(PK,p);history.replaceState(null,'','#p'+p)}
+function trackPage(){const ch=chs[ci];if(!ch)return;let p=+ch.dataset.p0;
+ for(const m of ch.querySelectorAll('.pg')){if(m.getBoundingClientRect().top<HB+80)p=+m.dataset.p;else break}
+ if(innerHeight+scrollY>=document.documentElement.scrollHeight-4){const all=ch.querySelectorAll('.pg');if(all.length)p=+all[all.length-1].dataset.p}
+ setPage(p)}
+let sq=false;addEventListener('scroll',()=>{if(sq)return;sq=true;requestAnimationFrame(()=>{sq=false;trackPage()})},{passive:true});
+function flash(el){el.classList.remove('flash');void el.offsetWidth;el.classList.add('flash')}
+function go(id,center){let el=document.getElementById(id);
+ if(!el){const mp=/^p(\d+)$/.exec(id),mc=/^ch(\d+)$/.exec(id);
+  if(mp){const n=+mp[1],F=fileOfPage(n);if(away(F,id))return true;let t=null;for(const m of markers){if(+m.dataset.p<=n)t=m}el=t}
+  else if(mc){if(away(fileOfCh(+mc[1]),id))return true}
+  else{const x=(META.xref||{})[id];if(x!=null&&away(FILES[x],id))return true;const o=OUTLINE.find(o=>o.h==id);if(o&&o.f!=null&&away(FILES[o.f],id))return true}}
+ if(!el)return false;if(/^ch\d+$/.test(id)&&el.classList.contains('ch')){showCh(+id.slice(2),true);return true}
+ const ch=el.closest('.ch');if(!ch)return false;
+ showCh(+ch.dataset.k,false);
+ if(/^p\d+$/.test(id)&&el.classList.contains('pg')){(el.closest('.pgb')||el).scrollIntoView({block:'start'});setPage(+id.slice(1))}
+ else{el.scrollIntoView({block:center?'center':'start'});flash(el);trackPage()}
+ return true}
+function reveal(el){const ch=el.closest('.ch');if(ch)showCh(+ch.dataset.k,false);el.scrollIntoView({block:'center'});flash(el)}
+
+// ---------- input ----------
+$('#prev').onclick=()=>showCh(ci-1,true);$('#next').onclick=()=>showCh(ci+1,true);
+$('#book').addEventListener('click',e=>{
+ const nb=e.target.closest('.chnav button');if(nb){showCh(+nb.dataset.go,true);return}
+ const mv=e.target.closest('.mv:not(.bad)');if(mv){e.preventDefault();showBoard(+mv.dataset.l,+mv.dataset.i,mv);return}
+ const a=e.target.closest('a[href^="#"]');if(a){e.preventDefault();go(a.getAttribute('href').slice(1),true);return}
+ const f=e.target.closest('figure.dg[data-l]');if(f){showBoard(+f.dataset.l,+f.dataset.i,f);return}});
+document.addEventListener('keydown',e=>{
+ if(e.target.matches('input')||e.altKey||e.ctrlKey||e.metaKey)return;
+ if($('#pop').classList.contains('open')){if(e.key=='ArrowRight'){showBoard(cur.li,cur.i+1);e.preventDefault();return}if(e.key=='ArrowLeft'){showBoard(cur.li,cur.i-1);e.preventDefault();return}if(e.key=='Escape'){closePop();return}}
+ if(e.key=='Escape'){closeToc();$('#jump').classList.remove('on');$('#prefs').classList.remove('on');return}
+ if(e.key=='ArrowRight'&&ci<NCH-1){showCh(ci+1,true);e.preventDefault()}
+ else if(e.key=='ArrowLeft'&&ci>0){showCh(ci-1,true);e.preventDefault()}});
+// jump
+$('#pgbtn').onclick=()=>{$('#prefs').classList.remove('on');const j=$('#jump');j.classList.toggle('on');if(j.classList.contains('on')){const i=$('#jin');i.value=page;i.select();i.focus()}};
+$('#jgo').onclick=()=>{const n=Math.max(1,Math.min(NP,+$('#jin').value|0));go('p'+n);$('#jump').classList.remove('on')};
+$('#jin').addEventListener('keydown',e=>{if(e.key=='Enter')$('#jgo').onclick();if(e.key=='Escape')$('#jump').classList.remove('on')});
+// prefs
+$('#prefbtn').onclick=()=>{$('#prefs').classList.toggle('on');$('#jump').classList.remove('on')};
+function keepSpot(fn){const m=markers.find(x=>x.dataset.p==page);fn();if(m)(m.closest('.pgb')||m).scrollIntoView({block:'start'})}
+function changeFont(step){keepSpot(()=>{
+ fs=Math.max(minFont(),Math.min(26,fs+step));store.set(fontKey(),fs);applyPrefs()
+})}
+$('#fsm').onclick=()=>changeFont(-1);
+$('#fsp').onclick=()=>changeFont(1);
+mobile.addEventListener('change',()=>{fs=readingSize();applyPrefs()});
+$('#segw').onclick=e=>{const b=e.target.closest('button');if(!b)return;keepSpot(()=>{wide=b.dataset.v=='w';store.set('wb-wide',wide?'1':'0');applyPrefs()})};
+$('#txt').onchange=()=>{textPref=$('#txt').checked;store.set('wb-text',textPref?'1':'0');redrawBoards()};
+document.addEventListener('click',e=>{if(!e.target.closest('#prefs,#prefbtn'))$('#prefs').classList.remove('on');if(!e.target.closest('#jump,#pgbtn'))$('#jump').classList.remove('on')});
+addEventListener('resize',()=>{if($('#pop').classList.contains('open'))showBoard(cur.li,cur.i)});
+function redrawBoards(){applyPrefs();if(chs[ci])drawFigs(chs[ci]);if(cur&&$('#pop').classList.contains('open'))showBoard(cur.li,cur.i)}
+// toc
+const tl=$('#toc ol');tl.innerHTML=OUTLINE.map((o,k)=>`<li class="l${Math.min(o.l,2)}"><a href="#${o.h}" data-k="${k}"><span>${esc(o.t)}</span><i>${o.p}</i></a></li>`).join('');
+function openToc(){$('#toc').classList.add('on');$('#scrim').classList.add('on');let k=0;OUTLINE.forEach((o,i)=>{if(o.p<=page)k=i});
+ tl.querySelectorAll('a.cur').forEach(a=>a.classList.remove('cur'));const a=tl.querySelector(`a[data-k="${k}"]`);if(a){a.classList.add('cur');a.scrollIntoView({block:'center'})}}
+function closeToc(){$('#toc').classList.remove('on');$('#scrim').classList.remove('on')}
+$('#tocbtn').onclick=openToc;$('#tocx').onclick=closeToc;$('#scrim').onclick=closeToc;
+tl.addEventListener('click',e=>{const a=e.target.closest('a');if(!a)return;e.preventDefault();closeToc();go(a.getAttribute('href').slice(1))});
+addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(h&&h!='p'+page)go(h,true)});
+// start
+applyPrefs();
+const h=location.hash.slice(1);
+const F0=FILES[ME],first=Math.min(...F0.k);
+if(!(h&&go(h,true))){const p=+store.get(PK);if(!(p>=F0.p0&&p<=F0.p1&&go('p'+p)))showCh(first,true)}
+window.__book={go,showCh,get page(){return page},get chapter(){return ci}};
+})();
+
+</script>
+</body>
+</html>
