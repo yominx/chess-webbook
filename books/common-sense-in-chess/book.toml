@@ -11,6 +11,7 @@ og_alt = "체스의 상식 — 라스커"
 
 # 각 장 끝에 표시하는 원문 출처. page_link 의 {n} 은 원서 쪽 번호 + page_offset 이다.
 [source]
+language = "en"
 credit = "Emanuel Lasker, <i>Common Sense in Chess</i> (London: Bellairs &amp; Co., 1896)"
 link = "https://archive.org/details/kpbc.umk.pl.Magazyn_392_POWER_004_07_264926"
 page_link = "https://archive.org/details/kpbc.umk.pl.Magazyn_392_POWER_004_07_264926/page/n{n}/mode/1up"

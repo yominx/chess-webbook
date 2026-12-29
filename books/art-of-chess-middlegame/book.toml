@@ -1,6 +1,6 @@
 title = "체스의 기술: 미들게임 편"
-description = "제임스 메이슨의 『체스의 기술』 제2부 167–194쪽. 실전에서 뽑은 콤비네이션 26가지를 체스판에서 따라갑니다."
-pages = 194
+description = "제임스 메이슨의 『체스의 기술』 제2부 167–346쪽. 실전에서 뽑은 콤비네이션 170여 가지를 체스판에서 따라갑니다."
+pages = 346
 key = "acm"
 page_attrs = true
 site = "https://yominx.github.io/chess-webbook/"
@@ -8,6 +8,7 @@ og_image = "og-index.png"
 og_alt = "체스 고전 웹북"
 
 [source]
+language = "en"
 credit = "James Mason, <i>The Art of Chess</i>, 4th ed., rev. (Philadelphia: David McKay, 1913), Book II"
 link = "https://archive.org/details/artofchess00maso"
 page_link = "https://archive.org/details/artofchess00maso/page/n{n}/mode/1up"
@@ -17,7 +18,7 @@ show_pages = true
 
 [[output]]
 file = "art-of-chess-middlegame.html"
-title = "체스의 기술: 미들게임 편 — 메이슨 (번역 중)"
+title = "체스의 기술: 미들게임 편 — 메이슨"
 first_page = 167
-last_page = 194
-chapters = ["00-title.md", "01-middle-game.md", "02-combination-1.md"]
+last_page = 346
+chapters = ["00-title.md", "01-middle-game.md", "02-combination-1.md", "03-combination-2.md", "04-combination-3.md", "05-combination-4.md", "06-combination-5.md", "07-combination-6.md", "08-combination-7.md"]

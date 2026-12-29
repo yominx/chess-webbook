@@ -262,3 +262,8 @@ body.small-card #list{display:none}
  body.pinned{--rail:clamp(280px,23vw,360px);padding-left:var(--rail)}
  .pinned #toc{top:var(--hb);width:var(--rail);border-right:1px solid var(--line);box-shadow:none;z-index:9}
 }
+#book p.ocr-note{margin:0 0 1.6em;padding:.7em .9em;border:1px solid var(--line);border-radius:8px;font:.82em/1.6 var(--sans);color:var(--mute);text-indent:0;text-align:left}
+#book .san{background:var(--chip);border-left:3px solid var(--rule);margin:.8em 0;padding:.55em .8em;line-height:1.9;font: .9em/1.9 var(--sans)}
+#book .san b{display:block;color:var(--head);font-size:.86em}
+#book .san a{display:inline-block}
+#book .ch[lang=de]{word-break:normal}

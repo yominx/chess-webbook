@@ -5,7 +5,7 @@
 
 ## 체스 고전 번역 이어가기
 
-Codex에서 `$chess-translate 베르거 서론의 미수록 부분부터 순서대로 번역해 줘`처럼 요청합니다. 다른 에이전트는 [번역 스킬](.agents/skills/chess-translate/SKILL.md)을 열고 같은 절차를 따르면 됩니다.
+Codex에서 `$chess-translate 베르거 제3부(152쪽)부터 순서대로 번역해 줘`처럼 요청합니다. 다른 에이전트는 [번역 스킬](.agents/skills/chess-translate/SKILL.md)을 열고 같은 절차를 따르면 됩니다.
 
 [문체·기보 안내](.agents/skills/chess-translate/references/style.md)에 용어집과 기보 생성 예시가 있습니다. 책별로 [인계 양식](.agents/skills/chess-translate/references/progress.md)을 복사해 [베르거 진행 기록](books/endgames/progress.md)처럼 미수록 구간과 검사 결과를 남깁니다.
 
@@ -116,11 +116,11 @@ python tools/check_original.py
 | 책 | 원문 상태 |
 |---|---|
 | 체스의 기초 | 교정 마침 |
-| 라스커의 체스 교본 | 95–374쪽 교정 마침. 1–94쪽 없음 |
-| 나의 시스템, 체스의 상식, 체스의 미들게임, 나의 체스 인생, 메이슨 두 권 | 교정 전 문자 인식본(`ocr.txt`) |
-| 엔드게임의 이론과 실제 | 글을 확보하지 못함 |
+| 라스커의 체스 교본 | 95–374쪽 교정 마침. 두 서문과 1–94쪽은 교정 전 |
+| 나의 시스템, 체스의 상식, 체스의 미들게임, 나의 체스 인생, 체스의 기술: 엔드게임 편, 체스의 기술: 미들게임 편 | 교정 전 |
+| 엔드게임의 이론과 실제 | 독일어. 1–151쪽(제2부까지)은 장별 파일로 교정 전. 그 뒤 416쪽까지는 `ocr.txt` 에만 있음 |
 
-`ocr.txt` 는 스캔을 문자로 옮긴 그대로라 판독 오류가 많습니다. 번역에 쓸 때는 스캔과 대조하고, 교정을 마친 장부터 `chapters/` 와 같은 이름의 파일로 옮깁니다.
+교정 전 원문도 장별 파일로 나누어 사이트의 `원문` 에서 읽을 수 있습니다. 머리 정보에 `ocr = true` 를 적으면 장 첫머리에 교정 전이라는 안내가 붙습니다. 스캔과 대조해 교정을 마친 장에서는 이 줄을 지웁니다. `ocr.txt` 는 손대지 않은 인식 결과이며 사이트에는 쓰지 않습니다.
 
 ## 새 책 추가
 
@@ -130,7 +130,7 @@ python tools/check_original.py
 python tools/import_book.py books/책이름 초고.txt
 ```
 
-이 도구를 다시 실행하면 그 책의 `chapters/`, `lines/`, `outline.json` 을 덮어씁니다. 그 뒤로 Markdown을 직접 고쳤다면 초고로 돌아가지 마세요. 마지막으로 `python build.py` 를 실행하고 `index.html` 에 책 카드를 추가합니다.
+이 도구를 다시 실행하면 그 책의 `chapters/`, `lines/`, `outline.json` 을 덮어씁니다. 그 뒤로 Markdown을 직접 고쳤다면 초고로 돌아가지 마세요. 마지막으로 `python build.py` 를 실행하고 `index.html` 에 책 카드를 추가합니다. 카드의 `data-tags` 에 주제 태그를 적고 위쪽 태그 버튼의 권수도 고칩니다. 원고 분량이 바뀌면 `python tools/reading_time.py` 로 카드의 분량과 예상 시간을 다시 넣습니다.
 
 책을 고를 때 확인한 저작권 상태와 순서는 `CATALOG.md` 에 있습니다.
 

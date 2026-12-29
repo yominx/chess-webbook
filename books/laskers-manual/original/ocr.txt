@@ -1,0 +1,8955 @@
+[[page vii]]
+
+PREFACE TO THE AMERICAN EDITION
+
+Tuat I wrote this book,
+yea, that I wrote it with
+joy, will require, I trust,
+no more explanation than
+is supplied by its own con-
+tents and meaning. That
+after having written it in
+my mother tongue I
+should myself have re-
+written it in English does
+require explanation, even
+apology. Such, at least, is
+my sentiment, for I am by
+no means blind to the
+shortcomings of my dic-
+tion, and I admire all lan-
+guages in their purity and
+their noble life and love
+to see them used with the
+utmost art and sincerity
+and veneration.
+
+But in the present case
+a difficulty arose. A trans-
+lation by somebody for-
+eign to the matter would
+have probably been, if
+conscientious, too literal.
+No translation, particu-
+larly no literal transla-
+tion, can be accurate; it
+is in danger of reproduc-
+ing the body, but not the
+essential thing, the soul, of
+the book. A book that has
+a history and has there-
+
+vii
+
+fore been subjected to pro-
+found research may be
+translated, even so, only
+by a few masters of that
+difficult art; a book that
+has still to make its his-
+tory is bound to change
+considerably in transla-
+tion. There is much in a
+good book that is not ex-
+pressed nor expressible
+by means of words.
+
+I had the option of sac-
+rificing the elegance or the
+meaning of what I desired
+to say. And I made, I
+trust, the right choice in
+preserving what seemed
+to me of greater value.
+On the other hand, after
+having lived a good part
+of my life in English-
+speaking countries, I did
+not doubt that I should be
+capable of expressing my-
+self definitively in the
+Queen’s English.
+
+In this book, principally,
+I desire to explain and to
+extend the theory of
+Steinitz which originated
+while the master lived in
+England and in America.
+I desire to show that
+theory at work within and
+
+[[page viii]]
+
+Vili
+without the limits of
+Chess. Where the diction
+
+of this book may seem in-
+volved, let the reader he
+sure that I strove after
+simplicity, knowing full
+
+PREFACE TO AMERICAN EDITION
+
+well that deep things are
+both simple and marvel-
+lous.
+EMANUEL Lasker.
+New York,
+May, 1926.
+
+[[page ix]]
+
+PREFACE TO THE ORIGINAL GERMAN
+EDITION
+
+THis Manual of Chess
+has aimed at system, at
+giving its object a struc-
+ture. Is it not the first
+book of instruction writ-
+ten to represent the ob-
+ject of which it treats in
+the same way as an archi-
+tect would try to erect a
+building? Ordinarily,
+books of instruction are
+written with an eye on the
+pupil, his wants, his views,
+his talents—in short, his
+psychology, but not with
+the idea of showing the
+subject to be taught as a
+- piece of architecture, as
+an harmonious unit, as a
+thing that has spiritual
+beauty in the way its parts
+are linked together so as
+to imbue the whole with
+one meaning. Ordinarily,
+therefore, books of in-
+truction have no system:
+they merely put fragments
+by the side of other frag-
+ments; to change the or-
+der of these fragments,
+say in a book of Mathe-
+matics or Law, would do
+little or no harm. Not so
+in this Manual of Chess,
+
+unless my purpose has
+been defeated; there is a
+sufficient motive for every
+one of its parts, some-
+times for every word, to
+stand where it stands, to
+read as it reads.
+
+In a future, not far dis-
+tant, man, I am convinced,
+will be very parsimonious
+with things of real value:
+with his work, with his
+time, with the substance
+that he offers to his mind.
+The man of this future
+will require that every-
+thing brought to his atten-
+tion for him to retain in
+his mind should show a
+systematic structure. Of
+the books of instruction of
+the present day none will
+see that future.
+
+What connects the parts
+of this Manual is the idea
+of Chess, wherewith I des-
+ignate that force of men-
+tality inherent in the game
+which has nourished it
+with the power of appeal-
+ing to great masses and
+to many generations, so
+as to enable it to live
+through many centuries
+
+[[page x]]
+
+x PREFACE ORIGINAL GERMAN EDITION
+
+and to spread and to pros-
+per. This idea is itself a
+structure of noble design.
+As if it were a valuable
+work of art buried among
+debris, it has here been
+searched for and labori-
+ously unearthed and
+brought to light by re-
+
+viewing the history and
+the reason and the life of
+the game. This idea is the
+idea of struggle, also of
+thy struggle.
+
+EXMANUEL LASKER.
+THYROW,
+October, 1925.
+
+[[page 1]]
+
+LASKER’S MANUAL OF CHESS
+
+FIRST BOOK
+
+THE ELEMENTS OF CHESS
+
+THE game of Chess has
+a history that at all times
+has awakened interest but
+of which very little is
+known. We know some
+fables treating of the
+origin of the game, fables
+that are true to history
+only in so far as they lay
+the place of origin in Asia
+and the time of origin ina
+very distant past. Games
+similar to Chess have been
+discovered on Egyptian
+sculptures. Written docu-
+ments, a thousand years
+old, referring to Chess,
+have been found. The game
+of Chess of those days was
+not, however, the game
+that we now know. No
+doubt, Chess has under-
+gone many changes and
+who knows whether
+Checkers, or, more pre-
+cisely, a game related to
+Checkers, was not a fore-
+father of our Chess.
+
+The European career of
+Chess began a thousand
+years ago. At that time it
+was an admired favourite
+in Spain, the game of the
+noble and the learned. In
+feudal castles and at the
+courts of princes it was
+cultivated; it was praised
+in artistic poems. For
+centuries it remained the
+aristocratic, noble, royal
+game, accessible only to a
+refined taste. Later, it
+penetrated through Italy
+and France, and at last it
+found a home wherever
+the foot of the white man
+trod.
+
+Chess, as pointed out,
+has changed, but in its at-
+tire, in its forms only, by
+no means in its essence,
+its idea. That has re-
+mained unchanged all
+through the many centu-
+ries of its life. To dis-
+cover this idea is there-
+
+[[page 2]]
+
+Z LASKER’S MANUAL OF CHESS
+
+fore not difficult: at all
+times Chess has had the
+will, the intent, the mean-
+ing of picturing a war be-
+tween two parties: a war
+of extinction, conducted
+
+The Square
+
+After Halving
+
+PRAISE
+
+according to rules, laws,
+in a cultured manner, yet
+without clemency. ‘This
+becomes evident from the
+rules of the game almost
+at first sight.
+
+The Clhess-board
+
+The most ancient and
+most enduring feature of
+Chess is certainly the
+board, the table upon
+
+After Halving a Second Time
+
+After pe itiee, Be Third and Last
+ime,
+
+which it is played, the
+field of the Chess struggle.
+It consists of 64 parts
+every one a small square,
+in their totality composing
+a large square. In eight
+
+[[page 3]]
+
+LASKER’S MANUAL OF CHESS 3
+
+rows and, perpendicularly
+thereto, in eight lines the
+64 squares are ordered.
+Consequently, one can
+draw a Chess-board by
+halving the side of a big
+square three times in suc-
+cession as shown by the
+above diagrams.
+
+The technical process of
+producing a Chess-board
+is therefore very simple,
+and the logical conception,
+the apprehension of the
+board is uncomplicated
+too. The perception of
+the 64 squares by the eye
+is not so easy, but it has
+been facilitated by the use
+of colour. The squares
+
+are alternately coloured
+black and white, so that
+from time immemorial the
+Chess-board looks as fol-
+lows:
+
+tn
+=f.
+a |
+a 2 2
+oe FG
+88s &
+Wt fl
+PF
+
+It is of importance pe
+the student of Chess know
+the board very accurately ;
+
+he should be able to visu-
+alize each square in its
+individual position as well
+as in its relations to its
+neighbouring squares.
+For this reason the board
+has been divided into
+three regions: the middle
+and the two wings. The
+left wing is composed of
+the first and second line
+to the left, the right wing
+in the same way by the
+two extreme lines on the
+right hand, and the middle
+is formed by the four re-
+maining lines, the third,
+fourth, fifth and sixth. In
+the centre of this middle,
+four squares are situated,
+which form the intersec-
+tion of the fourth and fifth
+line with the fourth and
+fifth row. These four
+squares in the centre of
+the board have, for strat-
+egic purposes, the great-
+est significance.
+
+To describe the events
+on the Chess-board briefly
+and exactly, a name has
+been given to every one
+of the 64 squares; in
+olden times a picturesque
+name, in our time, where
+the science of Nature and
+of Mathematics has be-
+come so prominent, a
+mathematical name. This
+mathematical name re-
+minds us of a system of
+
+[[page 4]]
+
+4 LASKER’S MANUAL OF CHESS
+
+co-ordinates in the man-
+ner as introduced by Des-
+cartes. Accordingly, the
+eight ‘‘lines,’’ running
+from below upwards, are
+successively designated by
+the letters a, b, c, d, e, f, g,
+h, and the eight ‘‘rows,’’
+running from left to right,
+are successively desig-
+nated by the numbers 1, 2,
+3, 4, 5, 6; 7; 8. The a line,
+bline.. . h line is there-
+fore a certain line; the
+first row, second row...
+eighth row a certain row.
+Since each square belongs
+to one line and to one row
+only, it is unambiguously
+designated by its line and
+row. For instance, bd is
+that one square on the b
+line that belongs to the
+fifth row. According to
+custom the letter precedes
+the number; one writes
+b5, never 5b. Thus this
+notation has the advan-
+tage of naming each
+square unambiguously.
+
+Of the other notation,
+the picturesque one, which
+is in use in many coun-
+tries and also in the
+Anglo-Saxon world, we
+shall speak more fully
+later on.
+
+In the mathematical no-
+tation the division of the
+board described above
+would read as follows: the
+
+left wing a and b line, the
+right wing g and h line,
+the middle ¢, d, e, f line,
+the centre d4, d5, e4, ed.
+The boundary of the
+board is formed by the a
+line, the h line, the first
+row, the eighth row. The
+corners are al, a8, hl, h8.
+
+The student should en-
+deavour to acquire the
+habit of designating the
+squares and of visualizing
+their position. There are
+many Chess-players who
+fail merely from their in-
+capacity to master this
+geometrical task, not sus-
+pecting its value.
+
+The Pieces
+
+The armies combating
+each other on the board
+consist of Black and
+White pieces. The White
+pieces form the one side,
+the Black pieces the an-
+tagonistic side. The two
+sides are briefly called
+White and Black. The
+colouring of a piece there-
+fore determines its obedi-
+ence and fidelity, uncon-
+ditionally. A piece never
+deserts to the enemy, nor
+does it ever rebel; it is
+faithful unto death. True,
+if it falls in the combat,
+it wanders from the board
+merely into a box where
+
+[[page 5]]
+
+LASKER’S MANUAL OF CHESS 4)
+
+the captured pieces are
+kept until the next game;
+then it celebrates a merry
+and hopeful resurrection.
+
+White and Black have
+the same pieces. A
+King, a Queen, two
+Castles, two Bishops, two
+Knights and eight Pawns.
+Either party, therefore,
+counts sixteen pieces. The
+pieces stand on the board
+until they are captured,
+each piece on one square,
+no two pieces on the same
+square. At the start of
+the game the pieces are
+placed in a determined po-
+sition shown hereafter,
+and then they are moved,
+the players moving alter-
+nately. Thus a struggle
+of the Chess pieces takes
+place according to deter-
+minate rules, until the
+King of a party is cap-
+tured by force or the
+contestants agree upon a
+drawn issue.
+
+The pieces are usually
+carved of wood. The
+King has the appearance
+of a crowned monarch, the
+Queen bears a_ smaller
+crown, the Rooks or
+Castles suggest sturdy
+castles, the Bishops have
+a characteristic hat or
+cap, the Knights show a
+horse’s head and_ the
+Pawn is like a man with-
+
+out distinction, a man of
+
+the crowd, a common
+
+soldier.
+King: @ w
+Queens YY Wy
+Castle: Hf x
+Bishop: @ §
+Knight: $) a
+Pawn: § é
+
+The move consists in
+transferring a piece from
+one square to another.
+White ‘‘moves’’ a white
+piece, Black a black one.
+Sometimes two pieces are
+thus put into motion,
+namely, when a _ hostile
+piece is ‘‘captured,’’ re-
+moved from the board, or
+imvens Casting, 222-06: in
+‘‘Queening’’ a Pawn. All
+of this is executed accord-
+ing to fixed rules which
+the player is constrained
+to obey.
+
+The Rules for Moving
+
+The King moves from
+its square to a neighbour-
+ing square, the Castle in
+its line or row, the Bishop
+diagonally, the Queen may
+move like a Castle or a
+Bishop, the Knight jumps
+in making the shortest
+
+[[page 6]]
+
+6 LASKER’S MANUAL OF CHESS
+
+move that is not a straight
+one, and the Pawn moves
+one square straight ahead.
+But such moves are per-
+mitted only if the square
+upon which the piece lands
+is empty or occupied by a
+hostile piece. Moreover,
+Castle, Bishop and Queen
+are obstructed in their
+motion as soon as they
+strike an occupied square.
+Thus, a Bishop on cl
+may go to any square
+in the diagonal cl, d2,
+e3,- 14, “gd, h6 unless
+one of these squares is oc-
+cupied; if e3 1s occupied,
+f4, g5, and h6 are ob-
+structed and the Bishop
+may not be moved there.
+
+The Castle, Bishop or
+Queen, however, can
+‘‘eapture’’ the obstruc-
+
+tion, provided it is a hos-
+tile piece, by putting the
+moving piece on_ the
+square occupied by the ob-
+struction and removing
+the latter into the box.
+Also, the other pieces,
+King, Knight and Pawn,
+may capture hostile men;
+the King or the Knight,
+whenever they have the
+right to move to the
+square held by the hostile
+man, the Pawn, however,
+not thus but with a diag-
+onal move forward to a
+neighbouring square. All
+
+pieces are subject to cap-
+ture except the King. Its
+life is sacred, the player
+must defend it, it perishes
+only when no possible re-
+source can save it from
+capture. Whenever that
+occurs the game is at an
+end; the player who can-
+not save his King from
+capture, is ‘‘Checkmate’’
+and loses the game.
+
+These rules are not
+complete, besides they are
+too brief so that the
+reader cannot be expected
+to obtain a clear concep-
+tion through them, but
+they serve as an initial
+step in that they produce
+a vivid impression of the
+Chess struggle. We shall
+now consider them in de-
+tail and at length in order
+to illuminate the various
+logical moments that come
+hereby into play,
+
+The King
+
+The King may move
+from the square it occu-
+pies to any square satis-
+fying the following condi-
+tions:
+
+1. To be neighbour to
+the square of occupation.
+
+2. Not to be occupied by
+a man of its own party.
+
+3. Not to be menaced by,
+ae hostile piece.
+
+nee during the game
+
+[[page 7]]
+
+LASKER’S MANUAL OF CHESS 7
+
+the King may violate
+these rules, namely, in
+Castling, otherwise never.
+In Castling, the King and
+a Castle of its own party
+are moved _ simultane-
+ously; the Rook places
+itself alongside of its
+King, and the King jumps
+over the Castle upon the
+neighbouring square. But
+this move is not permitted
+when
+
+ieetne: Kern o 1s 17
+‘*Check,’’ menaced with
+capture.
+
+2. The King or Castle
+has already made a move
+in that game.
+
+3. The move of the
+Castle is obstructed.
+
+4. The King or Rook
+after Castling would be
+exposed to capture.
+
+What has been said here
+in dry words may now be
+presented pictorially.
+
+ay
+
+Bae es
+a ee
+EZ eee @
+le 8 B
+if @ ow
+w
+
+ee
+
+.
+“es win
+
+28
+
+The White King placed
+on c2 has only one pos-
+sible move, to wit, to b2.
+It may go there, because
+firstly, that square is
+neighbour to c2; secondly,
+it is not occupied by a
+man of its own party but
+a hostile one; and thirdly,
+the square ¢2 is not men-
+aced by any _ enemy,
+neither the Black King
+nor the Black Rook, nor
+the Black Pawn in
+their present positions
+being able to capture a
+piece on b2. On the other
+hand, the White King
+could make no other
+move; it cannot move to
+bl, dl, on account of the
+Black Castle, nor to b3, d3
+on account of the Black
+Pawn, nor to d2 because
+of the White Pawn stand-
+ing there, still less to el,
+where two slayers would
+await it, nor to ¢3, which
+is menaced by Bishop b2
+and obstructed by a White
+Pawn besides. ‘To other
+squares it cannot move
+since they are not neigh-
+bours to its present resi-
+dence.
+
+The reader may demon-
+strate that in the above
+position also the Black
+King has only one pos-
+sible move, namely, to
+gi.
+
+[[page 8]]
+
+8 LASKER’S MANUAL OF CHESS
+
+ae
+
+a
+a
+
+ae
+
+on
+a oe
+ae
+
+4, iy,
+Y
+
+a.
+
+ao
+wo
+
+y
+
+_
+_
+_ a
+
+Black to move. me
+King is ‘‘Checked’’ be-
+cause menaced by the
+White Queen. The King
+cannot capture the Queen
+since g7 is threatened by
+Pawn f6; the King can go
+nowhere else for the
+White Queen threatens its
+
+ia ae a
+CAL @ OE
+mew 0
+___
+La eB
+7am
+& J G,
+A
+
+a w
+Be wt
+i
+
+places of ae 4
+Queen can be captured by
+
+no Black piece. The King
+can therefore not be
+saved, the ‘‘Check’’ is a
+“‘Mate,’’ ‘*‘Checkmate’’;
+
+Black has lost the game.
+
+The two Kings and the
+four Castles still stand
+where they stood at the
+commencement of the
+game. Let us suppose
+that hitherto none of these
+pieces has moved. White,
+if he has the move, can
+Castle with Rook hl in
+placing it on fl and simul-
+taneously jumping with
+King to gl; or he can
+Castle with Rook al in
+placing it on di and jump-
+ing with King to el.
+Black, if it is his turn to
+move, can Castle with
+Rook a8, whereby King
+and Rook occupy the
+
+The Castle
+
+: ul
+ede et
+
+eh
+
+squares c8, d8_ respec-
+tively. But he cannot
+Castle with Rook h8, be-
+cause the White Queen
+would attack the Rook
+after Castling and there-
+fore Castling is illegal.
+
+[[page 9]]
+
+LASKER’S MANUAL OF CHESS 9
+
+The Castle c2 has the
+following possible moves:
+to b2, d2, e2, f2 and cap-
+ture of g2. It cannot go
+to cl or c3 because it is
+under obligation to guard
+its King against the
+White Rook g2. The
+Castle c4 can go to a4 or
+b4 or d4 or capture e4 but
+cannot capture f4 because
+Rook e4 is an obstruction;
+it may also go to c8 or c7
+or c6 or ed or c3 but not to
+e2 or cl owing to the ob-
+struction of Rook e2. The
+Castle e4 has only two
+squares open to it, d4 and
+e4, and the Castle g2 no
+less than 12 squares, any
+square of the g line and
+all but two squares of the
+second row: h2, f2, e2, d2,
+e2, gl, g3, g4, gd, 26, 27,
+gs.
+
+The Bishop
+
+a Le
+ee
+
+a =
+
+min 0
+_i =" s ‘.
+
+am
+
+In this ite three
+Bishops are on the board,
+
+oo
+
+e3, c4, £6; also three
+Castles, cl, d2, f7, and of
+course the two Kings—the
+Kings never being cap-
+tured—on al and g8.
+Since the Bishops move
+diagonally, Bishop ¢3 can
+capture f6, and vice versa.
+But the Bishop ¢3 cannot
+capture Rook d2 because
+the Bishop is forced to
+protect its King against
+Bishop {6 by obstruction.
+The Bishop e4 can capture
+Castle f7; this piece is im-
+mobile since pinned by the
+Bishop c4. The number
+of squares to which in the
+above position the Bish-
+ops might move, is there-
+fore found to be for c4=
+10 (a2, b3, dd, e6, £7, bd,
+407 o,.02, 11) for £6 = 9
+(h8, g7, e5, d4, ¢3, e7, d8,
+
+The —
+
+=e
+
+_ a ys a
+mee
+
+a s _
+ie iy snare b2, d
+
+ed,
+
+[[page 10]]
+
+10 LASKER’S MANUAL OF CHESS
+
+In this position two
+
+Queens, a Castle, a Bishop
+and the two Kings are on
+the board. The Black
+Queen a4 which can move
+like a Castle or lke a
+Bishop has the following
+moves at its disposal: to
+b4, c4, d4, capture on e4,
+al, als ao, 30,407 arcas,
+b5, c6, d7, b3, capture of
+e2. The White Queen,
+however, has a very lim-
+ited range, because it is
+Paved by the Castle e8.
+f the pin would be re-
+leased it could go to h7
+and there, supported by
+the Bishop c2, Checkmate
+the King; as it is, the
+Queen must either capture
+the Rook e8 or suffer cap-
+ture by that piece.
+
+The Knight
+a ne i
+a —
+ms 2
+ad mans
+
+oe @
+ei
+
+_-
+2m
+
+we
+Here are four Knights
+
+on the board, and a Castle
+and a Bishop and the two
+
+Lie |
+
+Kine s..- Twos obo the
+Knights are immobile,
+Knight e2 on account of
+the Bishop hd and the
+Knight g7 because of the
+Rook g3: they must pro-
+tect their Kings. The
+Knight £5 can move to one
+of the following squares:
+e7, d6, d4, e3, g3 (whereby
+it captures the Castle) h4,
+h6. The shortest jump on
+the Chess-board is,
+namely, to take two
+squares (in the air) ina
+line or row and one square
+perpendicularly thereto.
+That movement allows to
+Knight f5 eight possibili-
+ties, but in the above po-
+sition one of these, on the
+square g7, is taken away
+by the obstruction of a Kt
+
+The Pawn
+zx TET
+mole ie
+oat
+
+‘EE
+a YY,
+a 7
+oy
+
+Au a
+LE
+a ‘&
+partisan to Knight f5.
+
+a a
+The Knight f6 has eight
+
+possible moves: it threat-
+
+ne
+
+7
+
+[[page 11]]
+
+LASKER’S MANUAL OF CHESS a
+
+ens the hostile King,
+““sives Check,’’‘‘Checks,”’
+and the King will have to
+fly, for instance, to f7, in
+order to save itself.
+
+Here you see sixteen
+Pawns, therefore all that
+are in the box, and two
+Castles, one Bishop, one
+Knight, the two Kings be-
+sides. At the beginning
+of the game the White
+Pawns are placed on the
+second row and the Black
+Pawns on the seventh
+row; thence they move or
+capture ahead towards the
+enemy, the White Pawns
+from below upwards,
+the Black Pawns in the
+opposite direction. For
+instance, Pawn d4 may
+capture ed and conversely,
+because the Pawns though
+moving ahead in their file,
+eapture obliquely, always
+advancing towards the
+enemy.
+
+The above position
+shows three immobile
+Pawns, ‘‘blocked’’ Pawns:
+g3, g4, {7. Pawn g3 is
+blocked by g4, because the
+Pawn does not capture
+straight ahead but
+obliquely. The position
+shows nine Pawns stand-
+ing on the squares where
+they stood at the start of
+the game: a2, b2, e2, f2,
+ie) al, Diy Clack es they,
+
+have not moved yet; the
+other seven Pawns have
+advanced during the prog-
+ress of the game. The
+Pawn d4 has two possible
+moves: to advance to dd
+or to capture ed. The
+Pawn ¢3 has only one pos-
+ge move: to advance to
+cA.
+
+Now the rule was intro-
+duced about four centuries
+ago that Pawns in their
+initial position and which
+are not blocked may ad-
+vance one or two steps ac-
+cording to the plan of the
+player. This rule made
+the game more lively, and
+therefore the Chess world
+accepted it in time. For
+instance, Pawn a2 may ad-
+vance to a3 or to a4 in
+one move.
+
+With this rule a diffi-
+eulty arose. Its object
+was to accelerate the pace
+of the Chess events and
+to add to their variety,
+but it betrayed sometimes
+the obvious rights of the
+opponent. To illustrate
+this point, observe the two
+Pawns f2 and g4. The
+Pawn ¢4 stands on guard
+over f2. If f2 advances
+to £3, g4 can capture it;
+thus it had been for many
+centuries; after the intro-
+duction of the new rule
+Pawn f2 could evade
+
+[[page 12]]
+
+12
+
+Pawn g4 by advancing at
+once to f4 and could then
+molest Black unpunished.
+Naturally, the Pawn (g4)
+on guard felt itself de-
+ceived, when the hostile
+Pawn crept through the
+advance posts. There
+were scenes of hot dis-
+pute. It could not be the
+meaning of the innovation
+to make the advancing
+Pawn immune. And fi-
+nally justice was victori-
+ous: the Pawn standing
+on guard was acceded the
+right of capture, just as
+if the Pawn trying to slip
+through had advanced one
+step only; but the Pawn
+on guard cannot defer
+this movement but must
+execute it without loss of
+time as an immediate re-
+ply to the attempted ad-
+vance. If, for instance, in
+the above position White
+moves f2—f4 Black may
+answer g4Xf3, thus exe-
+euting his original inten-
+tion of capturing the
+Pawn on f3. This species
+of capture is named ‘‘cap-
+ture in passing’’ or, with
+the French expression
+““capture en passant.’’ If
+the Pawn, after f2—f4, is
+not immediately captured
+by g4 ‘‘in passing,’’ it
+stays unmolested on f4
+and has thereafter to con-
+
+LASKER’S MANUAL OF CHESS
+
+tend only with the hostile
+Pawns of the f and e line.
+
+The Pawns only ad-
+vancing ahead arrive in
+advancing row by row fi-
+nally to the eighth row
+where according to the
+rule they would come to a
+barrier and would be im-
+mobile. Should this sig-
+nify their death? Should
+they now become useless
+after having done their
+duty and fought their way
+
+gg tee
+see ee
+“au 7 7
+“au 7
+a oe
+a
+Un 8
+
+through the ranks of the
+enemy? That would not
+be in keeping with jus-
+tice. Since in a struggle
+it is honourable to draw
+upon oneself the fire of
+the enemy and to do him
+harm, the Pawn advance-
+ing to the last row is re-
+warded by becoming an
+
+*‘officer’’? in its army; it
+is changed for a Queen,
+Rook, Bishop or Knight,
+according to the will of
+
+=.
+
+[[page 13]]
+
+LASKER’S MANUAL OF CHESS
+
+the player; it is promoted
+to a higher rank, since of-
+ficers have much more
+mobility and value than
+Pawns.
+
+If it is White’s turn to
+move here, he may ad-
+vance Pawn e7 to 68,
+change it for a Queen and
+call Mate. If it is Black’s
+turn to move, he can ad-
+vance f2 to fl, demand a
+Knight and Checkmate
+White.
+
+The Initial Position
+i imae ae
+
+sii at
+sh "El mn
+
+lds 7
+“ee
+“ee
+
+ae a
+fi tie: Be
+
+U7,
+RBS
+
+a Oe) B
+
+From time immemorial
+the men are placed at the
+beginning of the game in
+the order shown above,
+and White makes the first
+move. In the corners
+stand the Castles, on the
+first row the White offi-
+cers in the order R, Kt,
+Reo rik, b, Kt hk: the
+corner to the right of
+White is white; in the
+
+13
+
+second row stand the
+White Pawns, in the sev-
+enth row the Black Pawns
+and in the eighth row the
+Black officers, every one
+opposite to a White offi-
+cer of its own kind, the
+Queen opposite the Queen,
+the King opposite the
+King, and so forth. The
+White Queen is placed on
+a white square, the Black
+Queen on a black square,
+the Queen therefore on a
+square of its own colour
+—a remnant of feudal
+gallantry.
+
+The End of the Game:
+Mate, Stalemate, Draw
+
+With a Checkmate the
+game is decided, but not
+every game ends with a
+Mate.
+
+If he whose turn it is to
+move can make no legal
+move and yet his King is
+not Checked he is not
+Checkmated though the
+game necessarily is at an
+end. Such a conclusion of
+the game is called a Stale
+mate, a useless, a false,
+an unproductive Mate,
+briefly ‘‘Stalemate.’’ He
+who is Stalemated does
+not lose the game nor win
+it either, because loss of
+the game is suffered only
+by him who is ‘‘Check-
+
+[[page 14]]
+
+14
+
+mated,’’ and an essential
+condition therefore is that
+the King should be in
+Check, whereas in a Stale-
+mating position the King
+is not in Check.
+
+Again, when neither of
+the opponents believes he
+has the power to end the
+game by administering
+Checkmate, the game is
+undecided, ‘‘drawn,’’ by
+mutual agreement. This
+agreement may be volun-
+tary or compulsory. Com-
+
+pulsory when the two op-,
+repeat their:
+
+ponents
+moves, going backwards
+and forwards without
+changing their position,
+compulsory also when for
+fifty moves in succession
+though the position
+changes thereby no essen-
+tial change, no advance
+towards the final goal can
+be demonstrated by either
+player. This demonstra-
+tion, such is the accepted
+law, is achieved when dur-
+ing these fifty moves no
+capture nor the advance
+of a Pawn has been per-
+formed, for these are, by
+common consent, the out-
+ward, the visible signs of
+an essential change.
+Here White is to move,
+Black menaces Checkmate
+in two ways, either by Q
+h3 captures h2 or plays to
+
+LASKER’S MANUAL OF CHESS
+
+g2. White cannot defend
+the threat, he therefore
+tries to attack the oppo-
+nent by giving Check with
+Q b6—a6. Black is forced
+to reply K a8—b8. Again
+Q a6—b6. The pinned
+Pawn cannot capture,
+hence K b8—c8 or —a8.
+Again Q b6—a6é, K a8 (c8)
+—b8. And the Checks have
+no end, the game is drawn
+by ‘‘Perpetual Check.”’
+
+ET og tea a
+oe $77 “el
+s al _f
+oe i
+US 7
+
+on a. i Bw
+le
+
+The Function of Strategy
+
+Herewith the rules and
+laws of the game are laid
+down; according to the
+very same rules plays the
+beginner and the veteran,
+the duffer and the master.
+Whoever does not follow
+these rules does not play
+Chess; whoever follows
+them belongs to the com-
+munity of Chess-players
+that counts many millions.
+
+What. distinguishes the
+
+[[page 15]]
+
+LASKER’S MANUAL OF CHESS 15
+
+Chess-players, all of
+whom follow the same
+rules, is called strategy:
+the plan, meaning, intent,
+force, briefly the reason
+of their moves.
+
+This reason is no dif-
+ferent from all reason,
+but a part of it, grown on
+its body, possessed of its
+force and conditioned by
+its pains. On the same
+tree where a little branch
+hangs, called the logic of
+Aristotle, there hangs
+another branch named
+Strategy in Chess.
+
+The Picturesque Notation
+
+Since reason, to be com-
+municated, needs a system
+of expression, a kind of
+language, the Chess com-
+munity has invented and
+propagated technical
+words and a notation of
+squares and moves. True,
+many nations follow the
+notation by co-ordinates
+described and used above:
+e2—e4 signifies the move
+that places the piece at e2
+on e4; yet with many na-
+tions a pictorial notation
+arising from the life of
+the Chess community in
+those countries has been
+
+preferred. This notation .
+
+refers to the initial posi-
+tion; it calls the Castles
+al and a8 the ‘‘Queen’s
+
+Rooks,’’ Knights bl, b8
+“Queen’s Knights,’
+Bishops cl, ¢c8, ‘‘Queen’s
+Bishops,’’ Bishops
+Pipes, So Kin one ee Biche
+ops,’’ Knights gl, g8,
+mele Vane rs! Konto hee
+Castles hl, h8 ‘‘King’s
+Rooks,’’ Pawns al, a7,
+‘*Queen’s Rooks’ Pawns,’’
+Pawns bl, b7 ‘‘Queen’s
+Knight’s Pawns,’’ and so
+on. The squares of the
+board, when it is White’s
+turn to play, are called
+according to the line and
+row, e4, for instance,
+SAIBe Sa urOUurkhy “aap:
+*fQueen’s Rook’s fifth,’’
+and when it is Black’s
+turn to play the squares
+are named according to
+Black’s point of view.
+For Black, who is sitting
+before the eighth row,
+that eighth row is his first
+row, and K4 signifies for
+him ed, and QR5 signifies
+for him a4. In short,
+Black and White are
+treated in this notation as
+enjoying the same privi-
+leges, either having a
+right to his point of view.
+Thus, whereas in the al-
+gebraical notation in the
+initial position the two
+usual moves to start the
+game e2—e4, e7—ed are
+denominated in a different
+way, in the pictorial no-
+
+[[page 16]]
+
+16 LASKER’S MANUAL OF CHESS
+
+tation they would read
+White P—K4, Black P—
+K4, and hence they are de-
+nominated in the same
+way. The pictorial nota-
+tion goes down to and ac-
+centuates the reason for
+these moves, which are
+identical, the algebraical
+notation only states the
+geometry of the Chess-
+board and therefore dis-
+tinguishes between vari-
+ous geometrical regions
+of the board without heed-
+ing in any way the mean-
+ing of Chess strategy.
+
+Either notation has its
+advantages, and it is use-
+ful to know both of them.
+For the use of a people
+that notation will of
+course be preferred that
+has its root in custom,
+tradition, history of the
+national Chess commu-
+nity. And therefore in
+what follows only the pic-
+torial notation will be em-
+ployed.
+
+A few signs are inter-
+national. A Capture is
+indicated by the oblique
+eross X, a Check by the
+straight cross +, Check-
+mate by +, Castling K
+side by 0—O, Castling Q
+side by 0—0—0.
+
+Our Task
+In adopting the above
+
+rules and style of speak-
+ing and of writing, it will
+be our task to make vis-
+ible the Reason of the
+game of Chess. Accord-
+ing to the manner and
+law of Reason that task
+will oblige us to start
+from simple questions,
+ever to advance to more
+complicated questions by
+logical deduction, and fi-
+nally to dig up all the
+different sources of Rea-
+son as manifested in
+Chess and to conduct
+them into a common river.
+
+On the Advantage of a
+Plus in Pieces
+
+First Proposition: The
+Plus of a Rook suffices to
+win the game.
+
+When one is’ Check-
+mated the pieces that are
+inactive onlookers of the
+disaster, however many
+they might be, are of no
+avail. Pieces that can-
+not aid in staying a dan-
+ger are of no value. Let
+us, however, consider the
+question of a Plus in
+pieces under a _ certain
+condition that from the
+learned of the Middle
+Ages has received the
+curt name of ‘‘ceteris
+paribus.’ Advantages
+and disadvantages being
+equal, being evenly bal-
+
+[[page 17]]
+
+LASKER’S MANUAL OF CHESS ah
+
+anced—that is the mean-
+ing of this condition. The
+above proposition is cer-
+tainly not valid in all
+situations. As a prop-
+osition in Euclid, the
+above thesis would be a
+rank failure, but ceteris
+paribus it is as true as
+gold.
+
+Now the method of
+Euclid would do no good
+in Chess. Reason in
+Chess—we shall see that
+the more clearly later on
+—is not of the mathemat-
+ical order. Chess is no
+certainty. And when it
+becomes one, Chess will
+have ceased to be useful.
+To enable the Chess-play-
+ers to follow an argu-
+ment, the idea of the
+learned of the Middle
+Ages embodied in the curt
+Latin ceteris paribus is
+indispensable.
+
+By means of the ceteris
+paribus we are within our
+rights to suppose that all
+the other pieces, being of
+equal force and value,
+have fought a drawn bat-
+tle, at the end of which
+they, like the two lions
+that devoured each other
+up to the two tails, have
+emigrated from the Chess-
+board into the box, thus
+leaving the stronger side
+with Rook in a safe posi-
+
+tion and the King against
+the bare King.
+
+If the stronger side has
+the Move, we can demon-
+strate that Rook and King
+against King can always
+force a Checkmate. This
+demonstration is mathe-
+matical. It is founded
+upon a certain process,
+by which the weaker side
+is eventually shorn of its
+mobility, its King being
+confined in a prison
+with ever narrowing
+walls, and finally forced
+into a Checkmate. The
+demonstration begins by
+showing that with the
+pieces available certain
+Mating positions exist and
+continues by making evi-
+dent that the weaker side,
+in the course of the above
+process, may be driven
+into one of these Mating
+positions.
+
+As long as the King is
+in the middle of the
+board, it cannot be Mated
+by King and Rook. For
+let us suppose that the
+two aggressive pieces
+have arrived at their po-
+sition of strongest ef-
+fect. Then the two Kings
+will stand opposite each
+other and the Rook will
+give Check on line or row,
+and thus the _ besieged
+King will be Checked and
+
+[[page 18]]
+
+18
+
+have five squares of its
+domain cut off by the
+enemy. This is easily
+seen.
+
+Strongest Effect of King versus
+King
+
+5
+_E
+_s
+_-
+2 i)
+=
+Lae a
+BEE
+
+VY
+
+Here the Kings stand
+as near to each other as
+possible since they must
+not expose themselves to
+eapture, not even to that
+by the opposing King.
+
+E
+_
+=
+_
+
+_
+
+—
+
+Strongest Effect of King plus
+Castle versus Kiny
+
+oe
+ue
+
+Y
+_s
+Eh
+Bene
+2 8 &
+“8 8
+cae ‘iE
+
+7)
+
+a
+a
+
+LASKER’S MANUAL OF CHESS
+
+They stand in ‘‘Opposi-
+tion,’’ they prevent each
+other from moving on any
+one of the three squares
+Q3, Q4, Q5.
+
+The Kings are in Op-
+position, the Castle
+Checks and deprives the
+hostile King of the three
+squares adjoining those
+dominated by the White
+King. Thus the King
+placed on the Bishop-line
+is driven towards the
+Knight-line, a line nearer
+to the boundary than the
+one the King held previ-
+ously.
+
+Mating Position with King on
+Border
+
+a ie
+os
+
+2 Bes @
+
+Mating Position with King in
+Corner,
+
+Ti 7 Oe
+Y VY,
+He Gee
+
+The stronger side forces
+the hostile King to the
+border and if need be
+into a corner by proceed-
+ing as the fisherman who
+drives fish into his net
+
+[[page 19]]
+
+LASKER’S MANUAL OF CHESS 19
+
+and then draws the net,
+narrowing down the space
+available to his prey un-
+til finally no room is left
+to the victim.
+
+But there is a point
+that needs further eluci-
+dation. After all, the
+above picture does not
+come true to reality. Let
+us consider the following
+position:
+
+The King im the Net
+
+a
+_
+a
+_-_
+ew i]
+
+oe
+2
+
+cl ie
+8
+
+‘Bell
+a ea
+
+ee
+fs Ee.
+
+True, the Black mee on
+QB4 cannot get over the
+Q file nor the fifth row
+as long as the White
+Rook, protected by its
+King, stands on guard on
+Q5. But how is the net
+to be drawn tighter? If
+the Black King should re-
+fuse to move, the tighten-
+ing of the net would be
+impossible.
+
+The fish in the net of
+the fisherman might re-
+
+7)
+
+fuse to move, not so the
+King in the net of the
+Castle. The right of mov-
+ing in Chess is at the
+same time an obligation.
+In by far most instances
+the right to move is of
+great value, but there are
+cases, aS shown above,
+where to move is disad-
+vantageous. Yet, rightly
+or wrongly, the laws of
+Chess do not permit a free
+choice in this respect: you
+have to move, whether
+you like it or find it irk-
+some. The constraint to
+move is usually called by
+a German word, ‘‘Zug-
+zwang,’’ that has become
+international in its usage.
+
+Let us return to the
+above position, White to
+move. White plays King
+from K6 to Q6. If Black
+replies King from B4—
+Kt4, or Kt, the Castle
+will follow it up with R—
+QB5, thus cutting off the
+QB file; and if Black re-
+plies King from B4—B3,
+the White King will get
+into Opposition, King
+from Q6 to B5, and the
+play might further pro-
+ceed methodically King
+from B3 to Kt3, R from
+Q5 to Q4, King from Kt3
+to B3, King from Bd to
+Q5, King from B3 to B2,
+King from Q5 to B4 and
+
+[[page 20]]
+
+20
+
+soon. To drive the King
+by means of the Zugzwang
+on to the border and there
+to give it the Checkmate
+is, after all that has been
+said, an easy task.
+
+Seconp Proposition:
+King and Bishop or King
+and Knight against the
+bare King make a Drawn
+game.
+
+Let us deliberate ac-
+
+cording to the above
+method. We soon find
+that a Checkmate with
+
+King and Bishop or King
+and Knight against King
+is impossible even when
+the weaker side has its
+King placed in the most
+unfavourable position, the
+corner. Should the ag-
+gressive King stand even
+in opposition to the cor-
+nered King, the besieged
+party will yet have one
+square of escape; should
+that be taken away by
+Bishop or Knight, the
+King in the corner will
+not be Checked and there-
+fore a Stalemate will re-
+sult; conversely, if the
+cornered King is Checked
+it is driven only on more
+favourable ground. The
+task of Checkmating with
+the above force is unsoly-
+able.
+THIRD
+King and
+
+PROPOSITION :
+two minor
+
+LASKER’S MANUAL OF CHESS
+
+pieces against the bare
+King will force the Check-
+mate unless both the mi-
+nor pieces are Knights.
+
+On account of the les-
+ser force of Bishops or
+Knights as compared with
+the Castle or Queen the
+two latter officers are
+called the ‘‘major’’
+pieces, the former officers
+the ‘‘minor’’ ones. With
+the aid of two minor offi-
+cers and the King Mating
+positions can always be
+-—- ae -—
+
+nn
+aa es
+ae
+
+1 &.
+
+“oi
+Li
+
+EB ee FE
+yi
+
+Benen B
+ae ow
+
+_ fa)
+
+oe ee
+La
+
+_=
+ei nek
+
+Z
+La
+
+a
+
+[[page 21]]
+
+LASKER’S MANUAL OF CHESS
+
+qe three that here fol-
+
+a
+
+es
+_m@ © Ee
+_-___
+
+a)
+Ol
+a
+
+“<a s
+
+But it is impossible to
+arrive at all such Mating
+positions by a systematic
+process, in a methodical
+fashion. And, since Chess
+is not to be played at
+haphazard for any length
+of time, that circumstance
+is highly significant.
+Hence, we must distin-
+guish between those of
+the above Checkmates
+that can be arrived at by
+force and those that can
+be gained only through
+intervention of the error
+or hastiness or bad judg-
+ment of your opponent.
+
+A systematic process is
+always, this way or that,
+the drawing in of a logi-
+cal net. When the hostile
+King is aimed at, syste-
+matic progress is possible
+only in the direction of a
+diminution of the mobil-
+
+~~
+
+21
+
+ity of that piece. The
+direction of the process
+being thus determined,
+the final aim being one of
+the Checkmating _ posi-
+tions, the problem is
+clearly put and its solu-
+tion requires little pains.
+
+With two Bishops it is
+easy to imprison the hos-
+tile King by putting the
+two Bishops alongside of
+each other. They then
+dominate two neighbour-
+ing diagonals and thus di-
+vide the board into vari-
+ous parts separated from
+each other, so that the
+hostile King, caught in
+one of these compart-
+ments, is unable to enter
+
+into another.
+
+2 ee
+A
+_ Be
+_B it) §
+
+_
+_ _
+EE SE.
+
+Here the Black King is
+restricted to the compart-
+ment bordered by the
+squares QR7, QR6, QKt6,
+QKtd, QBS, QB4, Q4, Q3,
+Koy KBs, KK, KK,
+
+Hee @
+22 82
+Be
+
+[[page 22]]
+
+22 LASKER’S MANUAL OF CHESS
+
+KR4 and KR5. The King
+cannot move on to any
+square of this border and
+therefore cannot reach
+any square outside of its
+compartment. With the
+approach of the White
+King, it will be easy to
+draw the net together and
+to Checkmate the Black
+King.
+
+With two Knights the
+Checkmate cannot be
+forced. For let the Black
+King be driven into a cor-
+ner, the task of forcing
+the Checkmate still fails.
+
+a wee
+an
+ee
+
+ae Ul
+a i
+oe
+EE.
+
+ee
+
+This is a critical posi-
+tion. In order to achieve
+the Checkmate the King
+must be driven into the
+corner. Therefore, its es-
+cape, KB8, must be cut
+On it to “thissends Ast
+from K5 to Q7 and Black
+replies K—R8, the Black
+King will return to Kt8,
+because that square must
+
+not now be cut off by
+either Kt to B6 or Kt
+from Q5 to K7 on account
+of the law of Stale-
+mate. Returning, the
+King will again threaten
+to escape via B8 and thus
+keep one of the Knights
+busy such as the one on
+Q7. And no further prog-
+ress can be achieved.
+Only a manifest blunder
+will enable White to bring
+about the Checkmate,
+namely, by
+
+1. Kt from Q5 to B6 ch,
+K to R8.
+
+Obviously, this move is
+a grave mistake, for thus
+Black voluntarily goes
+where White wants to
+drive it; the move K—B8
+would Draw.
+
+2. Kt from: K5st0 si,
+Mate.
+
+With Bishop, Knight
+and King versus King,
+the Checkmate is attain-
+able, but in a complicated
+manner. The principle of
+the hunt for the King is
+this: the King, the Bishop
+and the Knigkt in their
+effort to chase the ad-
+verse King into a corner,
+must apportion different
+tasks to each other, thus
+aiding each other; they
+must not perform any
+task doubly which would
+
+[[page 23]]
+
+LASKER’S MANUAL OF CHESS 23
+
+amount to an unnecessary
+competition between each
+other and would be a use-
+less effort. Each one of
+these pieces must there-
+fore cut off squares to
+the hunted King that are
+not cut off by the other
+pieces, each one must
+have its own allotted
+share of squares to guard
+and must not trespass.
+With this principle in
+view, it is not hard to
+drive the King into a cor-
+ner. But now another
+difficulty arises. The
+Bishop must give the
+Checkmate; hence the ad-
+verse King must be
+driven into one of those
+corners that the Bishop
+ean assail. If the Bishop
+moves on white squares,
+it is limited to these white
+squares, for diagonals
+running through a white
+square comprise white
+squares only; and with
+black squares it is the
+same. Hence, the hunted
+King will be prudent to
+allow itself to be driven
+towards a corner unat-
+tainable to the Bishop
+and to shun either cor-
+ner of the colour assail-
+able by the Bishop. On the
+other hand, the assailant,
+having driven the King
+into the safe corner, is
+
+confronted by the prob-
+lem of driving it into one
+of the unsafe corners.
+This latter task has to
+be studied in detail. The
+play runs as follows:
+
+oe
+Be
+
+a as
+“s
+
+a ee
+fff
+
+Y
+
+a
+a
+
+1. K from R6 to Kt6
+K from R square to
+Kt square
+
+2. K from Kt6 to B6
+K from Kt square to
+R square
+
+3. Kt from K7 to Qd
+K from R square to
+Kt square
+
+4. Kt from Q5 to B7
+
+Thus the corner is cut off.
+4, — — —
+K from Kt square to
+B square
+5. B from Q4 to R7
+K from B square to
+Q square
+6. Kt from B7 to Q5
+K from Q square to
+K square
+
+[[page 24]]
+
+oA LASKER’S MANUAL OF CHESS
+
+Black makes an attempt
+to gain more freedom of
+movement.
+
+(. Ke trom: Bo=to7 6
+K from K square to
+B2
+
+8S. Kt from Qs to KT
+K from B2 to-B3
+
+J botrom ito KS
+
+The net holds tight, the
+
+attempt of the Black
+King is frustrated.
+9
+
+a
+
+K from B3 to B2
+10. B from K3 to Q4
+
+Ke irom: .B2. to
+square
+
+Lie trom OOnton iG
+K ine KGreLO
+squar
+
+12, B fa Q4 to Kt 6ch
+to K from Q square
+to K square
+
+Now the Knight has to
+eut off the square K8.
+
+13) Kt trem, KGao..B5
+K from K to B sq
+14. Kt from Bd to Q6
+K from B sq to Kt2
+15. K from K6 to Bd
+K from Kt2 to R3
+16. B from Kt6 to Q8
+K from R3 to R4
+17. Kt from Q6 to K8
+K from R4 to R3
+18. B from Q8 to Ktd ch
+
+The Black King dares not
+
+return, else it is Check-
+mated at once.
+18. — — —
+K from R3 to R2
+19. K from B5 to B6
+K from R2 to Kt sq
+20. K from B6 to K7
+K from Kt sq to R2
+21K. from \K7 to-Bi
+K from R2 to R sq
+22. B from Kt5d to R6
+K from R sq to R2
+23. B from R6 to B8
+K from R2 to R sq
+24. B from B8 to Kt7 ch
+K from R sq to R2
+25. Kt trom: 8ston BG
+Mate
+
+FourtH PROPOSITION:
+The Plus of a Pawn does
+not always suffice to force
+the win, but in the ma-
+jority of cases it does.
+
+In considering this
+proposition, one must ac-
+centuate the condition of
+ceteris paribus very
+strongly. The plan of
+‘‘exchanging”’ the hostile
+pieces one by one, until
+the extra Pawn beside the
+two Kings remains alone
+on the board, is often dif-
+ficult and erhaps impos-
+sible to be carried
+through. But, for all that,
+let us consider this task
+solved and let us now in-
+quire into the concluding
+stages of that contest.
+
+[[page 25]]
+
+LASKER’S MANUAL OF CHESS
+
+First, let the Pawn
+fight the adverse King
+unaided. Will the Pawn
+be able to advance un-
+harmed on to the eighth
+row, there to be Queened,
+afterwards to Checkmate
+the King? Or will the
+King approach the Pawn
+meanwhile and capture
+it? The question is one
+of pure mathematics.
+While the Pawn advances
+one square the King ap-
+proaches one _ square.
+Hence, the Pawn having
+to advance Pawn squares
+until it Queens, the King
+to approach King squares
+to the square where the
+Pawn Queens, all depends
+on the relation of the two
+members Pawn and King.
+If Pawn is smaller than
+King, the Pawn will
+Queen. If Pawn=King
+or is larger than King,
+the King will capture it.
+For instance, if the White
+Pawn is on K6, White to
+move, the Black King
+must stand at a distance
+of two squares from K8,
+or the Pawn, though un-
+aided, will Queen. The
+Black King must there-
+fore in that moment stand
+upon one of the squares
+QB6, QB7, QB8, Q6, Q8,
+ie 3, 216, IBS Kk
+Kt6, KKt7, KKt8, to stop
+
+25
+
+the Pawn. The Black
+King must stand within a
+certain rectangle formed
+by two squares, which
+have the line K6, K7, K8
+as a side. Each one of
+these squares is com-
+monly spoken of as ‘‘the
+Square of the Passed
+Pawn.”’ The Pawn is
+
+*‘passed’’ because it has
+escaped the perils of op-
+posing Pawns and is now
+free to advance to the
+eighth row unhampered
+by hostile pawns.
+
+ae ee
+ee
+ao ee
+Hee eB
+“ee
+
+LU
+
+ms oe
+
+mo
+a Gee
+aS.
+oo 8 8
+ee
+a2 2
+gos mn
+ao
+
+=
+
+[[page 26]]
+
+26 LASKER’S MANUAL OF CHESS
+
+Show that if the Black
+King stands here on Q5,
+K5, or KB5, White hav-
+ing the move, it cannot
+stop the Pawn.
+
+Here the Black King
+stops the Pawn, but the
+White King aids it. Will
+the Pawn now advance?
+Far from it! The King
+will first gain room for
+the Pawn by Zugewang
+and therefore use the Op-
+position.
+
+White to move wins by
+
+1. K—Q5 K—K2
+
+2. K—B6 ———
+Thus the White King has
+gained the power over Q7,
+a point over which the
+Pawn will have to march.
+
+2.——— “K—Q sq
+
+3. K—Q6 K—B sq
+
+4, K—KT7 —
+Now the White King also
+guards Q8. No matter
+
+what Black may do, the
+Pawn will safely advance
+to Q5, Q6, Q7 and Queen
+on Q8.
+Black to move will draw.
+1. — — — K—B2
+Now the Black King
+fights the White one, pre-
+venting its advance.
+2. P—Q5 K—Q2
+
+The Pawn on Qd is a
+hindrance to its own King
+by preventing it from
+
+taking the Opposition
+against the adverse King.
+
+5. P06"! Kosei
+
+The best move! If 3. K
+
+—B sq instead, White
+
+would gain the Opposi-
+
+tion with 4. K—B6 and
+
+win with 4. K—Q sq, 5.
+
+P—Q7, K—K2, 6. K—B7.
+4. K—B6 K—B sq
+5. P—Q7 ch K—Qsq
+6. K—Q6
+
+White is foreed to make
+this move or he loses his
+Pawn, but now Black is
+Stalemated and the game
+
+Drawn anyhow.
+
+If it is Black’s turn to
+move here, White wins.
+
+If White to move, the
+game is uselessly pro-
+longed or ends in a Stale-
+mate as shown above.
+From these considera-
+tions the strategy of play
+of King plus Pawn versus
+
+[[page 27]]
+
+LASKER’S MANUAL OF CHESS 27
+
+King can be deduced. But
+the Pawn on the border-
+lines makes an exception;
+in its case the Opposition
+has no value. Assume
+White Pawn QR5, White
+King QR6, Black King
+QR8. Black moves K—
+Kt sq, and White, not be-
+ing able to advance onto
+the seventh row, has
+gained nothing. The
+boundary protects Black.
+White can never drive the
+King out of the corner.
+If White cuts off the mo-
+bility of the Black King,
+it flies to the corner and
+is there Stalemated.
+
+This play in the corner
+and round the corner is
+of interest. To illustrate
+it, we append two instruc-
+tive positions.
+
+Vd
+, Vd
+e
+
+LA
+LL
+
+White to move can only
+Draw, because his King
+then remains imprisoned,
+
+the Black King moving to
+B2 and to B sq _alter-
+nately.
+
+oa oo
+a ee
+
+ae oe
+Be es
+
+9
+_
+
+_-_
+= oe
+
+a oe
+ge Be
+
+Neither the <0 nor
+the King nor the Pawn
+ean drive the Black King
+from its corner. The
+King moves out of it and
+into it until being Stale-
+mated. The game is
+Drawn.
+
+On the Advantage of the
+Attack against an Unpro-
+tected King
+
+If the King is exposed
+to continual Checks and
+cannot soon find protec-
+tion behind its own pieces,
+it is hopelessly lost. The
+action of Queen, Rook,
+Bishop against the King
+is so strong that obstruc-
+tions are needed to keep
+the King from being
+Checkmated. And even
+if the King is helped by
+some obstructions, when
+
+a
+
+[[page 28]]
+
+28
+
+strong and varied pieces
+are conducting the attack
+the obstructions might
+prove too weak and the
+King might therefore eas-
+
+ily be caught in the
+meshes of a ‘‘Mating
+net.”’
+
+iz
+ae
+
+oH
+a
+_- .
+
+@
+oo’
+
+eS
+a es
+aoe
+oe Bee
+
+Y e mt a
+a __ 8
+
+aot
+The Black pieces stand
+apart from their King.
+They are powerful for
+attack but seem to have
+forgotten their duty of
+defense. The White army,
+weak in numbers but well
+placed, succeeds in a
+
+quick thrust.
+
+1. Q—R6 ch
+2. Q—Kt6 ch
+3. R—R3 Mate.
+
+_
+
+K—Kt
+K—R
+
+Black has exposed his
+King. Black on the move
+might procure a safe re-
+treat for the King to Kt2
+by advancing P—Kt3. If
+
+LASKER’S MANUAL OF CHESS
+
+loo
+on oe
+no B
+oes
+oe @
+ae fe:
+7)
+
+ae
+
+EE
+ti fb
+
+White is to move,
+WINS.
+
+1. R—Kt6 ch K—K2
+
+he
+
+2. R—R7 ch K—K
+
+(best)
+3. R—Kt8 ch Q—Q
+4, RXQ ch KXQ
+
+5. R—R8 ch K moves
+6. RXR8 and wins by
+= of ~~
+
+7
+
+a a an
+y Yi,
+
+see ee
+a 2 ee
+8 @HE
+
+“8 8
+EE EE:
+
+White has left the first
+row unprotected and
+Black can therefore drive
+the White King into a
+Mating net by co-opera-
+
+[[page 29]]
+
+LASKER’S MANUAL OF CHESS
+
+tion of Rook, Knight, and
+
+Pawn on KB5d.
+.-——— R—RS8ch
+2. K—R2 R—KR8
+Mate
+or 2. K—B2 R—KB8
+Mate
+
+In order to see more
+clearly why a series of
+Checks is so dangerous,
+let us analyse the de-
+fences against a Check.
+
+A Pawn that Checks
+forces the opponent to
+capture the Pawn or to
+withdraw the King.
+
+A Checking Knight
+must be captured or the
+King must fly.
+
+A Bishop or Rook or
+Queen that Checks must
+be captured or the line of
+assault must be obstructed
+or the King must fly.
+
+Against a ‘‘Double-
+Check,’’ a Check given by
+two pieces simultaneously,
+there is only one possible
+defence: flight.
+
+If therefore the King
+has no mobile aggressive
+partisans to help it by
+capture or obstruction of
+offenders, it must fly con-
+tinually and has only the
+hope of finally joining its
+own forces and finding a
+place of safety. But
+against an assailant who
+knows what he wants and
+
+29
+
+goes about his business
+deliberately, the task of
+the deserted King is a
+very hard one.
+
+For Checkmating suffice
+a few pieces provided
+their force is used up to
+its extreme limit. Here
+follow a few instances of
+maximum work.
+
+Aw,
+Bg
+8 8
+i
+) a
+_ “E B
+Be
+Bf
+
+A Queen all by itself
+Checkmates the King
+hemmed in by its Rooks.
+
+3 8 8
+_f 8
+5 8 &
+“0 oe
+moe
+mms
+8 f
+En sf
+
+a
+_o
+a
+
+SS
+
+x
+
+The King, in the middle
+of the board and unob-
+
+[[page 30]]
+
+30
+
+structed, therefore very
+mobile, is Checkmated by
+the slight force of Queen,
+Knight, Pawn.
+
+we
+
+es
+
+ey 8
+ae
+“a BOE
+eee
+2
+
+\. os
+_
+ew
+” i
+
+ce
+
+And here in the middle
+of the board a Checkmate
+administered by Rook and
+two Bishops.
+
+=
+|e
+Ze
+4,2
+Hue e
+Hee eB
+Lue 2
+
+a
+a
+
+A
+_
+
+Against the cornered
+King, Rook and Knight
+are already sufficient.
+
+Numerous are Mating
+positions of a few pieces
+provided that the hunted
+
+LASKER’S MANUAL OF CHESS
+
+King is hemmed in by
+some of its own pieces
+which thus obstruct its
+flight. For instance, the
+RSs treeal Mate’’ exe-
+cuted by a lone Knight.
+
+7 mts
+
+D4 4
+_
+_
+
+la
+i
+Be
+
+V/
+
+ye
+_m
+
+a
+_
+
+And now a Mate by
+Double Check.
+
+The two White pieces
+struggle against an over-
+powering number, but a
+Double Check saves them
+and wins the day.
+
+1, R—B8 Mate
+
+[[page 31]]
+
+LASKER’S MANUAL OF CHESS 31
+
+From all that it is ap-
+parent that the attack
+against an exposed King
+is full of promise pro-
+vided it can be pursued
+by several pieces of which
+one is a major officer.
+
+On the Advantage
+
+brought about by a Simul-
+
+taneous Attack upon Sev-
+eral Objects
+
+But also when the as-
+sailant has no superiority
+in pieces nor an exposed
+King as object of attack
+he has a multitude of
+alms to achieve which
+would procure him an ad-
+vantage, for the capture
+of any officer or even of
+the modest Pawn may be
+of great value; to capture
+is, ceteris paribus, a gain
+if the opponent cannot re-
+capture, as we know from
+our first proposition.
+
+True, to threaten an of-
+ficer is rarely opportune,
+because the officer is
+either ‘‘guarded,’’ i. e.,
+defended by its comrades
+in that they dominate its
+square and therefore
+threaten with capture any
+and every piece capturing
+the officer—or else the of-
+ficer, being very mobile,
+simply takes to flight.
+But that is not so when
+
+several attacks of this na-
+ture take place at one and
+the same time. Accord-
+ing to the fundamental
+rules, the defender may
+move only one piece at a
+time; hence, in case of a
+simultaneous attack on
+several pieces, not all of
+the assailed pieces can fly
+at the same moment; some
+must therefore tarry and
+suffer the consequences.
+To save them requires an
+extraordinary effort, prin-
+cipally a hurried counter-
+attack by the flying offi-
+cers themselves against
+the adverse King or on
+valuable pieces of the op-
+ponent, so as to prevent
+him from capturing one
+of the pieces that have
+fallen into his power and
+to make possible their
+flight; and this great ef-
+fort has to be made very
+quickly and with energy,
+else a catastrophe is im-
+minent.
+
+When a Bishop, Castle
+or Queen attacks a piece
+which by its flight would
+expose a comrade, pos-
+sibly the King, to capture,
+the defender is in the
+same predicament, since
+flight may be out of the
+question. In that case the
+attacked piece has to be
+fortified as far as pos-
+
+[[page 32]]
+
+32
+
+sible or else, if the de-
+fence fails, has to sell its
+life as dearly as possible.
+If the piece protects the
+King, whose life is pre-
+cious before all else, the
+
+piece is incapable of
+flight, it is pinned and
+must fight desperately.
+
+Worse still, if the King
+itself is assailed, it can-
+not defend by obstruction,
+unless one of its officers
+ean aid the King by ob-
+structing the attack of the
+enemy or, better still, by
+slaying the aggressor, the
+King must fly and aban-
+don such piece as might
+be exposed by his flight.
+
+[a
+=
+a
+
+Wi y Waitin
+
+_
+7
+—
+
+re
+—-
+
+Ls
+we a
+
+White, checked by the
+Black Queen, interposes
+the Bishop and _ thereby
+pins the Checking piece
+which stands on the same
+diagonal with the Black
+
+ing.
+
+2
+
+". .
+
+LL
+
+_
+
+a |
+
+LASKER’S MANUAL OF CHESS
+
+i G
+_@ ff
+
+ny
+
+a
+
+8
+
+et oi
+_ 28 8
+ae
+| a ‘S
+
+fe EE
+Black to move, White wins
+Black plays P—R8
+Queens; White replies by
+Queening his Pawn and
+Checking the Black King,
+which has to fly and thus
+
+to open the road for the
+capes of his Queen.
+
+a ew
+ye ial
+
+oe ee
+ao i
+a". _ a
+
+zo a Ae
+
+White — RXB ch,
+assailing the Queen at the
+same time. Black saves
+his Queen by replying
+Qx<R. Then R—R7 ch,
+
+winning the Queen that
+stands on the seventh row.
+
+2
+
+[[page 33]]
+
+LASKER’S MANUAL OF CHESS
+
+ae &
+Ze “EE on
+
+2
+wee ee
+
+iy "ss ey oe i
+
+Bishop KKt2 is pinned
+by R at KKt3. A pinned
+piece obstructs but is
+hampered in its capacity
+of capture or guarding.
+Therefore, White with
+impunity captures the RP
+with Q. This Pawn is
+guarded by the Bishop
+only in appearance, not
+really. The pinned Bishop
+is now twice attacked, by
+Rook and Queen, and
+Black is unable to guard
+it the second time, except
+
+EEE
+ne aoe a
+
+mee be
+7 &
+
+Ef
+
+33
+
+by Q—B3, which is futile
+on account of QXxQ.
+White Checks Q—Kt8
+ch, King moves on to sec-
+ond row, then Q—R7 ch
+attacking the Rook simul-
+taneously and thus win-
+
+ning it.
+‘ aa
+
+oa
+
+oe a "
+gas 7 ges
+
+2
+
+eS a
+7
+Ys
+
+Show that Kt—K7 ch
+which would win the
+Queen is contrary to the
+fundamental rules of the
+game.
+
+White plays P—Q4 and
+simultaneously attacks
+
+Uy
+
+k at i re a
+7 @ y a.
+
+" : ae
+wee og
+
+val
+
+a
+a
+
+[[page 34]]
+
+34
+
+Bishop and Knight. He
+‘‘forks’? Bishop and
+ines
+
+nm
+A aie 2
+OB
+1) BE
+
+White on the moves
+‘“‘Discovers Check’’ by
+moving his Castle, prefer-
+ably with RXP. Black
+might now attempt R—B3
+though that would not
+avail him much. If he
+replies K—Kt instead,
+the White Rook returns
+to Kt7 with Check, drives
+the King into the corner
+and ‘‘Discovers Check’’
+thereafter by RXKtP ch.
+Show that White in this
+fashion would finally win
+the QR.
+
+The Bishop pins the
+Knight inasmuch as the
+Bishop could capture the
+Queen but for the ob-
+struction of the Knight.
+This pin is, however, not
+unconditional. If the
+Knight moves while at-
+tacking the adverse King,
+
+LASKER’S MANUAL OF CHESS
+
+Vee
+_E
+
+ZA
+
+= Mag
+eel
+
+the pin is wholly illusory.
+Hence, Black plays Kt—
+K5, Checking and assail-
+ing the dangerous Bishop
+at the same time and thus
+Uae it.
+
+wea e
+
+in weak
+a a eon
+mt
+
+Black pins ae White
+Knight on KB3 by his
+QB. But the pin is con-
+
+ditional. Can White exe-
+eute a strong threat by
+moving the Knight? In-
+deed, he can. He captures
+the KP with the Knight,
+thus attacking the Bishop
+
+[[page 35]]
+
+LASKER’S MANUAL OF CHESS
+
+with his Queen. And if
+BXQ, the threat of White
+against the King is exe-
+euted: BXP ch, K—K2;
+Kt—Q5 Checkmate. This
+motive recurs often. In
+an opera called the ‘‘See-
+kadett’’ (‘‘The Cadet at
+Sea’’) a short game of
+Chess is played on the
+stage and it is this mo-
+tive that is used on that
+occasion.
+
+On the Use of Superior
+Power at Decisive Points
+
+If a pinned piece inca-
+pable of movement or a
+blocked Pawn is assailed,
+a fight ensues on that
+spot, since the piece un-
+der attack under condi-
+tions as above described
+eannot take to flight; the
+only way to save the piece
+is by hurrying supports
+to it. As soon as the as-
+sailant, and were it only
+for a moment, obtains the
+superiority at the point
+of contest, he is at lib-
+erty to capture the piece
+and to hold on to the ad-
+vantage thus gained. The
+rule by which it is deter-
+mined which side has the
+advantage on a given spot
+is very simple: two pieces
+which dominate the spot
+are stronger than one and
+
+30
+
+weaker than three and
+keep the balance to two
+hostile pieces on that spot.
+And so it is in general,
+even the King making no
+exception to this simple
+bit of arithmetic.
+
+ae 8
+ae ee
+oo ee
+a ee
+B
+5
+
+_- = A
+p
+La we
+
+_ a S
+_E I
+
+The Castle on Q5 is an
+mobile because pinned by
+the White Bishop. White
+attacks it by Kt—K2.
+Now it is twice attacked
+and guarded only once.
+Black keeps the balance
+by R—R5. Now White
+plays KtXR, so as to im-
+mobilise the other Rook.
+Black may reply RxXKt,
+but only to lose that Rook,
+since White assails it
+anew by K—K8, thus
+gaining the superiority of
+two against one upon the
+disputed point Q5.
+
+The idea of superiority
+is of frequent use. I in-
+tend, for instance, to put
+a Pawn or a piece upon a
+
+[[page 36]]
+
+36 LASKER’S MANUAL OF CHESS
+
+point of vantage that my
+opponent will not let me
+gain and to obtain my
+purpose I must support
+that Pawn or that piece
+upon the point aimed at
+by units in number su-
+perior or at least equal to
+those of the defender.
+
+iniwenam
+Ai’ 3 Vn
+
+aaa
+on.
+
+oa _
+i 2
+‘i i”
+
+vod ‘en
+
+Here White intends P
+—Q4. That point is dom-
+inated by Queen, Knight
+on KB3 and Pawn on
+QB3, it is defended by
+Bishop on QB4, Knight on
+QB3, Pawn on K4. The
+units being equal in num-
+ber, White is safe in ad-
+vancing the Pawn.
+
+Though the rule as
+above stated holds unex-
+ceptionally good, it needs
+a corollary in that the
+‘‘value’’ of the pieces en-
+gaged in the contest have
+to be taken into account.
+Generally it would be
+
+OE
+
+Bate
+7
+] oO
+YY
+a
+
+foolish to post a Queen,
+however well defended,
+upon an empty spot as-
+sailed by a hostile Pawn.
+To place a very valuable
+piece upon a contested
+point cannot be my inten-
+
+tion, unless I _ obtain
+thereby a very valuable
+compensation.
+
+The question becomes
+very much more compli-
+cated as soon as several
+points are under conten-
+tion simultaneously. To
+obtain the superiority
+upon the spot A, I may
+attack one of the defend-
+ers of that spot situated
+on B, and even though
+my opponent have superi-
+ority on B, that attack
+may serve me to gain su-
+
+periority on A.
+Zee eo
+oa 7 2
+ee
+a ane 2.
+-. os a
+
+The Rae is twice as-
+sailed and twice defended,
+hence on Q4 the forces
+are even; in spite of this
+
+\
+
+: Li
+
+[[page 37]]
+
+LASKER’S MANUAL OF CHESS
+
+the Rook is lost, because
+the defending Queen is
+assailed. White plays Q
+XQ. Now the Rook can-
+not save itself either by
+R—Q8 ch or by R—Kt5
+ch, because Black is in
+Check. Black replies Kt
+<Q. After this interlude,
+White has gained the su-
+periority on Q4 and cap-
+tures the Castle gratis.
+Also pins have to be
+taken into consideration.
+
+at a y
+me le
+Lo
+mee LL
+La
+8
+
+Here the Black Queen
+is pinned, the White
+Queen also. Though the
+Castle on B2 seems to be
+defended twice and as-
+sailed no oftener than
+twice, it is lost. White
+simply captures it with
+Bishop, since neither
+King nor Queen can re-
+capture. Black must an-
+swer K—B, White con-
+tinues with B—K7 ch,
+forces KXB and wins the
+
+on
+yw
+—
+
+y
+
+ES
+me
+
+_
+
+37
+
+Queen. All this compli-
+
+cation arises because the
+Squares adjacent to the
+spot KB7, also the spot
+KKt8, where the
+King stands,
+the turmoil.
+
+Black
+enter into
+
+Soe in
+ara
+
+Yy,
+YY, WY
+Y Yy
+Mt cfs Vy
+WW WH
+Wy a.
+WY 4 Yyy
+
+Ae ‘ata i
+:
+
+a
+a | ‘a | Be
+
+White is under no men-
+ace. He proceeds to at-
+tack and selects the QP
+as his object. The first
+step is to block it with
+R—Q4. The QP is pinned,
+as long as the Black Rook
+tries to defend it. If
+Black replies K—B,
+White proceeds to assail
+the pinned and_ blocked
+Pawn anew by P—QB4.
+PXP is unplayable be-
+eause of RXR ch. So
+Black must abandon the
+Pawn and seek compensa-
+tion elsewhere, preferably
+by R—QKt, in counter-
+attack upon a weak White
+Pawn.
+
+[[page 38]]
+
+38 LASKER’S MANUAL OF CHESS
+
+a
+
+_—
+=
+
+a
+EE
+eee
+
+an of
+te
+$7, 7k 7
+ae ew
+
+On Q4, where the Black
+QP stands, attack and de-
+fence are in balance. To
+obtain the _ superiority
+White forces the protect-
+ing piece, the Black King,
+from the scene of action.
+To this end he uses his
+‘“Passed Pawn,’’ the
+QRP. By advancing it, he
+threatens to Queen it
+within five moves. Evi-
+dently, the Black King
+must stop that dangerous
+Pawn. By the sacrifice
+of the Passed Pawn the
+White King will be en-
+abled to gain the QP,
+then the KP and will fi-
+nally guide his KBP to
+the eighth row, to victory.
+Therefore, the game pro-
+ceeds 1. P—R4, K—K3;
+2. P—R5, K—Q3; 3. P—
+R6, K—B3; 4. P—R7, K
+—Kt2; 3. KXP, KXP;
+6. KXP and wins by su-
+periority.
+
+a
+
+On the Exchange—
+Value of the Pieces
+
+In the course of the
+contests above described
+the aggressor may often,
+if he so chooses, capture
+hostile men at the price
+of sacrificing some of his
+own men. ‘To capture a
+piece of the enemy and
+in compensation to give
+up a piece therefore is
+called an ‘‘exchange.’’
+You exchange Bishop for
+Knight, if your Bishop
+captures the Knight and
+is recaptured. You ex-
+change Pawn for Pawn,
+Queen for Queen, Rook
+for Rook in the same way.
+But if you capture Rook
+for Knight or Bishop, you
+are considered to have
+made a good bargain, you
+have ‘‘won the exchange.”’
+Some Chess-friends pre-
+fer the Knight to Bishop,
+
+others the Bishop to
+Knight and they make
+exchanges accordingly.
+
+Who is in the right? Or
+is there neither right nor
+wrong in these proceed-
+ings; are they, maybe,
+under the rule of an in-
+comprehensible hazard?
+In the games of most
+Chess lovers such a Haz-
+ard seems to dominate;
+even though this law of
+
+[[page 39]]
+
+LASKER’S MANUAL OF CHESS 39
+
+chance, or whatever it
+might be, cannot be con-
+sidered truly incompre-
+hensible, since Psychology
+may assist us in decipher-
+ing it, it is sufficiently dif-
+ficult of explanation as
+to balk the human stupid-
+ity that we proudly call
+‘*intellect.”’ But it is not
+this difficulty that we are
+trying to assail at the
+present. We rivet our at-
+tention on the games of
+the experienced, the think-
+ing, the strong players,
+preferably the strongest
+of them, the masters, and
+among them certain regu-
+larities show very plainly.
+The experience derived
+from games played be-
+tween such as deserve the
+title of masters, during
+centuries has proven these
+regularities. Hence, we
+know that ceteris paribus
+Knight and Bishop are
+even, either is ceteris
+paribus worth three
+Pawns, Rook ceteris part-
+bus as strong as Knight
+or Bishop and two Pawns,
+Queen very nearly as
+strong as two Rooks or
+three minor pieces.
+
+The supposition implied
+in the term ‘‘ceteris part-
+bus’’ is, however, of im-
+portance. ‘All other cir-
+cumstances being equal,’’
+
+that is the meaning of
+ceteris paribus. In strict
+Logic, the other circum-
+stances are never equal,
+The supposition is that
+we consider them of equal
+weight or import. And
+the ‘‘we’’ in no wise re-
+fers to the inexperienced
+player. The nearly per-
+fect player—say the mas-
+ter—is he who judges.
+We, erring mortals, try
+to guess his judgment.
+While in this we are do-
+ing our level best, we
+modestly keep him in
+mind and seek to ap-
+proach his efficiency and
+his methods. To leave the
+ceteris paribus out of
+reckoning would plunge
+us into the claws of Non-
+sense that would reduce
+our proud intellect to
+blundering romanticism
+akin to madness. To give
+an instance, here is a po-
+sition where a Pawn is
+stronger than a Knight
+and a Queen and a Rook.
+
+White with the move
+plays PXKt, calls for a
+Knight, says Check, si-
+multaneously attacks
+Queen, then captures
+Queen and thereafter the
+immobile and _ helpless
+Rook. Mark the exceed-
+ing value of the right to
+move. Black to move
+
+[[page 40]]
+
+40
+
+a Wale
+a aC: Oo
+eee a mT
+a" rl ais
+ma — a.
+| coe
+-
+
+would have an enormous
+superiority.
+
+The exchange-values,
+valid ceteris paribus, of
+which a few are set down
+above, are therefore al-
+ways somewhat problem-
+atical. For all that, they
+are to the Chess-player a
+most needed compass. If
+he conscientiously follows
+them, his ship nearly al-
+ways, even though only
+after many moves, runs
+safely into port.
+
+We are not without a
+method to probe the
+above values and to dis-
+cover others. All we have
+to do is to build simple
+positions, in which the
+values under discussion,
+say Rook against Bishop
+and Pawn, with due re-
+gard to the ceteris pari-
+bus are set to fight each
+other and earefully to
+analyze the course of that
+
+LASKER’S MANUAL OF CHESS
+
+fight. Of the applica-
+tion of this method a few
+cance are eee ee
+
+7. 7
+
+Wn W,
+ri : tach
+
+Rook versus ae and
+
+Pawn. The ceteris part-
+bus condition is here
+fairly fulfilled, both sides
+having besides two
+blocked Pawns each.
+True, the White King has
+a very advantageous po-
+sition, but such an advan-
+tage can be foreed by
+methodical play as soon
+as the advantage of Rook
+versus Bishop and Pawn
+is conceded. This posi-
+tion represents the final
+stages of the contest.
+White has all the initi-
+ative, he is the aggressor.
+He assails the QP twice.
+It is guarded twice, but
+by assailing the King
+White can drive that pro-
+tection away and thus at-
+tain the superiority on
+Q6. 1. R—R7 ch, K—Q;
+
+[[page 41]]
+
+LASKER’S MANUAL OF CHESS
+
+2. K—K6. Thereafter R
+—Q7 and RxXP. The
+advantage of the ‘‘ex-
+change’? is abandoned,
+since Bishop may now
+capture Rook, but King
+recaptures and holds now
+advantage of position in
+that it attacks the Black
+Pawns while the hostile
+King is inactive and must
+suffer the destruction of
+its army of Pawns. Then
+White wins at his leisure.
+The Queen is weaker
+than two Rooks if the
+hostile King is protected
+against Checks, otherwise
+it may be stronger. Ce-
+teris paribus, it would ap-
+pear, the Queen is a trifle
+weaker than two Rooks.
+
+Gen a
+oo oe
+iz o
+
+eS
+ae a
+— LS
+
+ye
+oe Bx
+a LL
+
+a2
+
+_
+w Bs
+
+White plays here R—
+QB3, then R (R)—QB,
+thus doubling the Rooks
+to assail the QBP and
+winning it. To win the
+QRP would, it is true, be
+
+a
+
+2
+
+oc
+
+41
+
+difficult, because the
+Rooks have to protect the
+King against Checks. It
+is evident, however, that
+the Rooks have the initi-
+ative and that Black’s
+hope is merely to Draw
+by Perpetual Check.
+Kiven one Rook is suffi-
+cient to make a hard fight
+against the Queen, pro-
+
+N
+
+s
+s
+
+vided that the Castle has
+not to lend its help to
+other pieces, for instance,
+to weak Pawns, but has a
+little protection from else-
+where to lean upon.
+7a ee
+ae 8 8
+8 8 f|
+ao ee
+12 2
+] a
+7 y A a "E
+Bee _E
+White Draws by mov-
+ing his Castle from QB3
+to QR3 and back to QB5
+unless forced to move the
+King, which clings to the
+vicinity of its Pawn.
+Thus White is never in
+Zugzwang and his pieces
+are never unprotected.
+A Castle without any
+support loses against the
+
+[[page 42]]
+
+42 LASKER’S MANUAL OF CHESS
+
+Queen ceteris paribus. If
+it stays under the protec-
+tion of its King it is at
+last driven off by Zug-
+zwang. The following in-
+stance will illustrate suf-
+
+——-
+aa :.
+
+= a 7
+
+Za Z)
+
+ff
+
+ma wf We
+Z. 4, a a
+
+dha Black to move, te
+Rook must move away
+from the King and soon
+gets lost by White Check-
+ing and attacking Castle
+simultaneously, thus 1. R
+—QR7; 2. Q—Ktd ch, K
+—R8; 3. Q—R6 ch. The
+
+oe
+
+Rook can never go to
+KR7 on account of the
+Checkmate by Queen on
+first row. 3. ———, K
+—Kt8;4. Q—Kt6 ch, ioe
+WiaD: “ORT ch, K—Kt;
+6. O—QKt1 or —, KKt8;
+Checks and wins the
+Castle.
+
+If White to move, he
+can easily manceuvre so
+as to bring about the
+same or a similar position
+with Black to move. For
+instance, 1. Q—Q4 ch, K
+—R8; 2. Q—R8 ch, K—
+Kt8; 3. Q—R4.
+
+It is not difficult to mul-
+tiply researches of the
+above type concerning the
+exchange-value, and such
+exercises are of exceed-
+ing use to the student.
+What has been said is
+sufficient to guide him in
+this work, which I should
+recommend to him most
+earnestly.
+
+[[page 43]]
+
+SECOND BOOK
+
+THE THEORY OF THE OPENINGS
+
+Tue Chess fraternity
+had reached an under-
+standing of the above
+points centuries ago.
+Proof: the stories dealing
+with Chess in olden times
+speak of the above strat-
+egems; words that from
+usage in Chess play have
+crept into common usage
+such as to ‘*Check’’ an
+opponent, to ‘‘ Mate’’ him,
+to make a‘‘Drawn”’ game,
+originate from this sphere
+of mentality; in olden
+times a King to whom
+a son was born at the ex-
+act moment that he at-
+tacked King and Castle
+with his Knight called the
+newly born prince ‘‘Skak-
+Ruk,’’?’ meaning ‘‘Check-
+Castle’’; and this Prinee,
+we are told, became a
+brave hero. The above
+considerations and obser-
+vations are the elements
+of all Chess strategy,
+just as intelligible to
+every Chess-friend, as is
+his mother-tongue, And
+
+43
+
+five centuries ago these
+elements embodied the
+whole of Chess science.
+But then a novel idea en-
+tered into the plan, set-
+ting a problem which
+stirred the Chess frater-
+nity passionately and
+which even now excites it
+greatly.
+
+In abstract terms the
+problem may be stated as
+follows: how and accord-
+ing to which rules must
+the pieces from the initial
+position, where they stand
+ineffective and obstruct-
+ing, be marched into effi-
+cient battle array?
+
+For hundreds of years
+Chess players had started
+their games in a happy-
+go-lucky fashion. After a
+few such chance moves,
+complications arose and
+in these complications
+skill and sagacity were
+displayed ; they considered
+that the start of the
+game, compared to the im-
+portanee of the hand-to-
+
+[[page 44]]
+
+4: LASKER’S MANUAL OF CHESS
+
+hand fight which ensued
+afterwards, was insignifi-
+cant. Then one day some
+genius, now unknown to
+us, began to pay atten-
+tion to the different ways
+of opening the game. And
+if he has done no more
+than what probably he
+only accomplished,
+namely, to record some of
+the methods of starting
+the game and to designate
+these ‘‘Openings’’ by the
+names of the eminent
+players who preferred
+them, his performance
+was most estimable. Sud-
+denly, in the fifteenth
+century, we find Openings
+provided with well-known
+names and analyzed in
+books written to that end,
+and peculiar terms are
+coined and _ introduced
+such as ‘‘Gambit’’ or
+‘‘Giuoco Piano.’’ Fur-
+thermore, from that day
+the problem of Openings
+becomes the point upon
+which all attention is cen-
+tred and remains so, one
+may say, even to the
+present day.
+
+To visualize the begin-
+ning of this evolution we
+may surmise that at an
+ancient date, when play-
+ers of original talent,
+whom to-day we would
+eall ‘‘natural’’ players,
+
+predominated over all
+others, some unknown
+genius, with a penchant
+for collecting information,
+made notes of the begin-
+nings of good games, com-
+piled them, classified
+them, and exhibited his
+work to a few friends.
+As a natural consequence,
+some of the industrious
+and intelligent learners
+would, in the first dozen
+moves, overcome superior
+players of that day, by
+employing the _ tactical
+manoeuvres gleaned from
+the manuscript of their
+compiler-friend. One can
+imagine the surprise of
+spectators and the wrath
+of the defeated masters
+as they observed newcom-
+ers, without natural tal-
+ent, waging a strong fight
+purely with the aid of a
+book of compiled infor-
+mation.
+
+Their wrath evaporated
+however, but the cause of
+it endured. Since those
+days we have continued
+to have compilers of
+‘‘variations,’? players
+who fight according to the
+book, and those with
+natural talent who, how-
+ever, can no longer climb
+to the summit.
+
+There is justification
+for the compiler. But can
+
+[[page 45]]
+
+LASKER’S MANUAL OF CHESS 45
+
+a player hope to become
+a master merely by study-
+ing a compilation? No.
+That were possible if the
+number of the different
+lines of play were small.
+In Chess, however, that
+number, no matter how
+critically one may select
+and how many feeble lines
+of play one may reject,
+goes into many millions.
+The brain cannot encom-
+pass them by a process of
+mere compilation. One
+must therefore search for
+rules, laws, principles ca-
+pable of comprising
+within its compass the re-
+sult of a thousand and
+of ten thousand different
+variations.
+
+That, naturally, has
+been done. The process
+is common to all investi-
+gation which aims at com-
+prehending a bulk of mat-
+ter too large to be com-
+prehended in detail.
+Probably, the players
+with natural talent thus
+tried to offset the efforts
+of book players. In the
+eighteenth century they
+announced their first rule:
+““Sortez les piréces’’—
+‘“‘Get the pieces out.’’
+The meaning of this brief
+sentence is clear. The
+pieces obstruct each other
+in their initial position,
+
+the Chess-board in the
+middle is unoccupied, let
+the pieces get out so as
+to obtain dominance over
+a fair share of the unoc-
+cupied territory. And let
+the pieces fight the oppo-
+nent in his endeavour to
+lay his hand on too much
+of that territory. And, if
+you have mobilized your
+pieces sooner than he, as-
+sail him quickly, before
+he can throw his undevel-
+oped and therefore ineffi-
+cient force into the ac-
+tion.
+
+It took a hundred years
+before a new rule was an-
+nounced. Anderssen, the
+winner of the first Inter-
+national Tournament, that
+of London, 1851, said:
+‘‘Move that one of your
+pieces, which is in the
+worst plight, unless you
+ean satisfy yourself that
+you can derive immediate
+advantage by an attack.”’
+One may guess the rea-
+sons for this rule. If you
+cannot successfully carry
+through an ambitious en-
+terprise, it is sufficient to
+get your house into order
+and to improve the worst
+spots. In the initial posi-
+tion the KP, the QP, the
+two Knights oecupy the
+weakest positions, because
+they obstruct the most;
+
+[[page 46]]
+
+46 LASKER’S MANUAL OF CHESS
+
+hence, Anderssen’s rule
+points out the necessity
+of moving these four
+men from their initial po-
+sitions. But later the
+same rule applies again
+and again.
+
+A few decades went by,
+tournaments became of
+frequent occurrence, and
+the masters, coming to-
+gether oftener than _ be-
+fore, evolved a ‘‘public
+opinion.’’ That tended
+towards the rule: Avoid
+the moves of Pawns in
+the Opening as far as
+possible. The distrust of
+Pawns moves was founded
+on experience in tourna-
+ment play. If one was
+worsted in the Opening,
+one could almost invari-
+ably point to a Pawn
+move as the original of-
+fence. The reason is that
+time is valuable in Chess
+as it is everywhere else.
+There are Pawn moves
+that are effective, for in-
+stance, such as lay hold
+on important points in
+the centre of the board
+or remove an obstruction;
+but there are very many
+Pawn moves that really
+are not effective. Dis-
+trust a Pawn move, ex-
+amine carefully its bal-
+ance sheet: this was the
+sentiment of the masters
+
+a few decades after 1851,
+and, with slight modifica-
+tions, this sentiment is
+still very strong and
+likely to last unchanged.
+
+I have added to these
+principles the law: Get
+the Knights into action
+before both of the Bish-
+ops are developed. The
+advantage obtained in fol-
+lowing this law is cer-
+tainly not great, yet it is
+distinctly perceptible.
+
+By means of _ rules,
+laws, principles of the
+above kind, players with
+natural talent could dis-
+pense with compilations
+and the memorizing of
+them. But games played
+by them were again and
+again analysed and com-
+piled and memorized, so
+that at last, no matter
+how they tried to vary
+from the ‘‘book,’’ they
+had to play against them-
+selves, and, of course,
+they could not success-
+fully do that. All of
+which shows that nobody
+ean wholly escape the dire
+necessity of compiling
+variations and of examin-
+ing and memorizing them.
+And therefore such a
+compilation, though a
+brief one, belongs in a
+Manual of Chess.
+
+Here follows a collec-
+
+[[page 47]]
+
+LASKER’S MANUAL OF CHESS 47
+
+tion of variations essen-
+tial in Opening play.
+They are selected from
+the million of possibilities
+as possessing character,
+importance, and value as
+instruction to a marked
+degree. A number of
+variations are slightly in-
+dicated, some only hinted
+at, so as to provide the
+reader with matter for
+his own research and to
+accustom him to indepen-
+dent judgment and to ini-
+tiative.
+
+The Russian Game or
+Petroff
+
+1. P—K4, P—K4; 2. Kt
+—KB3, Kt—KB3; Black
+replies to the attack on his
+KP by counter-attacking
+the White KP. 3: KtxP,
+P—Q3. It would not be
+advisable to answer with
+3. KtXP immediately,
+viz.: 4. Q—K2, Q—K2;
+5. QXKt, P—Q3; 6. P—
+Q4, P—KB3; 7. Kt—QB3
+with an obvious advan-
+tage. 4. Kt—IKXB3, Ktx
+P; 5. P—Q4, P—Q4. Now
+White wants to drive off
+the Black KKt. Black will
+fight to maintain it in its
+position. 6. B—Q3, Kt—
+QB3. Rather faulty would
+be 6. B—Q8; 7. Castles,
+B—KKt5; 8. P—QB4,
+
+Castles; 9. Kt—QB3, and
+White has the superiority
+in the centre. 7. Castles.
+To bring the King into
+safety before the centre
+by exchange of Pawns is
+opened to the officers. 7.
+— — —, B—K2; 8. QKt
+—Q2. The Knight avoids
+B35 so as to keep the QBP
+aes 8. P—B4; 9. P
+
+Position after the ninth move of
+Wiite.
+
+Z
+Z
+GY
+
+7%
+
+WH)
+
+9 —— — — Ba Ks
+
+If Kt—Kt5, White re-
+treats B—Kt.
+
+10. PXP BXP
+
+ta Ps Bad Ae a
+
+White has attained his
+object of driving off
+Black’s Knight on KO.
+But White may also con-
+tinue
+
+[[page 48]]
+
+48 \
+LOIS Pee
+TH. Kt PB
+120 Nts B—Q4
+13. B—Kt5 with attack.
+Again
+9— — — KtxKt
+LOB X KS Castles
+
+11. Q—Kt3, and White
+has the best of it.
+
+All in all, the early ad-
+vance of the KBP does
+not seem advisable.
+
+Sie eo Bo RBA
+Oh Kee KOCK
+MORO Rte yas Ses
+
+Position after the tenth move of
+White
+
+patie
+I
+
+ee may i ni B
+xB or B—KKtd5. White
+has retained the advan-
+tage of the first move, no
+
+more. As an _ instance,
+10. BKB; 11. QXB, 0—0;
+12. B—Q2, B—B3; 13. Kt
+—K5. Or else 10. B—
+Kt3; 11. Kt—K5; or 10.
+
+LASKER’S MANUAL OF CHESS
+
+B—Kt5; 11. Kt—K5. In-
+advisable seems 10. Q—
+()2 because of 11. B—Kt5.
+
+Returning again to the
+main variation, let Black
+retreat his advanced post.
+
+5. eee
+9. PBS. ~ Castles
+10. Kt— Ka
+
+And now White will
+
+fortify his advanced
+Knight or force Black to
+exchange it and will then
+be able to recapture with
+QP and to assail the ad-
+verse King by a mass of
+Pawns. White has the
+initiative. White may
+also follow another plan.
+3. KtxP, P—Q3; 4. Kt—
+KBé Rix? ts.
+
+(or B—K8, or QKt—Q2) ;
+8. BXQ, Kt—Q4. A very
+complicated Ending will
+ensue, where the minor
+pieces predominate.
+
+A principal variation,
+where White tries for too
+much
+
+5. P—Q4 P—Q4
+6. B—Q3 Kt—QB3
+7. Castles B—K2
+8. R—-K B—Kt5
+Black ean reply by
+
+counter-attack. If 9. BX
+Kt: BXBs LOS Cee
+<Kt; White cannot reply
+
+[[page 49]]
+
+LASKER’S MANUAL OF CHESS
+
+PXB on account of 10. P
+—KB4; (11. R—B4?
+Castles; 12. P—Q5, B—
+Kt4 and regains at least
+his P).
+
+9. P—QB3 P—B4
+10. P—QB4 B—R5
+Black obtains counter-
+
+attack, since White has
+
+made too many Pawn
+moves.
+
+11. BXKt QPXB
+12. P—Q5 Castles
+
+with advantage rather for
+Black.
+
+The Hungarian Game
+
+1 DS Kae ek
+2. Kt—KB3 Kt—QB3
+SB Biz BK
+2 1K4= 88 -Ki2=B8
+5. P03 P08
+6s: Pons 6 a
+
+in order to guard the QB
+against exchange by Kt—
+QR4.
+
+6. —_—— B—K3
+foe wostics
+
+8. Castles Kt—KKtd
+9. Kt—Q2 ———
+
+White predominates on
+Q5. Or else 8. P—Q4;
+GaP <P; Kix -10.<0—
+Q2. White is well devel-
+oped.
+
+49
+
+Position after the ninth move of
+White
+
+Ui
+
+YY
+
+-
+_
+
+lis
+>=
+
+a ‘ma
+
+a
+
+_ uy an a a. @ ZY
+
+$4
+
+ip)
+Wddittt
+
+Philidor’s Opening
+
+ily Fase P—K4
+2. Kt-KB3 P—Q3
+3, P—Q4
+
+If the White pieces are
+to penetrate into the cen-
+tre, it is necessary to
+force the Black KP to
+submit to exchange.
+
+3. ——— P—KB4
+
+A bold answer, to get
+the White KP out of the
+way.
+
+4, B—QB4
+
+White retaliates by
+aiming against the Black
+King which will have dif-
+ficulty to obtain a safe
+position.
+
+4, ——— PXP
+
+Black insists on form-
+
+[[page 50]]
+
+50 LASKER’S MANUAL OF CHESS
+
+ing a mass of Pawns in
+the centre.
+
+5. Ktx<P a
+
+White destroys the mass
+of Pawns by giving up a
+piece in order to assail
+the King.
+
+5. ——— PORK
+
+There is no help for it,
+since Kt—B7 as well as
+Q—R5 ch are threatened.
+
+6. Q—R5dch K—Q2
+Of course, if 6. P—K
+
+Kt3; 7. Q—K5 ch gains
+the Black KR.
+
+7. Q—B5 ch
+8. QxP
+
+Position after the eighth move of
+White
+
+K—B3
+
+we
+Y)
+Te
+
+yj Aor of
+& a
+
+Black will not be able
+to secure his King except
+at great expense. For in-
+stance, 8. P—QR3; 9. B
+—K3, Kt—KB3; 10. Kt
+
+—B3 (threatening P—Q5
+ch), B—KKtd; 11. P—K
+R3, B—Q3; 12. Q—QR5
+(threatening B—Kt5 ch),
+P—QKt3; 13. Q—Ré4 ch,
+P—Kt4; 14. KtxKtP.
+The sound plan for
+Black is not counter-at-
+tack but patient defence.
+
+3. ——— ED a
+
+4. KtxP ee
+
+Also QXP may be
+played, since the Queen
+
+eannot be easily driven
+from this strong post. If
+4, Kt—QB3; 5. B—QKt5.
+
+Aoece = VE RBs
+5. Kt_QB3 B—K2
+6. B—K2
+
+With the intention of
+advancing P—KB4, thus
+to lay hold on point K5d
+and to strengthen the
+points K4, Q5 later on by
+KB—B3.
+
+6¢_— — — Kt-ba
+(ly) 0
+Soe (eS
+
+OR —bo B—Q2
+The threat of White was
+
+10. KtxKt followed by
+11. P—KS5.
+
+10. K—R
+
+As preparation for P—
+QKt3, B—Kt2 which at
+present would be venture-
+
+[[page 51]]
+
+LASKER’S MANUAL OF CHESS 51
+
+some because of the re-
+ply 10. P—Q4; 11. PxP,
+B—QB4; 12. PxXKt, Bx
+P; 13. Kt—K2, BXB fol-
+lowed by RXKt or simi-
+lar lines of play.
+
+Position after the tenth move of
+White
+
+ES { ae i& |b
+
+oo)
+
+| ae
+
+L
+:s
+
+$44
+ao &
+7 al
+-
+
+bee Ae eo YY,
+ji Bl
+
+ary Ae I; —
+
+YY
+
+If Black tries to keep
+his KP in its place on
+K4, the variation of Han-
+ham results.
+
+1. P—K4 P—K4
+
+2. Ki—K Ba, P—Q5
+
+3. P—Q4 QKt—Q2
+
+deta: Kt—QB3; 4. PX
+Pret < PAR et Nt E
+<Kt; 6. QxQ ch, KXQ.
+The Black King is not
+well placed.
+
+4, B—KKt5 B—K2
+
+Deb XB xB
+
+6. Kt—B3 KKt—B3
+7. Q—Q2 Castles
+8. Castles
+
+Position after the eighth move of
+White
+
+re
+
+de iu
+
+‘ge LL
+7
+
+BG
+
+Yj
+of
+
+‘Ee
+om.
+
+White has gained in
+space, but the position of
+Black presents few assail-
+able points.
+
+Another important va-
+riation of Hanham’s de-
+fence.
+
+4. B—QB4- P—QBB
+
+To secure the point Q4
+and to obtain mobility for
+the Queen.
+
+Ape Kh Kty 1 OLB?
+
+5. Q—Kt3; 6. B—
+Kt3, and the Black Queen
+stands somewhat exposed.
+
+6. P—QB3 Kt—KB3
+
+To gain a Pawn move
+by 6: P—KR8; 7. B—R4
+seems hardly to the point,
+since the Pawn, at least
+for the present, seems
+better left at home.
+
+TQ RA ages =
+
+[[page 52]]
+
+52 LASKER’S MANUAL OF CHESS
+
+Position after the seventh move
+~ White
+
+a
+a via
+
+Y wo iy a
+wok a Zo Wa
+a LL jm
+
+A Vs Ty
+
+1 Oe “ein
+
+It will not be easy for
+Black to institute a coun-
+ter-attack. True, a cer-
+tain menace might de-
+velop in PXP and attack
+on KP or by the hazard-
+ous mancuvre P—KR3
+followed by P—KKt4.
+
+v Hi :
+to
+'‘Ofyyy
+
+The Prussian Opening
+
+1eP RA PS kA
+
+2. Kt_KB3 Kt—QB3
+eB Bd KREBS
+4. Kt—Kt5
+
+The idea of this move
+which sacrifices develop-
+ment in the interest of at-
+tack is to disturb the de-
+velopment of Black by
+assailing the weakest
+point in the Black camp,
+KB2
+
+1 eh eee
+5. PXP
+
+P—Q4
+
+That the attack of
+White is reasonable ap-
+pears from the conse-
+quences of 5, ——-—, Kt
+xP. Then White may ob-
+tain an advantage by the
+sacrifice 6. Kt*P, KXKt;
+7. Q—B3 ch, K—K8; 8.
+Kt—B3, Kt—K2; 9. P—
+Q4, P—B3; 10. B—KK5,
+soon to be followed by
+Castling Queen’s | side.
+Black cannot get his King
+into safety, the White
+Rooks very soon become
+active, for instance, 10.
+PXP; 11. 0—0—0, PX
+Kt; 12. KR—K ch, K—
+QO; 13... KB ek
+ch; 14. K—Kt. Or 10. P
+—KR38; 11. QBXKt, BX
+(pce Wis pea KR—B;
+13. Q—Kk4. Or else, 8.
+Kt—Kt5; 9. Q—K4, as
+recommended by Leon-
+hardt, 9. P—B3; 10. P—
+Q4. The sacrifice of the
+piece against some Pawns,
+in view of the insecure
+position of several of the
+Black pieces, appears to
+be well founded.
+
+ie eR cg
+
+to retain attack Black
+abandons a Pawn for the
+present.
+
+6. B—Kt5 ch” P——B3
+To hold on to the at-
+
+[[page 53]]
+
+LASKER’S MANUAL OF CHESS o3
+
+tack. If 6. B—Q2; 7. Q
+K2.
+
+err bey i ed
+
+8. B—K2 P—KR3
+9. Kt—KB3 P—K5
+10. Kt—Is5
+
+The Knight wants to
+stay in the centre sup-
+ported by the White
+Pawns. White has noth-
+ing to fear from 10. Q—
+Q5; 11. P—KB4, B—
+QB4; 12. R—KB, since
+then the White Pawns
+will soon drive the Black
+pieces off with P—B3, P
+—Q4 or P—QKt4.
+
+ie SS ee
+che Pay Q—B2
+12. B—Q2!
+
+Thus White takes ad-
+vantage of the bad posi-
+tion of Black Knight on
+ORS, Ii WaABxXKia 3:
+PXB, QXP; 14. B—QB3;
+White has an excellent
+position.
+
+12, —-—— Kt—Kt2
+13. Kt—B4 BxP
+
+14. B—K3 B—B5
+15. Kt—B3 ———
+
+A position full of life.
+White has an advantage
+in development.
+
+Black may follow an-
+other line of attack.
+
+is Ob
+
+Position after the thirteenth
+move of White
+
+F 1 ef ai ene a
+4
+
+oc f a: a |
+
+The Knight goes into
+the centre and therefore
+renounces immediate at-
+tack against the White
+KB.
+
+6. P—QB3 P—QKt4!
+
+The Knight defends its
+good post. If it gives
+way at once, White pro-
+ceeds with P—Q4.
+
+7. B—KB =
+
+The precious KB does
+not desire to be exchanged
+for the exposed Black
+Knight (Leonhardt).
+
+Bitte sao:
+PPO x P29. Castles=
+—Kt2; 10. Kt—KB3, Kt
+—Q2; 11. Kt—B3 is not
+without merits.
+
+7.——— KtxP
+oe EG: Qx<Kt
+Seed Seal se QP ch
+
+[[page 54]]
+
+54
+10. Q—K2 QxQch
+11. BXQ P—QB3
+
+A difficult End Game,
+where White has probably
+a shght advantage.
+
+Position after the eleventh move
+of Black
+
+se sy
+oa no
+Hee
+se mF
+2 ef
+"nie _—
+
+‘”
+UY
+
+g Ht
+
+ai
+
+fn
+Fy
+
+Ge
+
+eee where
+White instead of making
+an immediate attack is sat-
+isfied with placid devel-
+opment, are numerous.
+One is 4. P—Q3, leading
+up to a firm but unag-
+gressive position. More
+energetic is P—Q4. After
+
+4, P—Q4 rex B
+
+5. Castles Ke
+G65 hk P—Q4
+(eb ce. Qx«B
+
+So. Kt——63
+
+Black best secures his
+Queen in placing it far
+out of the reach of minor
+
+pieces.
+8. ——— Q—QR4
+
+LASKER’S MANUAL OF CHESS
+
+9. KtxKt B—K383
+10. Kt(K4)
+—Kt5 Castles
+Not Q—Q4 on account
+of Ktx BP.
+iL Kix PXKt
+12. RXP Q—KB4
+Position after the twelfth move
+a Black
+
+oem a
+mid eB
+Or
+a
+
+a &
+G Y Uy,
+
+Black has a sound de-
+velopment. As an _ in-
+stance of what might fol-
+low. 13. Q—K2, B—Q3;
+14. B—Kt5, R—B; 15. R
+—Q, P—KR3; 16. B—B,
+K—Q2; 17. R—K4, R—
+K 3°18. RXR, Rocky.
+Q—Q3, QXQ; 20. RXxQ,
+Kt—Kt5; 21. RXP, Ktx
+BP; whereupon Black has
+the initiative on the
+Queen’s side.
+
+The Centre Gambit
+
+1. P= K4 P—K4
+2, P—Q4
+
+[[page 55]]
+
+LASKER’S MANUAL OF CHESS 59
+
+Black will defend the
+KP most simply by cap-
+turing the assailant-Pawn.
+
+Pye
+
+The early exposure of
+the Queen allows Black to
+gain a move by attacking
+it.
+
+Seale
+Ze KS
+
+The Queen might also
+go to QR4, but on K3 it
+has better opportunities
+for attack on the King’s
+side.
+
+Kt—QB3
+
+Kt—B3
+
+5. Kt—QB3
+
+White must not attack
+prematurely as, for in-
+stance, by 5. P—K5, Kt
+—KKt5; 6. Q—K4, P—
+Q4!; 7. PXP in passing,
+B—K3, and Black is so
+well developed that the
+Pawn minus is more than
+compensated for.
+
+5, —— — ib to
+6. B—Q2 0—O
+
+7, 0—0—0 P—Q3
+
+8. Q—Kt3 Ki—K4
+Black menaces now B
+
+x<Kt followed by KtxP,
+also Kt—KR4. All in all,
+he is well prepared for
+the ensuing struggle.
+
+Position sei the eighth move
+Black
+
+Wik oon
+
+SN)
+
+~~
+
+At i a “LB
+
+4 ; Z 7 @ LA
+
+White can play a verit-
+able Gambit—the above
+line of play is one in
+name only—by abandon-
+ing his Pawn for the time
+being.
+
+3. P—B3 P—Q4
+
+To capture the Pawn
+would develop White so
+rapidly as to give him
+sufficient compensation
+for the loss in material.
+
+4, KPXP Kt—KB3
+Ba) XE Qx<P
+6. Kt—B3 Kt—B3
+
+Black is well developed.
+
+King’s Bishop’s Opening
+1. P—K4 P—K4
+2. B—QB4 Kt—KB3
+Black develops aggres-
+sively.
+
+3. P—Q4 Kt—B3
+
+[[page 56]]
+
+56 LASKER’S MANUAL OF CHESS
+
+Black now _ develops
+while defending at the
+same time. But also PX
+P may be played, to reply
+to P—K5 with P—Q4.
+
+4, Kt—KB3 ———
+
+With 4. PXP, QKtxP;
+5. B—Kt3, B—B4; 6. P—
+KB4, QKt—Ktd; 7. P—
+K5, Kt—B7; 8. Q—K2,
+Kt—Kt, White brandishes
+his sword in vain and
+gets hurt himself.
+
+dt Gl
+
+Ete) FF
+Onions n
+ae i
+“Tht ne
+wie ae
+ea i 8
+AO Ge
+
+This position can arise
+in a variety of ways,
+leads to a variety of con-
+tinuations, and is there-
+fore of consequence.
+
+Black may choose _ be-
+tween B—B4, which al-
+lows the attack of Max
+Lange that is treated un-
+der this heading later on
+and between KtXP, that
+
+_=
+
+a.
+
+has been treated of in the
+section of the Prussian
+game. Also P—Q3 or B
+—K2 are good enough to
+develop Black, for in-
+stance, 5. B—K2; 6. P—
+K5, KKt—Kt5; re R—K,
+P—Q3; 8. PXP, QXP; 9,
+P—KR3, KKt—B3; or 6.
+R—K, P—Q3; G KtXP,
+Castles, whereupon Black
+is well enough developed.
+
+White may, of course,
+choose a slow develop-
+ment, for instance, by 3.
+P—Q3, Kt—B3; 4. Kt—
+QB3, B—Kt5; 5. Kt—K2,
+P—Q4; 6. PXP, KtXP;
+7. O—0, B—K8; but then
+Black has no difficulties
+to overcome.
+
+Max Lange’s Attack
+
+1. P—K4 P—K4
+
+2. Kt—KB3 Kt—QB3
+
+3. P—Q4 Lie @
+
+4, B—B4 Kt—B3
+
+5. 0—O B—B4
+
+Black tries to maintain
+the advantage of the
+
+Pawn plus, White aims at
+throwing the pieces of
+Black into disorder.
+
+6. P—K5 P—Q4
+
+This counter-attack de-
+velops QB and Queen but
+abandons the IXing’s side.
+Steinitz, conseqnently,
+proposed 6. Kt—Ktd. If
+
+[[page 57]]
+
+LASKER’S MANUAL OF CHESS ov
+
+Position after the “a move of
+Blac
+
+Ys &
+Hh a i a
+etad ‘a an ;
+a ay a ao
+A wane _
+aim! Ao _
+a me
+$00 3 i 2 |
+
+SALT AS
+White, analysing super-
+ficially, then tries an im-
+petuous attack, the weak
+troupe of the aggressor is
+soon repulsed, viz., 7. B
+<P ch, KXB; 8. Kt—Kt5
+ch, K—Kt; 9. Qx Kt, P—
+Q4; 10. P—K6, Q—B3.
+Again 7. P—KR3, KKtx
+Ips Kit, icy Its
+9. R—K, P—Q3; 10. P—
+KB4, P—Q6 ch; 11. B—
+Koes 1250 x Py OR
+R5; 13. Q—B2, QQ ch;
+14. BXQ, BXB ch; 15. K
+xB, B—K8. Black has
+no difficulty in overcoming
+such premature assaults
+and thereby gaining an
+advantage. The _ right
+plan for White is to play
+safely. 7. B—B4. Now
+P—KR3 is menaced.
+Hence 7. — — —, P—Q3;
+8. PXP, PXP; 9. R—K
+ch, K—B.
+
+Position after ninth move of
+Black in variation of Steinitz
+
+Yy A wi is oe n
+a Y, 7
+_ a = aa
+
+ls
+
+7
+ee
+
+10. P—KR3 Kt—KB3
+11. QKt—Q2 B—B4
+(aK this OKs
+
+The possibilities are
+numerous. White can
+hardly claim an advan-
+tage.
+
+The attack of Max
+Lange is provoked by
+Black’s sixth move. 6. P
+
+—Q4.
+
+ete
+8. R—Kt
+
+Pe
+B—K3
+
+Black may answer _K—
+B but the King remains
+there exposed a long time,
+for instance, after 9.
+B—KKt5. The strategy
+of Black should be to try
+for safety and counter-
+attack by means of Cast-
+ling Queen’s side.
+
+9. Kt—Kto
+
+[[page 58]]
+
+58 LASKER’S MANUAL OF CHESS
+
+If 9. PXP, R—KKt;
+10. B—Kt5, B—K2; 11.
+BX BOX Bsa stk,
+R—Q; 138. P—QB3, Rx
+P; Black is well devel-
+oped. 14. Q—R4?, K—B!
+whereupon the KKtP is
+weak. After the Knight
+move, on the contrary, the
+development of Black is
+hampered, since 10. Kt—
+B followed by 11. Q—R5
+eh winning the Bishop is
+amenace. By this threat
+White retains the attack.
+
+ow O04
+iO = Ba 0-4
+Tb AK ae as
+
+The right move since
+the King’s wing needs
+support. If B—Kt3, the
+Queen’s wing of Black re-
+mains very strong, but at
+the expense of giving up
+resistance on the King’s
+side, wherefore the Black
+King then cannot obtain
+a safe post. White would
+reply to 11. B—Kt3 by
+12° P XP, RK P
+—KKt4, Q—Kt3; 14. Kt
+xB, PXKt; 15. B—Kt5,
+thus preventing Castling
+Queen’s side and force-
+fully menacing Q—B3. A
+celebrated game White:
+Marshall; Black: Dr. Tar-
+rasch, took the follow-
+ing course, 11. Castles
+Queen’s side; 12. Ktx
+
+OB xX 1tes) 43st
+KKt4, Q—K4; 14. Px
+P, KR—Kt; 15. B—R6,
+P—Q6; 16 P—QB3, P—
+Q7; 17. R—K2, B—Kt3;
+18. K—Kt2. In the long
+run the Black Pawn on
+Q7 is untenable. The
+Knight on K4, soon sup-
+ported by P—B3, domi-
+nates the centre. There-
+fore, the retreat of the
+Bishop 11. B—B sq is
+well founded. Apparently
+12. P—KKt4 refutes the
+move, but in reality no.
+Black would refute the at-
+tempted refutation by 12.
+OXP chs, 13G@o< OB
+QO: 14.38 XPS Eas:
+Kt—B6 Double Check, K
+—B; 16. KtxB, P—KR4!
+Taken all in all, White
+ean hardly do better than
+
+12. KX BR KxKt
+13. Kt—Kt5dch K—Kt
+14, KtxB R—K
+
+more forceful than QXP.
+
+The attack has eased
+off, essentially on account
+of the strong position of
+the Black Queen. The
+game approaches the
+status of an Ending where
+the Kings are less objects
+of attack than pieces of
+aggression, and possibly
+Black may claim an ad-
+vantage,
+
+[[page 59]]
+
+LASKER’S MANUAL OF CHESS 59
+
+Position after the fourteenth
+move of Black
+
+y//
+at
+ae
+
+‘a
+
+“) :
+ao on a
+
+The English Opening
+
+1. P—K4 P—Kk4
+2. Kt—KB3 Kt—QB3
+3. P—B3
+
+Black will do best to
+attempt neither gain of a
+Pawn nor to sacrifice a
+Pawn, but rather to strive
+
+for continued develop-
+ment.
+3. ——— Kt—B3
+4, P—Q4 KRDdce
+
+Now P—(4 is possible ;
+hence, White is forced to
+attempt a counter-move.
+
+5. P—Q5 Kt—Kt
+
+The Knight must not
+go to K2 where it would
+block Bishop and Queen.
+
+Gist ce —— —
+
+Or else 6. B—Q3, Kt—
+B4,
+
+Gee ere
+fo Oger ees
+SB ako FON
+
+Oya P—Q3
+10, Kt—Q2= KtxK¢
+
+The Knight is captured,
+because it threatens to
+exchange the valuable KB
+via QB4.
+
+Position after the tenth move of
+
+ae |
+saa a
+yy
+
+Li
+YY
+
+ga
+
+Black will now complete
+his development by Kt—
+Q2, R—K, Kt—B.
+
+Black is by no means
+restricted to the above
+line of play. He may, for
+instance, very well play
+
+EXP
+
+Or 5. PXP, P—Q4,
+whereupon Black is se-
+cure.
+
+5, ———
+
+Kt—Q4
+
+[[page 60]]
+
+60 LASKER’S MANUAL OF CHESS
+
+‘Kt— K5
+would be speculative, not
+to say hazardous. 6. Q
+—K2, P—B4; 7. PXP in
+passing, P—Q4. Still,
+White’s task is by no
+means simple. For in-
+stance, 8. KKt—Q2, QX
+P; 9. P—B38, P-—Q6; 10.
+Q—K3, Q—Kt4 and
+White has had his trouble
+for next to nothing.
+
+6. PXP B—Kt5ch
+
+7. QKt—Q2 P—Q3
+(Oe ete P23
+
+ERC Bs. Beaks
+
+8. B—QKts B—K2
+9, PXP PxP
+
+All in all, the diffieul-
+ties that Black encounters
+in this Opening are not
+considerable.
+
+The Vienna Opening
+1. P—K4 P—K4
+2. Kt—QB3 ———
+
+The best reply, accord-
+ing to the rules laid down
+above, would seem to be
+
+2.——— Kt—KB3
+3. B—B4 tx Pe
+
+Now 4. BXP ch is not
+to be recommended, be-
+cause White, after giving
+up his developed pieces,
+eannot follow up the at-
+tack; viz.: 4. KXB; 5. Kt
+
+xKt, P—Q4. Also with
+4. KtXKt, P—Q4; 5. B—
+Q3, PXKt; 6. BKP, Kt—
+
+Q2; Black has rather the
+best of it.
+4, Q—R5 Kt—Q3
+5. QXKPch ———
+
+If 5. B—Kt3, Black has
+the choice between safe
+development with 5. B—
+K2 and an attempt at a
+promising attack with 5.
+Kt—B8; 6. Kt—Kt5, P—
+KKt3; 7. Q—B3, P—
+KB4; 8. Q—Q5, Q—K2;
+9. KtxXBP ch, K—Q; 10.
+KtxR, P—QKt3.
+
+5. ——— Q—K2
+
+In the ensuing End
+Game, White has the ad-
+vantage in mobility but
+hardly sufficient objects
+of attack.
+
+A variation often em-
+ployed by Mieses
+strengthens the pressure
+on the point Q5 as fol-
+lows:
+
+3. P—KKt3 P—Q4
+<P xe KtxP
+5. B—Kt2 KtxKt
+6. KtPXKt Kt—B3
+
+In this way Black gets
+over the danger of hay-
+ing his QP shut in and
+has now a fair develop-
+ment. Again
+
+[[page 61]]
+
+LASKER’S MANUAL OF CHESS 61
+
+5. KKt—K2 Kt—QB3
+6, Be ki2'> «B—K3
+ies Q—Q2
+
+Black threatens Cast-
+ling Queen’s side and to
+institute an attack against
+the White King by ad-
+vaneing P—IR4—KR5.
+Black has a promising
+game.
+
+White may try to get
+the Black KP out of the
+way.
+
+“3 (P= K BA
+4. PXKP
+QBS
+
+Black defends by coun-
+ter-attack. If 6. KtxKt
+Black counters with Kt—:
+
+P—Q4
+KtxP
+Kt—QB3
+
+KtxKt
+Q—R5 ch
+
+6. B—Kt5
+fi. KOP XK
+
+Placid development 7.
+B—K2; 8. P—Q4, 0—0;
+9. B—Q3, P—KB3; 10. Q
+meROmr — WN tos Lice
+P, PXB leads to Draw by
+Perpetual Check.
+
+8, P—Kt3 Q—K5dch
+9, QxQ PXxQ
+
+Black threatens 10. B
+—Q2 followed by KtxP.
+A difficult position, where
+Black need not fear to be
+at a disadvantage.
+
+Position after the ninth move of
+
+Taiael
+sen
+Y) B 2 ‘Ee
+J z i .
+LA ca — a
+
+ea a
+
+The Scotch Opening
+
+(P= Kaw | Paks
+2 Ki-KBS Kt—OB3
+3. P—Q4
+
+The idea of this Open-
+ing is to open the centre
+to the pieces as soon as
+possible.
+
+3. ——— Be
+
+Thus, it is almost obvi-
+ous, the question of how
+to protect the KP is most
+readily answered.
+
+4. KtxP
+5. Kt—QB3
+
+It is not so easy now to
+guard the KP. For in-
+stance, 6. P—B3?, 0—O
+and soon P—Q4.
+
+6. KtXKt KtPXKt
+Ta PEG)G ee ona
+
+Kt—B3
+B—Kt5
+
+[[page 62]]
+
+62 LASKER’S MANUAL OF CHESS
+
+Or 7. Q—Q4, Q—K2;
+8. P—B3, P—QB4; 9. Q
+—B2 (not Q—K3 because
+of the impending P—Q4
+—Q5), Castles; 10. B—
+Q2, P—Q4. Black is well
+developed.
+
+7. ——— P—Q4
+eB) PG og —
+Not 8. P—K5 which
+
+would be premature as an
+old game proves: 8. Kt—
+Ktd; 9. O—0, B—QB4; 10.
+P—KR3, KtXP; 11. R—
+IG geese 1D O—K2, 0
+One k3: QXKt, QP: ch;
+14. eon. BX P sei; Px
+iB. = 36: ch; 16. K—R2,
+B—Q3 and wins. True,
+10. P—KR3 is inferior,
+but also 10. B—KB4, P—
+Kt4; 11. B—Kt3, P—
+KR4; 12. P—KR3, P—
+R5; 138. B—R2, KtxB; 14.
+KXKt, B—Q5; 15. Q—K2,
+P—Kt5; 16. PXP, Q—
+Kt4 leaves the initiative
+to Black.
+
+8, ——— PSP
+9. 0—0 0—0
+10. B—KKt5 P—B3
+
+White has now some at-
+tack, Black, in compensa-
+tion, a fine Pawn in the
+centre.
+
+Ti O=B3
+1) Rok
+
+B—K2
+R—K
+
+Position after the twelfth move
+of Black
+
+e@i@evel
+a nie eae
+2H a
+7] im
+
+a “a ae ‘a
+ae
+
+Black will be able to
+drive the advanced White
+pieces off and to build up
+a firm position, for in-
+stance, 13. Q—Kt3, Kt—
+R4; 14. Q—R4, BXB; 15.
+Qx<Kt, P—KR3.
+
+The Opening takes a
+wholly different turn if
+White attempts to delay
+Black’s Castling. To that
+end he must forego fur-
+thering his own develop-
+ment by Kt—QB3 and
+harass Black as much as
+possible.
+
+5. KtXKt
+6. B—Q3
+
+The sudden assault 6.
+P—K5 would fail if Black
+keeps cool. Black replies
+6. Q—K2; 7. Q—K2, Kt
+—Q4. If White continues
+in the same hazardous
+8. P—QB4, B—R3;
+
+KtPXKt
+
+style,
+
+[[page 63]]
+
+LASKER’S MANUAL OF CHESS 63
+
+9. P—B4, Black obtains
+the advantage by Q—Kt5
+ch. If White slows down,
+Black can placidly pro-
+ceed with his develop-
+ment, say with P—Q3, B
+—Q2, Castling Queen’s
+side, or perhaps P—KkKt4
+and B—KKt2, disturbing
+the opponent on his part.
+
+6. ——— P—Q4
+7. Q—K2 B—K2
+8. P—K5 Kt—Q2
+To push 9. P—K6,
+whereupon Kt—B3,
+
+causes, of course, no in-
+conveniences to the oppo-
+nent.
+
+9. 0O—0 0—O
+
+so as to reply to 10. P—
+K B4 with P—KB4. Black
+stands prepared.
+
+While these variations
+are not unsatisfactory to
+the second player, he may
+try to obtain even more
+than above by assuming
+the aggressive at once.
+
+B—B4
+
+The impertinent at-
+tempt 5. Kt—B5 can be
+punished by P—Q4; 6. Kt
+<P ch, K—B; 7. Kt—B5,
+PP eS.) ch vist
+Q; 9. Kt—Kt3, P—B4;
+
+and Black is better devel-
+oped than White.
+
+Instead of this defen-
+sive move Blumenfeld has
+proposed the attacking
+move 6. Kt—Ktd. Obvi-
+ously, White thereby gets
+his KP doubled so that
+the point K5 becomes eas-
+ily accessible to the oppo-
+nent. Black will first of
+all exchange the Bishops
+6-3 B71. PX, then
+weaken the points KR6
+and KB6 by 7. Q—R5 ch;
+8. P—Kt3 and finally de-
+fend his QBP with 8. Q—
+Q. Now White will re-
+sume the attack with 9.
+Q—Kt4, bearing down
+upon the KKtP which has
+to serve as protector of
+the KKt that is bound to
+establish itself on KB3.
+A good and safe reply to
+this is 9. K—B. Now 10.
+Q—B4, P—Q3; 11. B—
+B4, Kt—B3; 12. 0—O0, P
+—IKR4! which provides
+the needed outlet for the
+KR while it threatens to
+engage the White KtP by
+P—R5 and thus to en-
+large the scope of the
+Rook still further.
+
+Black is well developed.
+After
+
+[[page 64]]
+
+64 LASKER’S MANUAL OF CHESS
+
+Position after the twelfth move
+of Black im the Blumenfeld
+
+Hae
+wii
+a
+moe
+
+oe
+B "Hi
+aoe see
+ry 8 8
+Ao ‘= i
+
+13. — KtK4
+ope ki) Pos
+15. Kt-Q4 P—Rb5
+
+the task of White would
+be a hard one.
+The main play proceeds
+6.——— _-_- KKt—K2
+
+Now 7. B—QB4 is not
+to be recommended, be-
+cause Black counters by
+Kt—K4. The aim of
+Black to advance P—Q4
+is hard to be prevented.
+
+7. B—K2 P—K4
+
+8. B—B3 BxKt
+
+oP XB PxXE
+thus isolating the QP
+
+which will soon be a tar-
+
+get for a Black Rook.
+Paulsen proposed as
+
+preparatory to Kt—Ktd
+
+7. Q—Q2 P—Q4
+8. Kt—Kt5 BXB
+9. OxXB Castles
+
+fe
+3 4
+
+Black sacrifices the BP
+with good reason. 10. Kt
+«BP, R—QEKts 1) Ki
+QP?, KtxKt; 12° Px KE
+Kt—Kt5! with terrible
+threats against the ex-
+posed White King. Bet-
+ter 11. Kt—Q2, PXP; 12.
+KtxP, Q—K4; 13. Kt—
+Kt5, Kt—B4; 14. Q—K2,
+P—QR8; 15. Kt—R3, P
+—QKt4. The sacrifice of
+the Pawn is manifestly
+justified.
+
+10. Kt—Q2 — BK?
+
+Position after the tenth move of
+Paulsen’s variation
+
+ee)
+TE
+
+| amo Ee
+wr rs
+a as
+
+LL
+
+In view of the splendid
+development of Black, no
+danger threatens from the
+attack of the Knight
+against the QB7. White
+will have his hands full
+to maintain the balance.
+
+Again, another turn is
+given to the Opening if
+White defers or foregoes
+
+[[page 65]]
+
+LASKER’S MANUAL OF CHESS
+
+altogether the recapture
+of the Pawn he has of-
+fered.
+
+4, B—B4 B—B4
+
+The move 4. Kt—KB3
+leads to the Max Lange
+attack or the Prussian
+game, as above
+
+5. P—B3
+
+To attack at once be-
+fore additional force is
+brought into play would
+be rather weak, even
+though a Pawn may thus
+be regained 5. Kt—Kt5,
+Kt—R3; 6. KtXBP, Kt
+intel. BX Kt chy kx Bs:
+8. Q—R5 ch, P—Kt3; 9.
+Qx<B, P—Q4! whereby
+Black assumes the aggres-
+sive 10. PXP, R—K ch.
+
+outlined.
+
+If 11. K—B, P—Kts.
+White is in very bad
+shape.
+
+Px
+
+Instead of this Black
+ean decline the proffered
+bait and proceed with 5.
+Kt—KB3 turning into a
+main line of play of the
+Giuoco Piano. But to ac-
+cept a sacrifice and see
+the attack through is also
+good strategy.
+
+Gous tk
+7. B—KKt5
+
+pete oP.
+
+P—Q3
+Q—Q2
+
+65
+
+Black must safeguard
+the point KB2
+
+S000 "Rokk
+9, B—R4 KKt—K2
+10, 00
+
+Position after the tenth move of
+White
+
+a 9 te sy
+hitvaia
+ai | &
+a L Yu,
+
+LL
+a we
+WK
+
+SL Z dd ZZ YG b
+ee Y y Yi 7
+
+GEXA
+
+The task for Black is
+
+no easy one. One of the
+possibilities runs as fol-
+lows:
+
+(Ores. Kt)
+11, B—-KKt3 P—R3
+12. Kt—Q5 P—Kt4
+13 BK. Bie
+ee kt eo
+15. RB
+
+It would be difficult to
+foretell the chances of the
+fierce combat that is evi-
+dently approaching.
+
+[[page 66]]
+
+66 LASKER’S MANUAL OF CHESS
+
+The King’s Gambit
+
+Le Paes P=-k4
+Dp APG aed ee
+The intention of the
+
+proffered sacrifice is to re-
+move the Black KP from
+its strong post and to
+open the KB file to the
+Castle.
+
+EE
+
+9 Kt KB3
+
+To hinder the Check of
+the Black Queen.
+
+3.——— P—KKt4
+
+Mor hold” fast tok the
+Pawn plus.
+
+4, P—KR4 P—Kt5
+5. Kt—K5 P—Q4
+Black having many
+
+Pawns at stake must
+strive for rapid develop-
+ment so as to be able to
+strike hard blows with his
+pieces.
+
+6. P—Q4
+
+White also
+quick action.
+
+must get
+
+Kt—KB3
+1p lig
+B—K83
+
+Herewith Black guards
+the weak Pawn KB2 and
+fortifies himself.
+
+Position after the eighth move
+of Blac
+
+444 Onn
+a cae 2 _
+ay io
+waging
+
+gl wy a
+Ho Ei
+‘vmsge
+
+‘White may regain the
+Pawn but only at the ex-
+pense of giving up his
+advance in development.
+
+9. KtxKt PxKt
+10. KtxP B—Q3!
+
+Striking the vulnerable
+spot of White KKté6. Or
+else
+
+# ZL
+i.
+Iie aes
+
+10. B—Be “BxXB
+1D EON gi hot Bet 6G at Bes
+12. P—Q5 =Kt—Ktd
+13> Ki—K3 B= Ba
+14. P—QR3 BxKt
+eo Cls Les x
+16. Q—Q4 0—0
+vil. B—RG Q—B3
+18. QxQ KtxQ
+19O BXR KxXB
+20. KR—B Kt—Q4
+or Ke
+
+Black holds on to his
+two Pawns for the ex-
+change though the two
+
+[[page 67]]
+
+LASKER’S MANUAL OF CHESS 67
+
+Rooks with best play will
+be able to Draw. And
+
+again
+12. P—B3 —Q4
+13. Kt—K3 Q—QKt4
+14. Q—-Kt3 QxQ
+1 a ee 0 B—Q3
+16. BXB Pe
+enix Fe P—B4
+18. Kt—K3 Kt—K2
+
+A difficult Ending rather
+favourable for Black.
+
+This interesting line of
+play, initiated by White’s
+fifth move, was first ana-
+lysed by Kieseritzki, a
+Polish master, and bears
+his name.
+
+Another defence to it
+runs as follows:
+
+en a Bok
+bab 045 — PK KBs
+(B= ORs = P04
+8. PxP Kt—R4
+
+Here the Knight stands
+safe and menacing. Black
+wants to Castle soon.
+
+9. Kt_QB3 0—0
+10. Kt—K2
+
+To neutralize the
+Knight on R4. If 10. Kt
+<P, Kt—Kt6, the Knight
+file is opened to the ad-
+vantage of Black. 11. R—
+R2, Q—K2 ch; 12. Kt—
+K5, BXKt; soon to be
+followed by R—K.
+
+(Oe ARORA
+
+In order to open up the
+
+Sue
+a oor
+
+cme Da
+OM Vi
+
+W Y/
+
+a
+
+ua
+
+we a ;
+2 ae f 4
+
+Jinow 11> PX Pin pas:
+sing, KtxP, Black gets
+quick development. After
+(Ble MAME GG SG cre bu
+Boats be theme
+loses its support 13. Qx
+
+QP, Kt—B3; 14. KtxKt,
+PXKt.
+
+iat Be PP
+12. PxP Kt—Q2
+
+(This line of play orig-
+inated ina game—Steinitz
+against Zukertort, Vienna
+tournament, 1882.) Black
+is well developed.
+
+Instead of the Kieser-
+itzky Gambit, White may
+choose the bolder line of
+the Allgaier Gambit.
+
+=
+
+5. Kt-Kts P—KR3
+6. KtxP KxKt
+(tea AY nce Mr
+
+White must not lose
+time taking Pawns. 7. Q
+
+[[page 68]]
+
+68 LASKER’S MANUAL OF CHESS
+
+x<P?, Kt—KB3; 8. QXP,
+B—Q3; and the attack
+goes over to Black.
+7.—-— P—Q4
+8. BKP Kt—KB3
+9. Kt—B3 B—K3
+
+Position after the ninth move of
+
+Black
+
+y, fe
+a
+
+yw
+Be
+
+i Was _" :
+
+yy ty
+
+ita "
+vy
+
+ak a
+
+a A a a
+
+68 2:
+| Bemeus
+
+' How White should neu-
+tralize the loss of the
+piece by his two Pawns
+
+plus is not evident. For
+instance,
+10. Q—Q3 Kt—B3
+11. 0—0—0 RD ed
+12. KtAP KtxKt
+13. QKKt Q—Q4
+or 12. Q—K3 Kt—K2
+
+Taken all in all, neither
+the Kieseritzky Gambit
+nor the Allgaier Gambit
+seem wholly satisfactory.
+It seems, therefore, ad-
+visable to put off P—
+KR4 which though shak-
+ing the Black mass of
+
+Pawns endangers the
+White King’s side too
+much. <A later opportu-
+nity may arise for that
+advance. From this point
+of view arise the Gambits
+bearing the names of
+Salvio, Muzio, and Phili-
+dor.
+
+1. P—K4 P—K4
+2. P—KB4 PxP
+
+3. Kt—KB3 P—KKt4
+4, B—B4
+
+: The defence of Philidor
+is
+
+ye a ee
+5. P_KR4 P—KR3
+6. P04) as
+7. PBS. -Kt_one
+
+Black attempts to Mmain-
+tain his Pawn plus and
+makes it hard for White
+to shake Black’s Pawn
+block.
+
+Position after the seventh move
+x Black
+
+.
+oon
+a
+
+Uo
+
+Eris 2
+min
+” Bale
+a
+ne f5 8
+oe
+
+me
+
+CG
+De
+ees ° —_.
+Y — %
+
+[[page 69]]
+
+LASKER’S MANUAL OF CHESS 69
+
+Gr (05 Q—B3
+
+In order to continue
+with KKt—K2 White is
+now foreed to essay haz-
+ardous onslaughts.
+
+9. P—KKt3? B—R6
+
+or 9. P—K5? Gl aa
+FOS Pe cP Q—Kt3
+Another line of play.
+7. Kt—QB3 Kt—QB3
+
+Now P—Kt5 threatens
+the QP.
+
+SKt—K2 —=@-=B3
+
+The attack of White is
+not convincing. The Rus-
+sian master Tschigorin,
+one of the greatest con-
+noisseurs of Gambits,
+made use of the KKtP,
+not of the KRP, in order
+to break the chain of the
+Black Pawns.
+
+5. 0—0 P—Q3
+6. P04 - -Ki—QB3
+7eP2B3° ~ PKs
+8, P—KKt3 P—Kt5
+9. Kt-R4 P—B6
+
+White has here the op-
+- portunity of a large num-
+ber of attacks without
+having to have recourse
+to the sacrifice of a piece.
+Tf 10. Kt—Q2 Black can
+hardly reply KKt—K2 on
+account of 11. QKtxP
+and will therefore have to
+
+Position after the ninth move of
+Black in ce line of ty
+
+3 A A
+sce
+a -_
+ia 2 i mt
+mw i mie
+fy UT a
+EDeR Bie
+develop the KKt to B3.
+The position is difficult
+for either side.
+Black may attempt to
+
+meet T'schigorin’s plan by
+Castling early.
+
+5. 0O—O P—Q3
+
+6. P—Q4 P—KR3
+
+7. P—B3 Kt—K2
+
+8. P—KKt3 P—Kt5
+
+9. Kt—R4 P—B6
+
+But then
+
+10. P—KR3 P—KR4
+
+11. B—KKt5 — — —
+and the position is rather
+unbalanced. The White
+
+QB is too powerful.
+
+All in all, Tschigorin’s
+line of play seems to be
+appropriate and far more
+convincing than any other.
+
+But Black may abandon
+the idea of maintaining
+his Pawns and rather use
+
+[[page 70]]
+
+70 LASKER’S MANUAL OF CHESS
+
+them for an _ assault
+against the King. The
+game then takes a wholly
+different turn. Thus re-
+sults the Gambit of Sal-
+
+1 Peake, Paks
+9. P_KB4 PxP
+
+3. Kt—-KB3 P—KKt4
+4:B-B4 °° PKt5
+5. Kt-K5 Q—R5ch
+i ELSE Kt—QB3
+
+Now development is all
+important.
+
+TP AO4 eae
+
+lieekKktx< Pothe devel-
+opment of Black becomes
+overwhelming. 7. B—
+B4; 8. Q—K, P—Kt6; 9.
+KtxR, B—B7; 10. Q—Q,
+Kt—B3. Now Black will
+attempt to force P—BB6,
+for instance, by P—Q4
+and B—Ktd and will
+overrun White.
+
+i, ee TRC
+8. PXKt B—B4
+oh ee are QXQ ch
+
+To force the attack by
+P—Kt6 is unjustified be-
+cause the White Knight
+would occupy the strong
+post KBs.
+
+10 KXQ, | Ki-K?
+ihe x<Eay Kies
+12. P—KKt3 B—Q5
+
+Position after the eleventh move
+of Black
+
+Eig Le al
+ao a3 EE Ey
+a A, mal
+76 oe ge
+ff
+
+22
+
+SYKG
+
+oe
+
+Y ye
+Z fa
+
+Black has the best of it.
+Jf 135 Wit Bs. i cee
+14, Ki Kt 5, KtxB. And
+
+if 18. PBS BxXP ie
+
+BBP Kes or
+eee KtxB
+13. RXKt B—K6
+
+threatening B—B8.
+White has a hard game.
+
+At all times White has
+tried to escape such dif-
+ficulties by bold sacrifices.
+
+Thus arose the Muzio
+Gambit.
+14 P—K4
+2K Be Pe
+3. Kt--K BS YP
+4, B—B4 Pp Kits
+Tee PX
+GQ) Q—B3
+To throw the Queen
+
+thus early into the fray
+is necessary in view of
+the multitude of threats
+directed against the King.
+
+[[page 71]]
+
+LASKER’S MANUAL OF CHESS 71
+
+The strongest piece
+though most liable to be
+attacked is also the one
+that can defend and coun-
+ter-attack the most.
+
+7. P—K5 -
+
+To force the Queen out
+of relative safety and to
+open the King line for
+the Castle and the square
+K4 for a Knight.
+
+~——— Qx<P
+
+The KP is too strong,
+it must be captured.
+
+8. P_Q3 B—R3
+
+To mass the obstruc-
+tions against the attack
+on KiB2:
+
+9. Kt—B3
+10. B—Q2
+
+Kt—K2
+QKt—B3
+
+White makes ready for
+attack on the KKt, Black
+hurries supports.
+
+11. QR—K Q—KB4
+Here the Queen guards
+
+the points KB2, KB8,
+
+KB5 and is fairly safe.
+
+12. R—K4, apparently
+formidable, exposes the
+Castle too much. Black
+Castles and thus threat-
+ens P—Q4 too strongly.
+
+Ete gt real
+
+Position after the eleventh move
+of Black
+
+ape ue
+ao
+
+oi
+a it
+Se a
+
+The results of a pains-
+taking analysis by many
+of the foremost masters
+are embodied in the fol-
+lowing moves:
+
+K—Q
+
+12. Kt—Q5
+13. Q—K2
+
+The idea is 138. KtxKt;
+14. BXKt, QXB; 15. B—
+B38.
+
+(gee ee oes
+14,Q—B2 Q—Kt5
+
+With best play Black
+appears to hold the ad-
+vantage also in the Muzio
+Gambit.
+
+In former times it was
+quite the fashion to play
+Gambits. Other Openings
+were then rated as dull.
+In those days numerous
+lines of play were tried
+that are hardly essayed
+at the present time.
+
+[[page 72]]
+
+72 LASKHR’S MANUAL OF CHESS
+if
+
+The Cunningham Gambit
+
+1. P—K4 P—K4
+2. P—KB4 PxXP
+
+3. Kt—KB3 B—K2
+4, B—B4 B—R5 ch
+
+It is best to submit
+calmly to loss of Castling.
+
+5. K—B a
+
+In compensation White
+has the better develop-
+ment. For the moment
+he is master of the centre.
+
+pee meeps gg
+6. P—Q4 B—Kt5
+en, Kee Ba te ee
+
+ZZZEZ W, Vldl 14
+Y as
+Y/
+
+Here “White ie
+the centre and with best
+play should always suc-
+ceed in maintaining that
+advantage. Of course,
+the possibilities are nu-
+merous and it would be
+hard to strike what may
+be regarded as the perfect
+
+line of attack and defence.
+To make a suggestion
+
+i, = = Kens
+8 BYP Speke
+9. PKs Beene
+10. P—KKt4 B—Kt3
+
+11. P—OQ5 Kt =kt
+12. Kt-Q4 B—Kt4
+13. 0-02 (G=83
+14. Kt—B5
+
+and White keeps his hold
+on the centre.
+
+The Cunningham Gam-
+bit has gone wholly out of
+fashion.
+
+~The King’s Bishop’s
+Gambit
+
+1. P—K4 P—K4
+
+2. P—KB4 PX
+
+3. B—B4 —_———
+
+meeting the threat of the
+Check by evacuating a
+square for the King.
+
+SoS a Q—R5 ch
+
+iN ime 5 P—Q4
+
+Necessary to support
+the attack. Unless aid
+
+comes immediately for-
+ward, the Queen is soon
+repulsed, for instance, 4.
+———, P—KKt4; 5. Kt
+—QB3, B—Kt2; 6. P—
+Q4, Kt—K2 (or 6. P—
+Q3; 7.. P—K5, PXP: 8:
+Kt—Q5); 7. P—KKt3.
+This is the analysis made
+
+[[page 73]]
+
+LASKER’S MANUAL OF CHESS 73
+
+about sixty years ago. 7.
+PXP; 8. K—Kt2, Q—R3:
+S), PXP, Q—KKt; 10.
+Kt—B3, P—IKR3. "Mat.
+ters for Black grow now
+rapidly from bad _ to
+worse. 11. Kt—Q5, Ktx
+its, 12. PXKt, Castles:
+13. P—Q6, QXP; 14. BX
+P, PXB; 15. Q—Q3, R—
+K; 16. Q—R7 ch, K—B;
+17. BXP with a slashing
+attack.
+
+5. BXP -_-—_——
+
+White will try to keep
+the diagonal of the
+Bishop open. True, also
+PXP has certain advan-
+tages, for instance, the
+opening of file for the
+Rook. and restriction of
+Black QKt, but they are
+of minor importance.
+
+5.——— P—KkKt4
+
+Now the advance of P
+—KKt3 is answered by
+B—R6 ch.
+
+6 Kt—OB3 -B—Kt?
+
+TP =0L — Kie-K?
+9° Kt_B3 Q—RA
+9. P—KR4 P—KR3
+10. Q—Q3
+
+in order to liberate the
+ICKt.
+
+[0a 3 RPS ORs
+iW B—Kis BK
+ep AK 5 oe Re Bd
+ne) KE eRe) UK102
+
+Position after the tenth move of
+tee
+
+Tae ~
+
+ry
+
+fe CoA q
+4 a
+
+i —oY ‘eo BA
+ste
+
+Viv
+
+| oe §
+. nc EY
+
+iO
+
+The game is eae
+eated, but Black keeps at
+it. He menaces Castling
+Queen’s side,
+
+ei) AB Xa
+(DS Eee 53 Castles
+O21)
+
+In order to reply to 16.
+PXP, Q—Kt3; 17. BXP
+with KtxP. And the an-
+swer to 16. KtxQ6 ch, Kt
+xKt; 17. PXKt would be
+Q—Kt3; 18. QxQ, BxXP
+ch. White has over-
+rushed matters.
+
+However, Black has no
+need, should he fear those
+complications, to assume
+the aggressive, but may
+safely play for develop-
+ment.
+
+Kt—QB3
+ers Kt—KB3 Kt—B3
+
+[[page 74]]
+
+74 LASKER’S MANUAL OF CHESS
+
+5. Kt—B3 B—Ktd
+6. P—K5 Kt—Ktd
+7. Kt—-Q5 0—0
+threatening KtXP.
+Salvi b KtxKt
+9. P—Q4 P—Q4
+10. B—Kt3 P—KB3
+
+Should White forego
+the early advance of the
+KP, Black will easily get
+an even position.
+
+8. PXB P—Q4
+9. PXP KtXP
+10. BXKt QxB
+
+These are some of the
+principal variations of
+the accepted King’s Gam-
+bit. But Black may safely
+decline it though possibly
+a minimum advantage
+will then accrue to White.
+
+The King’s Gambit ; 1/
+
+Declined
+1; P—K4 P—K4
+2 P—=KB4 B—B4
+Si Be P—Q3
+
+The logical plan for
+White is to take advan-
+tage of the position of the
+Black QB for winning a
+move by P—Q4.
+
+Kt—KBs
+EXE
+B—Kt5 ch
+BXxBch
+P—Q4
+Kt
+P—KB4
+
+t
+D.
+OEE
+ihe
+8
+
+9, P_K5
+10. B—Q3
+
+Black
+
+a 72
+at &
+
+anae
+moo)
+aoe E
+
+cae | be
+
+Black will be able to
+maintain the _ balance.
+Black will have even less
+difficulties if White goes
+slowly.
+
+4. Kt—B3 Kt—QB3
+5. B—B4 Kt—B3
+6. P08" Bae
+7 Kt—Q5 | Kie264
+
+White will be unable to
+hold his advance posts.
+For instance, 8. PXP, P
+<P; 9. B—KKt5, P—B3;
+10. Ktx Kt ch RX Kt-e
+B—R4, BXB; 12. PXB,
+R—KKt. Or 11. BXB,
+KtxB; 12. B—R4, R—
+KKt; 13. P—KKt3, R—
+
+[[page 75]]
+
+LASKER’S MANUAL OF CHESS 75
+
+Position after the seventh move
+of Black
+
+2 ae
+she
+
+a
+#2
+
+YY
+wa
+
+a.
+
+Kt3. Black has by no
+means the worst of it.
+
+The Falkbeer Counter-
+Gambit
+
+Aggressive players love
+to hoist an opponent on
+his own petard. They
+have invented the Coun-
+ter-Gambits. To refute a
+proffered sacrifice by de-
+celining it and offering one
+themselves is their pleas-
+ure.
+
+1, P_K4 P—K4
+2. P—KB4 P—Q4
+3. PXP P—K5
+
+With 3. PXP the game
+would be balanced, but
+the advance of the Pawn,
+though perhaps not en-
+tirely sound, is worth
+some study. The player
+who chooses this varia-
+
+tion evidently considers
+his KP worth more than
+the rather misplaced
+White Pawn on KB5.
+
+AP 0302 SK Kee
+5. PXP KtxP
+6. Kt—_KB3 B—QB4
+7. Q—K2 — B—B4
+
+The idea of White,
+though tempting, is
+wrong. He plays for 8.
+P—K Kt4 but cannot do it,
+since Black Castles and
+obtains a smashing at-
+tack. 9. xB, <P; 10:
+B—K3, Kt—QB3; 11. B
+~Be QB. ~The Black
+Rooks get too active.
+
+8. Kt—B3 Q—K2
+
+Black has a good game.
+
+Much superior to the
+above line of play is the
+steady attack on the ad-
+vanced Pawn.
+
+4. Kt—QB3 Kt—KB3
+iO Ks P03
+622-05. 0-0
+
+7, PXP KtxP
+
+8 KtXKt R—K
+
+9 QBS —B—KB4
+10. B—Q3 BxKt
+11. BXB P—KB4
+12. Kt_K2 PxB
+
+Black has some little
+attack because the QP is
+exposed and the KP ex-
+erts some pressure.
+
+[[page 76]]
+
+76 LASKER’S MANUAL OF CHESS
+
+Position ye the twelfth move
+Yj,
+
+=
+
+Winer
+all Zed} A
+A aoe ‘Ee _
+al tl aa
+7 ia 7
+a aoe be
+oa 3
+
+~
+=
+
+id
+So Il
+
+Lea
+
+It is well to ae
+these variations, so as to
+form position judgment,
+but the King’s Gambit is
+irretrievably out of fash-
+
+ion. f
+Danish genni
+ae kt [Eee en
+2. P—Q4 Eee
+Soe Obes &F <P
+4, B—QB4 Kt—KB3
+5b Kte Kt—QB3
+Gat
+
+in order to Castle even if
+B—Et5:
+
+Apa See B—K2
+F200 P—Q3
+Bc PBA 0—0
+
+PEK hey ee
+
+Necessary as safeguard
+for B—K3 as well as pre-
+paratory for P—KKt4
+
+Position after the eighth move of
+Black
+
+2 82 Aw
+aie aie
+
+van A
+aa a
+as
+
+2@
+
+‘ a
+
+‘ec
+
+P—QR3
+10. P-KKt4 P—QKt4
+11. B-Kt3 Kt—QR4
+12 B-B2 | Bons
+
+White will for a long
+time constantly threaten
+attack on the King’s
+side. To decide whether
+from the beginning of the
+sacrificial combination the
+outlook for Black was
+more favourable than for
+White gold scales would
+be needed.
+
+Black may use his KB
+for attack.
+
+Bie
+"Ee a
+
+5 ———
+
+fae ee B—B4
+(02-0 P—Q3
+8. KR 0—0
+
+But it is questionable
+whether the Bishop may
+not be needed to support
+the King. At some mo-
+ment White will play P—
+KB4—B5 and eventually
+
+[[page 77]]
+
+LASKER’S MANUAL OF CHESS is
+
+by B—KKt5 will gain the
+upper hand on the square
+
+Giuoco Piano or Italian
+Opening
+
+19 Kae ee Kd
+2. Kt-KB3 Kt—QB3
+Seely en 2
+
+The continuations 4. Kt
+—B3 or 4. P—Q3 lead to
+placid developments, for
+instance,
+
+4,P—Q3 Kt—B3
+pki! B82 - P08
+B= Ks —. BRS
+(ae KBe bake
+8. B-Kt3 P—KR3
+Om0==0 Seats
+
+The task of detecting a
+good line of play becomes
+complicated only when the
+question arises where to
+Castle and after the op-
+ponent has arrived at his
+decision. But, after all, it
+seems that this decision,
+however arrived at, does
+not in itself constitute the
+turning point of the game
+provided the contestants
+continue to play up to the
+mark until the end.
+
+The Giuoco Piano pre-
+sents problems in abun-
+dance as soon as White
+assumes the aggressive in
+trying to build a centre
+
+of Pawns. In that case
+he has to discard the
+quiet continuation by Kt
+—QB3 or P—Q3 and has
+to attempt to push the
+QP to Q4 supported by
+the QBP.
+
+This end can be accom-
+plished only by immedi-
+ately rushing P—QB3. If
+White Castles first, the
+attempt comes too late,
+because Black replies Kt
+—KB3, attacks the KP
+and never yields another
+opportunity for White to
+obtain the supremacy in
+the centre.
+
+AOR Opi ee
+
+Now the Black KP, in
+view of the threatening
+attack by White’s P—Q4,
+ean be held in position
+
+only with 4. Q—K2. But
+thereby Black loses a
+valuable move. White
+
+might follow up with 5.
+Castles, P—Q3; 6. P—Q4,
+B—Kt3; 7. Kt—R3, Kt—
+B38; 8. B—Q5 and Kt—
+B4 with pressure on the
+IXP and the King’s file.
+
+4, ——— Kt—KB3
+This is the move that
+keeps a perfect balance.
+
+5. P—Q4. PxP
+6. PXP B—Kt5 ch
+
+[[page 78]]
+
+78
+
+Black must not lose any
+time, the QP strives to
+advance to 4 in order to
+break up the White cen-
+tre.
+
+7. BO?
+
+Also 7. Kt—B3, which
+implies the sacrifice of a
+Pawn, must be consid-
+ered. But against other
+moves, such as K—B,
+Black has no real difficul-
+ties to surmount.
+
+py eas
+
+BXB ch
+
+If 7. ———, KtxP
+Black must lose time mov-
+ing his King about; 8. B
+Debus be Ua BOS Ch,
+KXB; 10. Q—Kt3 ch, P
+—Q4; 11. QxKt, R—K;
+1828 (au; Black — will
+hardly be able to do bet-
+ter than K—Kt, where-
+upon 13. Kt—B3. White
+has an advantage.
+
+8 QKtxB P—Q4
+
+Black can here break
+the centre by 8. KtXKP,
+but White continues 9. P
+—Q5, KtxKt; 10. QxKt,
+Kt—K2; 11. P—Q6, Px
+P; 12. 0O—0. White, hav-
+ing the better develop-
+ment, easily wins the two
+weak Queen’s Pawns and
+retains an advantage.
+
+9. PKP KtxP
+
+LASKER’S MANUAL OF CHESS
+
+Position after the ninth move of
+
+Bisel
+Ee sie
+‘Dag a :
+48
+OR EE
+
+me ae on
+
+10. 0-0
+HRA
+12. QR—B
+
+White is ahead in de-
+velopment, Black has the
+safe and strong Knight
+on Q4.
+
+If, for instance, 12. P
+—B3; 13. P—KRs8 to pre-
+pare for Kt—K4, White
+has the superiority on
+some Black squares such
+as KS and QB5 and per-
+haps also on Q6.
+
+The Opening becomes
+very lively if White sac-
+rifices a Pawn by
+
+7. Kt—QB3
+8. 0—0
+
+KtxKP
+
+One of the oldest varia-
+tions and a very fine one
+runs as follows: 8. Ktx
+Kits On P XK eae)
+Q—Kt3, BXR; 11. BxXP
+
+[[page 79]]
+
+LASKER
+
+ch, K—B; 12. B—Kt5, Kf
+—K2; 13. Kt—K5, BXxP;
+14. B—Kt6 and wins eas-
+ee Similarly 13,—-——
+P—Q4; 14. Q—KB3, B—
+B4; 15. B—K6.
+
+$.. — BxXKt
+
+ieee = KE Ke
+9, PXKt, P—Q4; 10. PX
+B, PXB; 11. R—K ch, Kt
+BK fo, Ol Ko. ka:
+13 Ki Kits, 0-02 14.
+
+KtXB, PXKt; 15. Qx
+BP, Ki—O4, i6. .P—
+IELY TOTO ile? ae Xap
+
+The Ending is presumably
+even.
+
+9. P—Q5 a Soe
+the attack of Moeller.
+
+Position after the ninth move of
+TENS
+
+B—B3
+Another good move is
+9. Kt—K4; 10. PXB, Kt
+<B; 11. Q—Q4, P—B4},
+TAO Kt. P—OS- 13..Kt
+
+0) etn Sane
+
+*S MANUAL OF CHESS 7)
+
+—Q4, 0—0; 14. P—B3,
+Kt—B4; 15. R—K, K—R.
+White has a firm position,
+particularly with Knight
+on Q4, and will therefore
+be able to stand the Pawn
+minus, but he is far from
+having an advantage. All
+other moves for Black
+such as 9. Kt—K2 or 9.
+Castles are appreciably
+weaker.
+
+10: Rok Kt—K2
+11. RXKt P—Q3
+
+If Black Castles, the
+QP is sacrificed, as is the
+rule in such cramped po-
+sitions. After 11. 0—O;
+12. P—Q6, PXP; 138. B—
+Bay -BxXP. IA. eB xP, Kt
+—B4; 15. BXR, BXR;
+16. Q—Q5, Kt—R3 (the
+only move); 17. B—K7
+followed by B—B6 and
+wins. Again 15. ———,
+P—Q4; 16. QxQP with
+advantage. Or13.———,
+Bla KtxX By, Px
+Kt; 15. Q—Q6, Kt—B4;
+16. Q&P, P—Q3; 17. Q—
+Kt5 with the better End-
+Saies, | At a Sith:
+———, P—Q4; 14. BX
+P, BXP; lo) R—Kt, Kt
+<B; 16. QxXKt, B—R6;
+17, R—Kt3, B—K2;_18:
+QR—K3 and wins.
+
+12. B—Kt5 BXB
+13. KtXB 9—O
+
+[[page 80]]
+
+80 LASKER’S MANUAL OF CHESS
+
+Te 13; eee
+14, Q—B3
+
+14.KtXRP KxXKt
+
+Not14 = =SeaBe Bs:
+
+15. R—KR4, Kt—Kt3;
+16. R—R5.
+
+15. Q—R5ch K—Kt
+16. R-KR4 P—KB4
+17. Q—R7 ch K—B2
+18. R—R6 R—KKt
+fOeOR— Kk. OB
+
+With best continuation
+White thus obtains a
+Draw. -Rubinstein in
+Larobock i Schack demon-
+strates the following line
+of play.
+
+20. B—Kt5 R—R
+21. QxR PXR
+22. Q—R7 ch K—B3
+Zan Ot QxR
+24.QxXRP ch, with
+
+Perpetual Check.
+
+The Evans Gambit
+
+Te Pooh ee icd
+2. Kt—KB3 Kt—QB3
+3. B—B4 /B—B4
+4 POR My a
+
+The idea of this Gam-
+bit of Captain Evans is
+to win a move for the
+formation /of the centre,
+provided , ‘the proffered
+Pawn is faken.
+
+Black/is by no means
+forced to accept the sac-
+
+ky"
+
+rifice. If 4. ———, B—
+Kt3, the Bishop is there
+safe and strong. A furi-
+ous attack by White un-
+dertaken with the rejected
+Pawn would fail 5. P—
+Ktd5, Kt—R4; 6. KtxP,
+Kt—R3, and now Black
+menaces many attacks, 7.
+P—Q4, P—Q3; 8. BxXKt,
+PXKts" 9) BXKtP. he
+KKt. White wins only
+Pawns while Black devel-
+ops pieces continually.
+10; BXP ch KB ies
+xP, Q—Kt4; Black will
+eontinue the attack by Q
+<KtP or Kt—B5 and by
+force of his superior de-
+velopment will win with
+ease. Different, if the
+Bishop, being attacked by
+5. Kt—QR4, gives way
+with the object of keep-
+ing Kt on R4 captive. 6.
+B—K2, P—Q4!, 7. PXP,
+P—K5. A _ blockade of
+the Black Knight cannot
+be efficiently carried
+through, since Black by
+his energetic onslaught
+gives White many other
+things to think of.
+
+While the furious at-
+tack of White fails, nev-
+ertheless there is a num-
+ber of quiet continuations
+which, in case Black de-
+clines the Gambit Pawn,
+allow White a fair game.
+But the most important
+
+[[page 81]]
+
+LASKER’S MANUAL OF CHESS 81
+
+point is whether the Gam-
+bit may not be accepted
+with advantage.
+
+BoP
+
+Hopeenen
+
+The Bishop may retire
+to B4 or to R4—not so
+well to K2, where it
+would hinder the Queen
+from supporting, if need
+arises, KB2. In the last
+century Many masters
+most diligently analyzed
+these variations (to name
+only the foremost: An-
+derssen, Zukertort, Tschi-
+
+gorin). The following
+continuations were dis-
+covered.
+5, ——— B—B4
+6. O—O P—Q3
+7. P—Q4 Poe.
+roe dP Mh ee B—Kt3
+9. P—Q5 Kt—R4
+
+Not Kt-K4, 10. Ktx
+Kt, PXKt; 11. B—R3.
+
+10. B—Kt2 Kt—K2
+
+in order to use the open
+line as soon as BXKtP.
+
+11. B—Q3. 0—0
+
+White will now operate
+so as to advance the
+King’s side Pawns P—
+KB4——B5, ete., whereas
+Black will attempt to bring
+his Queen’s side Pawn to
+bear. Whichever side
+
+would be the first to ar-
+rive with the Pawns at
+the enemy’s gate would
+Win.
+
+Again, a wholly differ-
+ent line-up
+
+9. Kt-QB3 Kt—R4
+
+Not 9. Kt—KB3,_be-
+cause 10, P—K5, PxXP
+and now again 11. B—R3.
+
+10. B—KKt5 P—KB3
+11. B—B4 KtxB
+12. Q—R4 ch
+
+and White stands firmly
+entrenched in the centre.
+
+And again, but not so
+strong
+
+9, B—Kt2 KKt—K2
+10. Kt-Kt5 P—Q4
+
+11.PxXP Kt R4
+12. P—Q6 KtxB
+18. PxXKt Q—Q4
+14. Kt—QB3KtxB
+15. KtxQ KtxQ
+
+16. KRXKt P—KR3
+
+These various attacks
+may or may not succeed,
+but for the purpose of
+judging the value of the
+Gambit they are unfortu-
+nately not the measure.
+Black, by accepting the
+Gambit and then giving
+up his Pawn plus volun-
+tarily, ean strike a good
+bargain, because he thus
+escapes all peril and pos-
+
+[[page 82]]
+
+82 LASKER’S MANUAL OF CHESS
+
+sibly gains a slight ad-
+vantage over White.
+7. ——— B—Kt3
+
+If White wants to
+change Queens, he can re-
+gain his Pawn. If not,
+Black will hold on to the
+Pawn, while refusing to
+exchange the KP. And
+thus White will be
+blocked by the QBP and
+be without avenues. of at-
+tack. If White foregoes
+Soe Pwr Ps 9, OxX0
+en, Ktx@- 10: KtxP,
+which would allow Black
+a good Ending, he cannot
+set into motion his chain
+of King’s side Pawns,
+since the presence of the
+Black KP would prevent
+it at its very inception.
+
+This line of play is of
+account also in the varia-
+tion
+
+0. —-—— B—R4
+
+If White wants to avoid
+the above defence, he can-
+not proceed with 6.
+Castles, P—Q3; 7. P—Q4,
+since then 7, —— —, B—
+Kt3 as above, and there-
+fore he must immediately
+advance with the QP.
+
+6. P—Q4
+
+If Black now captures
+the Pawn with Pawn,
+White obtains the attack
+because the weak point
+
+KB2 can be guarded only
+by the Queen and in view
+of the many mobile White
+pieces the Queen in its
+turn becomes an object of
+attack, thus: 6.2 ree
+0—0, PXP; 8. Q—Kt3, Q
+—B3; 9. P—K5, Q—Kt3;
+10. KtxP, KKt—K2; 11.
+B—R8. Black will have
+to liberate himself, even
+at the expense of a Pawn
+11. P—QKt4; 12. KtxP,
+R—QKt; 138. Q—R4; or
+11. P—Q3;3 12.°R36P) Px
+P; 13. QR—Q, 0—O; or
+else Black will have to
+forego Castling, 11. Bx
+Kt; 12. QXB, P—QKt3;
+13. KR—Q, B—Kt2; 14.
+QR—B; but all of this is
+rather unsatisfactory, un-
+defined, aimless, as danc-
+ing upon a tight rope
+from which the dancer
+may easily fall (for in-
+stance, 14. Kt—R4; 15. B
+—()3, Q—R4; 16. QXBP,
+BXKt; 17. B—K2 wins).
+And during nearly the
+hundred years that the
+above position has been
+analysed, no final conclu-
+sion has been arrived at,
+which is significant of the
+validity of the position.
+For this reason the con-
+scientious analyst is
+driven to recommend
+
+6; a daly ees
+
+[[page 83]]
+
+LASKER’S MANUAL OF CHESS 83
+
+with the intention of turn-
+ing into the variation dis-
+cussed above.
+
+If White wants to
+evade this line of play, he
+must immediately attack;
+the only target for attack
+at present is KB2. Hence
+
+(2 Oe Kt? OO?
+
+Not Q—K2 nor Q—B3
+because of 8. P—Q5. In
+the position arrived at
+Black will have time to
+develop by means of Kt
+—KB3, 0—O, ete. pro-
+vided he is ever ready to
+give up his plus of a
+Pawn in the interest of
+rapid development.
+
+On account of this
+readiness the masters,
+during the last thirty
+years, have little by little
+ceased the playing of
+Gambits.
+
+Four Knights’ Game
+
+jp KA PKs
+9. Kt_KB3 Kt—QB3
+Kibo Skt B3
+
+This opening leads to
+no complications unless
+Black forces them. True,
+the latter strategy 1s peri-
+lous.
+
+4, B—Ktod ———
+
+Herewith White obtains
+some pressure on Kd.
+
+a One
+
+This reply is appropri-
+ate, since White must now
+make the decision—which
+diagonal the Bishop is to
+abandon or whether the
+Bishop should be ex-
+changed.
+
+do: BX Kt ——
+With 5. B—R4 White
+
+turns into variations of
+the Ruy Lopez. Black is
+then able to develop 5. B
+—K2 or 5. B—B4 without
+any disadvantage.
+
+PXB
+
+Perhaps the strongest
+move. White would not
+obtain much by 6. KtxP,
+Kix Pee. jet, - O—
+Q5; 8. 0—0, QxKKt;
+9. P—Q4, Q—KB4! be-
+cause White cannot get
+the Queen into action.
+10. R—K, B—K8; 11. B—
+Ktd5, P—KR38, in order
+to force the Bishop from
+one of the two long diag-
+onals that it dominates.
+Now 12. Q—Q3 is a blow
+into the air, since Black
+parries the threat Kt—Q6
+ch simply by 12. K—Q2,
+developing the QR at the
+
+[[page 84]]
+
+84
+
+same time. Better 12. B
+—R4. True, Black must
+be cautious here. With
+12. P—KKt4?, 138. B—
+Kt3, 0O—0—O he gets into
+trouble by 14. B—K5, R
+—Kt; 15. Kt—B6, R—
+Kt3?, 16. P—KKt4.. But
+12. ———, B—Q3 is all
+right; 13. P—KKt4, Q—
+QR4. <A decisive advan-
+tage cannot be gained by
+White, 14. KtxB ch, PX
+Kt; 15. P—B4, P—KKt4;
+16. P—B5, PXB; 17. PX
+it eto, hx ech, K
+—Q2; 19. Q—K2, QR—
+K; 20. QR—K, QXR ch.
+The forced attacks leave
+White weakened at the
+end.
+
+6. ——— Lee
+
+Black may also play 6.
+B—QKt5. Then 7. PXP,
+OXxO chs 8S 1kXQ, BX
+Kteeo sect. 6 xP + 10,
+P—QB3. White has a
+slight initiative.
+
+7. QXP
+8. KtxQ
+9. P—B3
+
+White has here the bet-
+ter Pawn position, but
+Black has two strong
+Bishops. The Black
+Knight will strive to-
+wards K4 or QB5. White
+may have a slight initi-
+ative, but that is in order.
+
+QxQ
+B—QKt5
+
+LASKER’S MANUAL OF CHESS
+
+Position after the ninth move of
+Wiite
+
+y
+
+-
+
+J ty c a. g
+Al “ei
+
+zal
+
+wi
+(1 8
+ne
+
+Black may follow an
+altogether different plan.
+He may follow the moves
+of the opponent, but, well
+understood, always on
+guard and ready, if need
+be, to vary.
+
+42s ee es
+5. 0—0 0—0
+
+6. P—Q3 P—Q3
+i. Bo-Kt: ee
+
+Up to this point every-
+thing has gone the way
+of undisturbed develop-
+ment, but now Kt—Q5 is
+threatening. Black must
+not imitate White too
+long. 7. ——-—, B—Kt5;
+8. Kt—Q5, Kt—Q5; 9. Kt
+<B, KtXB; 10. Kt—Q5,
+Kt — Q5; tga Q — Q2.
+Thereby BxKt followed
+by Q—R6 is menaced. 11.
+KtXKtechs 2
+
+[[page 85]]
+
+LASKER’S MANUAL OF CHESS 85
+
+Eat ep xen 13) P—
+KR3! First White moves
+the King to safety. 13.
+K=—R; 14. K—R2, R—
+Kit. 15, R—-KKt, P—
+Be. 16 Kika Xt:
+17. B—R4, R—Kt3; 18.
+Q—K3, B—R4; 19. P—
+' KB4, and White should
+
+win.
+
+ie BxKt
+8. PXB
+
+Q—K2
+
+If 8 Kt—K2; 9. Kt—
+R4, White easily succeeds
+in advancing P—KB4 and
+obtains a lasting attack.
+A celebrated game,
+Schlechter versus Duras,
+played at the San Sebas-
+tian tournament ran the
+following course: 7. Kt
+—K2; 8 Kt—KR4, P—
+B38; 9. B—QB4, Kt—K;
+10. P—B4, BXKt; 11. P
+xB, P—Q4; 12. B—Kt3,
+P—-B3oer 13. BX XBs
+147 ROR. eh, KX, 15.
+Q—B3 ch, K—Kt; 16. R
+—KB, Kt—B2; 17. Q—
+B7 ch, K—R. Now chang-
+ing the order of moves,
+since White failed here:
+18. Q—B8 ch, QQ ch; 19.
+RXQ ch, Kt—Kt; 20. P
+xP, PXP- 21. Kt—B3.
+White threatens to throt-
+tle Black: 21. B—K3;
+Oger hee eveooe Nt
+<KtP, Kt—B2; 24. Ktx
+
+B, KtXKt; 25. BXP, and
+White won the Ending.
+
+9. RK Kt—Q
+0. P-04, oes
+
+White wants to open
+the lines for his Bishops;
+Black resists.
+
+10. —— — Kt—K3
+11. B—B P—B3
+12. B—B —— —
+
+Otherwise the Bishops
+are in the way.
+
+bs
+13. P—KKt3
+
+(Rubinstein in
+bock 7%. Schack.)
+
+ete ee a)
+
+Black will have to play
+patiently and guardedly.
+He can take the initiative
+with B—Q2, QR—B, P—
+QB4.
+
+In recent years there
+have been new and im-
+portant evolutions by
+Rubinstein, Bogoljubow,
+Svenonius. Rubinstein
+improved upon an ancient
+variation.
+
+4, ——— Kt—Q5
+
+In hard-fought contests
+with Rubinstein the fol-
+lowing opinions were ar-
+rived at:
+
+Db ck
+
+Q—B2
+
+Laro-
+
+Q—K2
+
+[[page 86]]
+
+86
+
+Not 5. B—B4 on ac-
+count of 6. B—K2, P—
+Q4; 7. Kt—Q3, B—Kt3;
+8. P—K5, Kt—IK5; 9. 0—
+0, P—QB3; 10. Kt—QR4,
+and White liberates him-
+self and maintains his
+material advantage.
+
+6. P=B4) KEXB
+7. KtXKt P—Q3
+
+8. Kt_KB3 QXP ch
+
+9. K—B2 Kt—Kt5ch
+(Ome Kis Sete:
+
+Bogoljubow essayed,
+too ‘boldly, 10. K—Kts3.
+Then Black answers 10.
+Q—Kt3, and the attack of
+Black becomes too strong.
+But after the above move
+the White King by P—
+KR3 finds a place of
+safety and then White ob-
+tains domination over the
+King’s side and gains the
+initiative.
+
+The idea of Svenonius
+is a very sound one.
+After 4. B—Kt5, B—K 5;
+5. 0O—0, 0—0; 6. P—Q3,
+he moves 6. BXKt; 7. P
+<B, P—Q4. Conse-
+quently, a complication
+arises in the centre.
+
+8. BXKt PXB
+9. KtxP Q—Q3
+10. B==BAto ui Rek
+PO Bsa piot ae =
+
+If 11. PXP, RXKt; 12.
+BO4, RKS. 18) Bx
+
+LASKER’S MANUAL OF CHESS
+
+Q, RXQ; 14. RXR, PXB;
+1b; PxP, the following
+position arises.
+
+Black to move
+Oe “a rr i My :
+
+ie oo
+fo
+is 7 Ee
+
+E Hd
+ae —- .
+
+With 15. ——-—, B—
+R3 Black apparently has
+a game, for instance,
+16. QR—Kt, R—B; 17. P
+—Q5, B—B5; 18. P—B7,
+Kt—K; 19. R—Kt8, B—
+
+R38, which seems defen-
+sible.
+11, ——— BX
+LP RXKt
+13. QR—Q ———
+
+Not 13. KR—K, since
+this Rook has to guard
+the King. The sequence
+would be 138. B—Kt5; 14.
+Q—Kt3, BXR; 15. BXR,
+Q—Q.
+
+13. ———
+
+14. Q—Kt3
+
+RXQ leads to an easy
+Draw.
+
+B—Kt5d
+
+[[page 87]]
+
+LASKER’S MANUAL OF CHESS
+
+die as
+15. QXB
+
+KtxP
+OKs
+
+Position after thirteenth move
+of Black in main variation of
+
+aaa
+
+LU i To, a
+ae a
+
+i 8 een
+a8 Bee
+
+smi e a a x
+MEL ES
+
+Y
+
+1. P—K4
+
+P—K4
+2. Kt-KB3 Kt—QB3
+3. B—Kt5
+
+The most logical one of
+all Openings arising from
+the double step of the
+two King’s Pawns. The
+attack directs itself
+against K5 anew.
+
+The oldest defence is 3.
+P—Q3, which is the most
+direct one. Surely a sound
+and substantial one.
+True, it does not appeal
+to high-flown fancy. It is
+home-baked.
+
+87
+i Ob xX Khtee <Breo
+
+PXP, BXP.
+Sekt Bo) a eee
+6.BXKt BXB
+O00
+
+Black must now decide
+what to do with his KP.
+Obviously, Q—K2, block-
+ing the Bishop, is prob-
+
+lematic, and Kt—Q2,
+which cramps the QB,
+also. However, an un-
+
+pretentious move suffices.
+
+(ageeneee PXxP
+8. KtxP B—Q2
+
+Black desires to keep
+the two Bishops and to
+guard the point KB4.
+
+Position after the eighth move
+of White
+
+77 & a aan
+a _ =
+
+8. ———, P—KKt3 is
+tempting, but the Queen’s
+side is threatened. 9. Kt
+
+xB, PXKt; 10. Q—R6,
+
+[[page 88]]
+
+~~
+
+we
+
+~
+
+%
+Ss,
+
+a
+wa
+
+88
+
+Q—Q2; 11. Q—Kt7, win-
+ning a Pawn.
+B—K2 however may be
+ventured, provided one
+keeps cool under fire, 9.
+Kt—B5, 0—0; 10. B—
+Ktd. Possibly 10. R—K
+would suffice. 11. 0O—0—O,
+B—B, soon to be followed
+by B—Q2, to drive off
+some of the assailants.
+ace med Lie tny a ll: 8:
+—— —, B—Q2, as above,
+seems obvious.
+
+9. P—KR3 B—K2
+10. B—K3 0—O
+
+White may now try 0—
+0—O0, but then Black ob-
+tains a target for attack
+in proceeding with P—
+QB3, P—QKt4, ete. The
+
+oT er Meee,
+
+game seems evenly bal-—
+
+anced.
+
+Aggressive players have
+often tried to start an
+immediate attack by
+
+3. ——— Pb.
+But White, who would
+be unwise to allow 4. Px
+
+P, P—K5, starts immedi-
+ate development.
+
+4, Kt—B3
+
+and retains thereby an
+
+advantage. The continu-
+ation might be
+4, ——— Kt—B3
+Distex & —
+
+LASKER’S MANUAL OF CHESS
+
+White must not be too
+fearful of attacks by
+Pawns unsupported by
+pieces. The advancing
+Pawns of the opponent
+are soon attacked by
+Pawns and thereby work
+to the advantage of the
+player who has the
+greater number of pieces
+developed.
+
+P—K5d
+Kt—Q5
+
+Gt Rt
+7. P—Q3
+
+White will be able to
+stick to his plus.
+
+A defence which well
+satisfies the rules of de-
+velopment laid down at
+the inception of this chap-
+ter is
+
+Kt—B3
+
+whereby the White KP is
+threatened, neutralizing
+White’s pressure upon
+the Black KP. White
+may proceed slowly, for
+instance, with Kt—B3,
+but if he desires to give
+motion to the game, to
+play a sharp, a_ biting
+game, he must not hurry
+to parry the menace, but
+invent some new threats.
+In this position, Castling
+is suggestive of such
+threats as liberating the
+Rook for use on _ the
+King’s file.
+
+> 3. —— —
+
+[[page 89]]
+
+LASKER’S MANUAL OF CHESS 89
+
+4. 0—0 NEES i
+
+The important Pawn is
+eaptured. Now not R—-K
+at once; that move must
+first have an effect as a
+menace. It is more
+urgent to combat the
+minor pieces that would
+obstruct the Castle after
+its taking the field.
+
+fo Ragu EBS.
+
+If now PXP, 6. R—K
+is very dangerous.
+
+5, ——— B—K2
+To block the King’s file.
+6. Q—K2 ———
+
+To use the Rook now
+eventually on the Queen’s
+file.
+
+6. — Kt—Q3
+
+Defence as well as
+counter-attack.
+
+ToBI KtPXB
+
+The QP must safeguard
+the Queen against the
+Gisiie 7 tiote OR xB. 8,
+PXxP, Kt—B4; 9. R—Q,
+iB--O2. 10, PKG, PX
+P; 11. Kt—K5_ which
+threatens also Q—R5 ch.
+
+Bro Kt—Kt2
+
+So far the attack of
+White has taken a logical
+course and results in
+
+Position after the eighth move
+of Black
+
+G20
+GY
+|
+
+ema d mi 3 i
+~ ee a
+Z
+
+AS
+2 ‘o L
+wor
+
+ub f
+
+_
+WH) _
+
+the cramping of the Black
+pieces. But now they are
+out of immediate danger
+and ready to mass them-
+selves for a _ counter-
+thrust. Evidently, White,
+who has conducted his at-
+tack with an astonishingly
+small number of troops,
+must now hurry to de-
+velop his reserves.
+
+9. Kt—B3 0—0O
+10. R—K Kt—B4
+
+White hinders P—Q4,
+Black attempts to force
+tt
+
+11. Kt—Q4 a
+
+Now that the Black
+Knight blocks KB, the
+White Knight may safely
+occupy this central spot.
+
+11. ——— Kt—K3
+12. B—K3 KtxKt
+13. BXKt ee
+
+[[page 90]]
+
+90
+
+Even now P—Q4 is pre-
+vented, since in reply
+thereto White with Kt—
+R4 would get permanent
+control of the square QB5,
+thus blocking the doubled
+Pawn.
+
+oe Sees ep ete
+eeirey OC ey
+
+At last! Black will now
+fight offensively.
+
+150 Pain
+passing BXP
+i6. Kt—K4 B—Kt2!
+
+Not. BXP ch, KXB.AQ
+—R5 ch, ete., because then
+the White Bishop would
+become too strong.
+
+isnt —_———
+The QBP cannot be
+captured, viz., 17. BXP,
+
+BXB; 18. KtxB, BXP;
+19. KXB, Q—Kt4 ch.
+
+[ie re at
+18°OR =O" 90-52
+(9, P2_OB4 KR
+20. Q—Ki4 R—K3
+If 21. B-Kt5, RXR
+
+ens 22) hx Re OX KUPs
+23. Q—Q7, P—KR3. And
+if 21. B—B4, so 21. QR
+—K.
+
+A great many questions
+arise as soon as Black by
+
+sa aE ORS
+
+LASKER’S MANUAL OF CHESS
+
+Position after the twentieth move
+
+= a
+a a Wien
+or moon
+_ =,
+
+LE
+
+_
+‘4B
+w Ben
+al
+
+challenges the intentions
+of the White Bishop.
+
+4, B—R4
+
+Of course, this is not
+forced. White might re-
+ply B—B4 or B—K2
+without getting into peril.
+And BXKt is quite play-
+able as will be shown
+hereafter. But the above
+move is the most aggres-
+Sive one, since it pre-
+serves the Bishop for fu-
+ture action against the
+King.
+
+This would be strong
+except that it blocks the
+QBP and thus embar-
+rasses the KB somewhat.
+
+5. ——— B—B4
+6. KtxP ————
+
+[[page 91]]
+
+LASKER’S MANUAL OF CHESS
+
+Also P—Q3 is good,
+but the natural tendency
+of White is to develop a
+field of action.
+
+Ge re IL Kt
+P= Od B—Q3
+8. PXKt =e
+
+This is the main varia-
+tion. White has, however,
+another move at his dis-
+posal that is worth con-
+sidering: 8. P—KB4, Kt
+—B5; 9. P—K5, 0—0;
+10. 0—0O, P—QKt4; 11.
+B—Kt3, B—Kt2; 12. PX
+B, PXP; 13. P—B5.
+
+Position after the thirteenth
+move of White in the side-
+variation
+
+EL TEA Lo
+om te a
+i = a
+Hie Bim
+ae a
+
+Y, oz
+
+ai
+A
+
+Black will here prob-
+ably proceed with P—
+KR3. White has gained
+much room but has driven
+his Pawns relentlessly
+forward leaving at their
+rear many spots that have
+
+OL
+
+to be defended by the
+pieces only, should Black
+succeed in obtaining the
+attack. There is both
+profit and peril in such
+impetuous advances. The
+student, of course, has to
+try them and to seek their
+lesson.
+
+The main play proceeds
+
+BxP
+
+9, Kt—K2
+
+Position after the ninth move of
+Black in main variation
+
+; anal a oe
+_ oat
+_
+
+$7) [087
+a eon
+
+_
+
+White ene a
+KB4. He evidently holds
+the upper-hand in the
+centre, though Black, with
+P—QKt4 and P—QB4
+and B—Kt2 will provide
+for the present emer-
+gency.
+
+Black does better by
+far to proceed safely.
+
+jo as BK?
+White has now little
+
+[[page 92]]
+
+92
+
+drive except against the
+KP. Of course, not 6. B
+“ist OPXB: 77x F,
+KtXP! at once. First the
+preparation
+
+Gate=0 P—QKt4
+7, BKt3 P—3
+
+White will now chal-
+lenge the Pawn at QKt®d.
+
+8 P—QR4 R<OKt
+
+This move seems yield-
+ing, but Black, being ini-
+tially on the defensive, is
+justified in that attitude.
+A premature attack may
+easily prove a boomerang,
+viz., 8. B—Kt5; 9. PXP,
+Kt—Q5; 10. RXP, thus
+keeping the Black Queen
+busy, which therefore
+cannot get to QB in time
+to support the onslaught.
+For instance, 10. R—QB;
+11. P—Q3 followed by B
+—K3, supporting the
+King at the right mo-
+ment.
+
+Again, if 8. ———, P
+—Kt5; 9. Kt—Q5, KtX
+Be 10. P—Q4, the lines
+are opened to the heavy
+artillery of White, 10.
+0—0; 11. R—K, Kt—B3;
+12. KtxB ch, QXKt;
+13. B—Kt5 threatening B
+
+—Q5.
+
+Tee a Ae
+
+LASKER’S MANUAL OF CHESS
+
+Position after the mnth move of
+Black
+
+Ae ry
+: 5
+
+eaters
+B26) Gam
+wie ws
+
+ee genie.
+
+White has hardly an
+advantage. 10. P—KR3
+seems necessary, to limit
+the range of the Black
+QB.
+
+ly
+
+But White can proceed
+sharply and thus contrive
+to give life and vigour to
+the game,
+
+x 5. 00 KtxP
+6. P—Q4 P—QKt4
+7, Bk B04
+8, PXP eae
+
+The aggressive move 8.
+P—QR4 is aggressive at
+the wrong spot, as
+Schlechter demonstrated
+in his match against me.
+Black replies 8. KtXQP;
+9, KtXKt, Px Reece
+xP (10. QXP, B—K8),
+B—QB4; 11. P—QB3,
+0—0; 12. PXP, B—Kt3
+with an even game.
+
+[[page 93]]
+
+LASKER’S MANUAL OF CHESS 93
+
+B—K8
+
+in order to make room
+for the cramped KB and
+to obtain a support for
+the Knight on Q4.
+
+9, —— — B—K2
+
+Position after the ninth move of
+
+Ratatats b
+La
+
+Black
+
+iii Bs
+z a a wu
+bees ZL, on
+ei 1 2
+
+Det TH &
+
+Black is now ahead of
+White in development, so
+
+White must hasten to
+eatch up.
+10. QKt—Q2 esr §)
+10. ———, Kt—QB4;
+
+11, B—B2, P—Q5; 12. Kt
+—K4 would leave the im-
+portant point K5—and
+therefore the centre—at
+the command of White.
+
+11. B—B2 P—KB4
+ee lain
+
+passing KtxKBP
+13. Kt—Q4 ———
+
+Thus White obtains a
+certain superiority on Q4
+and a slight advantage,
+which is natural.
+
+In the diagrammed po-
+sition many plans were
+essayed, among others
+that of an attack without
+preliminary development.
+This adventure gave rise
+to the ‘‘Breslan’’ varia-
+tion.
+
+LO Rane (0
+11. Kt—Q4 KtxP
+
+To guard with Q—Q2?
+loses deservedly by Kt«B
+followed by KtXKt. At
+all times where an oppo-
+nent launches an impu-
+dent attack with an insuf-
+ficient number of pieces,
+one must not retreat but
+counter-attack, even at
+the price of a_ sacrifice.
+Black, for the rest, has
+here no choice. With 11.
+Kt—QR4; 12. B—B2, P
+—QB4; 13. KtxB, PX
+Kee 12 Bx Kt, PXB; do
+Kt—Q2, P—K6; 16. Rx
+P, B—Kt4; 17. R—K, B
+itis. OXB3= Black
+gets nowhere.
+
+12. P—B3
+1A AKC?
+
+White should not play
+to win. He should be con-
+tent with B—KB4. Then
+13.- P—QB4; 14. BXxKt,
+
+B—Q3
+
+[[page 94]]
+
+94 LASKER’S MANUAL OF CHESS
+
+proposal of peace, 14. PX
+Kt, which is accepted (if
+1423 X Bs lo Eis wbx
+Kt; 16. PXP, White has
+the best of it); 15. BXP.
+Now the QB stands ready
+to guard the points KB2
+and KKt, and Black will
+have to ponder whether
+to extend his punitive ex-
+pedition too far. After
+15. ———, Kt—B4
+White still stands weak
+on the King’s side, but
+White can with impunity
+reply 16. Kt—Q2 and
+save the day.
+
+The Breslau variation,
+however, is the continued
+attempt by White to play
+to win until the bitter
+end.
+
+13. ———
+
+14. Q—Q2
+15. P—KR3
+
+Kt—Q6 was threatened.
+15. —-—— P—QB4
+
+B—KKt5
+Q—R5
+
+Black has now a strong
+position however White
+may proceed. And he al-
+ways remains a little
+stronger than White no
+matter what the first
+player may attempt or in-
+vent. For instance, 16.
+R—K3, PXKt; 17. PXP,
+Kt—B5; 18. BxKt, QP
+XB; 19. P—K5, B—B2;
+
+20. PXB, B—Kt3; 21. Q
+—Q, QR—Q; 22. R—K4,
+P—B4;.23. PXP in pass-
+ing, KR—K. The above
+position has been ana-
+lyzed many thousands of
+times, without conclusive
+results; the _ prevalent
+opinion is that Black has
+the advantage and, with
+best play, should win the
+game.
+
+The following valuable
+variation is by Rubinstein
+
+16. Q-KB
+
+1VSKXOs SB=02
+
+18. Kt—B5 BxKt
+19. PXB Kt—Q6ch
+290. K—B KtxR
+
+1. KXKt KR—K ch
+99. K—B2 R—K4
+
+with decided advantage.
+
+An altogether different
+turn is given to the game
+if Black abstains from
+the capture of the KP
+and instead aims at de-
+velopment. Two develop-
+ing moves are effective.
+Firstly
+
+a ae
+(eR P—QKt4
+7. B—Kt3 Kt—QR4
+8. P—Q4 KtxB
+
+9. RPXKt B—Kt2
+10% Bes" eee
+
+Herewith White exerts
+some pressure.

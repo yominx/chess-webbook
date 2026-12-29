@@ -14,12 +14,12 @@ chessage.com 사이트맵(2026년 12월 28일)에 나온 책 34종의 저작권 
 | My Chess Career | 카파블랑카(1942년 사망), 머리말 J. 뒤 몽(1956년 사망) | 1920년판 본문(1966년 도버판에 다시 실린 것). 체르네프의 새 글은 제외 |
 | The Middle Game in Chess | 즈노스코보롭스키(1954년 사망), 번역 J. 뒤 몽(1956년 사망), 교정 P. W. 서전트(1952년 사망) | 1922년 초판의 1930년 쇄 스캔. 1938년 이후 개정판은 쓰지 않음 |
 | The Art of Chess, Book I: Endings | 제임스 메이슨(1849–1905), 개정 레오폴트 호퍼(1913년 사망) | [1913년 제4판](https://archive.org/details/artofchess00maso) 제1부 1–165쪽. 1958년 개정판은 사용하지 않음 |
+| The Art of Chess, Book II: The Middle Game | 제임스 메이슨(1849–1905), 개정 레오폴트 호퍼(1913년 사망) | [1913년 제4판](https://archive.org/details/artofchess00maso) 제2부 167–346쪽. 1958년 개정판은 사용하지 않음 |
 
 ## 번역 중
 
-- 제임스 메이슨(1849–1905), 『체스의 기술』 제2부 미들게임. 개정 레오폴트 호퍼(1913년 사망). [1913년 제4판](https://archive.org/details/artofchess00maso) 167–346쪽 중 167–194쪽 완료. 195쪽 이후는 미수록.
 - 엠마누엘 라스커(1868–1941), 『라스커의 체스 교본』. [1927년 뉴욕 더턴판](https://archive.org/details/bwb_S0-CIH-670). 두 서문과 1–129쪽 기하학적 동기 소개까지 한국어 번역. 이후 영어 원문과 재생 기보 수록. 375쪽 색인 서문(H. R. 비글로)은 제외.
-- 요한 베르거(1845–1933), 『엔드게임의 이론과 실제』. [1890년 독일어 초판 표제지](https://books.google.com/books?id=h1tAAAAAYAAJ&pg=PP11) · [하버드대 소장본](https://babel.hathitrust.org/cgi/pt?id=hvd.hn51ya) · [HathiTrust 권리 기록](https://catalog.hathitrust.org/api/volumes/full/oclc/4524921.json) (hvd.hn51ya, pd). 본문 416쪽 중 서론 일부(1–6쪽)와 제1부 개관과 §1–2(9–13쪽) 발췌. 서론 뒷부분과 §3 이후는 미수록.
+- 요한 베르거(1845–1933), 『엔드게임의 이론과 실제』. [1890년 독일어 초판 표제지](https://books.google.com/books?id=h1tAAAAAYAAJ&pg=PP11) · [하버드대 소장본](https://babel.hathitrust.org/cgi/pt?id=hvd.hn51ya) · [HathiTrust 권리 기록](https://catalog.hathitrust.org/api/volumes/full/oclc/4524921.json) (hvd.hn51ya, pd) · [바이에른 주립도서관 스캔](https://www.digitale-sammlungen.de/en/details/bsb11611555)(스캔 그림은 비상업적 이용 표시 NoC-NC). 본문 416쪽 중 서론과 제1부, 제2부까지(1–151쪽) 완료. 제3부(152쪽) 이후는 미수록.
 
 ## 다음 차례 (저자 기준으로 문제가 적어 보임)
 

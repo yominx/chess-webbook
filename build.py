@@ -11,6 +11,9 @@ from tools import notation
 ROOT = Path(__file__).resolve().parent
 VIEWER = ROOT / "viewer"
 RAW = re.compile(r"</?(p|div|section|aside|figure|table|nav|h\d|img|ul|ol|hr)\b|<!--")
+OCR_NOTE = ('<p class="ocr-note">교정 전 원문입니다. 스캔을 자동으로 읽은 글이라 오자와 잘못 읽은 기보가 있습니다. '
+            '정확한 글은 장 끝의 원서 스캔에서 확인하세요.<br><span lang="en">Uncorrected OCR text: expect errors, '
+            'especially in the moves. See the scan linked at the end of the chapter.</span></p>')
 MIME = {".jpg": "jpeg", ".jpeg": "jpeg", ".png": "png", ".webp": "webp", ".svg": "svg+xml"}
 
 
@@ -271,6 +274,8 @@ def source_edition(folder, name, cfg, rows, translated, lines):
         ids = iter(headings)
         body = re.sub(r"^#{2,3} .+$", lambda m: m[0] + " {#" + next(ids) + "}", body, flags=re.M)
     source = render(body, str(info["page"]) if cfg["page_attrs"] else None, folder)
+    if info.get("ocr"):  # 교정 전 문자 인식본임을 독자에게 알린다
+        source.insert(1 if source[0].startswith('<div class="pgb"') else 0, OCR_NOTE)
     return {"title": info["title"], "html": "\n".join(source)}
 
 

@@ -1,6 +1,6 @@
 [[page cover]]
 
-Prick: Two SHILLINGS AND SIXPENCE NETI
+Prick: Two SHILLINGS AND SIXPENCE NET
 
 COMMON SENSE
 IN CHESS.
@@ -11,7 +11,7 @@ EMANUEL LASKER.
 
 1896.
 
-BELLAIRS & CO., LONDON.
+BELLAIRS & Co., LONDON.
 MAYER & MULLER, BERLIN.
 
 BRITISH CHESS CO., LONDON.
@@ -20,18 +20,16 @@ BRITISH CHESS CO., LONDON.
 
 COMMON SENSE
 
-GEESS
-
-BY
+A Sy
 
 EMANUEL LASKER
 
 1896.
 
-BELLAIRS & Co., LONDON.
-MAVER & MULLER, BERLIN.
+BELLAIRS & Co., LONDON,
+Maver & MULLER, BERLIN.
 
-BRITISH CHESS Co, LONDON,
+IRITISH CHESS Co., LONDON,
 
 IN
 
@@ -40,14 +38,14 @@ IN
 PREFACE.
 
 The following is an abstract of Twelve Lectures
-given before an audience of London chess Lie ign
-during the spring of 1895. It may be regarded a
-an attempt to deal with all parts of a game of Фа
-by the aid of general principles. The principles laid
+given before an audience of London chess players
+during the spring of 1895. It may be regarded as
+an attempt to deal with all parts of a game of chess
+hy the aid of general principles. The principles laid
 down are deduced from considerations concerning
 the nature of Chess as a fight between two brains,
 and their conception is based on simple facts. Their
-praetical working has been illustrated by positions
+practical working has been illustrated by positions
 adapted to the purpose, and likely to occur over
 the board.
 
@@ -60,15 +58,17 @@ may ultimately be united in one single leading
 principle, which is the germ of the theory not only of
 Chess, but of any kind of fight. This principle
 is sufficiently indicated here, but it is so general in
-its conception, and the diffieulty of expressing the
+its conception, and the difficulty of expressing the
 whole compass of its meaning in definite terms so
 enormous, that I have not ventured to formulate it.
 
 [[page 8]]
 
+5
+
 In a future work, for which the present one shall
 pave the way, I hope to be able to illustrate the
-signifieanee of that principle, and its capacity for
+significance of that principle, and its capacity for
 showing facts in their right relation to one another.
 For that work I have also deferred the discussion of
 some points which require very nice differentiation,
@@ -78,9 +78,9 @@ of the King and the exchange of men.
 The games and positions given in this book are
 comparatively few, but they have been selected with
 care. I therefore would advise the student not to
-attempt to read the matter only, but to słudy it
-and sink some work into it. "The rules deduced
-are, I believe, very plausible. 'This need not deceive
+attempt to read the matter only, but to study it
+and sink some work into it. The rules deduced
+are, I believe, very plausible. This need not deceive
 the student, who wili see their significance in a
 clearer light if he tries to be reasonably sceptical
 and exacting in the matter of proofs.
@@ -88,9 +88,9 @@ and exacting in the matter of proofs.
 As regards the analytical notes about games or
 openings, I have tried to be short and to the point.
 Analytical detail is therefore not abundant, but,
-I think, reliable. The method of enumerating all
+I think, reliable. The method of enumerating a//
 the variations thought possible, or probable, has
-been laid aside, and in its place an analysis has been
+heen laid aside, and in its place an analysis has been
 given, which makes use of both the consideration
 of the leading variations and general principles.
 The diction and style of the work are those of a
@@ -102,56 +102,56 @@ I take this opportunity for expressing my hearty
 thanks to Professor Villin Marmery for his kind
 assistance in looking over the proofs.
 
-EMANUEL LASKER.
-Ilkley, July 25th, 1895.
+EmAnver Lasker,
+Iikley, July 25th, 1895.
 
 [[page 9]]
 
 Common Sense in Chess.
 
-No. - 1.
+No..* I,
 
-Gentlemen, —It is customary to begin with defini-
+Gentlemen,—It is customary to begin with defini-
 tions, but I am sure that all of you are so well
 acquainted with the essential parts of the history,
 the rules and the characteristics of Chess, that you
-will allow me to jump at once tm medias res. Chess
+will allow me to jump at once i medias res. Chess
 has been represented, or shall I say misrepresented,
 as a gamc—that is, a thing which could not well
 serve a sericus purpose, solely created for the enjoy-
 ment of an empty hour. If it were a game only, Chess
 would never have survived the serious trials to which
 it has, during the long time of its existence, been
-often subjected. By some ardent enthusiasts Ohess
+often subjected. By some ardent enthusiasts Chess
 has been elevated into a science or an art. It is
 neither ; but its principal characteristic seems to be
-— what human nature mostly delights in—a fight.
+—what human nature mostly delights in—a fight.
 Not a fight, indeed, such as would tickle the
 nerves of coarser natures, where blood flows and the
 blows delivered leave their visible traces on the bodies
 of the combatants, but a fight in which the scientific,
-the artistie, the purely intellectual element holds un-
+the artistic, the purely intellectual element holds un-
 divided sway. From this standpoint, a game of
 Chess becomes a harmonious whole, the outlines of
-which I will endeavour to describe to you in this
+which I will endeayour to describe to you in this
 course of lectures.
 
 [[page 10]]
 
-10
+LO
 
 The requisites in Chess are a board of sixty-four
 squares, and two bodies of men. We have, there-
 fore, one great advantage over the general who is to
 lead an army into the field --we know where to find
-the enemy, aud the strength at his disposal. We
+the enemy, and the strength at his disposal. We
 have the gratifying knowledge that as far as material
 strength is concerned we shell be equal to our
 opponents. Nevertheless, our first step will be
 exactly analogous to that of a commander of an
 army. First of all we shall mobilise our troops,
 make them ready for action, try to seize the impor-
-tant lines and points which are yet wholly unoccupied.
+tant lines and points which are yet wholly unoceupied.
 This proceeding will take, as a rule, no more than
 six moves, as we shall see later on. If we should
 neglect to do so, our opponent would avail himself
@@ -163,10 +163,12 @@ Let me, in illustration of my assertions, go over
 some well known little games, in which mistake and
 the punishment thereof are clearly traceable.
 
-K:-—KB3 =
-34
+WuiIte. Brack.
+1. P—K4 P—K4
+2. Kt—KB3 P—Os
+3, > Bb B4 P—KR8
 
-So far, with the exception of the last move, Dlack
+So far, with the exception of the last move, Black
 has played quite well. He has opened lines for his
 two Bishops and the Queen, and now should bring
 out his QKt to B3. Instead of that, afraid of some
@@ -178,46 +180,44 @@ of his pieces.
 
 [[page 11]]
 
-|
-|
-
 11
 
 A mistake. The Knights should be first developed,
 then the Bishops.
+54, Ist xP BxQ
+6. Bx Peh K—K2
+: 7. Kt—Q5 checkmate
 
-Stu KEXP BxQ
-6. BxPeh K—K2
-7. Kt—Qé5 checkmate
+| Another tune to the same song.
 
-Another tune to the same song.
-
-WHITE. BLACK.
+WHITE. Back.
 1. -_P—K4 P—K4
-2. Kt—KB3 Kt—K B3
-б, BERE Kt—QB3
+: 2. Kt—KB3 Kt—KB3
+| 3, NGO? Kt—QB3
 
 Black evidently believes in the principle of quick
-development, and even neglects to take White's KP,
+development, and even neglects to take White’s KP,
 in order to gain time.
 
-4. Ktx Kt QP x Kt
-5. P—O3 B—QB4
-6. B—Kt5
+i “Retscact QP x Kt
+5.. P—Q3 B—QB4
+) 6. B—Kt5
 
 A mistake ; he ought to guard against the threatened
-Kt—Kt5 with B—K2. Now he is overtaken by a
-catastrophe.
 
-adt PORA y KtxP
-“ЖЕЙ: Le Bx Pch
+) Kt—Kt5 with B—K2. Now he is overtaken by a
+catastrophe.
+Beit stows Kt x P
+
+1 BRD 3x Pch
+
 8. K—K2 B—Kt5 checkmate
 
-Amother variation.
+Another variation.
+Waite. Brack.
 
-WHITE. Brack.
-1; P—K4 P—K4
-29, P—KB4 PRE
+1. P—K4 »—K4
+2. P—KB4 PRP
 
 White, in order to aid his development, sacrifices
 a Pawn. Whether with good reason or not, we
@@ -225,147 +225,142 @@ shall not argue for the present.
 
 [[page 12]]
 
-4 Q—R5ch
-3 P—Q4
+yi b—b4 Q—Ra5ch
+1, K—B P—Q4
 
-D
-
-3 -1
-1. K—I
-
-an
 An excellent move. Black also sacrifices a Pawn,
 to invest it, so to say, in facilities for bringing out
 his pieces.
-5; ВХР P—KKt4 8
 
-6. Kt—KB3 Q—R4
+5. BP P—KKt4
+
+6. Kt—KB3 Q—Ra4
+
 7. P—KR4
 
 A good move, which gives our Rook something to
-do. The attack on B lac k’s Pawn, however, is only
+do. The attack on Black’s Pawn, however, is only
 an apparent one for the moment, because both the
 Kt and KRP are pinned.
 
-n P—KR3
+& P—KR3
 
-He ought to develop a piece, for instance D—Kt2.
+He ought to develop a piece, for instance BK 69:
 This omission will cost him the game.
 
-8 BX Peh QxB
+8. BxPch QxB
 
-Not K x B, on account of (9) Kt—K5ch,
+Not Kx B, on account of (S$) Kt—K5ch,
 
 9. Kt—K5 Q—Kt2
-10. Q—Ré5ch K—K2
-11. Kt—Kt6ch K—Q
-12 «REX HB Q x Kt
+10. Q—R5ch K—K2
+ll. Kt—Kt6ch K—Q)
+12. KtxR Qx Kt
 
-ja. "PSP
+1S; “Ser
 
 And now we have two Pawns and an excellently
-
-placed Rook for two pieces, while Black's pieces are < s
+placed Rook for two pieces, while Black’s pieces are
 all still at home, and his King in an unsafe position.
-
 Between fairly even players the issue of the game is
-
 therefore decided in favour of White.
 
-Let me go over the moves which frequently oceur
+Let me go over the moves which frequently occur
 in games of a close character.
 
 [[page 13]]
 
-WHITE. BLACK.
-1. P—K4 P—K3
-2. P—Q4 P—44
-3. Kt—QB3 Kt—K B3
-1, B—KKtd B—K2
+a
+
+WHITE. Brack.
+l. P—K4 P—K3
+2. P—NQ4 P—Q4
+3. Kt—QB3 Ki—K B38
+1, B—KKt5 B—K2
 
 He ought to first exchange the Pawns, and then
 bring his Bishop to K2. In such manner he would
 obtain an almost unassailable position.
+
 5. Bx Kt. BxB
-
-ә
-
 6. Kt—KB3 Castles.
 
 There is no necessity for him to castle so early. His
 first aim should be to bring his Q side into action.
-For instance: (6) .... PxP; (7) KtxP, Kt—Q2;
-8) B—Q3, P—QKt3 ; (9) Castles, B Kt2, would be,
+For instance: (6) .... PxP; (7) Ktx P, Kt—Q2;
+8) B—Q3, P—QKt8 ; (9) Castles, B—Kt2, would be,
 although not the very best, a sufficiently safe plan
 for bringing his pieces out.
 
-7. B—Q3 P=QKts
-8. P—K5 B—K2
+7. B—Q3 P—QKt3
+8, P—K5 B—K2
 9. P—KR4
 
-White consistently takes aim against Black's K side.
-Black's Q side pieces have so little bearing upon the
+White consistently takes aim against Black’s K side.
+Black’s Q side pieces have so little bearing upon the
 actual scene of battle that his game is already
 greatly compromised.
 
-ONE B—Kt2
+ee oe B—Kt2
 
-The only comparatively safe move would have been
+The only comparatively safe move would have heen
 B—QR3.
 
 [[page 14]]
 
 14
 
-Brack.
+SLACK.
 
-сыф»
+<te
 WHITE.
-10. Bx Pech KxB
-11. Kt—Któch K—Kt3
-If instead K—Kt sq.; (12) Q—R5, BxKt; (13) a 2
-PxB, P—B3; (14) P—Kt6, and mate cannot be
 
+10. Bx Pech Kx B
+
+11. Kt—Ktdch K—Kt3
+If instead K—Kt sq.; (12) Q—R5, Bx Kt; (13) etten
+PxB, P—B3; (14) P—Kt6, and mate cannot be
 avoided.
 
-12. Kt—K2 I
-13. PxB P
-If Qx P; (14) Kt—B4ch., K—B4; (15) Q—Q3ch.,
+12. Kt—K2 Bx Kt
+
+13; ExB P—Ba4
+
+If Qx P.; (14) Kt—B4ch., K—B4; (15) Q—Q3ch.,
 K—Kt5 ; (16) Q—R3ch., Kx Kt; (17) Q—B3 mate.
 
 [[page 15]]
 
 15
 
-14. KtPxP e. K—B2
+14. KtPxP ¢.p. K—B2
 
-15. Kt—D4 R—Rsq.
+15. Kt—B4 R—Req.
+
 To protect himself against White playing R-KR7.
 But his defence is of no avail, as his cruel foe does
-not allow him a moment's repose.
+not allow him a moment’s repose.
 
-16. Q—Kt4! Rx Rach.
+16. Q—Kt4! Rx Rech.
+17. K—Q2 PSP
 
-17. K—Q2 PP
-What shall he do? If R=R2; (18) Qx KPch.,
-K—D; (19) Kt—Kt6 mate.
+What shall he do? If R—R2; (18): QxKPch.,
+K—B; (19) Kt—Kt6 mate.
 
 18. Q—Kt6ch. K—K2
 19. Q—Kt7ch K—K
 20. Q—Kt8ch. K—K2
-21. QxPch. K—B
+21. .Qx Pech. K—B
 
 First White drives the Black K into the most
 dangerous spot, and then comes the finishing stroke—
 
-22. JH XR K—Kt2
-23. R—R7ch. KxR
-24. Q—B7ch. K—R
-20.
+23. BX K—Kt2
+23. R—Ri7ch. KxR
+24. Q—Bich. K—R
+25. Kt—Kt6 checkmate.
 
-Kt—Kt6 checkmate.
-
-If we again critically glance over tlie few
+If we again critically glance over the few
 variations that we have gone through, we must be
 struck by one fact, namely, that the losing side had
 the greater part of his army in positions where they
@@ -373,12 +368,12 @@ had no bearing whatever upon the questions at issue.
 They might have been just as well anywhere else
 but on the board. I have formulated the rules for
 the development of the pieces according to my own
-experience over the board, and, I think, also in ac-
+experience over the board, and, I think, also in ae-
 cordance with established facts, in the following
 manner :—
 
 I. Do not move any Pawns in the opening of a
-A 5
+\f 5
 game but the K and the Q Pawns.
 
 [[page 16]]
@@ -387,77 +382,76 @@ game but the K and the Q Pawns.
 
 II. Do not move any piece twice in the opening,
 but put it at once upon the right square.
-In my practice I have usually found it
+In my practice I haye usually found it
 strongest to post the Kts at B3, where
-they have a mi ignificent sway, and the KB
+they bave a mé venificent sway, and the KB
 somewhere on his original diagonal, if not
-exposed to exchange, at QB4
+exposed to exchange, at QB4.
 
 III. Bring your Kts out before developing the
-Dishops, especially the QB.
+Bishops, especially the QB.
 
-IV. Do not pin the adverse ККЕ (by B=KKt5)
-before your opponent has e astled.
+IV. Do not pin the adverse KKt (by B—KKt5)
+before your opponent has castled.
 
 In regard to Rule I. you will sometimes, especially
 in Q side openings, find it a better plan to advance
 the QBP two squares before obstructing it by your
-QKt. "This, however, is the only exception, where
+QKt. This, however, is the only exception, where
 the violation of the principles just laid down, is
-unquest ionably justified. You will see that, accord-
-
-NH
-
+unquestionably justified. You will see that, accord-
 ing to this plan, the mobilisation takes altogether
 six moves, consumed in the development of two
 Pawns, the two Knights, and the two Bishops. You
-шау be obliged to spe nd some of your time in the
+may be obliged to spend some of your time in the
 beginning of a game for the exchange of a pawn or
-a piece, or 1t may be necessary to make one or two
+a piece, or it may be necessary to make one or two
 defensive moves. But the real business of develop-
 ment ought to be accomplished in no more than six
 separate moves devoted to that purpose.
 
 [[page 17]]
 
+image
+
 No. 2.
 
-Gentlemen,— We have given in our former Lecture
+Gentlemen,—We have given in our former Lecture
 the theory of the first part of a game of Chess,
 and have, to a certain extent, attempted to prove
-and to illustrate it. It now remains to put it to
+and to illustrate it. It now remains’ to put it to
 practical test. For this purpose we shall discuss
 to-day a popular form of opening called the Ruy
 Lopez, from the name of the Spanish bishop who
 invented it. It consists in the following three
 moves :—
 
-WHITE. BLACK.
-li» P—K4 P—K4
+WHITE. Brack.
+lis P—K4 P—K4
 2. Kt—KB3 Kt—QB3
-3. B—QKtd
+3.° B—QKtd
 
 Of course you will at once perceive that the threat,
-which White's last move seems to imply, viz., Bx Kt,
-followed by Ktx P is only an apparent one, as Black
+which White’s last move seems to imply, viz., B x Kt,
+followed by KtxP is only an apparent one, as Black
 will regain his Pawn easily. We are, therefore, at
 liberty to make any developing move we please.
 According to the priuciples of our last Lecture either
-(8) .... P—Q3, or (3) .... Kt—KB3 should be
+(3) .... P—Q3, or (3) .... Kt—KB3 should be
 done. Both of these moves very frequently are
 made, and on the whole with satisfactory results.
 Personally I favour the immediate development of
 the Kt, as P—Q3 deprives the KB of the possibility
 to oceupy the file from QB4.
 
-REF Kt—K B3
+be ee ee Kt—K B3
 
-White's next move may be (4) Kt—QB3, or P—Q3,
+White’s next move may be (4) Kt—QB3, or P—Q3,
 which would give him a solid and, on the whole,
 
 [[page 18]]
 
-18
+i8
 
 strong game. But these variations would not
 present any special difficulty to Black, who could
@@ -467,7 +461,7 @@ Lecture. White has, however, other continuations
 at his disposal which give him a harassing attack,
 which Black must exercise great judgment to meet.
 
-1. Castles
+{,. Castles
 
 What is Black to do next? According to our
 principles he may play either B—K2, or B—B4, and
@@ -489,7 +483,7 @@ however, with the idea of maintaining your material
 advantage at the expense of development. ‘Such
 policy never pays in the end. By far the better
 plan is to give the Pawn up after your opponent
-has made some exertions to gain it. Ву the same
+has made some exertions to gainit. By the same
 process, through which your opponent has achieved
 greater scope for his pieces, you will then always be
 able to recoup yourself, and, as a rule, be a gainer
@@ -498,18 +492,20 @@ in the bargain.
 I am speaking rather authoritatively in this matter,
 as I cannot prove my assertions for the moment
 
+as
+
 [[page 19]]
 
-19
+ts
 
 However, I do not ask you to believe me blindly.
 In the course of this Lecture, and in those that are
-to follow, enough, I trust, will be found to warrant
+to follow, enough, I trust, w ill be found to warrant
 what I said. This principle is the one amendment
 which I wish to add to the four rules given in the
 last Lecture.
 
-PME E COMER KtxP
+he ead 7% KtxP
 
 This move exposes Black to some danger, and I
 do not think it would be right of me to show you
@@ -518,36 +514,35 @@ We shall come to a fuller understanding of the
 possibilities of the position when we, in some varia-
 tions, let Black pay the penalty for his daring.
 
-5. R—Ksq
+5, R—Ksq
 
 Not the best move, but one that most naturally
 suggests itself.
 
-d UM Kt—Q3
+Store Kt—Q3
 
-c
+wr
 
 To gain time by the attack on the White Bishop.
-6. Kt—QB3 KtxB
-LEDY |< a x
 
+6. Kt—QB38 KtxB
+Ter tO
 Cunning play. If Black now takes one of the
-Knights he loses, e.g.,
-
-AR CNET KKtx Kt
-8. Ktx Ktch B—K2
-9. KtxB! KtxQ
+Knights he loses, ¢.g.,
+pe eR. KKt x Kt
+8 Ktx Ktch B—K2
+9; KtexB! KtxQ
 10. Kt—Kt6ch Q—K2
 11. KtxQ and remains a piece ahead
-"EWA PARC, QKtx Kt
-8. RxKtch B—K2
-9. Kt—Q5! Castles
+pe Re eke atom QKt x Kt
+8. Rx Ktch B—K2
+9. Kt—Qé6! Castles
 
-10. Ktx Bch K—Rsq
+10. Ktx Beh K—Rsq
 
 [[page 20]]
 
-20
+on
 
 Now see White’s mode of attack, which is rather
 instructive and of frequent occurrence.
@@ -555,14 +550,14 @@ instructive and of frequent occurrence.
 11. Q—R5 P—KKt3
 White threatened mate in two by Qx Pch, ete.
 12. Q—R6 P—Q3
-White mates in two. Which is the move?
-13. —R5 bsc
+White mates in two. Which is the move ?
+13. R—R5 PxXR
 14. Q—B6 checkmate
 Let us now return to the original position, at
 
 Black’s seventh turn to move.
 
-Wists eget ра B—K2
+(AO et B—K2
 
 We thus intercept the dangerous file against our
 King and develop a piece—two great advantages.
@@ -570,71 +565,72 @@ King and develop a piece—two great advantages.
 8. Kt—Q5 Castles
 
 9. KtxKt QP x Kt
-10. KtxBch K—R
-11, KGB QxKt
-12. P—Q8 Q—B4
-13. B—K3 P—KR3
+10. Ktx Beh K—R
+heal oa Q~x Kt
+12. P—Q3 Q—B4
+13... B—K3 P—KR3
 
 And Black’s game is, if anything, preferable. You
 see how quickly White’s attack has spent itself out.
 But then he did not make the best of his position at
 move 5. Let us therefore return to that point.
 
-5. P—QA4
+5. -P—Q4
 We develop and attack at the same time, while our
 Pawn cannot be taken, viz: (5) .... Px P, (6) R—K,
-(6) P—KB4, (7) Ktx P, theatening P—KB3, and
+(6) P—KB4, (7) KtxP, theatening P—KB3, and
 should win.
+
+~—~
 
 [[page 21]]
 
-Kok ix D—K2
-
 Kt—Q3 instead leads to an early exchange of Queens.
 The resulting position is rather somewhat in favour
-of White, viz.:—(5) .... Kt—Q3 ; (6) BxKt,
-QPxD; (7) PxP, Kt—B4; (8) QxQch, KXQ;
-(9) R—Qch, K—K ; (10) Kt—QB3, B—K? ; (11
-
-P—K Ro, B—K3 ; (12) B—KKt5 with an occasional
+of “White, viz.:—(5) .... Kt—Q3; (6) Bx Kt,
+QPXxB; (7) PxP, Kt—B4; (8) QxQch, KxQ;
+(9) R—Qch, K—K ; (10) Kt—QB3, B—K2 ; (11)
+P—KR3, B—K3 ; (12) B—KKt5 with an occasional
 onslaught of the K side Pawns.
 
-6. Q—K2
+6, G—ke
 
-The last move is more aggressive than P x P at once,
+The last move is more aggressive than Px P at once,
 which would allow Black time to do anything he
-pleases, for instance to eastle at once, or to advance
-P—Q4. Consider th» following variation as an
-example of what is likely to follow after: (6) PXP,
-P—Q41; (7) РхРе.р., KtxP; (8 BxKtch., PxB;
+pleases, for instance to castle at once, or to advance
+P—Q4. Consider tha following variation as an
+example of what is likely to follow after: (6) Px P,
+P—Q1; (7) PxPep., KtxP; (8) Bx Ktch., PxB;
 (9) Kt—K5, B—Kt2, and in spite of his double
-Pawn Black's pieces are excellently placed.
+Pawn Black’s pieces are excellently placed.
 
-EE Kt—Q3
+eles cate se Kt—Q3
 
-ЖИН BX Kt KtP x B
+Coulee Kt KtPx B
 not QP x B, which would open the Q file to White’s
-Rook, e.g., (7) ...., QPXB; (8) PxP, Kt—B4;
+Rook; .¢.9.,°(7)'....5 @Px B; (8) Px PP. Kt—B4 >
 (9) R—Q, B—Q2.
 
-The Black QB and Q аге now so badly placed
+The Black QB and Q are now so badly placed
 that White has an opportunity of bringing the game
-to a virtual finish by energetic attack. (10) P—K6,
-PxP; (11) Kt—K5, threatening both the Bishop
+to a virtual finish by energetic attack. (16) P—K6,
+PxP; (11) Kt—K%5, threatening both the Bishop
 and Q—R5ch., and should therefore win.
 
-go ode a Kt—Kt2
+AD ab a og Kt—Kt2
 
 [[page 22]]
 
-BLACK.
+BLack.
 
-11 ——À
-`
+é 6
+
+ver [litie
+
 WHITE.
+
 We have now come to a critical stage. Black’s
 pieces have retired into safety, ready, with one
-
 single move, to occupy points of importance. White,
 on the contrary, has all the field to himself,
 but he can do nothing for the present, as there is no
@@ -643,38 +639,40 @@ been made to show that White has here the
 superior position. I do not believe that White has
 any advantage, and am rather inclined to attribute
 
+<—
+
 [[page 23]]
 
-23
+92
 
 the greater vitality to the party that has kept its
 forces a little back.
 
-Ere we proceed any further let us consider, some
+Ere we proceed any further let us consider some
 sub-variations :—(9) Kt—Q4, castles; (10) R—Q,
 Q—K; (11) R—K (to prevent either P—B3 or
 P—Q4), Kt—B4 (not to be recommended, although
-in frequent use); (12) Kt—QB3, B—R3; (13)
+in frequent use); (12) Kt—QB38, B—R3; (18)
 Q—Kt4, Kt—K3; (14) Kt—B5, K—R; (15)
 Kt—K4, and Black is quite helpless against the
 threat R—K3 and R3, ete. Or again: (9) Kt—Q4,
 castles; (10) R—Q, Q—K; (11) R—K, Kt—B4;
-(12) KtB3, Kt—K3; (13) Kt—B5, P—Q4; (14)
-PXP ep, PXP; (15 Q—Kt4, P—Kt3; (16)
-B—R6, Kt—Kt2; (17) KtxBch, QxKt; (18)
+(12) KtB3, Kt—K38; (13) Kt—B5, P—Q4; (14
+PxP ep, PxXP; (15) Q—Kt4, P—Kt8; (16)
+B—R6, Kt—Kt2; 7) KtxBech, QxKt; (18)
 Q—Q4, and wins at least the exchange.
 
-'These variations show that it must be Black's aim
+These variations show that it must be Black’s aim
 to post his KB on a line where he can do some
 effectual work, and to advance his QP. From this
 position the following variations suggest them-
-selves :—
+selves :-—
 
-9. Kt—Q4 Castles
-10. R—Q Q=K
+9. JKt—Q4 Castles
+In. R—-Q Q—K
 
-11. R—K D—B4!
-12. Kt—Kt3 D—Kt3
+I1.., R—K B—B4!
+12. Kt—Kt3 B—Kt3
 13. Kt—B 3 P—Q4
 
 and, if Black has not the best of the position, at
@@ -682,7 +680,7 @@ least all danger is past. Another attempt :
 
 9. Kt—B3 Castles
 10. Kt—-Q4 B—B4
-11. B—K3 Q—K
+11. B—KS Q—K
 12. P—KB4 P—Q3
 
 Black’s pieces are again all well in play. White
@@ -692,23 +690,30 @@ Black’s pieces are again all well in play. White
 24
 
 has, to a certain extent, compromised himself by the
-advance of the KBP. —+-
+advance of the KBP. oe
 
 We can now announce our final judgment. The
-defence considered, initiated by (3
-Kt—K B3, yields, in all respects, a satisfactory game
+defence considered, initiated by (3) ...... ;
+Kt—KB3, yields, in all respects, a satisfactory game
+to the second player.
 
-to the second player. |
+t4
+y
 
-жїк ate ate
-"о iy
+te
+
+aie iY
+
+atx ate 0
+
+Fix
 
 [[page 25]]
 
 No. 3.
 
-Gentlemen,— Though we have established in ourlast
-Lecture a line of play which will yield a good defence
+Gentlemen,—Though we have established in ourlast
+Lecture aline of play which will yield a good defence
 to the usual form of the Ruy Lopez, we may
 nevertheless look at others well worth noticing.
 Truth derives its strength not so much from itself as
@@ -723,24 +728,21 @@ our Bishop. I need not dwell on the point that this
 move is against the principles of our first lecture,
 just as much as Kt—KB3 is in accordance with
 them. Neither does it, I.believe, lead to an even
-
 game—an opinion which I shall attempt to sub-
 stantiate in the following variations :—
 
 1. P—K4 P—K4
-
-2. Kt—KD3 Kt—QB3
-
-3. DB—QKt5 P—QR3
+2. Kt—KB3 Kt—QB3
+3. B= OKs P—QR3
 
 White has now the option to exchange his Bishop
 against the adverse Kt, or to retreat it. As a
-general rule, it is not good policy to eschange in the
+general rule, it is not good policy to exchange in the
 early stages of a game the long reaching Bishop
 against the Knight, whose power does not extend
 beyond a certain circle. Therefore
 
-4, B—QR4 Kt—KB3
+4. B—QR4 Kt—KB3
 (4) ...... P—Q3 is not to be recommended, on
 account of (5) P—Q4, B—Q2; (6) P—B3, P—B4
 
@@ -748,21 +750,20 @@ account of (5) P—Q4, B—Q2; (6) P—B3, P—B4
 
 26
 
-(7) KPx P, P—K5; (8) Kt—Kt5, with an all round
+(7) KPx P, P—K5 ; (8) Kt—Kt5, with an all round
 healthy position for White.
 
 5. Castles.
 Both, (5) Kt—B3 or P—Q3, would yield White a
 good game. His chances of success are, however,
-greatly inereased if he adopts a more dashing form
+greatly increased if he adopts a more dashing form
 of attack.
-
-POJSC 2 Ktx P
+eee ae Ktx P
 Black cannot well refuse the acceptance of the
 (momentary) sacrifice, as otherwise White will
 obtain a good position by P—Q4, followed by
 
-Р—К5; or else (5) ...... P—Q3; (6) P—Q4,
+P—K5:; or else (5) ...... P—Q3; (6) P—Q4,
 P—QKt4 ; (7) Px P with a good game.
 
 6. P—Qt P—QKt4
@@ -771,9 +772,9 @@ P—QKt4 ; (7) Px P with a good game.
 
 Black would be rather venturesome to take the QP,
 because White could continue with R—K and molest
-the Black K Kt, in fact finally win it.
+the Black KKt, in fact finally win it.
 
-DEPP B—K3
+SEP B—K3
 
 9. P—QB3
 
@@ -787,16 +788,17 @@ Our KB is destined to serve as the backbone of our
 attack against the Black King, in the moment
 (which must soon arrive) that he castles on the K
 side. We therefore preserve it against the possible
-attack of the Black Кїз, which are driven into
+attack of the Black Kts, which are driven into
 exposed points.
 
-ROC DES KB—B*
+DE Mlaaig as : KB—B+
+
 K2 would also be a favourable spot for the Bishop, but
 it seems necessary to reserve this point for the QKt.
 
 [[page 27]]
 
--X—
+mine
 
 27
 
@@ -806,17 +808,25 @@ Bishop into the rear of your Pawns.
 
 No fault is now to be found with Black’s develop-
 ment, all his pieces being well in play ; but his Pawn
-position on the Q side is compromised.. How White
+position on the Q side is compromised... How White
 will take advantage of that weakness the following
 will explain :—
 
 10. Kt—Q2 Castles
-11. B—B2
+ll. B—B2
 
-BLACK.
+BLaAck.
 
-d
-+ ż
+‘Be Wy
+
+if
+$3
+
+ber lie
+
+a
+‘aga
+$8 3 ©
 
 WHITE.
 
@@ -825,167 +835,158 @@ WHITE.
 28
 
 The position becomes now very instructive.
-Whether the twice attackel Kt is removed, or
-exchanged, or guarded, in each case White obtains
+Whether the twice attacked Kt is removed, or
+exchanged, or guarded, in each case White obtains —
 a splendid game.
 
-NITE KORZE Kt—Kt4
-19. KtxKt Q~x Kt
-13. Kt—K4 Q—K2
-LE Kix B Q~x Kt
-15. B—Ks Q—K2
+Le ete Kt—Kt4
+12. Mesciet Q~x Kt
+138. Kt—K-A Q—K2
+1d. KtxB Q~x Kt
+15 B—K3 Q—K2
 16. P—KB4
 
-›
-
-sooner or later threatenir g P—B5, with a beautiful
+sooner or later threatenirg P—B5, with a beautiful
 position.
 
-Bodl. Ktx Kt
+Behl yi i cs Ktx Kt
 
-hat is the right move now—the move which adds
-What 1 g
+Whiat is the right move now—the move which adds
+must to the power of our pieces ?
 
-p]
-
-most to the power of our pieces ?
-12. Qx Kt!
+19.) \OxeKt!
 
 Now we threaten Kt—Kt5. With P—KR3 he can-
-not defend, as Q—Q3 would force P—KKt3, and
-thus the gratuitous win of the RP. If B—K2,
+not defend, as Q—Q3 would foree P—KKt3, and
+thus the gratuitous win of the RP. If B—KQ2,
 R—K, to be followed by Kt—Q4, and then speedily
-P—Kb4, would give us the pull; so he plays
+P—KL4, would give us the pull; so he plays
 
-PE Kt—K2
-13. P—QK14 3—13
-14. Kt—Kt5
+Pas Soya Kt—K2
+13. P—QK14 B—ki3
+14. IKkt—It5
 
 [[page 29]]
 
 29
 
-Brack.
+SLACK.
 
--—
-WHITE.
+—_—
+wy tas) x
+4 °
+| i wW me bg
+$ Mee
+WuiITE.
 Let us consider some variations in this interesting
-position :—
-n vid AE E P—K R3
-
-15. Kt—R7 —K
-
+be position :—
+Be pldods Asses P—KR8
+15. Kt—R7 R—K
 16. Kt—B6ch. Px Kt
+7. 1O xP P—Bt
 
-M HOKE. P—B!
-
-18. B—Kt5
+18. B—Ktd
 
 and Black is without defence.
 
 [[page 30]]
 
-15. BREE
-16. Q—B4
+Rea, oi sta Kt—Kt3
+16: BME RPxB
+
+16. Q—B4 a 8
 threatening Q—R4, etc.
-UO. LEGS
-17. Q—R4
 
-18. Q—R7ch.
-19. Q—RS8ch.
-OE SCL.
+UOecht Stancteres R—K
 
-21. Kt—R7ch.
-)
+17. Q—R4 P—KB3
 
-Kt—kKt3
-RPxB
+18. Q—Ri7ch. K—B
 
-22. В—Еб and wins.
+19. Q—R8ch. B—Kt
 
-U. DI JA:
-15. BxB
-16. Q—Q3
-17. Q—R3
+20 AE SCE. PxXP
 
-18. P—KKt4
-19. P Kt
-90. R—K
+21. Kt—R7ch. K—B2
 
-R—K
-P—KB3
-K—B
-)— Kt
-Px P
-K—B2
-3—KB4
-KtxB
-P—KKt3
-P—R3
-Px Kt
-Q—K2
+22. B—R6 and wins.
 
+DROP a eee 5 B—KB4
+
+16. BSB Ktx B
+
+16. Q—Q3 P—KKt3
+
+17. Q—R8 P. 3
+
+18. P—KKt4 Px Kt
+
+19.7 Prat Q—K2
+
+20. R—K
 Now we threaten the advance of our KB Pawn, to be
-
-followed up by Q—R6.
+followed up by Q—R6. So Black can do nothing
 else but
 
-РУКЕ
-22. ЕХР
+QUE Swe P—KB3
+
+ghee RIE |g og
+
+22.” KRxXE
 regardless of expense,
 
-23.
-24. Q—Kó6ch.
-25
+Bol iene s Bx Pch.
 
-So Black can do nothing
+23. K—R Q—Kt2
 
-25. Ех КҰР winning easily.
+24. (Q—K6ch. K—R se
+
+25. Rx KtP winning easily.
 
 What must strike us most forcibly in this variation,
 is the tremendous power of our K side Pawns, which
 have swept everything before them, as a matter of
-
 fact, totally annihilated the opposing force, while at
 
 [[page 31]]
 
-эф"
-
 31
-the same time Black's Q side Pawns have been lazy
+the same time Black’s Q side Pawns have been lazy
 spectators of the fight.
 Let us go back again to where we left off the
+
 examination of our principal line of play.
-I. eae P—KB4
-DERE
-Also Kt—Kt3 and then QKt—Q4 would be a good
+
+iS eras P—KB4
+
+12." PP ep:
+Also Kt—Kt8 and then QKt—Q4 would be a good
 continuation.
 
-19.7 5 1 F KEXP
-13. Kt—Kt5 B—Kt5
+RO te Nore KtxP
+13. Kt—Ktd B—Kt5
 14. QKt—B3 Kt—K4
-15. B—B4 Kt x Kt
-Ie: РУКУ B—B
+15: B—B4 Ktx Kt
+Tepe Le GG B—B
 
 B—Q2 would be still worse on account of the re-
 
 joinder (17) B—K5.
 
-17. Q—Q3 P—KKt3.
-He has noother mode of defence. If, for instance
-(17)... 2006 ; Kt—K5; (18) KtxKt, PxKt; (19)
-Оха, ete
+17. Q—Q3 P—KKts.
+He has no other mode of defence. If, for instance
+(LD) mis sale ; Kt—K5; (18) KtxKt, PxKt; (19)
+QxQ, ete
 
-18. KtxP B—B4
-Obviously, if (18)-......, KxKt; (19) Qx Pech,
+18; Ktex P B—B4
+Obviously, if (18)-......, Kx Kt; (19) QxPeh,
 K—R; (20) K—R would speedily decide the issue
 
 19. Kt x Ktch. Rx Kt
 
 20. Q—Q2 BxB
 
-21. B—Któ (or else Qx B)
+21. B—Kté (or else Qx B)
 with a winning advantage.
 
 My object, in thus diving down into the depths of
@@ -998,37 +999,37 @@ to the game. And why have we got what we
 [[page 32]]
 
 29
-
-termed the superior position? You see, Black's Q
+termed the superior position? You see, Black’s Q
 side Pawns do not work, they only require pro-
-tection, while White's Pawns, either actively or only
+tection, while White’s Pawns, either actively or only
 as potentials of future action, are contributing to
-White's success.
+White’s success.
 
-jut we must not yet rest satisfied with the
+But we must not yet rest satisfied with the
 analysis. There may yet be a way of escape, at
 move 11, namely,
 
-ЫМ ORT NES А В—В4
-12. Kt—Kt3 B—Kt3
-18. P—QHRA4
-
+Les
+12. Kt—Kt3 3—Kt3
+13. P—QR4
 The unfortunate Q side Pawns serve us again as a
+5
+
 mark for attack. Now we threaten to exchange the
 Pawns, then the Rook, and to gain the QP.
 
-10 COM R—QKt
+Es ae are R—QKt
 
 This move seems to be the only practicable reply, as
 otherwise, for instance after Kt—K2, QKt—Q1
 would become very dangerous.
 
-14. KKt—Q4 Ktx Kt
-15. Kix Ket Bx kt
-PEI (LB) уе: ; B-—Q92; (10) PXE: РУР: (17)
+14. KKt—Q4 Kt x Kt
+15. Ktx Kt Bx Kt
+MILE) 3. shes 5 B—Q23°(16) PRE, XE Cl7)
 
-Q—Q3
-16; ERD
+G— 63:
+SR a
 
 Now we have obtained our purpose. Firstly, we
 have two Bishops beautifully bearing down against
@@ -1036,46 +1037,54 @@ the adverse K side; then Black’s QBP is now kept
 backward by our Q Pawn, and will never be able to
 advance.
 
-1659 e сй B—Kt3
+DShihe, «vrs B—Kts
 
 or else P—B3 will win a piece.
 
+nye
+
 [[page 33]]
 
-V Pen ET
-18. R—R7 P—QB3
-19. P—B3 Kt—Kt4
-20. R—HR6 R—B
-41. BES Kt—K3
-22. P—B4 BxB
-23. QxB Q—Q2
+pe oe
+P—QB3
+
+Kt—Kt4
+R—B
+Kt—K3
+BxB
+Q—Q2
 A desperate attempt to free himself by (23) ......,
 
-P—QB4 would fail against (24) Px P, P—Q5; (25
-R—Q6, Rx P; (26) Q—Q3.
+P—QB4 would fail against (24) Px P, P—Q5; (25)
+R—Q6, RxXP; (26) Q—Q3.
 
-dio PB Kt—Q
-
+24. P—B5 Kt—Q
 25. Q—KB2
-We now want our most pcwerful piece on the K side.
-RD: eins tack K—R
-26. Q—R4 Q—Kt2
-He must after all try to get something out of his Q
 
+We now want our most pcewerful piece on the K side.
+
+Die, pata act K—R
+
+26. Q—Rd4 Q—Kt2
+He must after all try to get something out of his Q
 side.
 
 27. P—B6 P—Kt3
-28. Q—R6 K—K3
-29. R—R3 R—KKt
-30. B—Q2 Kt—B
-jl ) —Kt4
 
+28. Q—R6 Kt—Ix3
+
+29. R—R3 R—IK kt
+
+30. B—Q2 Kt—B
+
+3l. -B—Kt4
 and Black is quite helpless.
+
 Again I beg to draw your attention to the differ-
 ence of power exerted by the White and the Black
-Pawns. Taken all round. you will perhaps agree
+Pawns. ‘Taken all round you will perhaps agree
 with me when I declare that Black, by choosing
-the defence (3) ...... ‚ P—QR3 to the Ruy Lopez,
+the defence (3) ...... , P—QR38 to the Ruy Lopez,
 unnecessarily damages his Q side Pawns, while the
 development of his pieces gives him no compensation
 for that disadvantage.
@@ -1088,28 +1097,23 @@ which they must have undergone to-day, allow me
 34
 
 to introduce, as a finale, a more pleasing matter. In
-
-my match with Mr. Steinitz, that master chose, for a e
-long while, a somewhat close defence to the Ruy T
-Lopez, beginning with (3) P—Q3. The game
+my match with Mr. Steinitz, that master chose, for a
+long while, a somewhat close defence to the Ruy
+Lopez, beginning with (8) P—Q3. The game
 usually ran as follows :—
 
-1. P—K4 P—K4
-
+1, P—K4 P—K4
 2. Kt—KB3 Kt—QB3
-
-3. )—Kt5 P—Q3
-
-++ P—Q4 )—Q2
-
+3. B—Ktd P—Q3
+1, P—Q4 I—Q2
 5. Kt—B3 KKt—K2
 
-6. B—QB
-threatening, of course, Kt—KKtó.
+6. B—QB4
+threatening, of course, Kt—KKt5.
 
-PRES EXE
-ic Ree
+OS ean re te EXE
 
+i. Btxe
 Now it seems that Black, in order to keep White’s
 Queen at bay, has a good way of developing his KB
 by means of P—KKt3 and BKt2, where the Bishop
@@ -1117,73 +1121,74 @@ certainly would have an excellent diagonal. This
 little plan, however, was never executed by Mr.
 Steinitz, the reason appearing in what follows. If
 
-OLA. P—KKt3
+Pee ota P—KKt3
 
 In order to take possession of the diagonal which
 Black attempts to occupy.
 
-А We B—Kt2
+Bi eae B—Kt2
 
-9. Kt—Q5 rze
+9. Kt—Q5
 attack and counter-attack.
 
-OO oi BxKt
+! Saas 3x Kt
 
-Anything else would be clearły disadvantageous.
+Anything else would be clearly disadvantageous.
 Black, of course, is now under the expectation that
+
 White will continue with (10) Ktx Kt, when BxP
 
 [[page 35]]
 
-or
-20
+35
 
-would allow Black to get out of danger.
+would allow Black to get out of danger. But White
 has a more efficient move at his disposal :
 
 10. QxB!
 
-Dut White
-
 This is very awkward for Black. Ifnow(10)......
+KtxQ; (11) Kt—B6ch., K—B; (12) B—R6 check-
 
-KtxQ; (11) Kt—D6ch., K—B; (12) B
 mate. So nothing remains but to castle.
 
-ię ete Castles
+hi okt a Castles
 11. Kt—B6ch. K—R
 
-12. Kt—kKt4ch. KtxQ
-13. B—B6ch. K—kt
+12. Kt—Kt4ch. KtxQ
+13. 3—B6ch. Kk—Kt
 14. Kt—R6 checkmate.
 
-vate ate ata
-a ET
-
-R6 check-
+oat ate ate
+ix eye we
 
 [[page 36]]
 
 No. 4.
 
-Gentlemen,— The Evans gambit, which in accord-
-ance with your desire I have chosen to-night as
+Gentlemen,—The Evans gambit, which in accord-
+
+ance with your desire
+
+[ have chosen to-night as
+
 subject of discussion, is constituted by these four
 
-moves
+moves—
 
-l. P—K4
+1. P—K4
 
-Kt—KB3
+Kt—K B3
 
-$0: T
+2.
+3. B—B4
 1.
 
 P—QKt4
 
 P—K4
 Kt—QB3
-B—B4
+3—B4
 
 There is no necessity for Black to accept the offer
 
@@ -1191,52 +1196,38 @@ of the Pawn.
 
 On the contrary, if he retires with
 
-his Bishop to Kt3 in reply, he will, as White's last
+his Bishop to Kt3 in reply, he will, as White’s last
 move has in no way furthered his development, gain
 a small but distinct advantage in position. The play
+which would then ensue will be of the following
 
-which
 character :
 
-soon to be followed by P—Q]
-
-Rey. TE
-5. P—QR
-6. .P—QB3
-7. P—Q3
+Bee ry
+5. P—OQR
+6: .P=—OB
+7. P—Q8
 
 8. Castles
 
-›
-›
-
-would then ensue will be of the following
-
-—Kt3
-P—QR3
-Kt—KB5
-Pga
-Kt—K2
-
-З апа PQ4. Black’s
+soon to be followed by P—QB3 and PQ4, Black’s
 
 pieces are all well placed, no matter whether White
-castles at his eighth turn tọ move, or defers that yet
+castles at his eighth turn to move, or defers that yet
 
 for some time.
+by giving the
 
 If White therefore sacrifices a Pawn
+gambit,
 
-by giving the gambit, Black sacrifices the sure
+sacrifices the sure
+
 prospect of positional advantage by taking it.
 
-The idea of the gambit is very obvious.
-
-We want
-
-to continue, if Bx P (or Ktx P), with
-
-5. P—QB3
+The idea of the gambit is very obvious. We want
+to continue, if Bx P (or Kt P), with
+56. P—QB8
 
 and later on proceed with the advance of the QP, so
 
@@ -1244,19 +1235,19 @@ as to obtain a very strong centre and to open several
 
 [[page 37]]
 
-97
+37
 
 lines for the attack of the pieces. The Bishop can
 retire to either B4, R4, K2, to his own square, or to
-Q2, where he is not as badly placed as at first sight
-appears. The best players favour B—R4 or B4,
+(3, where he is not as badly placed as at first sight
+appears. The best players favour B—I4 or B4,
 with a preference for the former. If we retire to B4
 the Bishop may be attacked again by P—Q4, while
 on the contrary B—R4 counteracts that advance.
 On the other hand, the Bishop at R4 will take away
 from the QKt an important point, from where he
 might attack the White KB. But taken all round,
-5. B—R4
+5. 3—R4
 seems to be the preferable move.
 White has now two formidable continuations.
 6. P—Q4
@@ -1264,42 +1255,34 @@ naturally suggests itself first, although it is not of
 such lasting effect as another move which we shall
 consider later on.
 Black will answer
-6.
-7. Castles PXE
+6. EXT
+7. Castles Px
 The weakest point in Black’s camp is the KBP, so
 we follow up our attack by
-8. Q—Et3
-Black can reply with either Q—K2 or Q—D3.
+$;, 'O— Kas
+Black can reply with either Q—K2 or Q—B3.
 From K2 the Q has hardly any move that is not
 commanded by White’s pieces, therefore
-Q— B3
+Q—B3
 
-in the expectation of embarrassing Black's develop-
-ment, as neither the QP nor the КВР can advance
+in the expectation of embarrassing Black’s develop-
+ment, as neither the QP nor the KBP can advance
 for the present without being taken, with the effect
 that all lines are opened up to our pieces.
 
 9. Q—Kt3
 
-10. KtxP KKt—K2
+10; 7K KKt—K2
 
 [[page 38]]
-
-38
-
-JLACK.
-
-| QQ )
-| c <> Аһ...
 
 WHITE.
 
 In this position we already see that White’s attack-
 ing moves are pretty well exhausted. He has only
-a very unsatisfactory continuation. E
+a very unsatisfactory continuation.
 
-11. В—Е8
-
+11. B—R8
 which gives to the Bishop a long file merely in
 exchange for another one.
 
@@ -1308,25 +1291,27 @@ decades, and several variations have been found
 
 [[page 39]]
 
+og IN
+
 39
 
 which seem to leave Black with a comparatively safe
-K position and а Pawn ahead. None of the con-
-tinuations given seem to be superior to the ono
+K_ position.and a Pawn ahead. None of the con-
+tinuations giyen seem to be superior to the one
 that follows.
-Bx Kt.
+
+[cit ae eee Bx Kt.
 
 (This move was suggested by Mr. Lord during the
-lecture.)
+lecture. )
 
 12. QxB P—QKt3
 
-13. B—Q3 Q-—R3
-Not Q—R4, as (14) Bx Kt, KxB; (15) PKG,
+13. B—Q3 Q—R3
+Not Q—R4, as (14) Bx Kt, KxB; (15) P—K6,
 might follow.
 
 14. KR—Q 3—Kt2
-
 and it is difficult to see in which way White will
 make good his minus of two Pawns.
 
@@ -1335,79 +1320,84 @@ of the Evans gambit, leads sometimes to very
 brilliant combinations. Let me give you aninstance
 of this at move 11 of our principal variation.
 
-11. Castles
-IE l KR—K
-13. Kt=K: Q~x K+
-14. i K—B
-15. —Kt8 P—Q4
-16. Ktx B
-17. Kt—Kt5 Q—B4
-18. Q—B7ch. Өх
+Bie ee. oaks Castles
+rr OR} KR—K
+13. Kt—Ka4 Q~x K+
+14. Bx Pech K—B
+15. B—Kt8 P—Q4
+16.': PX P ep. Ktx B
+17. Kt—Ktd Q—B4
+18. Q—B7ch. QxQ
+
 19. KtxP mate.
 
 Instead of (6) P—Q4, the greatest connoisseur of
 the Evans, Mr. Tchigorin, favours (6) castles, with
-the object of maintaining his centre. 1% cannot be
+the object of maintaining his centre. It cannot be
 doubted that this line of play is more in keeping
 with the original idea of the gambit.
 
 [[page 40]]
 
-10
+40
 
-Black, in accordance with the poo laid down
-in lecture 1, must either play his QP, his KKt.
-It is usually the best policy when you are aan ject to
+Black, in accordance with the pores laid down
+
+1 lecture 1, must either play his QP, his KKt.
+Iti is usually the best policy when you are oa ject to
 a violent attack to move the QP, and when you are
-the aggressive party to develop your pieces first.
+the ageressive party to deve lop } your pieces first.
 
-In the т position before us
+age
+
+In the position before us
 
 P—Q3
 
-appears therefore to be the allowed sounder play.
+app ars therefore to be the all lowed sounder pla
 
-T. P—Q4 PxP
-Bo EXP B—Kt3
+7. P—Q4 PxP
+S, PxP B—Kt3
 
-leads to the * normal position" of the Evans. The
+leads to the ‘ normal position ” of the Evans. The
 five Pawns that White has gathered on his K wing
-against Black's four, exert a considerable amount of
+against Black’s four, exert a considerable amount of
 yressure on Black’s pieces, the more so as Black will
 be obliged to leave his K on the dangerous side. It
 is true that Black may establish three pawns to one
 on the other wing ; but then it will take him a great
 deal of time to force the fighting on that side, while
-White's pieces will soon be in direction and ready for
+White’s pieces will soon be in direction and ready for
 assault.
 
 Various continuations have recently been recom-
 mended as best for White; but it seems to me that
 the old way of playing is as good as any. The line
-of pli ty usu: ally followe d b у {һе old masters 18
+of play usually fol llowed by the old masters is
 
-9. Qi Kt—R4
-10. -Kt: K:—K2
-11. : P—KB3
-12. $ Castles
+Pe Kt—R4
+
+10. B— K:—K2
+i P—KB3
+12. Castles
 
 [[page 41]]
 
 41
 
-BLACK.
+Brack.
 
 WHITE.
 
 It is not my intention to analyse the position by the
 method usually followed, of simply enumerating all
-possible variations. Such analy sis, unless it 18 very
-thorough, I contend, is quite useless. It cer tainly,
+possible variations. Such analysis, unless it is very
+thorough, I contend, is quite useless. It certainly,
 as the experience of many centuries indisputably
 shows, would by no means exclude the possibility of
 committing grave errors, and it usually puts into
 obscurity the points of view from which the essential
-characteristies of the position may be deduced.
+characteristics of the position may be deduced.
 
 Without going into details, this much is certain:
 either
@@ -1416,44 +1406,47 @@ either
 
 42
 
-(a) Black will advance his KBP to B4 ; or,
-by He will initiate an attack on the Q side with
+(a) Black will advance his KBP to B4; or,
+
+(b) He will initiate an attack on the Q side with
 P—QB4, P—QR3, B—B2, P—QKt4, ete. ; or,
 
-(c) He will becontent to break up White's strong
-centre by P—QL3.
+(ec) He will be content to break up White’s strong
 
+2) t I 8
+centre by P—QL3.
 There is indeed no other plan de campagne to follow.
 
 As regards the first point, it is easily seen that
 such an advance would not increase the defensive
-strength of Black's position. It would open the file
+strength of Black’s position. It would open the file
 of the White QB, the point K4 to the White Kts
 (after the exchange of the Pawns) and probably
 facilitate the joint attack of the White KBP and
 KKtP.
 
-(b) 'This was the plan of defence, or rather counter
-attack, in Anderssen's tierce. White will obtain the
-advantage in the following manner:
+(6) This was the plan of defence, or rather counter
+attack, in Anderssen’s tierce. White will obtain the
+advantage in the following manner :
 
-K—R Kt—Kt3
-Kt—Q2 P—QB4
-P—KB4 P—QR3
-Kt—K2 B—B2
-Kt—B3 P—QKt4
-P—B5 Kt—K4
-Kt—B4
+13. K—R Kt—Kt3
+14. Kt—Q2 P—QB4
+15. P—KB4 P—QR3
+16. Kt—K2 B—B2
+17. Kt—B3 P—QKt4
+18. P—B5 Kt—k4
+
+19. Kt—B4
 
 This will represent pretty accurately the state of
 affairs ten or twelve moves after the normal position
 has been arrived at. It takes at least seven moves
 to bring the Black Pawns to their destination. In
 the meantime, White is free to advance his KKt
-Pawn іп two steps to Kt5, and to open up а per-
+Pawn in two steps to Kt5, and to open up a per-
 nicious attack against Black’s K side.
 
-(е) White’s policy will be exactly as in (4), to advance
+(¢) White’s policy will be exactly as in (4), to advance
 his KBP. If Black exchanges the QBP against the
 QP, the KP will re-take, and the Black QKt will be
 
@@ -1477,87 +1470,79 @@ B—Kt3
 
 At once, with the object of converting your extra
 material into positional advantage. If then (8) Px P,
-PxP; (9) QxQ, KtxQ; (10) KtxP, Kt—KPB3.
-Black's solid Pawns and good, sound development
+PxP; (9) QxQ, KtxQ; (10) KtxP, Kt—KB3.
+Black’s solid Pawns and good, sound development
 will make it hard to White to keep up the
 equilibrium, as his QRP, and more so the QBP,
 require constant care. If, on the other hand, (8)
 
-PxP, PXP; (9) Q—Kt3, Q—B3; (10) BG,
+PxP; PxP; (9) Q—Kt3, Q—B3; (10) B—Q6,
 KKt—K2; (11) B—Kt5, Q—Kt3; (12) QBx Kt,
-KxKt; (13) BxKt, QxB; (14) Ktx P, Q—K3;
-(15) Q—R3, P—QB4 or K—B3, with two Bishops,
+Kx Kt; (13) Bx Kt, QxB; (14) Ktx P, Q—K3;
+(15) Q—R3, P—QB4 or K—B38, with two Bishops,
 a healthy development of forces and a solid position.
 One of the finest games on record was played at a
 time when the analysis of the Evans gambit was not
-yet far advanced. It has been named * the evergreen
-partie." The leader of the White forces was
+yet far advanced. It has been named ‘the evergreen
+partie.” The leader of the White forces was
 Professor Anderssen.
 1. P—K4 P—K4
 2. Kt—KB3 Kt—QB3
 B—B4 B—B4
-P—QKt4 BEP
-P—B3 B—R4
-P—Q4 PGE
+P—QKt4 BxP
+P—B3 3—R4
+P—Q4 Poe
 Castles P—Q6
 
 [[page 44]]
 
-А now obsolete defence.
-BSE Q—B3
-9. (5 Q—Kt3
-KKt—K2
-P—QKt4
-R—QKt
-Kt3
-Kt2
+A now obsolete defence.
 
-1
-12
-18
-14
-15.
+8) QO—Kt3 Q—B3
+9, P—K5 Q—Kt3
+10. B—R3 KKt—K2 ;
+11. R—K P—QKt4
+TC a Sb ok tg R—ORt
+13. Q—R4 B—Kt3
+14. QKt—Q?2 B—K+t2
+15. Kt—K4 Q—B4
+16 xP Q—R4
+17. Kt—B6ch Px Kt
+1h ae S758 Eg R—Kt
+Brack.
+P| aia e
+| 4 ¥ |
+|
+|
+i
+met en
+
+WHITE.
 
 [[page 45]]
 
-One of the
-—
-| record.
-| 19.
-| 20.
-21.
-Grand !
-21.
-DI]
-| 22.
-94
+19: QR
 
-If at move
-К—0@; (21
+: One ‘¥ the most subtle and profound moves on
+record.
 
-QR—Q
+Q
 
-shen Т Q x Kt
-R x Ktch KtxR
-Ox Pch
+POT eee Qx Kt
+f 20. Rx Ktch Ktx R
+: Ox Pech
 
-А Kx
-
-E Q
-;—Bódoublech K—B3
-
-B—Q7checkmate
-
-Black continues with (20
-
-Rx Pch, K— B; (22) R—Q8ch, KtxR:
+Grand!
+Bie at vee KxQ
+| 22. B Bddoublech Kk B3
+23. B—Q7checkmate
+If at move 20 Black continues with (20) ...... ;
+K—Q; (21) Rx Pech, K— B; (22) R—Q8ch, KtxR:
 23) Q—Q7ch and mates in two more moves.
 
-ate ata ata
+| ate ata ate
 
-ZU
-
-most subtle and profound moves on
+ea
 
 [[page 46]]
 
@@ -1565,11 +1550,11 @@ No. 5.
 
 Gentlemen,—According to the request you made
 to me last Monday, we shall consider to-day the
-King's Bishop's gambit, which as you all know, is
+King’s Bishop’s gambit, which as you all know, is
 constituted by these moves :—
 
-1. P—K4 P—K4
-2. P—KB4 PRE
+1. P—K4 P—Kk4
+2. P—KB4 Pe
 3. B—B4
 
 If I remind you of Rule III. you will admit that
@@ -1581,9 +1566,9 @@ lost to the first player.
 
 The defence will, before all, disturb the quiet
 
-course of White's development by (3) ......,
-Q—Ro5ch., to which White is bound to answer with
-4. K—B
+course of White’s development by (8) .....-,
+Q—R25ch., to which White is bound to answer with
+4, K—B
 
 According to the principles of development, either
 the QP or one of the Kts should move. White is
@@ -1591,10 +1576,10 @@ threatening to bring forth an enormous force in no
 more than three moves, to bear upon the centre of
 the board, namely Kt—KB3, Kt—QB3, P—Q4.
 Black dare not quietly submit to that, as for the
-moment his Q is exposed to danger. To keep the
+moment his Q is exposed to danger. ‘To keep the
 White K in his unsound position, to spoil the plan
 of White, and to aid the quick development of
-Black's forces, the best policy is the most aggressive
+Black’s forces, the best policy is the most aggressive
 
 [[page 47]]
 
@@ -1603,29 +1588,30 @@ Black's forces, the best policy is the most aggressive
 one, that is the one initiated by the sacrifice of the
 QP.
 
-NERZY T P—QA
+ee P—Q1
 
-8: „DZE
+S Bre
 
 Now, before anything else is undertaken
-Oe) acres Mas P—KKt4!
+eS ere P—KKt4!
 
 Our Bishops have two long lines; our Kts have only
-one move to make to occupy points of importance,
+one move to make to oceupy points of importance,
 and to add to the firmness of our position. We can,
 therefore, spare the time for this advance of the
 KKtP, destined to protect our KBP against all
 possible attack, and to render the K side unsafe for
-White's pieces.
-6. Kt—KB3 Q—R4
-R4 3 —Kt2
-An excellent reply. 'The Bishop not oniy protects
+White’s pieces.
 
+6.. Kt—KB3 Q—R4
+
+7. P—KR4 3— Kt2
+An excellent reply. The Bishop not only protects
 the Rook, but guards the two centre points, Q4 (Q5),
 K5 (K4).
 
-8. P—Q4 P—KR3
-9, K—Kt Q—kt3
+8.: P—@4 P—KR8
+9: K—Ke Q—kt3
 10. Kt—QB3 Kt—K2
 
 So far, everything went all right, because White con-
@@ -1642,41 +1628,54 @@ fourth move.
 
 [[page 48]]
 
-(d. aay ==) =
+{8
 
-WHITE.
+3LACK.
+
+per IIHIE
+oo wp
+ber imp:
+line
+
+|
+
+bor i Yi:
+pe
+
+WHITE. *
 11. Q—Q3
 preparatory to B—Q2.
 
-Treo P—QB3
-12. B—Kt3 B—Kt5 !
+5 Pe) wg a tetiedh __—(B3
+12, B—Kt3 B—Kt5!
+Here the QB has a splendid position safe of all es
 
-Here the QB has a splendid position safe of all
 possible attack by inferior pieces and with R4 as a
 safe retreat.
-
 13. B—Q2 Kt—Q2
-14. K—B2 Castles Q side.
-
+14, K—B2 Castles Q side.
 All the weakness of the White game becomes now
-
 at once apparent. His K and QP are exposed to the
 
 [[page 49]]
 
+ie —_
+
+secon ann ae nto =
+
 49
 
-most direct attack of the hostile R and Кїз, and
+most direct attack of the hostile R and Kts, and
 KB. Try what he may the day is gone. Black
-threatens Bx Kt and Kt—K4. If (15) Kt=K2,
+threatens BX Kt and Kt—K4. If (15) Kt—K2,
 Kt—QB4 wins directly. If(15) PxP, PxP; (16)
-R x R, Вх R the dangeris not obviated. If finally (15)
-Q—B4, Bx Kt; (16) PxB, Kt—K4; (17) Px Kt,
-R x Bch.; (18) K—K, KR—Q; (19) QxP, QxQ:
+Rx R, Bx R the dangeris not obviated. If finally(15)
+Q—B4, Bx Kt; (16) Px B, Kt—K4; (17) Px Kt,
+Rx Beh. ; (18) K—K, KR—Q; (19) QxP, QxQ;
 (20) BxQ, BxP; (21; B—Kt3, BxKt; (22)
-PxB, Kt—Kt3, followed by Kt—K4, is at least one
+Px B, Kt—Kt3, followed by Kt—I4, is at least one
 way of obtaining a great advantage.
-Let us return to move 11, and vary White's play.
+Let us return to move 11, and vary White’s play.
 
 11. P—K5 P—QB3
 12. B—K4 B—KB4
@@ -1685,7 +1684,7 @@ Let us return to move 11, and vary White's play.
 
 White is obliged to undertake some kind of attack,
 or Black will Castle Q side, and the breakdown of
-White's centre will be practically certain.
+White’s centre will be practically certain.
 
 15. Kt—K4 P—KKt5
 Now at last, this advance is justified, because the
@@ -1693,7 +1692,7 @@ QP has lost its protection by the Q
 
 16. Kt—Q6ch. K—B
 
-17. KtxKt Px Kt
+17. Ktx Kt Px Kt
 and wins a piece, or (17) P—R5, Px Kt or (17) Kt
 —K, QxKt; (18) PxKt, BxPch., and should
 win.
@@ -1710,49 +1709,48 @@ follow up this policy by leaving the check of the
 
 [[page 50]]
 
-50
-
-Black Queen open? None whatever! The idea of
+Black Queen open ?
 the gambit, if it has any justification, can only be to
-allure Black into the too violent and hasty pursuit of
-his attack. If, therefore, we can obtain by sound
+
+Kt—Q5
+
+None whatever !
+
+The idea of
+
+allure Black into the too violent and hasty pursuit of on Oe
+1 his attack. If, therefore, we can obtain by sound
 and consistent play, the superiority of position,
-common sense triumphs over trickery, and rightly
-80.
-When the analytical and theoretical knowledge
-of Chess was not so far advanced as at the present
+i] common sense triumphs over trickery, and rightly
+: so.
+i When the analytical and theoretical knowledge
+i of Chess was not so far advanced as at the present
 time, famous players frequently chose the lively
-forms of development which are the outcome of
+} forms of development which are the outcome of
 gambits. One of these games, though unsound in
-the highest degree, has been of such exceptionally
-brilliant character that it was honoured by the
-players of the time with a special name. We know
-it as “The Immortal Partie.” Here its moves
-
+i the highest degree, has been of such exceptionally
+brilliant character that was honoured by the
+I players of the time with a special name. We know
+it as ‘The Immortal Partie.” Here its moves
 follow :
-
-WHITE JLACK
+WHITE SLACK
 Anderssen. Kieseritzky.
-1. P—K4 P—K4
-2. P—KB4 Pook,
-
-9. B—B4 Q—R5ch
-4. K—B P—QKt4
-55 BYŁ. Kt—KB3
-6. Kt—KB3 Q—R3
-7. P—Q3 Kt—R4
-8. Kt—R4 P—QB3
+1, P—K4 P—K4
+} 2. P—KB4 PsP
+i) 3. 3— B4 Q—Raich
+i 4. K—B P—QKt4
+6; BxP Kt—kK B3
+i 6. Kt—KB3 G=Rs
+i 7. P—Q83 Kt—R4
+| 8. Kt—R4 P—QB3
 9. Kt—B5 Q—Kt4
-10. P—KKt4 Kt—B3
+10. P—KKt4 Kt—B3 me
 11, R—KKt PxB
-
 12. P—KR4 Q—Kt3
 3. P—R5 Q—Kt4
 14. Q—B3 Kt— Kt
-15. BSP Q—B3
-16. Kt—B3 B—B4
-
-1 Kt—Q5
+15. 4 Cr Q—B3
+. 16. Kt—B3 B—B4
 
 [[page 51]]
 
@@ -1761,37 +1759,38 @@ Anderssen. Kieseritzky.
 I have not dwelt on the constant violation of prin-
 ciple by Black. The consequence of his imaginative
 
--— p a 4 ,
 schemes is that none of his pieces are developed ; and
 here White could have smashed Black up by ad-
 vancing first P—Q4.
 
-wc
+AY Pant nee OxFr
 
-WHITE.
+18.) B=06 FED
+
+WUuITE.
 
 A fine coup.
-E es Q x Rch
+CT ie aise Qx Reh
 19. K—K2 BxR
-20 =
+20. "9s
 
 [[page 52]]
 
-KO
-DA
+5°
+2
 
-Obstructing the line from QRS to KKt2. A glorious
-finish. Н
+| Obstructing the line from QRS to KKt2. A glorious
+finish.
 
-90. 406 сый Kt— QR3
-2L. Rx Poh K—Q
-22. Q—B6ch KtxQ
-9
+ee onde Kt—QR3
+Kt x Pch K—Q
+Q—Bé6ch KtxQ
+B—K7 checkmate
 
-В — K7 checkmate
+Co bo
 
-ate ate айк,
-vw we he
+ate ate ate
+She ey ee
 
 [[page 53]]
 
@@ -1801,26 +1800,26 @@ Gentlemen,—As you have expressed the desire to
 have one of the close openings discussed, I have
 chosen to-night as subject of discussion the popular
 and important French defence, which arises when
-Black replies to White's P—K4 with P—K3.
+Black replies to White’s P—K4 with P—K3.
 
-1. P—K4 P—K3
+1. P—K4 P—K8
 This defence had for a long time the reputation of
-leading to a dull kind of game. In later years it
+leading toa dull kind of game. In later years it
 has been found that it gives opportunities for a
 great many violent attacks of a character which it is
 difficult to obtain in any other opening.
 
-The difference between Black's first move P—K3
+The difference between Black’s first move P—K3
 and the other P—K4, commonly chosen, is twofold.
-'The Pawn at K3 blocks the long diagonal of the
+The Pawn at K3 blocks the long diagonal of the
 Black QB reaching up to KR6, which is, I might
 say, almost naturally open to him. On the other
 hand, in the ordinary games which open with
 P—K4 on each side, the White KB can take up a
 very strong diagonal from QB4 pointing towards the
-initially weakest point in Black's camp, the square
+initially weakest point in Black’s camp, the square
 KB2. This line also is obstructed. These two
-peculiarities g give to the French defence a character
+peculiarities give to the French defence a character
 of its own, which, with good play on the part of
 White, it should never lose.
 
@@ -1828,68 +1827,77 @@ The move, which gives to the White pieces as
 much freedom as can be obtained in one single
 move, is
 
-2. P—Q4
+2, P—Q4
 And just so on the part of Black.
-PO р
+abs Nees whens P—Q4
 
 [[page 54]]
 
 54
 
 As early as this opinions greatly differ as to the best
-continuation to be chosen by White. "The attack
+continuation to be chosen by White. The attack
 has namely the choice—
 
 a. To sacrifice the KP.
 
 b. To exchange it.
 
-c. To advance it.
+ec. To advance it.
 
 d. To guard it.
-
 (a) May be at once dismissed. If we play (3)
-Kt—KB3, PxP; (4) Kt—Kt5, this may lead to a
+Kt—KB3, Px P; (4) Kt—Kt5, this may lead to a
 tricky game, but with sound and energetic play on
 the part of Black, a great advantage ought to accrue
-to the second player. (e) Is equally inadvisable, as
+to the second player. (c) Is equally inadvisable, as
 the early advance of Pawns unbacked by pieces
 always is. This may be the line of play to follow :—
 
-9. -P—K5 P—QB4
-4. -P—QB3 Kt—QB3
+3. P—Ké5 P—QB4
+
+.]
+
+1, -P—QB3 Kt—QB3
+
 5. Kt—KB3 Q—Kt3
+
 6. B—K2 KKt—K2
+
 7. Castles. Kt—B4
-or 5. P—KB4 Q—Kt8
-6. Kt—KB3 BQ2
+or 5. P—KB¢4 Q—Kt3
+
+6; Kt—KB3 BQ2
+
 7. P—QKt3 Kt—R3
+
 8. B—K3 Kt—B4
-9. B—B2 ESCE
-and if IG: (PO B—Któch
+
+9. B—B2 PSF
+and if ih - PP B—Ktdch
 
 You see White comes, without compensation, into
 great difficulties.
 (b) The exchange of the Pawns in the third move
-QOL EXE
+babe le ig PP
 leads to a very even game, in which the advantage
 of the first move counts for very little. The game
 might go on
 
 [[page 55]]
 
-Kt—KB3 Kt—KB3
+!. Kt—KB3 Kt—KB3
 
-b; BS B—Q$
+5. "B—Q8 B—Q3
 6. Castles Castles
-4. B—KKt5 “BK
+7. B—KKtd .“B=K3
 8. QKt—Q2 QKt—Q2
-9. R—K R—K
-10. .Ki—K65 Kt—B
-or 10. P—B3 Kt—B
+9, R—K R—K
+10. .Kt—KS Kt—B
+or 10. P—B8 kt—B
 11. Q—B2 P—B3
-12: REY Q—B2
-13. BxKt PxB
+12. R—K2 Q—B2
+138. BxKt PXB
 14. QR—K Kt—Kt3
 
 15. P—KKt3
@@ -1900,125 +1908,142 @@ of the two Black Bishops, and Black may even have,
 on account of the somewhat questionable exchange
 at move 13, the superior game.
 
-А game well worth knowing is the one played by
-
+A game well worth knowing is the one played by
 Blackburne against Schwarz in Berlin, 1881. (1)
-P—K4, P—K3; (2) P—Q4, P—Q4; (3) PxP,
-PxP; (4) Kt—KB3, B—Q3; (5) B—Q3, Kt—KB3;
+P—K4, P—K3; (2) P—Q4, P—Q4; (8) PxP,
+PXP; (4) Kt—KB3, B—Q3; (5) B—Q3, Kt—KB3;
 (6) Castles, castles; (7) B—KKt5, B—KKt5; (8)
 Kt—B3, Ki—B3; (9) BxKt, QxB. White is
 greedy to win a Pawn, and voluntarily exchanges B
 v. pinned Kt—always a great mistake. (10)
-KtxP, Q—R3; (11) P—KR3, KtxP, and Black
-(Blackburne) won easily, as White's K position is
+KtxP, Q—R8; (11) P—KR3, KtxP, and Black
+(Blackburne) won easily, as White’s K position is
 exposed.
 
 The want of finesse in variation (b) is accounted
+
 for by the Pawn position. The Pawn at Q4 takes
 away a good square from the K Kt; it blocks the file
-of the B from K3 to R7, or from QB3 to KKt7; it
+of the B from K3 to R7, or from QB38 to KKt7; it
 further obstructs the Q file. If the two Pawns on
 
 [[page 56]]
 
-56
+ab
 
 the Q file could by some means be exchanged, the
 position would assume a very different character.
 As it is, they are never to be got rid of, unless with
 the friendly assistance of your opponent.
 
-4) The strongest move that comes under this
-heading is (3) Kt—QBB. A custom has lately
+‘d) The strongest move that comes under this
+heading is (3) Kt—QB3. A custom has lately
 sprung up of posting this Kt at Q2, where it obstructs
-the ОВ and the Q. А good reply against such
-sickly poliey is always to open up all lines quickly ;
+the QB and the Q. A good reply against such
+sickly policy is always to open up all lines quickly ;
 for instance, in the given case to advance P—QB4.
 To the move actually chosen Black’s answer is, as a
 rule
+Kt—K B3
 
-Gor ТЕЛӘЧЕ Kt—K B3
 Now most players choose as continuation
 
-+. B—KKtó
+t, B—KKt5
 A move unquestionably against the rules of develop-
 ment, to which Black ought to reply by
 
-TOWA PxP
-БАКЕТ B—K2
-6. BxKt PxB
+Eo agra PsP
+eS SS a B—K2
+6. BxKt Px 5
 7. Kt—KB3 P—KB4
-8. Kt—Kt3 P—QB4
+8. Kt—Kts P—QB4
 
 And Black will have a very good game.
 The better play is the more audacious one,
-t. P—K5 KKt—Q2
+1, P—Ké5 KKt—Q2
 5. P—KB4
 According to one of Mr. Steinitz’s principles, which
 is, whenever you advance your Pawn to K5, back it
 up by P—KB4 as soon as possible
-Di SS P—QB4
-б ЕГ
+Bs. euarenn's P—QB4
+6.8 XP
 This exchange of Pawns is imperative. In former
+
+—
 
 [[page 57]]
 
-ae
+he
 
-ol
-У years White invariably tried, in close games, to keep |
-his P at Q4 by backing it up by P—QB3. This |
-"m policy has the two great disadvantages that it leaves
-| a weak Pawn at Q4 open to attack, and that it opens |
-|
+ot
 
-| a file (the QD file) for the intervention of the Black
+years White invariably tried, in close games, to keep
+his P at Q4 by backing it up by P—QB3. This
+policy has the two great disadvantages that it leaves
+a weak Pawn at Q4 open to attack, and that it opens
+a file (the QB file) for the intervention of the Black
 Rooks.
-BLACK.
 
-Castles
+Back.
 
-Kt—QB3
+maw eo
+é 7 é
 
-LI
+ber RIE
+
+&
+
+per HE
+
+&
+
+| DE tc
+
+O.. Riso, BxP
+7. Q—Kt4 Castles
+8;:. BxQ3 Kt—QB3
+
+Kt—B3
 
 [[page 58]]
 
 58
 
-White now threatens the sacrifice, which 1з во
+White now threatens the sacrifice, which is so
 common in close games, that of B against RP.
 
-Hu PORZ P—KB4
+Diresien'e,! P—KB4
 
-10. Q—R3 Kt—Kt5
+10. Q—R38 Kt—Kt5
 
-11. P—KKt4
-White has onlv one aim—to make play on the K
+ll. P—KKt4
+White has only one aim—to make play on the K
 side, while the development of the Black QB is yet
 unaccomplished. He therefore does not lose any
 time by advancing the QRP, and has now a fine
 attacking game. Assume for instance
 
-Klo HIE ем Kt x Већ
-12. PX KU Kt—Kt3
-18. P—Q4 B—Kt5
+1 a ee Kt x Beh
+i XB Kt—Kt3
+18. P—Q4 B—Ktd
 14. R—KKt Q—B2
-15. B--Q2 Kt— B5
-16. Р— ЕЗ Ktx B
-W. JC Kt
+15. B--Q2 Kt—B5
+16. P—R3 Ktx B
+fs KE
 
 And the White game is altogether preferable—or
-РАР Ahi Kt—Kt3
+
+1 (Pens ae emer Kt—Kt3
 12. P—QR3 Kt x Beh
-IS: POCHA B—Q2
+13... Px Kt B—Q2
 14. P—QKt4 B—K2
-15. Kt—Q4
+15. Kt—Qa
 
 To make another attempt
-ШЫЛ ыы» Q—Kt2
-122 Per Kt x Bch
-13. PxKt RxP
+1) Pee eae Q—Kt2
+12> Per Kt x Bch
+13. LEX Et RxP
+
 14. KtxP
 
 and should win.
@@ -2026,23 +2051,24 @@ and should win.
 If, then, Black is reduced at move 9 to the
 necessity
 
-METUO UPS P—KR3
+Wee. bia-c er P—KR3
 
 [[page 59]]
 
 White can, nevertheless, pursue the policy of
-aggression by immediately advancing his KKtP.
 
+aggression by immediately advancing his KKtP.
 10. P—KKt4
 
 To take advantage of the opportunity thus offered
+
 of opening up the adverse K side.
 
 Black may strengthen his defence at move 6
 
-UNT S eis Kt—QB3
+Re cc aitakcd Kt—QB3
 
-7. P—QR3 BxP
+7. P—QR8 BxP
 The Pawn must be taken now, as otherwise P— QKt4
 will save it. To capture it with Kt does not appear
 to be superior, as the Kt is not very happily placed
@@ -2051,10 +2077,10 @@ at B4, and obstructs the KB somewhat.
 8. Q—Kt4 Castles
 Here Black may defend himself by P—KKt3, when
 a very difficult game will ensue, in which, however,
-the Black K side Pawns will furnish White with
+the Black K side Pawns will furnish WwW hite with
 good objects of attack.
 
-9. B—Q3 P—QR3
+9,° B—Q8 P—QR3
 It is difficult to suggest a different line of play.
 Black must do something to bring the White Q side
 under a certain pressure, as otherwise White would
@@ -2063,15 +2089,15 @@ advance of the QRP and the QKtP seem to be the
 only means of accomplishing that purpose.
 
 10. Kt—KB3
-threatening B x Pch.
+threatening Bx Pch.
 
-О тая P—KB4
-11. Q—RB P—QKt4
+|, Saree age P—KB4
+11. Q—R38 P—QKt4
 12. P—KKt4 P—KKt3
 
 13. Q—Kt3
 
-A very important manœuvre, but it is difficult to
+A very important manceuvre, but it is difficult to
 
 [[page 60]]
 
@@ -2079,48 +2105,49 @@ A very important manœuvre, but it is difficult to
 
 say whether this move, or Q—Kt2, will, in the end,
 prove superior.
-13. K—R
 
+fe K—R
 Again it is hard to find out better play, as White
 threatens to obtain a passed K Pawn by Px P.
-14. P—KR4
 
+14. P—KR4
 with a first rate attack.
 
 I think you will agree with the proposition that
+
 I have to lay down, viz., that (3) Kt—KB3 subjects
 the defence to a difficult game. As a good reply
-to(3) Kt—QB3 I advise you to choose the follow-
+to (3) Kt—QB3 I advise you to choose the follow-
 ing continuation
 
-РРО ЕЕ
+eee EG
 
-4, KXVxP Kt— KB3
+4; KtxP Kt— KB3
 
 5. Kt—Kt3 P—QB4
 
-6. Kt—B3 Kt—B3
+6. Kt--B3 Kt—B3
 
-7. B—K3 Q—Kt3
-Or, 5. )— Q3 P—QB4
+7. B—K8 Q—Kt3
+or, 5. jI—Q)3 P—QB4
 
-є РУР BxP
+6: PxXP Bx P
 
-T. CD Q — Rich
+7. okt Q—R4ch
 
-8. P—B3 Qx Kt
+8. P—B3 Q~x Kt
 
 9. B—K3 Q—B2
 
-10. Kt— BB Kt—B3
+10. Kt—B38 Kt—B3
 
 11. Castles P—QKt3
 
 It is dangerous to Castle into the two B files; so
-Black first brings out his B — Kt2, R to Q square,
+Black first brings out his B—Kt2, R to Q square,
 and waits with moving his King until White has
-spent some of his accumulated ‘ potential force ”
-(gathered in the centre) You may vary your
+spent some of his accumulated “ potential force ”
+(gathered in the centre). You may vary your
 tactics at move 5 by playing: (5) ...... Kt—B3 ;
 (6) P-—QB3, P—K4 with a good game.
 
@@ -2129,47 +2156,44 @@ rules of quick development, as laid down in lecture
 
 [[page 61]]
 
-caper
-
 61
 
-1, require one amendment, viz. do not obstruct
+1, require one amendment, viz., do not obstruct
 your QBP by your QKt (unless you wish to open
 the game at once by P—K4), and advance that
 Pawn as early as you can to QB4.
+
+a
 
 After the Easter holidays we shall discuss the
 general principles of the remaining parts of the
 game, when much that has been said hitherto, will
 obtain a different and a deeper meaning.
 
-atx ata ate
-н
+ate ate ate
+*iy he eae
 
 [[page 62]]
 
-Nos.
-
-7 and 8.
+Nos. 7 and 8.
 
 Gentlemen,—So far we have considered the first
-art of a game of Chess, called the opening, and
+part of a game of Chess, called the opening, and
 usually embracing about a dozen moves. The
 object of development is, as we have seen, to get the
 pieces into action, and to place them on favourable
 lines, in order to have them at hand when you
-intend to make them * work." The process of
+intend to make them ‘ work.’ The process of
 making pieces in Chess do something useful (what-
-ever it may be) has received a special name : it is
+ever it may be) has received a special name: it is
 called the attack. The attack is that process by means
-of which you remove obstructions. "That is so in every
+of which you remove obstructions. That is so in every
 fight, whether it be a battle, or a fight with swords,
 or a boxing encounter, this definition will always
-
 apply.
 
 Let us compare the game of Chess to some other
-fight— for instance, to a battle. ‘Two armies opposite
+fight—for instance, to a battle. ‘Two armies opposite
 each other are attempting to destroy, or at least to
 frighten each other. The armies, if about even in
 numbers, and also as far as favourable position is
@@ -2178,15 +2202,15 @@ quarter which will enable them not only to hold their
 opponents there in check, but also to drive them out
 of their position. Three things determine whether an
 attack should be made, and, if so, in which manner.
-First of all the proportion of the attac king force to
-
--—
+First of all the proportion of the attacking force to
 
 [[page 63]]
 
-63
+a
 
-that directly opposing it in numbers ; secondly the
+638
+
+that directly opposing it in numbers; secondly the
 nature of the surroundings; thirdly the relation of
 the forces engaged to the rest of the army.
 
@@ -2202,12 +2226,14 @@ The surroundings will, in part, add to the
 defensive strength of our opponents, and in part take
 away from it. Their character will determine
 which part of the hostile force is exposed to the
-effect of our weapons, and which is shielded ; where
+effect of our weapons, and which is shielded; where
 we can advance with comparative safety, and which
 part of the ground we have to traverse rapidly,
 in other terms, which are the weaknesses to be
 assailed, and which our strong points towards which
-to advance. The first consideration will tell us.
+
+to advance. The first consideration will tell us-
+
 whether, after we have gained, by the methodical
 destruction of the obstacles in our way, a position
 of advantage, we are able to destroy or drive
@@ -2218,7 +2244,7 @@ the rules for attack are laid down, the three
 things mentioned must be studied.
 
 In Chess the soldiers are the men, and the
-general is the mind of the player. If anything
+general is the mind of the player, If anything
 that is subject to the possibility of an attack
 be a weak point, all men, and especially the
 King and the heavy pieces (Queen and Rooks),
@@ -2227,17 +2253,17 @@ King and the heavy pieces (Queen and Rooks),
 
 64
 
-would be such ; we shall, however, call а weakness
+would be such; we shall, however, call a weakness
 only such pieces, or group of pieces, as in pro-
 portion to their importance, have a defect in
 defensive strength, for instance: a Queen, that has
 only a very limited range of action, or a Pawn that
 cannot advance nor yet be protected by other Pawns.
-A weak point is a square—-not necessarily oceupied,—
+A weak point is a square—not necessarily oceupied,—
 which can only be attacked by heavy pieces like the
-Queen or the Rooks, so that Pawns, Knights and
+Queen or the Rocks, so that Pawns, Knights and
 Bishops, or eventually also, Rooks, protected by
-other men, are there quite safe. Our opponent's
+other men, are there quite safe. Our opponent’s
 weak points we shall name strong points, speaking
 from our point of view. If we can occupy a strong
 point by one of our pieces, which has from there a
@@ -2245,14 +2271,14 @@ large sphere of action, the battle is often half
 decided in our favour.
 
 Obstructions in Chess are pieces of minor impor-
-tance which intercept the lines of action of our
+tance which intercept the iines of action of our
 men. It is, as a rule, easier to remove them
 when they are hostile men, because we may threaten
 them by so many of our own pieces that we can
 finally safely capture them; it is different when, for
 instance, one of our own Pawns, blocked by one of
 the Pawns or pieces of the enemy, stands in our
-way ; and worse still when this Pawn is isolated ;
+way; and worse still when this Pawn is isolated ;
 the only way of removing it by force consists
 then usually in placing a piece under the pro-
 tection of this Pawn, and forcing the exchange
@@ -2268,16 +2294,16 @@ squares, the eight around the King and the one he
 
 65
 
-occupies; we сап reduce that number only by driving
+occupies; we can reduce that number only by driving
 the King to the edge of the board, or by forcing his
 own pieces to obstruct his escape. Finally, the
 checkgiving piece must not be liable to capture, nor
 must any of the hostile pieces be able to intercept
-its line of attack. This is the “work to be done,"
+its line of attack. This is the ‘work to be done,’
 and it is enormous, considering the large amount of
 force gifted with capacity to capture and obstruct,
-at the enemy's disposal. This task is still made
-more diffieult by the other one which you have to
+at the enemy’s disposal. This task is still made
+more difficult by the other one which you have to
 perform—to protect your own King against your
 opponent's assaults.
 
@@ -2291,12 +2317,12 @@ startling discoveries made, but the real problem was
 never solved. And why, may we ask, have for so
 long a time the exertions of the best brains of the
 human race continually failed ? There is one
-answer whose cogency is irresistible, ап answer
+answer whose cogency is irresistible, an answer
 whose truth seems to be proved by experience
-beyond any doubt, viz. there is no solution, and
+beyond any doubt, viz., there 7s no solution, and
 for this reason: the resources on each side are so
 evenly balanced that the trifling advantage of the
-first move is not sufficient to foree the defence to
+first move is not sufficient to force the defence to
 resignation.
 
 This admitted, we must begin, before entering
@@ -2311,20 +2337,20 @@ one or the other party. After having granted this
 
 much, the problem is transformed, and it assumes
 the following shape: the balance of position and
-forees has at least been partly disturbed, and to
+forces has at least been partly disturbed, and to
 checkmate the King of the inferior force becomes
-а feasible achievement.
+a feasible achievement.
 
 Whether a nearly balanced position allows a
-foreed win to the one or the other party depends
+forced win to the one or the other party depends
 usually on the slightest differences, so much so,
 indeed, that it would be a hopeless undertaking to
 search for certain rules, or a mathematical formula
 that would give you its solution without the
 application of intellectual power in each special
-case. The question involved is of such a compli-
+ease. ‘The question involved is of such a compli-
 cated nature that the only way to obtain an answer
-is to divide the board into parts, to analyse the
+is to divide the hoard into parts, to analyse the
 partial questions by the experimental method,
 and to finally draw the sum total of all the
 answers.
@@ -2344,105 +2370,122 @@ minimum.
 The moves in Chess are of three kinds, they are
 either
 
-(a) Developing, t.e., bringing new force into
+(a) Developing, ¢.¢., bringing new force into
 play.
+
+|
+|
+.
+|
 
 [[page 67]]
 
 67
 
-(b) Attacking, i.e., making pieces threaten the
+(6) Attacking, ¢.e., making pieces threaten the
 hostile men, give a check, threaten a check-
-mate, etc., in other words, making pieces
+‘ mate, etc., in other words, making pieces
+
 do something, or work.
 
-c) Serving defensive purposes, t.e., giving pro-
-tection to a weak point, obstructing an
+c) Serving defensive purposes, ¢.¢., giving pro-
+r tection to a weak point, obstructing an
 important line, ete., in other words undoing
 the work of the hostile men.
 
 What kind of move is required is determined by
 the exigencies of the position. If you have a large
 superiority of force in a quarter where the enemy
-has: important weaknesses, like the King or the
-Queen in a bad position, etc., you must assail
+has’ important weaknesses, like the King or the
+Queen in a bad position, ete., you must assail
 quickly. Every one of your moves must be intended
 to do much. Your reserve force must be made
 useful for the attack with as much gain of time as
 possible — by attacking, for instance, some weaknesses
 while on the way—and the reserve forces of the
-opponent must be kept back, if possible, by obstruc-
+opponent must be kept back, if possible, by obstruce-
+
 tions that you can place in their way (think of
-Morphy's Pawn sacrifices for that purpose). The
+| Morphy’s Pawn sacrifices for that purpose). The
 devices are manifold, but the variations, on account
 of the many forced moves on the part of the defence,
 are usually few, and therefore subject to direct
-analysis. Of such attacks we say that their ** pace ”
+analysis. Of such attacks we say that their ‘“‘ pace ”
 is quick.
 
-AI the games given (especially the French defence
+; ‘ All the games given (especially the French defence
 of the previous lecture) have contained attacks of
 quick pace. Here follows another.
 
 [[page 68]]
 
-68
+IZ
 
-BLACK.
+an
+si w
+é
 
-went on
+|
 
-1.
+2
+{
+)
 )
 
-).
-1.
-3
-6.
-7
+oor
 
+his
 8.
 
-Q Y
+68
+
+Brack.
+
+a
+é
+
 WHITE.
 
-Kt—R5
-Bx Pech
-Q x Ktch
+The game (International Tournament, Amsterdam)
+went on
 
-BxP
+Kt—R5
+Bx Pch
+Q~x Ktch
+BSE
 Q—Kt4ch
 R—B3
-
-R— R3ch
-
+R—R38ch
 Rx Qch
 
-The game (International Tournament, Amsterdam
+ed
 
-Kt x Kt |
-КхВ =
+Kt x Kt
+KxB es
 K—Kt
-KxB
+Kx B
 K—R2
 P—K4
+
 Q—R3
 
 KxR
 
 [[page 69]]
 
-9. =7 B—KB3
-10; QZB K—Kt2
-11. R- KB QR—Kt
-I2: 10—07 KR—Q
+69
+
+9. Q—Q7 B—KB3
+10; Qx K—Kt2
+iy R-RS QR—Kt
+12, Q—Q7 KR—Q
 13. Q—Kt4ch K—B
-14; РУР B—Kt2
+143. ie ee B—Kt2
 15. P—K6 R—Kt2
-16. Q—Kt6 Р—В5
-т. RX Poh BXR
-18. Qx Beh K—K
-19. Q—Rśch K--K2
+16. Q—Kt6 P—B5
+% Bx Pob BxR
+18. Q»x Bech K—K
+19. Q—R8ch K--K2
 
 20. Q—Kt7ch
 and wins.
@@ -2450,39 +2493,41 @@ and wins.
 When your superiority is not clearly defined, you
 must be satisfied with attacking in a moderate pace,
 advancing on your strong points, and methodically
-creating new ones near your opponent's line of
-defence. Then the plan is everything, and the time
+creating new ones near your opponent’s line of
+defence. ‘Then the plan is everything, and the time
 a matter of secondary importance (compare the 3rd,
-tth, 5th, and 6th game given in these lectures).
-Generally the * pace” of your attack must slacken
-down the less pronounced your advantage is. A
+th, 5th, and 6th game given in these lectures),
+Generally the “pace” of your attack must slacken
+down the less pronounced your advantage is. <A
 very good player will seldom give you opportunities
 for violent and short attacks, which require an amount
 of acting force that is often underrated.
 
-Some of Morphy's games :—
+Some of Morphy’s games :—
 
 1. P—K4 P—K4
 
-2. P-—KB4 PSP
+9." P—KB¢ EXE
 
-3. B—B4 P—QA
+8. B—B4 P—Q4
 
-4: PSP B—Q8
+45 PSE B—Q8
 
 5. Kt—QB3 Kt—KB3
-6. P—QA4 Castles
+6. P—Qé4 Castles
 
-7. KKt—K2 P—B6
+~
+‘.
+
+KKt—K2 °—B6
 
 [[page 70]]
 
 70
 
-› "T
-)LACK.
+SLACK.
 
-WHITE.
+Wuite.
 
 The White King stands in an unobstructed file, so
 Morphy sacrifices his Pawn to prevent the King from
@@ -2491,30 +2536,27 @@ the sacrifice the defensive power of the White KR
 and KB Pawn becomes very weak, both of these
 Pawns being isolated.
 
-ВУР Kt—R4
+SP xP Kt—R4
 9. P—KR4
 
 It would have been better to defend by a develop-
 
-|
-
 [[page 71]]
-
-*,
 
 71
 
 ing move, such as (9) B—K3, when the following
-play might ensue (9) ......, R—K; (10) 0—02,
+play might ensue (9) ......, R—K; (10) Q—Q2,
 Q—K2; (11) Kt —K4, B—KB4; (12) B—Q3.
 
-ORE TAA R—K
+Br Sia rss R—K
 
+10. Kt—K4
 Occupying one of White’s strong points, only to be
 attacked by the KBP or QB, therefore an excellent
 obstruction.
 
-LDL cte > B—Kt6ch
+1 Se 2 Poe B—Kt6ch
 
 11. K—Q2 B—Q3
 
@@ -2525,28 +2567,29 @@ Here he unnecessarily exposes himself to new
 dangers. P—B3 would have provided a safe retreat
 to the King.
 
-p p P—QKt4
+4 ae ee P—QKt4
 Quickly opening up all the lines on the side which
 the White King has chosen as refuge.
 
-IB CBE P—QB3
+13. BxP P—QB3
 
 Now he threatens Q—R4ch, so he indirectly forces
+
 White to remove the well posted Kt from K4.
 
-14. KtxB Qx Kt
+14. KtxB Q~x Kt
 15. B—R4 B—R3
 16... R—K Kt—Q2
-17. PKU Kt—Kt3
-18. BxP QR—B
+17. P—Kss Kt—Kt3
+1S, (BRE QR—B
 
-Everyone of Black's pieces has now long open
+Kyeryone of Black’s pieces has now long open
 files, in consequence of the energetic attacking
 manceuvres of the last six moves.
 
 19. K—Q2
-Black threatened to win a piece by Kt or Q takes
 
+Black threatened to win a piece by Kt or Q takes
 Pawn. K—Kt2 would have lost immediately on
 account of (19) ...., Bx Kt; (20) RxB, RxR;
 
@@ -2554,41 +2597,41 @@ account of (19) ...., Bx Kt; (20) RxB, RxR;
 
 72
 
-(21) Qx R, Kt— З5еһ, either winning the Queen or
+(21) QxR, Kt—Rach, either winning the Queen or
 checkmating the King in the next move.
 
-|! e RN RxB
+|p: Rees ea RxB
 
 20. PxR Bx Kt
-2L. EXB Q x Pch
+oh. RxB Q~x Pech
 22. K—K Q—Kt8ch
-28. K—Q2 R—Qch
+23. K—Q2 R—Qch
 24. K—B3 Q—B4ch
-25. K—Kt2 Kt—R5ch
+25. K—Kt2 Kt—Ra5ch
 
-(26) resigns, for if Рх Kt, Q—Któmate; if K—Kt,
-26) Kt—B6ch, winning first the Queen and then
+(26) resigns, for if P x Kt, Q—Ktimate; if K—Kt,
+(26) Kt—B6ch, winning first the Queen and then
 the Rook.
 
 His famous game against Paulsen in the New
-York Tournament runs as follows :.—
+York Tournament runs as follows : —
 
-WHITE BLACK
+WHITE BLAcK
 Paulsen Morphy
 1. P—K4 P—K4
 2. Kt—KB3 Kt—QB3
 3. Kt—B3 Kt—B3
-4. B—Kt5 B— B4
+4. B—Ktd B—B4
 5. Castles Castles
-е KENE R—K
-7. Ktxkt
+Cs ial «Sp dal og R—K
+7. KtxKt
 
-This capture only develops Black. It would have
-been quite as good to retire with the Kt to B3 and
+This capture only dev elops Black. It would have
+been quite as good. to retire with the Kt to B3 and
 to follow this up, if (7) ...., Ktx P by (8) P—Q4.
 
-r BAD ECK. QP x Kt
-8.. B—B4 P—QKt4
+te atte ek QP x Kt
+§.. B—B P—QKt4
 9. B—K2
 
 The Black Pawns by thus advancing do not of
@@ -2598,84 +2641,82 @@ able to take advantage of that weakness.
 
 [[page 73]]
 
-م
+4
 
-c MAS d Kt x P
-10. KtxKt RxKt
-11. B—B3
-If here (11) P—QBB, which looks at first sight
+aera Se Ktx P
+
+10. Ktx Kt Rx Kt
+
+11.- B—B3
+
+If here (11) P—QB3, which looks at first sight
+
 stronger, then Black will assail the castled King, which
-for the present is the only support of the KR and
-KKt Pawn. The game might proceed (11) ....,
-Q—R5; (12) P—KKt3, Q—R6; (13) B—B3,
-R—R5;(14) Px R, B- Q3 ;. or (12) P—Q4, B—Q3;
-(13) P—KKt3, Q—R6; (14) P—KB4, B—Q? ; (15)
-3—B3, R—K2; when Black will double his Rooks
+for the present is the only suppert of the KR and
+KKt Pawn. The game might proceed (11) ..
+Q—R5; (12) P—EKts3, Q=R6-~ (15 B_ BS"
+t<—R5; (14) PxR, B—Q3; os 12) P—Q4, B_—Q3:
+(15) P—KKt38, Q—R6; (14 —KB4, B—Q2; (15)
+3—B3, R—K2; when Black gar double his Rooks
 on the K file and obtain a sound position with many
-attacking possibilities.
+attacking a ais
 
-12%: 4 33
+12. P--B3
 A semewhat elaborate process for so simple an
 object. First, P—Q3 was the proper play.
 
-NZ. A 2—06
+1 AAR Woy ga tae Q—Q6
 
 This is one of the rare cases, in which a heavy
 
-piece like the Qneen can with success be used for the
-purpose of obstruction. TheQucen cannot be attacked
+piece like the Queen can with success be used for the
+purpose of obstruction. The Queen cannot be attacked
 in her present situation by any hostile man but exerts
 a considerable amount of pressure, preventing, for
 instance, such moves as Q—B2 orB—K2.
 
-13. P—QKt4 B—Kt3
-14: P=GRAU РУР
-15. QxP B—Q2
+13. P—QKt4 B—K13
+14: P—QR4 Per,
 
-16. R—R2
+15. (OP B—Q2
+1G. -R—R2
+
 This move may serve as a preparation for Q—B2.
 White evidently is beginning to feel the restraint
 which he suffers through the blockade of his QP by
 the adverse Queen. His plan, however, is frustra-
 ted by Black, whose attack has already become ripe
-for a decisive blow. If (16) Q—R6 instead, Black's
+for a decisive blow. If (16) Q—R6 instead, Black’s
 
 [[page 74]]
 
-best reply seems to be 16 = asia Mah B4 ; 17
+best reply seems to be (16) ...., Q—B4; (17
 P—Q4, QR—K ; (18) B—K3, P—QB4 ; (19) KtPx
-P, BxP; (20) Q—R5?, R—KKt3, with a winning
+P, Bx P ; (20) Q—R5 ?, R—KKt3, with a winning
 advantage, for if (21) K—R, QxB, (22) PxQ,
 B—B3, leaves White helpless; therefore White’s best
-
 would be (20) Q—K2, B—Kt 3; (21) B—Kt4, Rx B;
-(22) BxQ, RxQ; (23) Bx B with an even ending.
-IO AO: QR—K
+(22) Bx Q, RxQ; (23) Bx B with an even ending.
+LS ew QR—K
 
 The strongest move for development and simul-
-taneously for attack. Black threatens now © x Reh.
+
+taneously for attack. Black threatens now Qx Reh.
 
 17. Q—R6
-Drack.
 
-WHITE.
+Back.
+
+WuiITtr.
 
 [[page 75]]
 
-3. K—Kt B—R6ch
-24. K—R BxP
-7
-
-do ELE хо
-26. RxB R—K7
-
-Again binding the hostile QP to his post.
-
+Se Qx*B
 An effective, surprising, and beautiful coup.
 
-18. PxQ R—Kt3ch
+18,0 RQ R—Kt3ch
+19. K—R B—RG
 
-19. K—R B—R6G
 Black threatens B—Kt7ch, followed by BxP
 mate. R—KKt is no safeguard, as after the
 exchange of the Rooks the QR will checkmate him.
@@ -2683,101 +2724,105 @@ Nor would (20) Q—Q3 mend matters, as Black will
 answer with P—KB4, and if then (21) Q—B4ch,
 by K—B.
 
-20. BEQ B—Kt7ch
+20; RQ 3—Kt7ch
+21. -K—Kt Bx Pech
+22. K—B B—Kt7ch
 
-21. -K—Kt ^x Peh
+He might have decided the issue by R—Kt7, with
+the double threat Rx Pch, ete., and Rx RP.
 
-22. K—B }—Kt7ch
-Не might have decided the issue by R—Kt7, with
-the double threat Rx Pch, etc., and Rx RP.
+23. K—Kt B—R6ch
+24 K—R Bx
+25 Q—B
+His only resource.
+OS eeeints BKXQ
+26. RxB R—K7
 
-27. R—R R—R3
-
-DEED HOE B—K6
-29. Resigns, forif(29) Bx B, R(R3) x Pch
-(30) K —Kt, R
-
-Kt7 checkmate.
+Again binding the hostile QP to his post.
+27. R—R R—RS
+28. P—Q4
+At last !
+PRs s..5: atten’ B—K6
+29. Resigns, forif(29) Bx B, R(R3) x Peh
+(30) K—Kt, R—Kt7 checkmate.
 
 [[page 76]]
 
-16
+——————————
+
+ep
+10
 
 Let us now pass over to more recent times.
 
-WHITE. BLACK.
-
+WHITE. Brack.
 Anderssen. Steinitz.
-. P—K4
-Ki—KD5
+1. P—K4 P—K4
+2. Ki—KB3 Kt—QB3
+3. B—Kts Kr 33
+4. P—Q3 P—Q3
 
-3. B—Któ
-„ P-R
-. BxKtch
-This exchange is decidedly uncalled for. Black's
+5. Bx Ktch
+This exchange is decidedly uncalled for. Black’s
 QR gains thereby an open file, as well as the QB.
 White has no compensation whatever; for to speak
 in the early stage ofa game of the weakness of a
 double Pawn or an isolated Pawn for end game
 purposes is nothing but a chimera.
 
-5. PB
+se EARS SS ig)
 
 6. P—KR3 P—Kt3
 Black has already the advantage, and can there-
 fore afford to lose a move for development, which
 will later on support his plan of attack.
 
-7. Kt—D3 B—KKt2
-
+7. Kt—B3 B—KKt2
 8. . Castles Castles
 
-9. B—Kt5 P—KR3
-
+9. B—Kt5 P—KRKR3
 10. B—K3 P—B4
-An excellent coup. Black’s plan, as will be seen, is
-to make the fighting on the K side with his Pawns;
+
+An exeellent coup. Black’s plan, as will be seen, is
+to make the fighting on the IK side with his Pawns ;
 he therefore keeps the White QP back, to preserve
 the obstructions in the centre.
-
-11. R—Kt 4
+11, R—Kt ’
 
 It would have been much more to the interest of
 White to forestall the imminent attack, for instance,
-by (11) Q—Q2, K—R2 ; (12) P—KKt4, Kt—Kt;
+by (11) Q—Q2, K—R2; (12) P—KKt4, Kt—Kt;
 (13) Kt—R2, P—B4 ; (14) P—B3.
-
-1
-2.
-4
-
-9
 
 [[page 77]]
 
 Kt—K
-PXP
-P—QB4
-- B—Q3
-A : P—B4
+QKt4 rx P
+Rye. P—QB4
+R—R B—Q2
+. R—RS P—B4
 The White K Pawn, which intercepts the B file from
-QB3, blocks the KP and holds back the QP, dare
+QB38, blocks the KP and holds back the QP, dare
 not be removed. It is, therefore, an excellent object
 of attack.
-Q—Kt
-Q—Kt7
-
+— Kt K—R
+17. ('Q—Kti P—QR4
+18. R—Kt PKs
+19. Q—Q5 Q—B
 White’s game suffers of want of design. There is
-no possible object in all this manceuvring of the
+no possible object in all this mancuvring of the
 heavy pieces. His policy should have been one of
 defence, which he might conduct on the lines
-Kt—R2, P—KB3 a.s.0., and perhaps successfully.
-
-20. R—Kt6 R—R2
+Kt—NR2, P—KB3 a.s.0., and perhaps successfully.
+20. R—Kt6 R—]t2
 In order to have his Queen free for the following
-threat (21)....P—B5; (22) B—Q2, BxP; (28
-PxB, QXP ; (24) Kt—R2, P—B6, etc.
-
+threat (21).... ; (22) B—Q2, BxP; (28
+PxB, QxP ; (24) 22, P—B6, ete.
+7A — he P. 35
+P—Kt4
+Q—Q
+Kt—B3
+Kt t2
 The RP shall advance and then the KtP, to be
 followed by Kt—Kt4, where the Kt will have in
 conjunction with his advanced Pawns, a command-
@@ -2786,77 +2831,88 @@ No strong point is left tothe White party in the rear
 of the Black Pawns, nor in front of them, during
 the whole of the tedious process.
 
+16.
+
+(
+(
+
 [[page 78]]
 
-BLACK.
+Back.
 
-WHITE.
+WHuiITte.
 
 Here we have the beau ideal of the concluding
 stages of a King side attack supported by a
-chain of Pawns. If PxP, all the lines are opened
+chain of Pawns. If Px P, all the lines are opened
 
 [[page 79]]
 
-ee
-
-1J
-
+79
 by P—B6 with tremendous effect. White cannot
 much improve his position, as his pieces have no
+ee space to execute any movements. So Black bas any
 
-А space to execute any movements. So Black bas any
 amount of time to prepare the finishing stroke.
-93. P—Q4 PxBP
-93. KRP Kt—R6
+
+32. P—Q4 Px BP
+
+33. KtPxP Kt—R6
+
 34. B—B2 Ktx Kt
-55. PxBP
-Of course, if (35) Bx Kt, B—R6ch wins.
-JBL. iE Q—R6ch
+
+S050 SDE
+Of course, if (35) Bx Kt, B—R6ech wins.
+
+DGit: shuts (J—R6ch
+
 36. K—K
 or (36) KxKt, B—KB3 the White King being
 quite helpless.
-T EN eM, Kt x Pch
-37. Rxkt QxR
+
+BHAT 3 Ae Kt x Pech
+
+37. RxkKt QxR
 and Black won easily a few moves later.
 
 Do not overlook how the apparently unimportant
-sixth move on the part of Wlute was the real reason
+sixth move on the part of White was the real reason
 of all the trouble that he had to undergo later.
 
-WHITE. JLACK.
-Steinitz. Zuckertort.
+WHITE. SLACK.
+Steinitz. Auckertort.
 1. P—K4 P—K4
+
 2. Kt--KB3 Kt—QB3
-3. P—Q4 ESE
-і. GRIP Kt—B3
-—
+3.° P—=OA se
+1. KtxP Kt—B3
 
 According to our rules this should be the strongest
 reply. It certainly is a move that answers all
 purposes.
 
-5. Kt—QB3 B—Kt5
-° 6. KtxKt KtP x Kt
-T. 8—08 P—Q4
+‘
 
-PxP РУР
+5. Kt—QB3 B—Kt5
+. 6. Ktx Kt KtP x Kt
+i. B=@s P—Q4
+
+PxP EXP
 
 [[page 80]]
 
-9. Castles
-10. B—KKt» P—B8
+9. Castles Castles
+10. B—KKt5 P—h3
 
-ll. Kt—K2 B—Q3 —
-
-13. Kt—Kt93
+"11. Kt—K2 B—Q3 =
+12. Kt—IKt3 }
 
 The Kt occupies a square which White would do
 
 better to reserve for the Bishop. 12) Kt—Q4 seems
 therefore preferable.
 
-TA P—KR3
+Wy eee es P—KR3
 
 13
 
@@ -2864,47 +2920,50 @@ Wire.
 
 [[page 81]]
 
-81
+ESS g trade Kt—Kti
+Excellent! Black now threatens Q—R5. If White
+replies xm? (14 P—KR3, then KtxP; (1 1) K x Kt,
+Q—R5 ; (15) Q—B3, P. KB4 winning.
 
-13 Kt—Któ
-
-replies by (14) P—K КЗ, then KtxP; (14) KxKt,
-Q—R5 ; (15) Q—B3, P—KB4 winning.
-
-14. B—K2 Q—R5
-16; BMI xn
-16. Q—B B—K7
+14. B—K2 (QW—R5
+16. BME BxPR
+16::. -Q—B B—K7
 
 What he purposes with this is not very clear.
 He ought to strike hard while White is yet
 hehind in the development of his Rooks, thus :
 (16) ...., P—KB4; (17) B—B4. B—B4; (18) R—K,
-D—KKt4; (19) B—K3, Bx B; (20) Px B, P—B5,
+P—KKt4; (19) B—K3, Bx B; (20) Px B, P—B5,
 with an excellent attack; or even (16) B—Q2 will
+
+rs
+
 give him a lasting attack, difficult to meet.
 
-17. R—K B—R3
-18. B—B3 P—KP4
+17. R—K 3— RS
+18. B—B3 P—KB4
 19. R—K6 QR—Q
 
-90. Q—Q2
+20. Q—Q2
 
 Now he threatens Q—Q4, or the doubling of the
 Rooks on the open file; but mark how finely Black
 frustrates all this.
 
-20. ua SB P—Q5
+Be: situs Sale P—Q5
+
+21. B—Ré5
 
 Of course he cannot take the Pawn without losin
 a piece,
 
-91. 2 TS s R=Q2
-22. RxB RxR
-23. )—Kt4 Q— B3
-24. R—Q R—Q4
-25. BXR Qx B
-96. 1—65 Q—K
-91
+| ed 2 ir R—Q?2
+99. RxXB RxR
+23 3—Kt4 Q— B3
+4." R=O R—Q4
+25: BxR QxB
+296. Ki—Rs Q—K
+27. Kt—B4 R—Kk4
 
 [[page 82]]
 
@@ -2912,47 +2971,52 @@ a piece,
 
 Black is first to take the open file—a great
 advantage, which White should not have yielded at
-move 26.
+move 26,
 
-This manœuvre with the RP, which shall make
+28. P—KR P—B4
+29. P—R5
+
+This manoeuvre with the RP, which shall male
 the position of the Kt unassailable, is misplaced.
 The RP exposes itself only to the attack of the
 Bishop.
 
+4 ee ate R—K5
+
 This unnecessary advance is the principal reason
-of the speedy conclusion that follows. Black's play
+of the speedy conclusion that follows. Black’s play
 from now to the end is admirably consistent and
 strong.
 
-е ЕК Q—Kt
-31. P—KKt3 (Q—K4
+a0e: sees Q—Kt
+31. P—KKt3 Q—K4
 32. Kt—Kt6 Q—Q3
 33. Kt—B4 P—Q6
 34. P—Kt3
 
-If (34) Ktx P, Bx Kt; (35) Qx B, R—KS8ch, wins
-the Rook or Queen.
-о Sarr A P —B5
+>
 
-3
-35. R—Kt Кк —R2
+If (84) Ktx P, Bx Kt; (85) Qx B, R—K8ch, wins
+the Rook or Queen.
+
+Sa Fs P —B5
+35. R—Kt K—R2
 36. K—R2 Q—QKt3
 
-First rate; he now threatens R—KT7.
+Tirst rate ; he now threatens R—K7.
 
-37. K—Kt B—Kt2
-38. R—Kt2 1—B3
-39. P—B3 Q—B4ch
-10. Q—B2 R—Ksch
+37.. K—Kt B—Kt2
+38. R—Kt2 Q—B3
+39. P—B3 Q—BAch
+40; ‘QO—B2 R—K8ch
 
 41. K—R2
-
-or (4i) K—Kt2, R—K6
+or (41) K—Kt2, R—K6
 
 [[page 83]]
 
-her oc MIT QxQ
-12. RxQ BxP
+Di a se ee QxQ
+12; RX BxP
 
 Decisive. The QP must now win.
 13. P—KKt4 B—K7
@@ -2969,25 +3033,23 @@ Corollary: If you do the re-action will place
 your army in a critical position, and the inevitable
 counter attack will find you in disorder.
 
-i.) Let it be the first object of your attack to
-
-s create strong points as near your opponent’s camp as
-
+ii.) Let it be the first object of your attack to
+. create strong points as near your opponent’s camp as
 possible, and occupy them with pieces which have
 from there a large field of action.
 
 Corollary: Try to force your opponent's Pawns to
 advance on the side where you attack.
 
-WTE. BLACK.
+WHITE. Back.
 Dr. Noa. Dr. Tarrasch.
 1.. P—Ka P—K4
 2. Kt—KB3 Kt—QB3
-3. )—Kt5 Kt—B3
-1. Castles Ktx P
-5. R—K Kt—Q3
-б. ER B—K2
-Ti, REKE Kt x Kt
+3. SB—Kt5 Kt—B3
+4. Castles Ktx P
+5. R—K Kt—@3
+6. B—R4 3—K2
+Ti. Ret Kt x Kt
 
 Rx Kt Castles
 
@@ -2995,29 +3057,35 @@ Rx Kt Castles
 
 84
 
-Now Black's development is excellent, and the
+Now Black’s development is excellent, and the
 Pawn position unassailable.
-9. P—Qł Kt—B5
-10." R—K P—Q
-M. P—QB3
+
+9. P—Q! Kt—B5
+
+10. R—K P—Q+
+
+11... P—QB3
+
 White has no time for such a move. (11) B—Kt3,
-Kt—R4; (12) Kt—B3, Ktx B; (13) RPx В, B—Q3;
-14) Q—B3, P—QB3; (15) B—D4A4, is a sounder line
+
+Kt—R4; (12) Kt—B3, Ktx B; (13) RPx B, B—Q3;
+14) Q—B3, P—QB3; (15) B—Dz4, is a sounder line
 of play.
-BLA VIAE B—KB+
+
+Sh eee en ae B—KPB4
 Immediately bearing down on the weak points of
 
 White, Q3, QBz.
 
-12, -Kt—Q23 Ktx Kt
-13. Bx Ke B—Q3
-14. Q—R5 B—Kts
-15 Q— R3
+12. Kt—Q?2 Kt x Kt
+ta." Bsckke B—Q3
+14, ‘Q—R5 B—Kes
+15: Q=R3
 
-This manenvre has not much point. (14) B—QB2
-is more to the purpose.
+This mancenvre has not much point. (14) B—QB2
+is more to the purpose,
 
-rt n AEN P—QB3
+BE Ove ee as P—QB3
 
 From here to the end Black’s play is simply
 classical. Mark how finely Black will combine the
@@ -3028,210 +3096,265 @@ his own strongly posted QB, and the lack of pro-
 tection of the White QKtP for a highly logical and
 successful attack.
 
-16. R—K2 Q—Kt2
+16. R—K2 Q—Kts
 17. B—Kt3 P—QR4
 
 Capital! Developing the QR, dislodging the
-obstruction, and keeping the QKtP in its unsafe
+obstruction, and keeping’ the QKtP in its unsafe
 position.
 
 [[page 85]]
 
-1°, B—K3 p—n5
-— ۾‎ 19. B—Q KR—K
-20. A—B P—KB4
-Grand! Ile forces White to advance either the
-KKtP or KBP. In the latter сазе K5 becomes a
-very stromg point, iu the former tlie Q is obstructed,
+wr lg 19. B—Q KR—K
+20. R—B P—KkB4i
+Grand! Ile furees White to advance
+KKtP or KBP. In the latter case
+very stromg point, in the former the Q is obstructed,
 and the P position weakened.
-
-21. P—KB R—K2
-22. QR—B2 QR—K
-23 3—B Q—Kt4
-
+21. P—KB4 R—K2
+99: QR—B2 QR—K
+23. B—B Q—Kt4
 preventing Q—Q3, and again bearing down on the
 central weak points of the White game.
-
 24. Q—B3 Q—B5
-25. P—QRS3 R—K5
-26.. P—KKt8 P—B4
+25. P—QR3 R—K5
+26. P—KKt3 P—B4
 To get his reserve force, the KB, into play.
-
-27, ЖЕҢ, BPxR
+DT, ALOR BePxR
 28. Q—K3 Q—Q6
 29. QxQ PxQ
+au. R—B2 pP—Kt4
+ol. j—-Q2 B—K2
+32. P—BS B—B2
+33. R—B Px Pe.
+o4;, PRY B—B3
+wo, B—OBb3 R—K5
+36. “B—B3 Bx Peh
+ow 37. K—Kt2
 
-30. R—B2 P—Kt4
-31. B=Q2 B—K2
-32. P—B5S 3—B2
-33. R—B PXP
+A mistake
 
-34 Px P B—B3
-do. B—UB3 R=R5
-36. B—B3 Bx Pch
+if, B—K3
 
-aw 87. K—Kt2
-
-A mistake. (37) Bx B, Rx B; (38) R—Q is by far
 the preferable policy.
 
-PU „AŻ FR BxB
 Energetic and decisive, but not very difficult to
+
 foresee.
+
+Siiix, Gelete Ft
+
+P—It5
+
+37) Bx B, RxB; (38) R—Q is byfar
+
+KX5 becomes a
 
 [[page 86]]
 
 38. BxR PxB
-39: АРИВ B—Kt6 ae
+89: «PB B—Kt6 —
 
 and White resigns, for after (40) K—B2, P—Q7;
-11) K—K2, B—B5oeh he will lose his Rook.
+11) Ik K2, B—B5ch he will lose his Rook.
 
-ONE or MY MATCH (GAMES or 1892.
+One or MY Maron Games or 1892.
 
-WHITE. Brack.
+Witrre. Back.
 Lasker. Blackburne.
 1. P—Q4 P—Q4
-2. Kt—KB3 Kt—KB3
-3. P—D4 P—K3
-t. Kt—B3 QKt—Q2
-5. B—B P—B3
+2. Kt—KB3 Kt—K BS
+3. P—B4 P—K3
+1, Kt—B3 QKt—Q2
+5. B—B4 P—B3
 
 On account of the last move which is more or less
-forced (not to allow QKt—Kt5) the development
+forced (not to allow QKt—Ktd5) the development
 chosen by Black is not advisable.
 
-6. P—K3 Kt=R
-7. B—Kt5 3—K2
+6. P—K3 Kkt—R4
+7. B—Kt 5 3—_K2
 8. BxB QxB
-9. B—QS P—KKt3
+9, B—Q3 P—KKt3
 10. Q—K2 Castles
 
 11. Castles K side P—KB4
 
-Attacks on the K side in this opening have usually
+Attacks on the K side in this opening huve usually
 
 little hope of success. An inspection of the position
 
-wil show that the K side does not present +
+will show that the K side does not present nile
 weaknesses that could be assailed. The fight is,
 
 therefore, in the centre and on the Q side.
 
-12. KR—Q QKt—B3
-1 B B—Q2
+12, KR—Q QKt—B3
+13. 4QR-—B B—Q?2
+14. ‘ x BK
 
-14. $ i BK
-1
+15. 2
 
 [[page 87]]
 
-5i
+87
 
 Black has, with his 11th move, stopped the advance
 of the White KP. The White Q is therefore now
-available fov the Q’s wing.
+available for the Q’s wing.
 
-ISU t Pow RQ
-16. P—QR3 Kt—4Q2
-17. Kt—B3 Kt=Kt2
-
-18. R—K
+Et wegane R—Q)
+16... P—QR3 Kt—Q2
+17. Kt—B3 Kt—hkt2
+1¢, R—K
 White intends a Q side attack; and, therefore,
+
 makes first preparations to take advantage of any
 forward movement that Black might undertake on
 the K side, beginning with P—B5.
 
-С ZA Kt—B3
+Lie eae Kt—B3
 19. P—QKt4 Kt—K5
 20. Kt—K5 Ktx Kt
-21. QU XKt Kt—R4
-22. P—QR4 Kt 3
-23. P—Kt5 Kt—Q2
-24. Kt—D3 Px BP
+21. QxKkt Kt—R4
+72: P—QR Kt—B3
+23. P—Kt 5 Kt—Q2
+24. Kt—B3 axe
 
 White threatened now P—B5, followed by P—R5
 and P—R6, to establish a dangerous passed Pawn
 
-at Во.
-
-25. ОХР Kt—Kt3
-26. Q—Kt3 PSE
-OTW PO B—B2
-28. Kt—Kó R—B
-
-29. RR
+at BS.
+208. WX Kt—Kt3
+26. Q—Kt 3 PxP
+27 Ex P j—B2
+98. Kt—Ks i—B
+29. R—R
 
 The object of White's attack was to keep the QRP
-back, which 1s now indefensible.
+back, which is now indefensible.
+
+Bay owes R—R
+
+$0;° “RK KR—B
+31... KR—R2 Q—B2
+32. P—Kt3 Q—B6
 
 [[page 88]]
 
+32. (ORO RxQ
+$4. REP Rx
+ap Rx R N—B2
+
 The attack has now succeeded. White has the
-advantage of a Pawn plus ou ilie K side. What
-remains is to convert tliis into positional superiority
-—not an easy process, as still there are hardly any
+advantage of a Pawn plus on the K side. What
+remains is to convert this into positional superiority
+—not an easy process, as still there are hi ardly any
 assailalle points in the Black camp.
 
-| 36. K—B j—k |
-| ar. K—K2 KB
-| 88. kK—O2 K—K2
+36. K—B B—h
+
+ae. K—K2 kK—B
+
+38. K—Q2 K—Kk2
 39. R—K3 K—Q3
-10, P—D3 —B
-11. P—K4 —B2
-12. -R—R „ZE ||
-pis TD DM t--B2
-t4. R—QKt t—B |
-15. R—K3 K—K2 |
-16. P—R5
+10. P—B3 R—B
 
-The decisive manoeuvre. If the P is taken, the
+11, P—K4 R—bB2
+12. R—R R—}
 
-two isolated RPs will be a splendid object of attack, |
-well worth the sacrifice. |
-CURE K— B3 |
-РО Del |
-48. R—KR K—K12 `
+fio Pp— ha R--B2
+i4, R—OQKt R—B
 
-Here, after some manœuvres to complete the third
-hour (we played eighteen moves an hour) the game =
-went on at move 55, the position being unchanged.
+5. R—K3 K—K2
+16. P—lsd
 
-55. P—Kt4 PZP
-58. PXP R—QR
-57. P—Kt5
+The badaies manceuyre.
 
-threatening Kt—Kt4—B6. And so on,
+If the P is taken, the
+
+two isolated RVs will be a splendid object of attack,
+well worth the sacrifice.
+
+46.
+17.
+48.
+
+Ix
+PP
+
+Ix
+
+—B3
+mI?
+K12
+
+Here, after some manceuvres to complete the third
+
+hour (we played eighteen moves an hour) the ga
+went on at move 55
+
+53.
+56.
+o7.
+
+threatening Kt
+
+P—Kt4
+PxP
+P—Ktd
+
+—Kti— BG,
+
+, the position being unchange l.
+
+gp Og
+
+R
+
+QR
+
+And so on,
+
+Pr)
 
 [[page 89]]
 
+|
+
+kre es R—N6
+
+58. K—Q2 R—R7 ch.
+49. K—K3 R—R6
+oO. Wk B4 Ki—Q2
+61. s$— 4 xt 5
+
+Go ROL
+
 The finishing stroke. The Rook will now enter
+ria BT into the Black camp.
+Nn—NK4
+KP
 
-via BT iuto the Black camp.
-63. B—
+O41.
 
-64. R—B:
+anil White won easily.
 
-anl White won easily.
-
-ate ate ate
-ЫШАН
-"Учуз viv
-
-—— €——M———— MÀ کے‎ À——Po ран
+ate ste. st
+a ea
 
 [[page 90]]
 
 No. 9
 
-Gentlemen, —T'le principles of defence will be the
+Gentlemen, The principles of defence will be the
 subject of our lecture to-night.
 
 If the attack is the process through which obstruc-
 tions are brought out of the way, the defence is the
 art of strengthening them, of giving firmness to
 your position, and of averting the blow directed
-against you. - When your position is not inferior to
+against you. When your position is not inferior to
 that of your opponent, and he nevertheless makes
 preparations toattack you, disregard them altogether,
 develop reserve forces, avoid his attack by the
@@ -3240,17 +3363,16 @@ rate boxer, who in the nick of time and with an
 almost imperceptible movement evades the blow)
 and institute a quick counter action. When you,
 however, have been unfortunate enough to com-
-momise yourself, to give your opponent an
-undeniable reason for, and tangible object of attack
+promise yourself, to give your opponent an
+undeniable reason for, and te angible object of attack
 which may occur to the best and most cautious
 player, as the result of an unsuccessful attack) you
-һауо to act very differently.
+have to act very differently.
 
 Also here common sense tells us exactly how to
+seed, Every position will comprise points which
 
-Every position will comprise points which
-
-proceed.
+?"
 
 [[page 91]]
 
@@ -3260,155 +3382,154 @@ are exposed to the action of the hostile forces
 and other points which are well guarded. An
 attack will direct itself in the first instance against
 your weakest points— for instance against the
-КЕР and KKtP after Castling, or against a Kt
+KRP and KKtP after Castling, or against a Kt
 at B3, etc. You will, therefore, first of all, vacuate
 these points, if they are occupied by men of
 great importance, the Queen, or Rook, for instance,
 and also frequently a Knight and a Bishop;
 secondly, you will have to give them support;
-place the support in points which are not easily
-accessible by the enemy. The rest of your army is
+place the support in -points which are not easily
+accessible by the enemy. ‘The rest of your army is
 best employed in engaging the reserve force of the
 enemy—that is, such force which it will take him
-time and labour to utilise for the purposes of his
+time and ‘labour to utilise for the purposes of his
 attack.
 
-The object of your opponent's attack is, generally
+The object of your opponent’s attack is, generally
 speaking, to change the position of your men in a
 certain quarter by force. Abstain from changing it
 voluntarily, except for most forcible reasons. This
 is where most chess players fail. In order, for
 instance, to avoid the approach of a Kt or Bishop to
-Kt5, they advance the RP to R3, losing a move,
+Kt5, they advance the RP to R38, losing a move,
 and besides, as a general rule, impairing the
 strength for purposes of defence of the chain. of
 Pawns on the wing; or they advance the KKt
-Pawn to Kt3, to drive a Kt away posted at KB4,
+Pawn to Kts, to drive a Kt away posted at KB4,
 which, however well placed, is usually not half as
 dangerous as this move; or they retire a piece,
-because it may be driven away. W ait with all such
+because it may be driven away. Wait with all sueh
 moves until your antagonist has expended some
 time, material position, etc.—well, call it, taken
-altogether, some of the “ power" at his disposal—
+altogether, some of the “ power’? at his disposal—
 on them.
 
 [[page 92]]
 
-For the rest your defensive movements must of
-course be subservient to the objects of the enemy's
-attack. You may, therefore, revert the rules for
+ga
+
+lor the rest your defensive movements must of
+course be subservient to the objects of the enemy’s
+attack. You may, therefore, revert tle rules for
 attack; let it be your object to vrevent your
 opponent from creating strong points very near your
 line of defence. That comprises everything, as we
 shall see in the instances that are to follow.
 
 1. P—K4 P—K4
-2. Kt—KB3 Kt—QD3
-o. Oa РР
-L KE Kt—K D3
-5 Ktx Kt KtP x Kt
-6. B—Q3 P—QI
+2. Kt—KB3 Kt—QB3
+3. .P—@4 PxGP
 
-7. P—K5
+4). EGE Kt—K B3
+5. Ktx Kt KtP x Kt
+6. B—Q3 P—Q!
+
+gomaen a Tg
 
 Black has followed up to this point the rules of
-development. He has given to White no object of
+development. Ile has given to White no object of
 attack, none of his pieces being in a weak position.
-White's attacking manceuvre is therefore premature.
+White’s attacking manceuvre is therefore premature.
 
-b. veau Kt—K:5
-5. Castles )J—QD4
-9. 1—KR3
+fis Gara. Kt—Ki5
+8. Castles B—QB4
+9. VL—KRS3
 
 Now follows a clever stroke, which shows how
-unsound all White's play has been.
+unsound all White’s play has been.
 
-l md es trot Ktx KP
-10 i—K Q—D3
+bool AEE Ktx KP
+10 t— Kk Q—Bs
 11. Q—K2 Castles
-12. QxKt QX Pech
-13. K=BR BxRP
-М PXB Q—B6ch
+12. Ox Ket Q~x Pech
+13. K—K Bx RP
+it. -—PxB Q—BG6ch
 15. K—R2 B—Q3
 
 and Diack wius.
 
-~-
-
 [[page 93]]
 
-1 P—K4
-2. Kt—KB8 Kt—QB3
-3. P—QA PxP
-і. — 134 1_4
-5. Castles Kt—K B3
-(5) P—Q3 would be more in conformity with
+1, P—K4 P—K4
+2. Kr—KB8 Kt—QB3
+3. P—Q4 PP
+1. Bh B—la4
+5. Castles Kt—KB3
 
-onr rules. The text move is slightly inferior, and
+(5) .... P—Q3 would be more in conformity with
+onr rules. ‘The text move is slightly inferior, and
 gives White the opportunity to a violent onslaught,
-which however, in the face of Black's splendid
-development, fails against the best line of defence.
+which however, in the face of Black’s splendid
+development, fuils against the best line of defence.
 
-6. P—K5 P—Qt
+6. P—K5 PQ
 
 The right reply. To remove the Kt would be vastly
-inferior. If, for instance (6)...... Kt—K5 ; (7)
-B—Q5 would disorganise Black's game ; and if (6
-NO Kt—Kt5; (7) Bx Peh, К x D; (8) Kt—Któch,
+inferior. If, for instance (6)...... Kt—K5 ; (7
+B—Q5 would disorganise Black’s game ; and if (6)
+Poa. ot Kt—Kt5; (7) Dx Peh, Kx B; (8) Kt—Ktich,
+might follow.
 
-T RYZACH PXB
-8. R—K ch B—K3
-9. Kt—Kt5 Ос
+7. ay PxB
+8. R—Kch nes
+9. Kt—Kt5 QO
 
-Not 0—02, as (10) КЕХ B, Px Kt; (11) Q—Rśch,
+Not Q—Q2, as (10) Ktx B, Px Kt; (11) Q—Rich,
 would allow White to gain the KB.
 
-10. Kt—D5 Q—B4
-11. P—KKt4 Q—Kt3
+10. Kt—RBs Q—B4
+ll, P—KkKt4 Q—Kt3
 
 Black must not take the KBP, as White would
-nnswer with (12) Kt—Q5, 9—9; (13) RxBch,
-PxR; (14) KtxP. Now Black threatens to
+answer with (12) Kt—Q5, Q—Q; (18) RxBch,
+Pacis 14) KexP. Now Black threatens to
 Castle Q side with a magnificent game, as White
 through his attacking manoeuvres has vastly im-
-paired the solidity of his position.
+paired the solidity of his position,
 
 [[page 94]]
 
-94
-12. QKt—K4 B—Kt3
-
-13. P—KB4 Castles Q side
+12, QKt—K4 B—Kt3
+13. P—EB4 Castles Q side
 14. P—B5 BxP
-
-I5. sr XD QxP
+16. PXB QxP
 
 At last White has recouped himself in material, but
-at whatan expense! He is three Pawns behind, his
+at what an expense! He is three Pawns behind, his
 King is in a totally unsafe position, his enemy is
 brilliantly developed, and the QP and QBP, far
 advanced and well protected, are ready for decisive
 action whenever the slightest opportunity is offered.
 All this for a minor piece.
 
-16: "Ex P KR—K
+1G; "RSP KR—K
 17. Kt—Kt3 P—Q6ch
 18. B—K3 Bx Beh
-19. RxB Q—B<
+193) RSB Q—B¢
 
 or Qx Kt winning. Similar conclusions follow in
 any variations that White may choose after move 13.
-'Therefore let us go back to that position, and vary
+Therefore let us go back to that position, and vary
 the attack.
 
 13. KtxBP
 
-A bold sacrifice, to maintain the attack. If KorQ
+A bold sacrifice, to maintain the attack. If K or Q
 takes Kt, Kt—Kt5, will regain the piece with an
-excellent position. If Вх Kt, White must be
+excellent position. If BxKt, White must be
 satisfied with driving the Kiug into a somewhat
-exposed position by (14 PRE QXP; 15
-Kt—B6ch, K—Q ; (16) Q—B3 with good attacking
+exposed position by (14) PxP, QxP; (15
+Kt—Bé6ch, K—Q ; (16) Q—B3 with good attacking
 possibilities against the exposed King. Black, how-
 ever, has just as bold a reply, which utterly turns
 the tables and gives him the attack against the
@@ -3417,13 +3538,14 @@ weakened K side of White.
 [[page 95]]
 
 —
+S « we 7S re)
 WHITE.
-Lia, Z Castles
-Now, at once all of the White pieces become bad КА
+LB, aia Castles
+Now, at once all of the White pieces become badly
 placed, and must speedily return to their camp. The
-> a tide turns and the reaction sets in.
-14. KKt—Kt5 B—Q4
-IS Psp KR—K
+= ae tide turns and the reaction sets in.
+l4. KKt—Kt5 B—Q4
+16. BSP KR—K
 16. Kt—Kt3 P—KR3
 17. Kt—R3 Kt—K4
 
@@ -3431,67 +3553,66 @@ and Black should win; or perhaps more effectively,
 
 [[page 96]]
 
-DANS M. RxR
-+ 1 7 › z |
-18. QxR ER—K >
-19. Q—Q K:—K4 I
-20. Kt—B4 Q—B3 |
+WY Sere ee Rx Rh
+“ 18. QxR R—K
+19. Q—Q K'—K4
+20. Kt—B4 Q—B3
 with a brilliant attack.
-l. P—K4 P—K4
-2. Kt—KB3 Kt—QB3 . |
-3. P—QB3 |
-The Ponziani opening. I cannot recommend it to
-you on account of tlie questionable early advance of
+1. P—K4 P—K4
+2. Kt—KB3 Kt—QB3
+3. P—QBS
+The Ponziani opening. I cannot ee it to
+you on account of the questionable early advance of
 the QB Pawn which it involves.
-o by cid ev P—Q4
+A ee P—Q4
 An excellent answer. By his third move White
-has weakened the square Q3 ; so Black tries to open
+has weakened the square Q3; so Black tries to open
 the Q file, to get possession of that very important
 point.
-4. Q—R4 PXE
-4. BEEE Q—Q4
-6. B—Któ KKt—Kk2
+4. Q—R4 PxP
+&;..Ktex.P O—O4
+6. B—Ktd KKt—K2
 7. P—KB4
-This is the move given by Staunton. It is iutended
+This is the move given hy Staunton. It is iutended
 to keep up the attack, which by the exchange of the
 minor pieces would be utterly lost. White threatens
 now B—B4, and Staunton lets Black therefore reply
-by PxP e.p. A fine Liverpool player, looking at
+by PXP e.p. A fine Liverpool player, looking at
 the position with the instinct of a true chess player,
-thought that there must be, against such precipitate s
+thought that there must be, against such precipitate oI
 
-attack as White has undertaken, a beiter reply.
-And this is how he defcated one of his oppona; in
+attack as White has undertaken, a_ beiter reply.
+And this is how he defeated one of his SY PORONS in
 a match game.
-RER E 3—Q2
-8. KtxB K x Kt
+tO eee ete j—Q2
+S$. Kexs Kx Kt
 Kt—B4
 
-'ustles
+‘ustles
 
 [[page 97]]
 
 Black has by far the better development, and now
-threatens B—BAch.
+threatens B—4ch.
 
-10. P—Qkt4 P—QR4
-11. K—K РР
+10. P—QKta P—QR4
+ll. K—R Por
 12. Bx Ktch PxB
-13. QXR B—B4
-14: ‘Ox Kt—Kt6ch
-15; Px КА (J—RAcheckmate.
-WHITE. BLACK.
-Blackburne. Burn.
-e 1. P—K4 P—K3
-2 P— Q4 P—Q4
-3. K:—QB3 Kt—K ВЗ
-t. P—K5 KKt—Q2
-5. Р—В4 P—QB4
-6, Exe BxP
-|. Q—Kt4 Castles
-B—Q3 P—B4
-9. Q—R3 Kt—QB3
-10. Kt—B3 —K
+is. QxR B—B4
+i -O@xt Kt—Kt6ch
+16>" Px ia (J—RAcheckmate.
+Wiuttte. BLAck
+Blackburne. Burn
+él. P—K4 P—K8
+Z P—Q4 P—Q4
+3 K:—QB3 Kt—KDB3
+i P—K5 KKt—Q2
+5 P—B4 P—QB4
+3 Px P BxP
+F Q—Kt4 Castles
+B—Q3 P—DB4
+9.-.:0—R3 Kt—QB3
+10. Kt—B3 t—Kt
 
 Black is evidently preparing his K side for a
 long siege. His last move answers that purpose
@@ -3499,9 +3620,10 @@ excellently. The Rook vacates the square KB for
 the Kt, which is there quite secure, and gives his
 support to the weakest point, the KRP, besides to
 K3 and to Kt3, and is always ready to obstruct the
-ККЕ file.
+KK¢t file.
 
 11. P—KKt4 P—KKt3
+12. P—QR3
 
 One of those harmless looking moves, ta prevent
 something that really is no threat at all. Those
@@ -3511,76 +3633,80 @@ advance of the KRP ?
 
 [[page 98]]
 
-JD oes B—QR3
-13. 3—Q2 P—QKt4
-i42 EP KtP x P
-15. Castles QR Kt—B
-
+LODO Naietes 2 B—QR3
+13. B—Q2 P—QKt4
+14 PP KEPxXP
+15. Castles QR Kis
 16. R—Ktch
 
 A bold and promising sacrifice, which yields a
 violent attack very difficult to meet.
 
-ПО ulla: BxR
-17. RxBch Kt—Kt3
+PONCE es La: BxR
+17. RxB ch Kt—Kt3
 18. Kt—K2 R—R2
 
-Again an excellent defensive manoeuvre. The
+Again an excellent defensive manceuvi®. The
 Rook protects several of the weakest points, and can
-be used as a means of obstructing the open K Kt file.
+be used as a means of obstructing the open KKt file.
 
 19. Kt—Kt3 KR—K2
 20. Kt—R5 K—R
+
 21. Kt—B6 R—KKt2
-29 1:0 — H6 Kt—B
+29-1 Q—R6 Kt—B
+
+9
 
 3. Kt—Kt5
 
 Black is practically out of danger, but must yet
 play very carefully. White intends now to continue
-with (24) Qx Reh, RXQ; (25) Kt—B7ch, Rx Kt;
+with (24) Qx Reh, RxXQ; (25) Kt—B7ch, Rx Kt;
 (26) R—Kt8 mate.
 
-DSL С adis R—Kt3
-94. Q5 R5 QR—KKt2
-25. R—Kt3 Q—K2
+74 Bae Sear R—Kt3
+1. Q—R5 QR—KKt2
 
-Another protection to the КЕР. White's attack
+5. 2h Kt3 G—k2
+Another protection to the KRP. White’s attack
 slackens down because his two Bishops cannot find
 an opening to add their weight to it.
 
-26. B—K2 Rx Kt
+26. 3—K2 Rx Kt
 vigorous and decisive.
 
-27 ESR Qx BP
+2h eK Qx BP
 
-28. R—QB3 1—0Q2
+28. R—QB3 B—Q2
 
-Kt—B3 K=Kt
+29. Kt—B3 K—Kt
+
+{
 
 [[page 99]]
 
-99
+2 4 |
 
-White threatened R×Kt, followed by B—QB3.
+White threatened Rx Kt, followed by B—QB3.
 
 30. Q—R3 Kt—Kt3
-31. Q—R6 Q—K2
-32. R×Kt. B×R
+31.. Q—R6 Q—K2
+32. Rx Kt. BxR
 
-A last attempt to neutralise Black's material
+A last attempt to neutralise Black’s material
 superiority by attack.
 
-33. B—B3 R—B2
-34. Kt—Kt5 Kt×P
-35. Kt×R Kt×Bch
-36. K—Q2 Kt×B
+$32 °3—BS R—B2
+34. Kt—Ktd Ktx P
+35. KtxR Kt x Beh
+36. K—Q2 Ktx B
 
 and Black won after a few more moves.
 
-BLACK.—Steinitz.
+Briack.—Steinitz.
 
-WHITE.—Lasker.
+Wuitr.—Lasker.
 
 [[page 100]]
 
@@ -3588,45 +3714,41 @@ WHITE.—Lasker.
 
 The annexed position occurred in my match with
 Mr. Steinitz; White to move. I played somewhat
-hastily. |
-
-jp |
-|
+hastily.
 
 being under the impression that Ktx R would lead
-
-to a draw by perpetual check. "This is, however
-
+to a draw by perpetual check. This is, however
 as, I believe, first pointed out by Tschigorin) not
-
-the case, e.g., (1) KtxR, Q—Kt8ch; (2) K—Q2, |
-QxPeh; (3 K—Q, Q—Któch ; 1) K—K2,
-
-Q—Bsch; (5) K-K! QxPch; (6) B—Q2,
-Q—Rśch; (7) K=K2, and White should easily |
+the case, e.g., (1) KtxR, Q—Kt8ch; (2) K—Q2,
+@s¢Pch.3.¢(8 K—Q, Q—Ktéch; 4) K—K2,
+Q—Bich ; 5) K—K! Q»xPch; 6 3—Q2,
+Q—R8seh; (7) K—K2, and White should easily
 win.
 
-Е Q 37
-pA 3— (Q9 R—K2
-3. Kt—K6 Q x Pch |
+1. (
 
-Here White must be extremely careful in selecting |
+Feigao? ) 4
+2. B—Q2 R—K2
+J Kt K6 Qx Pch
+
+Here White must be extremely careful in selecting
 his reply. If he plays the plausible (4) K—Q,
-Q—Kt8ch ; 5) B—B, Kt—Q6 ; (6) QxQP,
+Q—Kt8ch ; (5) B—B, Kt—Q6; (6) QxQP,
 KtxPch; (7) K—K2, Q—K4ch; (8) B—K3,
-Q x Bch, equalising the material forces, and with
+Qx Beh, equalising the material forces, and with
 good chances for a draw.
 
-4. Q—K3 Ох KtP
-Now follows a very important manceuvre, the key
-to White's defence.
+1; (O= KS Q~x ktP
+Now follows a very important manauvre, the key
+to White’s defence.
 5. P—Kt3
-If (5) Q—K2 instead, Black will answer by Q—Q4, |
-and have all {һе ©) side at his own disposal.
-Boo Vo R—K
+If (5) Q—K2 instead, Black will answer by Q—Q4,
+and have all the Q side at his own disposal.
+
+Bast Siena R—K
 
 To take the RP would not be sufficient to keep
-the balance of forces; White would reply with K—Q
+the balance of forces; White would reply with K—Q)
 
 [[page 101]]
 
@@ -3634,7 +3756,9 @@ the balance of forces; White would reply with K—Q
 
 or P—Kt5, and very soon be able to assume the
 attack.
-699—2 Q—R6
+6. Q—K2 Q—R6
+
+“
 
 The first symptom of the gradual exhaustion of
 Black’s attack. The Q would be better posted
@@ -3643,30 +3767,32 @@ playable, as P—B4 would now force the exchange
 of Queens.
 
 7. K—Q R—QR
-8. R—B2 R—R7
 
-Dlack's pieces are well placed, but they do not
+8. R—B2 R-—R7
+
+Black’s pieves are well placed, but they do not
 threaten anything.
 
-9. P—Kt5 P—]1344
-107 ОЛ ЛЕР роя
-liz K—B
+9. P—Ktd P—]34
+LO) Cte PQ4
+liz. K—B
 
 White threatens to drive the Rook away, in order
 to bring matters speedily to a climax.
 
-Lb u OC Q—Q6
+| I Q—Q6
 
-(11) ...., P—B5 would be answered by (12) Px P,
+(11) ...., P—B5 would be answered by (12) PxP,
 
-11) ...., Kt--Q6ch by K—Kt; and the resulting
+11) ...., Kt—Q6ch by K—Kt; and the resulting
 exchanges leave White always in the possession of
 his advantage.
 
-12. QxQ Kt x Qch
+2: -Os@ Kt x Qceh
 13. K—Kt R—Kt7ch
-14. K—R Ж ЕР
-15 .—B3
+14. K—R RxXP
+
+15 1—B3
 
 and White won the ending.
 
@@ -3674,22 +3800,20 @@ and White won the ending.
 
 102
 
-BrAck—Lasker.
+Biack—Lasker.
 
-[ш
-D
-59
+Wuirrre.—Steinitz.
 
-Wuirre.—Steinitz.
-
-This diagram shows the state of the game No. 18,
+This diagram shows the state of the game No. 18, |
 at move 33, White to play, of my match with Mr.
-Steinitz. I recommend you the careful study of this
+Steinitz. I recommend you the careful study of this fie
+
 position, in which White can keep the balance only
 by a very ingenious manceuvre of defence. The
 question concerns only the next move of White.
-Blaek threatens (1 KtxPch; (2) Ktx Kt,
-Bx Kt; (3) Qx B, Q—KS8ch, winning.
+
+Black threatens (1) .... KtxPeh; (2) Ktx Kt, ]
+Bx Kt; (8) Qx B, Q—KS8ch, winning. |
 
 How is White to save his game ?
 
@@ -3697,21 +3821,21 @@ How is White to save his game ?
 
 103
 
-If (1) R—B2, RxR; (2) BxR, Q—B3: (8
-K—Kt2, Ktx P; (4) Ktx Kt, Kt—K4, will regain
+If (1) R—B2, RxR; (2) BxXR, Q—B3: (3
+K—Kt2, KtxP; (4) Ktx Kt, Kt—K4, will regain
 the piece and keep the Pawn plus.
 
-If (1) R—K2, R—B8; (2) B—B2, Q—04; (3
-Kt—K3, Qx BP, or else (3) R—Q2, Ktx Pch; (4
-KtxKt, QxKt; (5) QxQ, BxQ; (6) RxKt,
-Rx В, should win. (1) Kt—K3 may be answered
-Buy eae Ss R—B8; (2) R—Q, KtxPch; (3
-Ktx Kt, RxRch; tH) KtxR, Q—Q4, again re-
-maining а Pawn ahead, with at least an even
+If (1) R—K2, R—B8; (2) B—B2, Q—Q4; (3
+Kt—k3, Qx BP, or else (3) R—Q2, Ktx Pech: (4
+Ktx Kt, QxKt; (5) QxQ, BxQ; (6) RxKt,
+R xB, should win. (1) Kt—K8 may be answered
+hal LD Rag sie t—B8; (2) R—Q, KtxPch; (3
+Ktx Kt, Rx Rech; t) KtxR, Q—Q4, again re-
+maining a Pawn ahead, with at least an even
 position.
 
-If (1) K—Kt2, KtxP; (2) KIX Kt, Kt—K4:
-3) R—Q3, R=B8 ; (4) R=Qśch, K—Kt2; (5)
+If (1) K—Kt2, KtxP; (2) KtxKt, Kt—K4:
+3) R—Q3, R—BS8 ;, (4) R—Q8ch, K—Kt2; (5)
 Q—R7, Q—B3, will yield an irresistible attack to
 the second player.
 
@@ -3728,7 +3852,8 @@ you follow the rules laid down, you will not search
 in vain. If.you will seek you will find, no matter
 how dangerous the attack may look.
 
-xix riw viv
+slg ste natz,
+iy yee
 
 [[page 104]]
 
@@ -3736,9 +3861,9 @@ Nos. 10, 11, 12.
 
 Gentlemen,— When both parties through the
 struggles of the middle game have held their own,
-when by the exertions undergone in attack and
+when hy the exertions undergone in attack and
 defence the material forces on both sides have
-become decimated, and direct attacks on the King
+hecome decimated, and direct attacks on the King
 have consequently lost any chance of success, the
 game enters upon a new stage, differing in many
 points from those preceding it. Of this part of the
@@ -3746,36 +3871,36 @@ game, called the end game, it is a characteristic that
 the King—hitherto the direct or indirect object of
 attack on the part of your opponent—over whose
 safety you anxiously watched, and whose power
-was limited to the protection of a fow Pawns needed
+was limited to the protection of a few Pawns needed
 for his own security, now becomes a powerful weapon
 of offence and aggression in your hands.
 
 When the game enters this last stage, the general
-rules for attack and defence ато not changed in any
+rules for attack and defence are not changed in any
 particular. Weaknesses will principally be repre-
 sented by Pawns, which are blocked, or cannot
 advance for some other reason, aud which, besides,
 cannot be defended by other Pawns. Here again
 the attack will direct itself against the weaknesses.
 Our weak points will be such as are open to the
-enemy's men or King, and not commanded by any
+enemy’s men or King, and not commanded by any
 
 [[page 105]]
 
 105
 
-of our own men nor by our King; our opponent's
+of our own men nor by our King; our opponent’s
 weak points will be our strong points, and again the
 attack will be directed towards those strong points,
 and will attempt to create new ones as near the
-hostile weaknesses as it has the power to do. Here
+hostile weaknesses as it has the power todo. Here
 also the attacking party needs, for success, a
 superiority of some kind. But in combination with
 all this, two new factors enter into the end game,
 which give it its peculiar character.
 
 The first is based on the greater facility acquired
-(in eonsequence of the exhaustion of the material
+(in conseqnence of the exhaustion of the material
 forces) to lead your passed Pawns to Queen. For
 that purpose there are never more than five separate
 moves required, and often less. If the line where
@@ -3789,14 +3914,14 @@ may be called points of vantage in regard to it. The
 game will very often then present a fight for the
 command of these points or lines of advance, which
 may be intercepted by our men, or from which the
-hostile forees may be driven back. Оп the other
+hostile forces may be driven back. On the other
 hand, being quite satisfied with the result that part
 of the hostile army is engaged in watching our
 passed Pawn, we may undertake an attack with all
 our forces in some other quarter.
 
 When attack and defence in the very latest stages
-of the game are so évenly balanced, and both our
+of the game are so evenly balanced, and both our
 own men and those of our opponent are so favour-
 
 [[page 106]]
@@ -3804,18 +3929,14 @@ own men and those of our opponent are so favour-
 106
 
 ably placed, that, unless the adversary voluntarily
-gives way, ne ther party can improve his position,
+gives way, neither party can improve his position,
 when, in other words, the move ceases to be a
-privilege, “time” (the right to move, that is to
+privilege, ‘‘time’ (the right to move, that is to
 do something useful), will assume a new and
 very different character. In such positions as
 are very frequent in well contested games, and
 
 Brack.
-
-NSW
-
-К Ж
 
 [[page 107]]
 
@@ -3830,7 +3951,7 @@ of moves to improve your position). This principle
 will manifest itself in the great care with which the
 two combatants hold back certain moves, which
 either would improve their position, or at least not
-affect it harmfully, until а favourable opportunity
+affect it harmfully, until a favourable opportunity
 has arrived for executing them.
 
 The principle of exhaustion may be illustrated by
@@ -3838,45 +3959,45 @@ the diagrams.
 
 White, manceuvring on the KR or KKt file, has no
 chance to force the win ; there is not sufficient space at
-his disposal. For instance, after (1) K—R3, K—R3;
-
-(2) K—R4, K—Kt:3, he would have to recede;
+his disposal. For instance, after (1) K—R8, K—R3 ;
+(2) K—R4, K—Kt8, he would have to recede;
 therefore we must leave that quarter of the board to
 the Black King. Our KRP will consequently be a
-weakness, and 1t will be wise to hold it back as long
+weakness, and it will be wise to hold it back as long
 as possible. The best position for the Black King
 to occupy will be Kt5. Whenever he will occupy
 that, our King must be ready to march to K3 or K5.
 From this we deduce the following line of play :
 
-l. K—R3 K—R3
-
+1. K—R8 K—R3
 2. K—Kt2 K—R4
-
-3. K—Kt3 K—R3
+3. K—Kts K—R3
 the first manifestation of the principle.
+4. KX—B2 K—R4
+5. K—K2
+Not (5) K—K3, as (5) ...., K—Kt5 would win a
 
-4. K—B2 K—R4
-
-5, K—K2
-Not (5) K—K3, as (5) ...., K—Któ would win a
 Pawn.
 
 [[page 108]]
 
-е ROSE K—R5 |
-6. K—Q3 K—Kt5
-7. K—K3 K—R6
-8. K—Q4 KD
-9, K—K»5 winning. |
+‘Ri
 
-|
+6. K—Q3 K—Kts
+7. K—KS Kk—R6
+8. K—Qd4 Ex3-
 
-EN
+9. K—K5 winning.
 
-D
+SLACK.
 
-WHITE. |
+wer ———4
+
+’®
+
+5
+
+WIlre. |
 
 White has two chances of winning, the one based
 on his passed Pawn, the other on the weakness of
@@ -3885,17 +4006,17 @@ on his passed Pawn, the other on the weakness of
 
 109
 
-the black RP. The black K occupies at present a
+the black RP. The black K oceupies at present a
 position of advantage in regard to both. This is
-changed by the following manœuvre :
+changed by the following mancouvre :
 
-1. K—Q5 K—B
-2. K—B4 K—Q
+l K—Q5 K—B
+2. K—B4 K—Q)
 3. K—Q4 K—B
-+ K—Q5 K—B2
-5," -K B5
+1, K—Q5 K—B2
+5. K—B5
 
-BLACK
+Back
 
 WHITE.
 
@@ -3905,70 +4026,90 @@ WHITE.
 
 Now the move is changed, and White wins easily ; or
 
-and mates in a few more moves.
-Ат ending by Mr. Locock (page 109).
+K—Q
+K—B
+K—Kt2
 
-White has two dangerous attacks; the one against
+and mates in a few more moves.
+
+An ending by Mr. Locock (page 109).
+
+White has two dangerous attacks ; the one against
 the weak Black KKtP, the K theatening it from
 KB4; the object of the other is to advance his
-P—K5, supported by the К at Q4. Therefore,
+P—K5, supported by the K at Q4. Therefore,
 when the White King will be at K3, the Black K
-must be able to occupy in that moment KKt4 ; and
+must be able to occupy in that moment KKt4; and
 when the White King will stand on Q4, the Black
 King must prevent the threatened advance by
-marching to КВЗ. If then the White King is
-„at Q3, ready to go in one move to either of these
-squares, the hostile King must stand on Kt3. Thus,
+marching to KB3. If then the White King is
+at Q3, ready to go in one move to either of these
+squares, the hostile King must standon Kt3. Thus,
 the different squares on each side correspond to
 each other. This mode of reasoning followed up, we
 shall come to the conclusion that White with the
-move draws, Black with the move loses.
+move draws, Black with the move loses,
 
 For example, if Black moves first,
 
-‚ K—R
-2. K—Kt2 K—K
+K—R
 
 [[page 111]]
 
-ri K—kKt3
+a.
+)
 
-8. K—Q3 K—Kt4
-i 9. К—Кз and wins; or
+8.
+’.
+8.
+9,
+10.
+ee
 
-IM SS DER. K—B3
-
-9. K—QGQ1 K—Kt3
-| 10. P—K5 P x Pch
-| 21. XP K—B2
-
-12. К—БВ5 winning.
+12.
 
 Now let White have the move.
 
-| l. K—B2 K—R2
-| 2. K—Q2 K—R3
-| 43. K—K2 K—R4
-1. K—Q2 K—R3
-5. K—B2 K—R2
-| 6. K—B3 K—Kt2
-| 7. К—В4 K—B2
-| 8. K—Q4 K—B3
-9. K—Q3 K—Kt3
-10. K—K3 K—Kt4, etc.
-
-One of the gentlemen present, Mr. MeLaren, asked
+One of the gentlemen present, Mr. McLaren, asked
 for the explanation of the following position :
+
+Kté K—R2
+K—B2 K—Rs3
+k—Q2 K—R4
+K—B3 K—Ktd4
+K—B4 K—Kt3
+K—Q3 K—Kt4
+K—K3# and wins; or
+Sdeas it K—B3
+K—Q1 K—Kt3
+P—K5 Px Pch
+KEx<P K—B2
+K—B5 winning.
+
+K—B2 K—R2
+K—Q2 K—R3
+K—K2 K—R4
+K—Q2 K—R3
+K—B2 K—R2
+K—B3 K—Kt2
+Kk—B4 K—B2
+K—Q4 K—B3
+kK—Q3 K—Kt3
+K—K3 K—Kt4, ete.
 
 [[page 112]]
 
-WHITE.
+yy
+
+these is K7.
+
+of
 
 This position depends also on the principle of
 exhaustion. Black’s points of advantage, from
-where he attacks the White Pawn, are three—K 7,
+where he attacks the White Pawn, are three—K7,
 K6, KB5. The most forward, and therefore, best
-of these is K7. Whenever the Black King is
+Whenever the Black King is
 
 [[page 113]]
 
@@ -3976,61 +4117,74 @@ of these is K7. Whenever the Black King is
 
 | there, the White King must be
 
-KKt2; and whenever the Black King
-
-ready
-
-to occupy
-marches to
-
-Кб, the White King must take the point KKt3.
-
+KKt2; and whenever the Black
+K6, the White King must take
 The game will run therefore
 
-1 K—R K—Q7
-2. K—R2 К )6
-ә К R3 K—Q5
-| K—Kt4 K—K6
-j. K—Kt3 K—K7
-6. K—Kt2 K—Q8
-TOA t (or R3) and draws.
+l. K—R K
+2 K—Re Kk
+3. K—R3 K
+‘i. K—Kt K
+5. K—Kt3 K
+6. K—Kt2 K
+tae ee t (or R3) and
+
+ready to occupy
+King marches to
+the point KKts3.
+
+K6
+KX7
+Q8
+
+draws.
 
 An attempt to force one of the passed Pawns
 
 will fail.
 
-1. K—R P
+1. K—R P—Ktd
 2. K—Kt2, and draws.
-
 Black with the move will win.
 
-Któ
+pees Peta. U K—Ks
 
-i PREZ: K—K8
-2. K—Kt2 K—K7
-| K=Kt3 K—B8
-i. K—R3 K—B7
-9. K—Kt4 K—Kt7 winning.
+2 K—Kt2 K—K7
 
-The following positions are illustrative of the
+3 K—Kt3 K—Bs
 
-power of the passed Pawn :
+i KK 3 K—B7
+
+5. K—Kt4 K—Kt7 winning.
+
+Ma
+
+power of the passed Pawn:
+
+The following positions are illustrative of
+
+the
 
 [[page 114]]
 
 114
 
-BLACK.
+Braox.
 
-D
-
+eS
+|
+’ A
+@ 6 Wy
+Ve
+\7 7; WH —-
 WHITE.
-
 White wins by a clever stroke, in which all the
 powers of the Pawn at Kt7 are made use of.
 1. R—B8 ch RxR
-2. QxP ch KxQ
+2, QxP ch KxQ
+
 3. PxR, becomes a Kt, wins the Q
+
 and the game.
 The above is more of a mid game combination
 than an end game type; but even backed by very
@@ -4040,154 +4194,174 @@ little force, a passed Pawn can be very dangerous.
 
 115
 
-BLACK.
+) Brack.
 
-Ó
-E]
-oN |
-AN |
-a, 4 7 tat |
-W HITE.
-1. -Kt—B3 B—Q
-2. Kt—K5 K—R2
-w
-" 3. Kt—Kt4 K—R
+&) |
+
+Wiuite.
+1, Kt—B3 B—Q
+a 2. Kt—K5 K—R2
+‘ 3. Kt—Kt4 K—R
 1. Kt—B6
 
 and wins, as Black has to move; if (3).... B—R5
 Kt4): (4) Kt—B6 ch would obstruct the Bishop file
-апа therefore win.
+and therefore win.
 
 [[page 116]]
 
-(41
+WHITE.
 
-Kt8
+Qa
 
-^d
+vi
+Kts
+
+>
+4
 
 Kt6
 
-and wins in а few more moves. In both of the latter
+and wins in a few more moves. In both of the latter
 cases the King of the winning party is exceedingly
-
 well placed.
 
 [[page 117]]
 
-2
+yd
 
-117
-
-BLACK.
-
-ry |
-TER |
-$,
-
-ИЕШЕ
-per
-
-— —————————
-
+Buack.
+VWilhii/
+i
+re
+Ww
+=
+j
 WHITE,
 
 The difference in the position of the Kings decides
 
-the struggle.
+*
+ae
+nes
+Sane the struggle.
 
-1. K—Kt8 R—Kt7ch
-3. K—R8 R—B7
-3 +—Вбеһ K—HR4
+Lo
 
-If K—Kt4, (4) K—Kt8 would speedily win.
-1. K—Kt8 R—Kt7ch
+» Peg oS
 
-5. K=R7 R—B7
+3 RR
+
+If K—Kt4, (4) K
+
+1K
+
+5. Js
+
+B6ch
+
+Kts R—Kt7ch
+R—B7
+Kk—R4
+
+Kt8 would speedily win.
+
+Kts K—Kt7ch
+
+t7 R—B7
 
 [[page 118]]
 
-118
+L118
 
-6. R—Bóch K—R5 |
-1. K—Kt7 —Kt7ch j
-8. K—R6 B7
+6. R—Bdch K—R5 |
+7 K—Kt7 R—Kt7ch r
+8. K—R6 R—B7
 
 9. R—B4ch K—R6
 
-10. K—Kt6 —Kt7ch
+10. K—Kt6 R—Kt7ch
 
-11. K—HRH5 d 37
+11. ‘K—R5 R—B7
 
-12. R—B3ch K wi
+12. R—B&8ch K—R7
 
-13. RxP
+13 Rx P
 
 and wins by Queen against Rook.
 
-Brack.
+Brack,
 
-nę
+—_
 
-WHITE.
+WHiIte.
 
 [[page 119]]
 
-m
+a
 
-EZ A R—Kt7ch
-9. K—B R—Kt5
-3. P becomes a Rook.
+Sates R—Kt7ch
+K—B R—Kt5
+P becomes a Rook.
 
-If P queens instead, R—Bóch, sacrificing itself,
+4]
+
+If P queens instead, R—Bo5ch, sacrificing itself,
 would force the stalemate.
-
-РЕЧ? +—QR5
-t. R—QR8 K—Kt5
 
 An excellent move. White threatened P—R6—R7,
 and then a check with his Rook. If now (5) P—R6,
 K—B6, threatening Mate, will force the draw, for
 instance (6) K—K, K—K6; (7) K—Q, K—Q6: (8)
-K—B, K—B6; (9) K—Kt, R=Któch and so on
-5. K—K2 K—B4
+K—B, K—B6: (9) K—Kt, R—Ktdch and so on
 
-6. P—R6 K—B3
+5. K—K2 kK—B4
+
+6, P—R6 K—B3
 not K—K3, as (7) P—R7, K—Q2; (8) R—KR8
 would gain the rook.
 
-7. K-Q3.
-The decisive manœuvre. The King comes now to
+Te =Q8.
+
+The decisive mancwuvre. The King comes now to
 the support of the Pawn, in order to liberate the
 Rook, while Black can do nothing to change the
 position to his advantage. The square QR7 is left
 free for the King, to allow him a place of safety
 against the checks of the Black Rook.
 
-(ERES ENS T Kk —Kt2
-8. K—B3 K—R2
+cher Sate a ess 9 k —Kt2
+8. K—B3 K-——R2
 
-9. K—kKt3 R—R4
-10. K=Kt4 R—R8
-1. K—Kt5 R--Kt8ch
-‹ K—B6 R—B8ch
+9. K—Kt3 R—R4
+10. K—Kt4 R—R8
+ll; K—Kts R-—Kt8ch
+- K—B6 R—B8ch
 
 12.
-13. K—Kt7 R—K18ch
-14 -R7
+18. K—Kt7 R—K18ch
+14 K—R7
 
 [[page 120]]
 
-Without this place of refuge the game would never
-be won. Now it is a very simple matter
+120
 
-af. woz © AG K—Kt2
-15. R—Kt8 —QR8
-16. R - Kt6 K 2
+Without this place of refuge the game would never i]
+be won. Now it is a very simple matter -~
+Lee a etre = ae K—Kt2
+15. R—Kté8 R—QRS8
+16, t - Kt6 K 32
 
-17 K—Kt7 winning easily.
+17. K—Kt7 winning easily.
 
-kkk —k—kLÃLkLگگklkگگ‎
++
+0
+
+eA?
+
+=e
+
+S——_—_——_—_——__——$_
 
 WHITE,
 
@@ -4195,48 +4369,69 @@ WHITE,
 
 121
 
-Here White wins by his superior K position and
-beeause his Pawns are further advanced than those
+| Here White wins by his superior K position and
+
+because his Pawns are further advanced than those
 of Black.
 
-It is necessary to time the winning manœuvre cor-
+1. K—B4
 
-rectly. Therefore we must not at once march to K4-
+It is necessary to time the winning manoeuvre cor-
 
-RETTE K—B
+rectly. Therefore we must not at once march to K4-.
+
+arpa regs - : K—B
 2. K—K4 P-—B4
-j. K—Q3 K—K
-1. P—kK7
+3. K—QS8 K—K
+1. P—K7
 
 The right moment for the advance. Now all Black’s
 
 movements are forced.
 
-DAE ss K—Q2
-. К—В4 K—kK
-6. XP P—Q6
-poe 7. K—Q6 P—Q7
+BS A aie: stl K—Q2
+
+5. K—B4 K—K
+
+(ig <b og P—Q6
+paar 7. K—Q6 P—Q7
+
 8. K—K6 P queens
 
 P—B7checkmate,
 
 [[page 122]]
 
-WHITE.
+122
 
-1. P—QR5 R3
+Brack
+
+3S
+CaN)
+
+6) 5
+
+(> ' >
+|
+|
+= Wi oe
+
+WHiteE.
+1.) P—QRS5 B—R3
 
 The White QRP has only to pass one more Black
-Square, and that within two moves: therefore the
+Square, and that within two moves; therefore the
 Bishop must hurry to stop it.
 
-2. P—kKt5eh xP
+2. P—Kt5dch BxXY
 
-Now the Bishop is obstructed by his own King.
+Now the Bishop is obstructed by his own King,
 
 [[page 123]]
 
-3. K—K4 B—R5
+¥
+
+3.. K—K4 B—R5
 4. K—B3
 
 and the Pawn will Queen.
@@ -4256,7 +4451,7 @@ adverse King as an aggressive piece
 
 (b) and against passed Pawns,
 
-(е) and finally their reach or power of offence:
+(c) and finally their reach or power of offencc:
 when obstructions (as is usual in end games)
 are few.
 
@@ -4275,217 +4470,214 @@ other than the natural limits of the board. He is
 
 [[page 124]]
 
-12
-
 therefore a powerful weapon, if well developed in
-one of the central points or néar important points ; ec i
+one of the central points or néar important points ;
 he can, however, never be used as an instrument of
-obstruetion, never be exposed to any direct attack,
+obstruction, never be exposed to any direct attack,
 which sensibly diminishes his offensive value against
+strong pieces of offence. ;
 
-strong pieces of offence.
+Brack.—Morphy.
 
-DBraAck.—Morphy. |
-
-Wirre.— Harrwitz.
+Wiare.—Harrwitz.
 
 [[page 125]]
 
 125
 
-The annexed position occurred in one of Morphy's
+The annexed position occurred in one of Morphy’s
+match games. ‘The game went on :
 
-= match games. The game went on : |
-
-] d |
-
-| Z лы; P—QR3 |
-| 2. P—R PXE
-$;, REXE R—R
+‘ete ee P—QR38
+2. P—R PMP
+$;, BPS? R—R
 
 The first advantage, an unopposed open file for the
 Rook, is now established.
 
-t. Kt—Q2 R—R6
-| 5. P—K4 Don
+1, Kt—Q2 R—R6
+5. P—K4 Pr
+6.°° Ktser Ktx Kt
+7. BxxkKt R—QB6
 
-6. Kiser Ktx Kt
+8. B—B3
 
-e BCR ?—Q Вб
+threatening now, of course, R—K8&eh—QkKt8,
 
-| 8. B—B3
-threatening now, of course, R=K8ch—QKt8,
-
-| 8. IN
-
-RZA p2
-
-9. R—K4 B—B
-10. BK? B—B4
-
-11. R—Q4 P—R4
+7 nese cots K—B2
+9, R—K4 B—B
+10. B—K2 B—B4
+ll. R—Q4 P—R4
 
 Through this last move the important point at KB4
 
 becomes strong.
 
 12. K—B2 K—B3
-13. —Q2 3— Bi
-14. K—K —К5
+13 t—Q2 B—B7
+14. K—K B—K5
 15. K—B2 K—B4
-T7" The White King is kept back by the Black Rook ;
-the Black King, however, ean advance unchecked.
+
+The White King is kept back by the Black Rook ;
+the Black King, however, can advance unchecked.
+
 16. R—R2 P—R5
 
-foreing the way for his King, which will soon
+forcing the way for his King, which will soon
 become a dangerous assailant.
 
 [[page 126]]
 
-I4. -PxP
-18. R—R/
-Ju. БХР
-20. K—K
+126
 
-crushing every resistance.
+i Sad eg alg Kx P
+18. R—R7 i— KRG —
+Lee BX P t—R7ch
+20. K—K K—Ke6
+crushing every resistance,
+Briack.—Steinitz.
+ae
+| oe
+| is
+| g &
+EI & ¢ $ |
+Ez o 8
+| = yf, *
+ean)
+ee
+ch fat >
+6)
+= wt
 
-BLACK.—
-
-LI
-ber
-
-ш:
-
-W HITE.-
-
-Kc Pp
-
-KRG
-1—R7ch
-K—K6
-
-Steinitz.
-
-Lasker.
+W nirre.—Lasker.
 
 [[page 127]]
 
 127
 
 In one of my match games with Mr. Steinitz
-the above position occurred, White to move.
+— the above position occurred, White to move.
 
 1 KR—Q P—K4
 
 If K—Q2 at once, P—KB4 will give White a
 good game.
 
-2. B-—K8 K— Q2
-3. )— B5 v—R8
-i. KR—Q2 K—K3
-5. 3— R3 P—Kt4
-6. 1—05 i—Kt3
+2. B—K3 K—Q2
+$.° B—B5 t—R8
+1, KR—Q2 K—K3
+5. B—R8 P—Kt4
+6. R—Q5 i—Kt3
 
-7, K—kt4
+7. K—Kt4
 Now the King actively enters into the fight.
-d SDE P—Któ
+Whe 208 atte P—Kti
 
 The initiation of a subtle counterattack which
 nearly succeeded in turning the tables.
 
-HAN те Mer PRI.
-
+8. K—Ré5 oars ©
 It might have been wiser first to accept the offered
-Pawn, thus :—(8) Px P, R=K8; (9) K— R5, B—Q ;
-(10) RxP, R—R23ch; (11) K—Kt4,RxPch; (12)
-K—Kt3 remaining a Pawn ahead.
 
-|: NA R—R3ch
-9, KxP P—R4
+Pawn, thus :—(8) Px P, R—K8; (9} K— Rd, B—Q;;
+(10) Rx P, R—R3ch; (11) K—-Kt4,RxPch; (12)
 
-(10) PxP, R=K8: (11)
+wie K—Kt3 remaining a Pawn ahead.
+ae Ae R—R38ch
+o Kee P—R4
+
+or 9) .... R—R8; (10) PxP, R—K8: (11)
+P—R38, RxP; (12) P—B4.
 
 [[page 128]]
 
-ATE s B
-Ir, RZ Poh K—B2
-18. K—Q5 B
+| Kt6
+14. KxP i—Kt7
+15. P—R4 R—R7
+16. K—B6
 
-If (18) .... R—Q7ch; (19) KxP, B—Kt6ch ;
-(20) P—B4, RXR: (21) BKR, P—R5; (22) B
-B5, P—R6; (23) B—Kt and the four passed Pawns
+This mancouvre makes the Black game untenable.
+
+NG ces sta ge BxP
+17. Rx Pech K—B2
+ie, K-06 B—B3
+If (18) .... R—Q7ch; (19) KxP, B—Kt6ch;
+90) P—B4, Rx Ry (21) BR, P—R5; (22).8
+, P—R6; (23) B—Kt and the four passed Pawns
 win easily against the Bishop.
+19. R—Q7ch Kk—kt3
 
-19. R—Q7ch K—Kt3
 20. K—K6
 to check the advance of the Black King.
 
 If now (20) .... K—Kt4; (21) R—KB7, B—Q;
-22) R—B8, B—Kt3; (28) B=K7ch. K=Kt3 ; (24)
-R Ktsch, K R2: (25) К B7 followed bs B—B6
+22) R—B8, B—Kt3; (23) B—K7ech, K—Kt8 ; (24)
+R—Kt&8ch, K 82; (25) K—B7 followed by B—B6
 would draw the Black King into a mating net.
 
-ZUR "asc br P—R5
+20. Me we P—R5
 
-21. RQ P—R6 „2%
-22. R—Ktch R—Kt7
+21. R—Q P—R6 an
+92: R—Ktch t—Kt7
 
-23. Rx Reh PxR
+23. Rx Reh PE
 
-24 B—B5
+24. B—B5i
 
-and wins after а few more moves with his passed
-l'awns.
+and wins after afew more moves with his passed
+Pawns.
 
 [[page 129]]
 
-Another of Morphy's energetie end game attacks.
+129
 
-$
-- 1. R-
-D? ii E
-2. X
-JB
-1. K
-p ›
-Ə. ›
+Bruack.
 
-Wirrg.—Morphy.
+— =
+As Les
+P=]
+]
+——|
+Se é
+=
+|
+>
+Wiurre.—Morphy.
+Another of Morphy’s energetic end game attacks.
+eu 1. R—KS8 R—B
+2. K—B2 P—Kt4
+3. K—K3 P—Kté
+1, K—Q3 P-—Kt4
+5. B—B6 Px
+Sth ee % R—Kt
 
-R—B
-P—Kt4
-P—Kt5
-P.—Kt4
-PXE
-
-R—Kt
-
-I
-ка
-ES
-Ez]
+K—bB4
 
 [[page 130]]
 
 130
 
 The Black forces being all engaged by the com-
-bined action of the W hite Rook, passed Pawn and
+bined action of the White Rook, passed Pawn and
 Bishop, the co-operation of the King is al! that is
 necessary to decide the day.
 
-R—B
-R—Kt
-L—B
-R—Kt
-B—Kt3
-KXR
-P Queens BXQ
-KxB Resigns
+‘ R—B
+8. -Kti R—Kt
+9. - j et
 
+10. . R—Kt
+as ; B—Kt3
+12. EXE
+3. P Queens BxQ
+eSB Resigns
+
+13.
+1
 Examples concerning the power of the King could
-be readily multiplied. But we leave this for a i future
+be readily multiplied. But we leave this for a future
 occasion, the King as an assailant, or as strong pro-
+
 tective power being an essential element, yea, almost
 an organic part of each approximately even end game.
 
@@ -4499,58 +4691,58 @@ hostile K driven to the edge of the board, and in
 combination with a Kt and P and a single obstruction
 he can give checkmate to the K on any square of
 the board (example Rook at B8, Kt at Kt6, P at
-B5; opponent's King at B7, one of his Pawns at
-Kt).
+B5; opponent’s King at B7, one of his Pawns at
+Kt7).
 
 Without any kind of support he can give untold
 checks to the adverse King, until the same is obliged
-to approach the Hook, perhaps against the feit
+to approach the einige ‘Perhaps against the best
 interests of his game, or forced to protect himself
 
 [[page 131]]
 
-=
-
-e
+a)
 
 131
 
-behind some kind of obstruction. Оп account of
+behind some kind of obstruction. On account of
 his attacking qualities, he is always a valuable ally
 when you want to force any obstructions out of the
 way, for instance, of passed Pawns; but he is less
 fit for fighting against them, and really too valuable
 a piece to be given away for such a purpose, if other
-alternatives are open. The best way to stop an
+alternatives are open. ‘The best way to stop an
 adverse passed Pawn with a Rook is to place the
 Rook behind it, as his reach will increase the more
 the Pawn advances. He can stop, and even win (if
-they are unsupported) two passed Pawns, of which
-one is on the sixth, the other on the fifth row ; but
-two passed Pawns on the sixth row will Queen
+they are unsupported) two passed Pawns, of whic h
+one is on the sixth, the other on the fifth row; but
+two passed Pawns on the sixth row will idusee
 against him, if united. .Used against advanced
 Pawns he is therefore not as manageable as the
 King, or even the Bishop, but he is the more
 dangerous to the Pawns before they assume a
 threatening attitude, as his reach is very great,
 and exactly calculated to serve against Pawns in
-their strongest position—that is, "when they are
-abreast. He сап attack, if unobstrueted, any
+their strongest position—that is, “when they are
+abreast. He can attack, if unobstructed, any
 square of the board in one move, and will command
-thirteen at a time. This enables h:m to restrict the
+thirteen at a time. ‘This enables h‘m to restrict the
 opposite King to a portion of the board.
 
 The Bishop is very much less fit for assault
 against the King, or for restricting his approach,
-than the Rook. The Bishop ean take away two
-squares from the King, and eventually give “check
-and command two squares of the reach of "the King.
+than the Rook. ‘The Bishop can take away two
+squares from the King, and eventually give check
+and command two squares of the reach of “the King.
 His capacity for yielding support to passed Pawns
 is not very great, as the line in which the Pawn
 advances will usually contain some points where
-obstruetions are totally safe against him. His great
+obstructions are totally safe against him. His great
 
 [[page 132]]
+
+is
 
 value consists in two things. (1) That he can stop
 adverse Pawns from a long distance and from a
@@ -4566,14 +4758,14 @@ of position, or almost annihilated when the opposite
 is the case.
 
 The Knight is, unless circumstances are very
-favourable, the weakest piece of all. Не may
+favourable, the weakest piece of all. He may
 take two squares from the King, or give check
-and besides take away one square from him; but
+and besides take away one square from “him; but
 the adverse King may approach him then, and get
 rid of him if no more support is near. His great
 power is that he cannot be obstructed. When
-obstruetions abound, and when he can occupy а
-strong point near the enemy's line, he can be an
+obstructions abound, and when he ean oceupy a
+strong point near the enemy’s line, he can be an
 invaluable ally. His reach never exceeds eight
 points, situated in a circle, and he may be obliged
 to take five moves to cross the board from one
@@ -4582,16 +4774,18 @@ opposite corner points). On an extended field of
 battle he must therefore choose the wing to which
 he will give his support, or very much lose in value.
 
-To refer to the oft mooted question, ** Which
-piece is stronger, the Bishop or the Knight?" it
+To refer to the oft mooted question, ‘‘ Which
+piece is stronger, the Bishop or the Knight?” it
 is clear that the value of the Bishop undergoes
 greater changes than that of the Knight. If
 experience has shown, that, on an average, during
 
+of
+
 [[page 133]]
 
-1223
-133
+729
+130
 
 the opening or middle game, the Bishop will be at
 least as strong as the Knight, this will be the more
@@ -4605,69 +4799,74 @@ chessboard, very much less than that of one; in
 consequence, two Bishops are as a rule appreciably
 stronger than two Kts or a Bishop and a Kt.
 
-BLACK.
+Brack.
 
 WHITE.
 
 [[page 134]]
 
+ET
+
+— a_i
+
 134
-
 From a correspondence game.
-
-1. Kt—K4 P—QKt4
-2. P—QR3
-
+1. Kt—Ke4 P—QKt4
 Now all the Black squares on the Q side are in
-possession of White; nor can this be changed, as
+yossession of White; nor can this be changed, as
+I §
+
 the Black King is necessary on the K side to fight
 against the White Pawns.
 
-oc
-Fd
-| |
-—
-w
-|
-—
-7
+Dine Peg! B—Kt3
+3 P—B3 K—B2
+1, K—B2 K—K38
+5. K—K3 P—R3
+6. P—KKt4 K=Q4
+7. Kt—B38ch K—Q3
+8 P— Bd B—K
 
 It would have been more advisable to keep the
 Bishop in the rear of the advancing Pawns.
 
-9. P-B5 B—Q2
+9. P-—Bé5 i—_Q2
 10. Kt—K4ch K—K2
-ТЕСТО): K—Q4; (11) P—B6 will force the
-exchange of Kt v. B. and the extra Pawn will easily
+PRCLON 2 Lees K—Q4; (11) P—B6 will force the
+
+exchange of Kt v. B. and the extra Pawn will easily .
 win.
+
 11. K—B4 B—K
-12. K—K5 B—B2
-13. P—KR4 3—04
-14. P—Kt5 EDGE.
-15. „PZA B—Kt
+
+12. K—K5 3—B2
+
+18. P—KR4 B—Q4
+
+14. P—Ktd PXP
+
+16. PXP 3—Kt
+
 16. P—Kt6 Resigns
 
-as P— B6 will soon prove decisive.
-
--
-|
+as P— 6 will soon prove decisive.
 
 [[page 135]]
 
-|
-Ї
+135
+
+Back.
 
 WHITE.
 
 From another game by correspondence.
-5 v
-Black to move.
 
-P—QB4
+Black to move.
+Li ieelegce 2 P—QB4
 
 Strong, and embarrassing to White. The Pawn
 engages.the QP, which is the only White piece that
-commands the point K5. 1% can therefore not take
+commands the point K5. It can therefore not take
 
 [[page 136]]
 
@@ -4679,38 +4878,41 @@ soon prove fatal to him.
 
 unsatisfactory enough; but the Kt cannot. move
 to any square improving his position, and without
-exposing the White Fawns to the attack of the Rook.
+exposing the White Pawns to the attack of the Rook.
 
-2. PXE
+2: PP
 3. Kt—B5ch
-1 Kt—K3
+4. K—B38 Kt—K3s
 
-Now White сап do nothing effectual. If the Rook
+Now White can do nothing effectual. If the Rook
 moves, Black will win the QP.
 
-5. K—Q3 P—QR4
+§.« K—Q8 P—QR4
+
 6. K—K3 R—Kts
 
-This manœuvre with the Rook is splendid. He
-threatens now R—QB8—Bé6ch winning the QP.
-White cannot frustrate that plan, e.g., (7) K—Q3,
-1—QB8; (8) P—R4, Kt—Bóch; (9) K—K3, P—
-KKt4 (10) K—B2, R—Q8, etc.
+This manceuvre with the Rook is splendid. He
+threatens now R—QB8—B6ch winning the QP.
+White cannot frustrate that plan, e¢.g., (7) K—Q3,
+t1—QB8; (8) P—R4, Kt—Bich; (9) K—K3, P—
+KKt4 (10) K—B2, R—Q§8, ete.
 
 7. R—R8 R—QB8
-8. R -QKt8 R—B6ch
-9. K—B2 KtxP
-10. Rx Pech K—K4
+8 R—-QKt8 R—B6ch
+9. K—B2 Ktx P
+10., Rx Poh K—K4
 11. R—Kt7 K—B5
 
-If now (12) RxP, R—B7; (13) K—K, K—K6;
-(14) R—K7ch, K—Q6; (15) Kt—B, Kt x Pch; (16)
-K—Q, P—05, and White has no satisfactory move
+If now.(12) Rx P, R—B7; (18) K—K, K—K6;
+(14) R—K7ch, K—Q6; (15) Kt—B, Kt x Peh; (16)
+kK—Q, P—Q5, and White has no satisfactory move
 left.
 
 12. P—Kt5 R—K6
 
 [[page 137]]
+
+137
 
 and White resigns, for after (13) Px P, Px P; (14)
 R—KB7, P—B4, his position becomes altogether
@@ -4720,16 +4922,35 @@ The following position occurred in a match game
 at Hastings, 1895, between Messrs. Schlechter and
 Tchigorine.
 
-BLACK.
+BLAck.
 
-WHITE.
+wy
+
+a -&
+$i aw
+
+ty ay 3
+
+: r or
+
+) ;
+
+’
+-
+Op
+
+ly
+/
+
+Wuite.
 
 [[page 138]]
 
-138
-It was White's turn to move, and the game went on.
+135
 
-l. P—Qkt4
+It was White’s turn to move, and the game went on.
+
+1. P—QKt4 —
 
 A Pawn move without a clearly defined purpose is
 to be blamed. The P at Kt4 takes away a good
@@ -4740,113 +4961,145 @@ increase the strength of the B. Moreover, it leaves
 a strong point at QB5 to the black Kts, which White
 can only guard by another advance of a Pawn.
 
-ig See ee R(Q)—Kkt
+ee See R(Q)—KKt
 
 He ought not to leave the important Q file with his
 Rook. All defensive purposes could be served just
-as well by (2) P—KR3, which would enable him to
-reply to (2) ...... P—Kté with (3) BEXE EIS
-(4) P—R4 and to (2) ...... P—R5 with P—Kt4.
+as well by (2) P—KR38, which would enable him to
+reply to (2)....... P—Kt5 with (3) BPxP, PxP,
+(4) P—Ré4 and to (2) ...... P—Rs with P—Kt4.
 
-ŻĘ ych P—Kt5
+A ae LS P—Kt5
 3. P—KB4 Kt—Q
 4. P—B5 Kt—B2
 5. Kt—B2 Kt— Q3
 6. B—B5 Kt—Kt3
-NER (0). «0% Кїх В, as (7) PxKt, Kt moves
+Wo5i(6): coxa Ktx B, as (7) Px Kt, Kt moves
 
 (8) P—B6 would follow.
 7. Kt—Q.
 
 Now decidedly R—Q was at the right place, when,
-for instance; (7) ...... R—Q; (8) Rx Kt, RXR;
+for instance; (7) ...... R—Q; (8) Rx Kt, RxRB;
 9) R—Q would lead to a probable draw.
 
 [[page 139]]
 
-› has become indefensible.
+woe kKt—B
+8. Kt—Ks K—B2
+
+Now the KP has become indefensible.
 
 9. Kt—Q5 P—B3
-10. Kt 7 Ktx KP
-IL. ORQ Ktx B
-1915 РУКІ R—Q
-13. Kt—K6 RxR
+10. Kt—B7 Ktx KP
+ll. QR—Q KtxB
+12h Px Re R—Q
+
+13. Kt—K6 Rx R
+
 14. RXR K—K2
-15 P—RA
+15.. -P—R4
 
 In thus opening up files for the Black Rook he plays
-Black's game, (15) P—B4 is by far preferable.
+Black’s game, (15) P—B4 is by far preferable.
+
 Neither the Black Kt nor the R will then ever be
-able to obtain good positions. (15) ...... P—H5
-could then, for instance, be answered by (16) Px P,
-RxP; (17) R—Q8, Kt—R?2 ; (18) R-QRS winning
+able to obtain good positions. (15) ...... P—R5
+
+could then, for instance, be answered by (16) PxP,
+RxP; (17) R—Q8, Kt—R2 ; (18) R—QR8 winning
 the piece.
 
-IU Eee P xP e.p.
+Le Rierte PXP ep.
 16. R—KR K—B2
-lys eee Kt—K2
-18. P—KKt4 P—R6
-19. P—DB4 Kt—Kt3
+L7x* BRP Kt—K2
+18. P—KKt4 P—R5
+19. P—B4 Kt—Kt3
 
 A pretty little move which threatens Kt—B.
 
-—
-20. Px Ktch K x Kt
-21. P—Kt7 R—KKt
-g2.— BRE RxP
+20. Px Kteh K x Kt
+291. P—Kt7 R—KKt
+o.- BP RxP
 
-K—K3 K—B2
+2: K—Kk3 K—B2
 
 [[page 140]]
 
 140
 
 It remains to force the exchange of the last P on
-the K side, in order to have there all lines free, and +
+the KX side, in order to have there all lines free, and
 a clear superiority.
 
-24. P—Kt4 K—Kt3
+24. P—Kt4 kK—Kt3
 If the plausible (24) ...... K—Kt instead, then
 
-(96) K—K4,. B--R2: (90) RXR, KB; (21)
-K—B5, К—Кї?; (25) P—KKt5, PxP; (29)
+(25) K—K4, R—R2; (26) RxR, KxR; (27)
+K—B5, K—Kiw2; (25) P—KKts, PxP; (29)
 K x KtP, drawing without difficulty.
 
-25... R— RE P—B5
-26. PxPch KE
-OT Son. > ume a
+25. B—RES P—B5
 
-(27) R—B8ch would find its reply in K—K3';
-(28) R—K8ch, K—Q2; (29) Rx P, R—Któch; (30
-K moves, R—QKt6 when Black will remain with a
-winning advantage.
+26. Px Pech Ra ig
 
-PA ea ASE FX K—K3
-28. R—R6ch K—Q2
-29. P—Któ EPxP
-300 ESEE EXE
+OT cr ROO ees cy
 
-31. K—K4 i—K2
+(27) R—B8ch would find its reply in oe
+28) R—K8ch, K—Q2; (29) Rx P, R—Kt6ch; (30)
+K moves , R—QKt6 whe nB las k will remain with a
+winning advantage :
+
+7 al, Oh K—K3
+28. R—Ré6ch K—Q2
+29. P—Ktsd BPX?
+90:. 2x P bal
+
+31. K—K4 t—K2
 32. R—QKt6 K—B2
-33. RxEP K—B3
+38.. RX Pe K—B3
 34. R—R5 R—K
 
-This manœuvre with the Rook, which wins a move,
+This manoeuvre with the Rook, which wins a move,
 decides the game. The White King dare not move,
 as otherwise the Black KP advances still further ; so
 all White’s moves are forced.
 
 [[page 141]]
 
-R—Bch
+AC
+#1,
+42.
 
-39. R—Qch K—B3
-10. R—Bch K—Q2
-41. R—B5 K—Q3
-42. R—B2 P—QKt4
-13. R—QKt2 K—B4
+13.
 
 and White resigned the struggle which Black had
-masterfully conducted,
 
-THe Enp.
+35,
+36.
+sal 37.
+38.
+39.
+
+RB
+R—R
+R—Bch
+R—Qch
+R—Bch
+R—B5
+R—B2
+
+R—QKt2
+
+masterfully conducted.
+
+THE
+
+R—K2
+KxP
+K—Q3
+K—B3
+K—Q2
+K—Q3
+P—QKt4
+K—B4

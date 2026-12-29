@@ -8,6 +8,7 @@ og_image = "og-index.png"
 og_alt = "체스 고전 웹북"
 
 [source]
+language = "en"
 credit = "James Mason, <i>The Art of Chess</i>, 4th ed., rev. (Philadelphia: David McKay, 1913), Book I"
 link = "https://archive.org/details/artofchess00maso"
 page_link = "https://archive.org/details/artofchess00maso/page/n{n}/mode/1up"

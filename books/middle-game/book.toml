@@ -11,6 +11,7 @@ og_alt = "체스의 미들게임 — 즈노스코보롭스키"
 
 # 각 장 끝에 표시하는 원문 출처
 [source]
+language = "en"
 credit = "E. Znosko-Borovsky, <i>The Middle Game in Chess</i>, trans. J. du Mont, rev. P. W. Sergeant (London: G. Bell and Sons, 1922; 1930년 쇄)"
 link = "https://archive.org/details/middlegameinches00znos"
 page_link = "https://archive.org/details/middlegameinches00znos/page/n{n}/mode/1up"
