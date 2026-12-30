@@ -3,6 +3,7 @@ description = "즈노스코보롭스키의 고전 The Middle Game in Chess를 �
 pages = 224
 # 독자의 읽던 위치를 저장하는 이름. 공개한 뒤에는 바꾸지 않는다.
 key = "mgc"
+toc_level = 1  # 목차에서 늘 보이는 장의 단계. 그 위는 부 제목
 # 문단마다 원서 쪽 번호를 기록하는지 여부
 page_attrs = true
 site = "https://yominx.github.io/chess-webbook/"

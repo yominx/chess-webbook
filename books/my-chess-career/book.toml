@@ -3,6 +3,7 @@ description = "카파블랑카가 직접 쓴 성장기와 해설 대국 35판을
 pages = 188
 # 독자의 읽던 위치를 저장하는 이름. 공개한 뒤에는 바꾸지 않는다.
 key = "mcc"
+toc_level = 1  # 목차에서 늘 보이는 장의 단계. 그 위는 부 제목
 # 문단마다 원서 쪽 번호를 기록하는지 여부
 page_attrs = true
 site = "https://yominx.github.io/chess-webbook/"

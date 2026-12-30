@@ -23,10 +23,11 @@ Codex에서 `$chess-translate 라스커의 체스 교본을 멈춘 곳부터 순
 | `books/책이름/chapters/*.md` | 본문 |
 | `books/책이름/original/*.md` | 원문. 번역의 기준이며 고쳐 쓰지 않습니다 |
 | `books/책이름/lines/*.json` | 체스판에서 재생할 기보 |
-| `books/책이름/outline.json` | ☰ 목차. 제목을 바꾸면 여기도 고칩니다 |
+| `books/책이름/outline.json` | ☰ 목차. 제목을 바꾸면 여기도 고칩니다. 목차에는 장만 늘 보이고, 소제목은 읽고 있는 장에서만 펼쳐집니다. 장이 `l` 1인 책은 `book.toml` 에 `toc_level = 1` 을 적습니다. id 가 `g숫자` 인 도해는 번호 단추로 묶입니다 |
 | `books/책이름/about.md` | 책 소개와 평가. `about-책이름.html` 이 됩니다 |
 | `books/책이름/extra.css` | 그 책에만 쓰는 모양(없어도 됨) |
 | `viewer/` | 모든 책이 함께 쓰는 화면과 체스판 |
+| `viewer/theme.js`, `theme.css` | 화면 모드, 테마 색, 배경색 설정과 색 계산. 색은 직접 적지 않고 `--acc`, `--bg` 같은 변수를 씁니다 |
 | `assets/` | 목록 아이콘과 공유 이미지 |
 
 장 제목은 본문 제목, 장 파일의 `title`, `outline.json` 에 각각 있습니다. 『나의 시스템』은 `01-contents.md` 에도 있습니다.

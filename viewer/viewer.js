@@ -43,8 +43,8 @@ function svg(b,last,fl,coords,lab,draw){let s='<svg viewBox="0 0 360 360" xmlns=
   s+=`<rect x="${x*45}" y="${y*45}" width="45" height="45" fill="${hl?(dark?'var(--hlD)':'var(--hlL)'):(dark?'var(--dk)':'var(--lt)')}"/>`;
   if(b[sq])s+=`<use href="#${SYM[b[sq]]}" x="${x*45}" y="${y*45}" width="45" height="45"/>`;
   if(lab&&lab[sq])s+=`<text x="${x*45+22.5}" y="${y*45+31}" text-anchor="middle" font-size="24" font-weight="700" fill="#191d1c" font-family="sans-serif">${esc(lab[sq])}</text>`;
-  if(coords){if(x==0)s+=`<text x="2.5" y="${y*45+11}" font-size="9.5" fill="${dark?'var(--lt)':'#4d6b65'}" font-family="sans-serif">${8-fy}</text>`;
-   if(y==7)s+=`<text x="${x*45+37.5}" y="356.5" font-size="9.5" fill="${dark?'var(--lt)':'#4d6b65'}" font-family="sans-serif">${'abcdefgh'[fx]}</text>`}}
+  if(coords){if(x==0)s+=`<text x="2.5" y="${y*45+11}" font-size="9.5" fill="${dark?'var(--lt)':'#565c68'}" font-family="sans-serif">${8-fy}</text>`;
+   if(y==7)s+=`<text x="${x*45+37.5}" y="356.5" font-size="9.5" fill="${dark?'var(--lt)':'#565c68'}" font-family="sans-serif">${'abcdefgh'[fx]}</text>`}}
 // marks drawn on otherwise empty teaching diagrams (도해 1 경계선, 도해 2 중앙): line / box / dot
  if(draw&&draw.includes('line'))s+='<line x1="0" y1="180" x2="360" y2="180" stroke="#191d1c" stroke-width="4"/>';
  if(draw&&draw.includes('box'))s+='<rect x="135" y="135" width="90" height="90" fill="none" stroke="#191d1c" stroke-width="4"/>';
@@ -340,12 +340,21 @@ function redrawBoards(){applyPrefs();if(chs[ci])drawFigs(chs[ci]);if(cur&&$('#po
 const toc=$('#toc'),tl=$('#toc ol'),query=$('#find'),results=$('#hits');
 const desktop=matchMedia('(min-width:1080px)');
 const pinned=()=>document.body.classList.contains('pinned');
-const items=OUTLINE.map((o,k)=>{
- const li=document.createElement('li');
- li.className='l'+Math.min(o.l,2);
- if(OUTLINE[k+1]?.l>o.l){
+// 장보다 위 단계(부)는 구분 제목, 장은 항상 보이고, 소제목은 읽고 있는 장에서만 펼친다.
+const CHAPTER=META.tocLevel||0,links=[];
+const items=[];
+OUTLINE.forEach((o,k)=>{
+ const a=document.createElement('a');a.href='#'+o.h;a.dataset.k=k;links.push(a);
+ const before=OUTLINE[k-1];
+ if(o.d){
+  a.textContent=o.d;a.title='도해 '+o.d+' · '+o.t.replace(/^도해 \S+ · /,'')+' ('+o.p+'쪽)';
+  if(before?.d&&before.l===o.l){items[k-1].append(a);items.push(items[k-1]);return}
+ }else a.innerHTML='<span>'+esc(o.t)+'</span><i>'+o.p+'</i>';
+ const li=document.createElement('li'),parent=OUTLINE[k+1]?.l>o.l,part=parent&&OUTLINE[k+1].l<=CHAPTER;
+ li.className=(part?'part':o.l<=CHAPTER?'chap':o.l===CHAPTER+1?'sub':'sub deep')+(o.d?' boards':'');
+ if(parent&&!part){
   const b=document.createElement('button');
-  b.className='fold';b.setAttribute('aria-expanded','true');
+  b.className='fold';b.setAttribute('aria-expanded','false');
   b.setAttribute('aria-label',o.t+' 하위 목차');
   b.onclick=()=>{
    b.setAttribute('aria-expanded',String(b.getAttribute('aria-expanded')!=='true'));
@@ -353,18 +362,31 @@ const items=OUTLINE.map((o,k)=>{
   };
   li.append(b)
  }
- const a=document.createElement('a');a.href='#'+o.h;a.dataset.k=k;
- a.innerHTML='<span>'+esc(o.t)+'</span><i>'+o.p+'</i>';
- li.append(a);tl.append(li);return li
+ li.append(a);tl.append(li);items.push(li)
 });
 function updateFolds(){
  let hiddenBelow=Infinity;
  items.forEach((li,i)=>{
+  if(li===items[i-1])return;
   const level=OUTLINE[i].l;
   li.hidden=level>hiddenBelow;
   if(!li.hidden)hiddenBelow=li.querySelector('[aria-expanded=false]')?level:Infinity
  })
 }
+// 현재 항목과 그 위 단계를 펼친다. 장이 바뀌면 나머지는 모두 접는다.
+let openPath=[];
+function openSection(k){
+ if(items[k].className==='part')k++; // 부 제목에 있으면 그 첫 장을 펼친다
+ const path=[k];
+ for(let j=k-1,level=OUTLINE[k].l;j>=0&&level>0;j--)if(OUTLINE[j].l<level){path.unshift(j);level=OUTLINE[j].l}
+ const folds=path.filter(j=>items[j].querySelector('.fold'));
+ const set=(j,on)=>items[j].querySelector('.fold').setAttribute('aria-expanded',String(on));
+ if(folds[0]!==openPath[0])for(const b of tl.querySelectorAll('.fold'))b.setAttribute('aria-expanded','false');
+ else for(const j of openPath)if(!folds.includes(j))set(j,false);
+ for(const j of folds)if(folds[0]!==openPath[0]||!openPath.includes(j))set(j,true);
+ openPath=folds;updateFolds()
+}
+updateFolds();
 let current=-1;
 function markSection(center=false){
  if(!toc.classList.contains('on'))return;
@@ -379,17 +401,11 @@ function markSection(center=false){
  current=k;
  tl.querySelector('.cur')?.classList.remove('cur');
  tl.querySelector('[aria-current]')?.removeAttribute('aria-current');
- const li=items[k];if(!li)return;
- if(li.hidden){
-  let level=OUTLINE[k].l;
-  for(let j=k-1;j>=0&&level>0;j--)if(OUTLINE[j].l<level){
-   items[j].querySelector('button')?.setAttribute('aria-expanded','true');level=OUTLINE[j].l
-  }
-  updateFolds()
- }
- const a=li.querySelector('a');a.classList.add('cur');a.setAttribute('aria-current','location');
- if(center||li.offsetTop<tl.scrollTop||li.offsetTop+li.offsetHeight>tl.scrollTop+tl.clientHeight)
-  tl.scrollTop=li.offsetTop-tl.clientHeight/2
+ const li=items[k],a=links[k];if(!li)return;
+ openSection(k);
+ a.classList.add('cur');a.setAttribute('aria-current','location');
+ if(center||a.offsetTop<tl.scrollTop||a.offsetTop+a.offsetHeight>tl.scrollTop+tl.clientHeight)
+  tl.scrollTop=a.offsetTop-tl.clientHeight/2
 }
 function setPanel(open,pin=false){
  toc.classList.toggle('on',open);toc.inert=!open;
