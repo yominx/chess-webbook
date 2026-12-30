@@ -16,19 +16,11 @@
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.6}
 main{max-width:1056px;margin:auto;padding:26px 20px 32px;word-break:keep-all;overflow-wrap:anywhere}
-header h1{font:700 1.65rem/1.35 var(--serif);margin:0 0 4px}
-header p{color:var(--mute);font-size:.9rem;margin:0 0 18px}
 .books{display:grid;gap:12px}
 @media(min-width:880px){.books{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .item{position:relative;display:flex;background:var(--paper);border:1px solid var(--line);border-radius:10px;transition:border-color .15s}
 .item:hover,.item:focus-within{border-color:var(--acc)}
 .item[hidden]{display:none}
-.filter{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}
-.filter[hidden]{display:none}
-.filter button{font:600 .88rem/1 var(--sans);min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:22px;background:var(--paper);color:var(--ink);cursor:pointer}
-.filter button:hover{border-color:var(--acc)}
-.filter button[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:var(--paper)}
-.filter small{font-size:.8em;font-weight:400;opacity:.8}
 .book{flex:1;display:grid;grid-template-columns:1fr auto;grid-template-rows:auto auto 1fr auto auto auto;gap:8px 12px;padding:16px 16px 0;color:inherit;text-decoration:none;border-radius:inherit}
 .book h2{font:700 1.2rem/1.35 var(--serif);margin:0}
 .book p{margin:0}
@@ -50,18 +42,14 @@ header p{color:var(--mute);font-size:.9rem;margin:0 0 18px}
 .more:hover,.book:hover .go{text-decoration:underline}
 a:focus-visible,summary:focus-visible,button:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
 .levels,.note,footer{font-size:.82rem;color:var(--mute);margin:16px 0 0}
-.credits,.levels{margin-top:6px}
+.credits{margin-top:6px}
 details summary,.credits a{cursor:pointer;color:var(--acc)}
-.credits ul,.levels ul{padding-left:1.25em}
+.credits ul{padding-left:1.25em}
 @media(max-width:530px){
  main{padding:18px 12px 24px}
- header h1{font-size:1.4rem}
- header p{margin-bottom:12px;font-size:.85rem}
  .books{gap:9px}
  .book{padding:14px 14px 0}
  .book h2{font-size:1.1rem}
- .filter{gap:6px}
- .filter button{padding:0 12px;font-size:.84rem}
  .more{left:14px}
 }
 .support{display:flex;align-items:center;gap:16px;justify-content:space-between;margin-top:1.25em;padding:16px;border:1px solid var(--line);border-radius:10px;background:var(--paper)}
@@ -87,6 +75,109 @@ details summary,.credits a{cursor:pointer;color:var(--acc)}
 #recent progress{grid-column:1/-1;width:100%;height:5px;accent-color:var(--acc)}
 #recent small{font-size:.8rem;font-variant-numeric:tabular-nums}
 #recent:hover{border-color:var(--acc)}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+button:disabled{cursor:default}
+
+/* ---------- top bar ---------- */
+#top{position:fixed;top:0;left:0;right:0;height:var(--hb);z-index:10;display:flex;align-items:center;gap:4px;padding:4px 8px;background:var(--bar);color:#f3f7f5;font-family:var(--sans)}
+#top b{font:600 16px/1.2 var(--sans);margin:0 4px;flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#top button{min-width:44px;min-height:44px;border-radius:10px;font-size:17px}
+#top button:hover:not(:disabled),#top button:focus-visible{background:rgba(255,255,255,.14)}
+#top button:disabled{opacity:.35}
+.language{position:relative;display:flex;align-items:center;flex:none;height:44px}
+.language::after{content:"";position:absolute;right:11px;width:6px;height:6px;border:solid currentColor;border-width:0 1.6px 1.6px 0;transform:translateY(-2px) rotate(45deg);pointer-events:none}
+#top #language{display:flex;align-items:center;gap:5px;min-height:36px;width:88px;height:36px;padding:0 22px 0 9px;border-radius:18px;border:1px solid #ffffff42;background:#ffffff14;color:inherit;font:600 14px var(--sans);letter-spacing:.02em;cursor:pointer;-webkit-tap-highlight-color:transparent}
+#top #language:hover{background:#ffffff25}
+#language:focus-visible{outline:2px solid #f3e3a0;outline-offset:2px}
+#language svg,#languages svg{width:21px;height:16px;flex:none}
+#languages{position:absolute;top:calc(100% + 8px);right:0;width:148px;padding:5px;border:1px solid var(--line);border-radius:12px;background:var(--paper);color:var(--ink);box-shadow:0 6px 20px #0003;font:600 14px var(--sans)}
+#languages [role=option]{display:flex;align-items:center;gap:10px;padding:0 10px;height:44px;border-radius:8px;cursor:pointer}
+#languages [aria-selected=true]{background:var(--chip);color:var(--acc)}
+#languages [aria-selected=true]::after{content:"";margin-left:auto;width:5px;height:10px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg)}
+#languages [aria-disabled=true]{color:var(--mute);cursor:default}
+#languages [aria-disabled=true]::after{content:"준비 중";margin-left:auto;font-size:12px}
+#language:focus-visible + #languages .active,#languages [aria-disabled=false]:hover{outline:1px solid var(--rule);outline-offset:-1px}
+#prefs{position:fixed;top:calc(var(--hb) + 8px);z-index:32;background:var(--paper);border-radius:14px;box-shadow:0 10px 40px rgba(0,0,0,.25);display:none;font-family:var(--sans)}
+#prefs{max-height:calc(100dvh - var(--hb) - 16px);overflow:auto;right:10px;padding:6px 14px;flex-direction:column;width:min(320px,calc(100vw - 20px))}
+#prefs.on{display:flex}
+.prow{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 0;font-size:14px}
+.prow+.prow{border-top:1px solid var(--line)}
+.prow small{display:block;color:var(--mute);font-size:11.5px;line-height:1.4;margin-top:2px}
+.prow input[type=checkbox]{width:20px;height:20px;flex:none;accent-color:var(--btn)}
+.step{display:flex;align-items:center;gap:6px}
+.step button{width:36px;height:36px;border-radius:9px;background:var(--chip);font-size:18px}
+.step b{min-width:2.2em;text-align:center;font-variant-numeric:tabular-nums}
+.step button:disabled{opacity:.35}
+.seg{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:4px;background:var(--chip);border-radius:10px;padding:3px}
+.seg button{min-height:34px;padding:0 10px;border-radius:8px;font:600 13px var(--sans);color:var(--ink)}
+.seg button[aria-pressed="true"]{background:var(--btn);color:#fff}
+#top a#home{min-width:44px;min-height:44px;border-radius:10px;font-size:20px;display:inline-flex;align-items:center;justify-content:center;color:inherit;text-decoration:none}
+#top a#home:hover,#top a#home:focus-visible{background:rgba(255,255,255,.14)}
+#sidebar{width:216px;background:var(--paper);border-right:1px solid var(--line);padding:26px 14px;z-index:8;position:fixed;left:0;top:var(--hb);bottom:0;overflow:auto}
+#sidebar b{display:block;color:var(--mute);margin:0 12px 12px;font-size:12px;font-weight:bold}
+#sidebar a{display:flex;align-items:center;padding:10px 12px;border-radius:8px;text-decoration:none;color:inherit;font-size:14px;gap:10px;margin-bottom:3px}
+#sidebar a:hover,#sidebar a[aria-current]{background:var(--chip);color:var(--acc);font-weight:bold}
+#sidebar hr{border:0;border-top:1px solid var(--line);margin:22px 10px}
+#sidebar span{font:12px Arial;margin-left:auto;color:var(--mute)}
+#sidebar svg{width:18px;height:18px}
+.head{display:flex;align-items:center;justify-content:space-between}
+.head a{font-size:14px;color:var(--acc);font-weight:bold;margin-bottom:14px}
+.chart{border:1px solid var(--line);border-radius:14px;background:var(--paper);padding:20px 24px 18px}
+.legend{display:flex;align-items:center;gap:17px;font-size:12px;color:var(--mute)}
+.legend b{font-size:14px;color:var(--acc);flex:1}
+.legend i{display:inline-block;width:26px;border-bottom:2px dashed var(--acc);margin:0 6px 4px}
+.plot{position:relative;margin:18px 0 0 88px;height:472px;border-bottom:1px solid #95aba3}
+.v{position:absolute;top:0;bottom:0;border-left:1px dashed var(--line)}
+.v span{white-space:nowrap;position:absolute;top:100%;left:0;transform:translate(-50%,9px);font:600 13px Arial;color:var(--mute)}
+.topic{position:absolute;left:-88px;right:0;border-top:1px solid var(--line);height:118px;display:flex;align-items:center;font-size:13px;color:var(--mute);font-weight:bold}
+.dot{position:absolute;transform:translate(-50%,-24px);display:grid;justify-items:center;font-size:14px;white-space:nowrap}
+.dot img{width:48px;height:48px;border-radius:50%;object-fit:cover;border:3px solid white;box-shadow:0 0 0 1.5px #b6c1b9}
+.dot strong{background:var(--paper);margin-top:7px;padding:0 3px;letter-spacing:-.4px}
+.dot small{font:12px var(--sans);color:var(--mute);background:var(--paper);padding:1px 5px}
+.dot em{position:absolute;top:-4px;left:calc(50% + 11px);color:white;background:#236b5b;width:21px;height:21px;text-align:center;font:bold 12px/21px Arial;border-radius:100%}
+.dot.offset strong{transform:translateX(-22px)}.dot.path img{box-shadow:0 0 0 2px #287762}
+.dot:hover img{transform:scale(1.14)}
+.axis{margin:4px 0 0 88px;display:flex;justify-content:center;align-items:center;gap:10px;text-align:center;color:var(--mute);font-size:13px}
+:root{--hb:52px;--bar:#214f49;--btn:#214f49;--rule:var(--acc)}
+html{scroll-padding-top:68px}
+body{padding-top:var(--hb)}
+main{max-width:1220px;padding:28px 32px 40px}
+h1{font:700 1.65rem/1.35 var(--serif);margin:0 0 20px}
+#shade{position:fixed;inset:var(--hb) 0 0;background:#0006;z-index:7}
+#sidebar a{min-height:44px}
+.head a,.dot{text-decoration:none}
+.dot{color:var(--ink)}
+.dot:focus-visible img{outline:3px solid var(--acc);outline-offset:4px}
+.plot svg{position:absolute;inset:0;width:100%;height:100%;color:var(--acc)}
+.scroll{overflow-x:auto;overscroll-behavior-x:contain;padding:0 0 35px}
+.plot{min-width:855px}
+.axis button{flex:none;width:36px;height:36px;background:var(--chip);color:var(--acc);border-radius:50%;font-size:18px}
+.axis button:disabled{opacity:.45}
+.topic{pointer-events:none}
+.dot small{line-height:1.15}
+.dot strong{line-height:1.3}
+@media(min-width:1080px){body.with-panel{padding-left:216px}}
+@media(max-width:1079px){
+ body.with-panel{overflow:hidden}
+ #sidebar{width:min(280px,85vw)}
+}
+@media(max-width:650px){
+ main{padding:20px 12px 24px}
+ h1{font-size:1.35rem}
+ #top{padding-inline:3px;gap:0}
+ #top b{font-size:14px}
+ #top button,#top a#home{min-width:38px}
+ #top #language{width:78px;gap:4px;font-size:13px;padding-left:7px}
+ .chart{padding:15px 10px}
+ .axis{margin-left:0}
+ .legend{gap:10px}
+ .legend b{font-size:13px}
+ .legend i{width:16px}
+ .scroll{padding-right:8px}
+ .plot{margin-left:0;min-width:760px;height:544px}
+ .topic{left:0;align-items:start;padding-top:4px;font-size:12px}
+ .dot{font-size:12px;margin-top:16px}
+}
 </style>
 <!--head-meta-->
 <link rel="icon" type="image/png" sizes="32x32" href="data:image/png;base64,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">
@@ -109,11 +200,76 @@ details summary,.credits a{cursor:pointer;color:var(--acc)}
 <!--/head-meta-->
 </head>
 <body>
-<main>
-<header>
-<h1>체스 고전 웹북</h1>
-<p>퍼블릭 도메인 체스 고전을 한국어로 옮겼습니다. 본문의 수를 누르면 그 국면이 체스판으로 열립니다.</p>
+<header id="top">
+<a id="home" href="#/" title="책 목록" aria-label="책 목록"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><path d="M3 11 12 3 21 11V21H15V14H9V21H3Z"/></svg></a>
+<button id="tocbtn" aria-label="메뉴" aria-controls="sidebar" aria-expanded="false">☰</button>
+<b>체스 고전 웹북</b><div class="language">
+<svg width="0" height="0" aria-hidden="true" style="position:absolute">
+  <symbol id="icon-original" viewBox="0 0 24 18">
+    <path d="M12 4Q8 1 1 2v13q6-1 11 2 5-3 11-2V2q-7-1-11 2v13" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="icon-ko" viewBox="-36 -24 72 48">
+    <path fill="white" d="M-36-24h72v48h-72z"/>
+    <g transform="rotate(33.69)">
+      <circle r="12" fill="#0047a0"/>
+      <path fill="#cd2e3a" d="M-12 0a12 12 0 0 1 24 0 6 6 0 0 0-12 0 6 6 0 0 1-12 0"/>
+      <path stroke="black" stroke-width="2" d="M-25-6v12m3-12v12m3-12v12M19-6v5.5m0 1v5.5M22-6v5.5m0 1v5.5M25-6v5.5m0 1v5.5"/>
+    </g>
+    <path transform="rotate(-33.69)" stroke="black" stroke-width="2" d="M-25-6v12M-22-6v5.5m0 1v5.5M-19-6v12M19-6v5.5m0 1v5.5M22-6v12M25-6v5.5m0 1v5.5"/>
+  </symbol>
+  <symbol id="icon-en" viewBox="0 0 247 130">
+    <path fill="#b31942" d="M0 0h247v130H0z"/>
+    <path stroke="white" stroke-width="10" d="M0 15h247M0 35h247M0 55h247M0 75h247M0 95h247M0 115h247"/>
+    <path fill="#0a3161" d="M0 0h99v70H0z"/>
+    <g fill="white">
+      <defs><g id="us-five">
+        <path id="us-star" d="M0-4 2.35 3.24-3.8-1.24H3.8L-2.35 3.24Z"/>
+        <use href="#us-star" x="16.5"/><use href="#us-star" x="33"/><use href="#us-star" x="49.5"/><use href="#us-star" x="66"/>
+      </g>
+      <g id="us-six"><use href="#us-five"/><use href="#us-star" x="82.5"/></g>
+      <g id="us-pair"><use href="#us-six" x="8.25" y="7"/><use href="#us-five" x="16.5" y="14"/></g>
+      </defs><use href="#us-pair"/><use href="#us-pair" y="14"/><use href="#us-pair" y="28"/><use href="#us-pair" y="42"/><use href="#us-six" x="8.25" y="63"/>
+    </g>
+  </symbol>
+</svg>
+<button id="language" role="combobox" aria-label="본문 언어" aria-controls="languages" aria-expanded="false">
+<svg aria-hidden="true"><use href="#icon-ko"/></svg><span>KO</span>
+</button>
+<div id="languages" role="listbox" aria-label="본문 언어" hidden>
+<div id="lang-original" role="option" data-value="original"><svg aria-hidden="true"><use href="#icon-original"/></svg>원문</div>
+<div id="lang-en" role="option" data-value="en"><svg aria-hidden="true"><use href="#icon-en"/></svg>EN</div>
+<div id="lang-ko" role="option" data-value="ko"><svg aria-hidden="true"><use href="#icon-ko"/></svg>KO</div>
+</div>
+</div>
+<button id="prefbtn" aria-label="독서 설정" aria-controls="prefs" aria-expanded="false" title="보기 설정"><svg width="20" height="20" viewBox="-12 -12 24 24" aria-hidden="true" style="vertical-align:middle">
+<g stroke="currentColor" fill="none" stroke-width="3.5">
+<circle r="6.6"/><path d="M0-11v4M0 7v4M-11 0h4M7 0h4"/>
+<path transform="rotate(45)" d="M0-11v4M0 7v4M-11 0h4M7 0h4"/>
+</g></svg></button>
 </header>
+<div id="prefs" role="dialog" aria-label="독서 설정">
+<b class="prow">책을 열 때 적용할 설정</b>
+<div class="prow"><span>글자 크기</span><div class="step"><button id="fsm" aria-label="글자 작게">−</button><b id="fsv">18</b><button id="fsp" aria-label="글자 크게">+</button></div></div>
+<div class="prow"><span>본문 폭</span><div class="seg" id="segw"><button data-v="n">보통</button><button data-v="w">넓게</button></div></div>
+<label class="prow"><span>TextBoard · 보드 기물을 문자로 표시<small>백의 기물은 알파벳 대문자로, 흑의 기물은 소문자로 표시합니다.<br>그림 로딩이 부담될 때 사용하세요.</small></span><input type="checkbox" id="txt"></label>
+</div>
+<nav id="sidebar" aria-label="서재"><b>바로가기</b>
+<a class="library" href="#/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="1.8"><path d="M3 4H8V20H3ZM10 4H13V20H10ZM16 5L19 4L23 19L20 20Z"/></svg>전체 도서<span>9</span></a>
+<a class="route" href="#/reading-order"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="1.8"><path d="M3 3V21H22M7 15h2v2H7zM12 8h2v2H12zM18 5h2v2H18z"/></svg>읽는 순서 추천</a>
+<a href="#support"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="1.8"><path d="M12 21L3 12C-2 4 8 1 12 7C16 1 26 4 21 12Z"/></svg>후원 및 문의</a>
+<hr><b>주제별 도서</b>
+<a data-topic href="#intro">입문<span>2</span></a>
+<a data-topic href="#opening">오프닝<span>3</span></a>
+<a data-topic href="#tactics">전술<span>2</span></a>
+<a data-topic href="#middlegame">미들게임<span>5</span></a>
+<a data-topic href="#strategy">전략<span>3</span></a>
+<a data-topic href="#endgame">엔드게임<span>4</span></a>
+<a data-topic href="#games">실전 대국<span>4</span></a>
+</nav>
+<div id="shade" hidden></div>
+<main>
+<section id="catalog">
+<div class="head"><h1 id="heading">전체 도서</h1><a href="#/reading-order">읽는 순서 추천 ↗</a></div>
 <a id="recent" hidden>
  <span>이어읽기</span>
  <strong></strong>
@@ -139,19 +295,9 @@ function updateRecent(){
 addEventListener('pageshow',updateRecent);
 addEventListener('storage',updateRecent);
 </script>
-<div id="filter" class="filter" role="group" aria-label="주제로 고르기" hidden>
-<button type="button" data-tag="" aria-pressed="true">전체 <small>9</small></button>
-<button type="button" data-tag="intro" aria-pressed="false">입문 <small>2</small></button>
-<button type="button" data-tag="opening" aria-pressed="false">오프닝 <small>3</small></button>
-<button type="button" data-tag="tactics" aria-pressed="false">전술 <small>2</small></button>
-<button type="button" data-tag="middlegame" aria-pressed="false">미들게임 <small>5</small></button>
-<button type="button" data-tag="strategy" aria-pressed="false">전략 <small>3</small></button>
-<button type="button" data-tag="endgame" aria-pressed="false">엔드게임 <small>4</small></button>
-<button type="button" data-tag="games" aria-pressed="false">실전 대국 <small>4</small></button>
-</div>
 <div class="books">
 <div class="item" data-tags="intro opening middlegame endgame games">
-<a class="book" href="pages/chess-fundamentals.html">
+<a class="book" data-key="cf" href="pages/chess-fundamentals.html">
 <h2>체스의 기초</h2>
 <p class="lvl"><span class="sr">권장 chess.com </span>래피드 <b>800–1500</b></p>
 <ul class="tags" aria-label="주제"><li>입문</li><li>오프닝</li><li>미들게임</li><li>엔드게임</li><li>실전 대국</li></ul>
@@ -163,7 +309,7 @@ addEventListener('storage',updateRecent);
 <a class="more" href="pages/about-chess-fundamentals.html" aria-label="체스의 기초 책 소개와 평가">책 소개와 평가</a>
 </div>
 <div class="item" data-tags="intro endgame">
-<a class="book" href="pages/endgames.html">
+<a class="book" data-key="berger1890" href="pages/endgames.html">
 <h2>엔드게임의 이론과 실제</h2>
 <p class="lvl"><span class="sr">권장 chess.com </span>래피드 <b>800 이상</b></p>
 <ul class="tags" aria-label="주제"><li>입문</li><li>엔드게임</li></ul>
@@ -175,7 +321,7 @@ addEventListener('storage',updateRecent);
 <a class="more" href="pages/about-endgames.html" aria-label="엔드게임의 이론과 실제 책 소개와 평가">책 소개와 평가</a>
 </div>
 <div class="item" data-tags="opening middlegame endgame">
-<a class="book" href="pages/common-sense-in-chess.html">
+<a class="book" data-key="csc" href="pages/common-sense-in-chess.html">
 <h2>체스의 상식</h2>
 <p class="lvl"><span class="sr">권장 chess.com </span>래피드 <b>1000–1600</b></p>
 <ul class="tags" aria-label="주제"><li>오프닝</li><li>미들게임</li><li>엔드게임</li></ul>
@@ -187,7 +333,7 @@ addEventListener('storage',updateRecent);
 <a class="more" href="pages/about-common-sense-in-chess.html" aria-label="체스의 상식 책 소개와 평가">책 소개와 평가</a>
 </div>
 <div class="item" data-tags="endgame">
-<a class="book" href="pages/art-of-chess-endings.html">
+<a class="book" data-key="ace" href="pages/art-of-chess-endings.html">
 <h2>체스의 기술: 엔드게임 편</h2>
 <p class="lvl"><span class="sr">권장 chess.com </span>래피드 <b>1000 이상</b></p>
 <ul class="tags" aria-label="주제"><li>엔드게임</li></ul>
@@ -199,7 +345,7 @@ addEventListener('storage',updateRecent);
 <a class="more" href="pages/about-art-of-chess-endings.html" aria-label="체스의 기술: 엔드게임 편 책 소개와 평가">책 소개와 평가</a>
 </div>
 <div class="item" data-tags="games">
-<a class="book" href="pages/my-chess-career.html">
+<a class="book" data-key="mcc" href="pages/my-chess-career.html">
 <h2>나의 체스 인생</h2>
 <p class="lvl"><span class="sr">권장 chess.com </span>래피드 <b>1200 이상</b></p>
 <ul class="tags" aria-label="주제"><li>실전 대국</li></ul>
@@ -211,7 +357,7 @@ addEventListener('storage',updateRecent);
 <a class="more" href="pages/about-my-chess-career.html" aria-label="나의 체스 인생 책 소개와 평가">책 소개와 평가</a>
 </div>
 <div class="item" data-tags="tactics middlegame">
-<a class="book" href="pages/art-of-chess-middlegame.html">
+<a class="book" data-key="acm" href="pages/art-of-chess-middlegame.html">
 <h2>체스의 기술: 미들게임 편</h2>
 <p class="lvl"><span class="sr">권장 chess.com </span>래피드 <b>1200 이상</b></p>
 <ul class="tags" aria-label="주제"><li>전술</li><li>미들게임</li></ul>
@@ -223,7 +369,7 @@ addEventListener('storage',updateRecent);
 <a class="more" href="pages/about-art-of-chess-middlegame.html" aria-label="체스의 기술: 미들게임 편 책 소개와 평가">책 소개와 평가</a>
 </div>
 <div class="item" data-tags="middlegame strategy">
-<a class="book" href="pages/middle-game.html">
+<a class="book" data-key="mgc" href="pages/middle-game.html">
 <h2>체스의 미들게임</h2>
 <p class="lvl"><span class="sr">권장 chess.com </span>래피드 <b>1300 이상</b></p>
 <ul class="tags" aria-label="주제"><li>미들게임</li><li>전략</li></ul>
@@ -235,7 +381,7 @@ addEventListener('storage',updateRecent);
 <a class="more" href="pages/about-middle-game.html" aria-label="체스의 미들게임 책 소개와 평가">책 소개와 평가</a>
 </div>
 <div class="item" data-tags="opening tactics strategy games">
-<a class="book" href="pages/laskers-manual.html">
+<a class="book" data-key="lm" href="pages/laskers-manual.html">
 <h2>라스커의 체스 교본</h2>
 <p class="lvl"><span class="sr">권장 chess.com </span>래피드 <b>1300 이상</b></p>
 <ul class="tags" aria-label="주제"><li>오프닝</li><li>전술</li><li>전략</li><li>실전 대국</li></ul>
@@ -247,7 +393,7 @@ addEventListener('storage',updateRecent);
 <a class="more" href="pages/about-laskers-manual.html" aria-label="라스커의 체스 교본 책 소개와 평가">책 소개와 평가</a>
 </div>
 <div class="item" data-tags="middlegame strategy games">
-<a class="book" href="pages/my-system.html">
+<a class="book" data-key="wb" href="pages/my-system.html">
 <h2>나의 시스템</h2>
 <p class="lvl"><span class="sr">권장 chess.com </span>래피드 <b>1500 이상</b></p>
 <ul class="tags" aria-label="주제"><li>미들게임</li><li>전략</li><li>실전 대국</li></ul>
@@ -259,22 +405,25 @@ addEventListener('storage',updateRecent);
 <a class="more" href="pages/about-my-system.html" aria-label="나의 시스템 책 소개와 평가">책 소개와 평가</a>
 </div>
 </div>
-<p class="note">권장 수준이 낮은 책부터 놓았습니다. 레이팅은 chess.com 래피드 기준이며 참고용입니다. 『체스의 기초』, 『체스의 상식』, 『체스의 미들게임』, 『나의 시스템』 순서로 읽기를 권합니다. 『나의 체스 인생』은 그 사이 언제든 곁들여 읽기 좋습니다.</p>
+<p class="note">권장 레이팅은 Chess.com 래피드 기준이며 참고용입니다.</p>
 <p class="note">예상 시간은 본문의 수를 체스판으로 따라가며 읽을 때를 어림한 값입니다. 한국어는 1분에 500자, 영어는 200단어, 수는 하나에 5초, 체스판은 하나에 30초로 셌습니다. 쪽수는 이 사이트에 실린 분량만 센 것입니다.</p>
-<details class="levels">
-<summary>책별 권장 수준 자세히 보기</summary>
-<ul>
-<li><strong>나의 시스템</strong> (1500 이상) · 중급 이상 · 전술 기본기를 갖춘 뒤</li>
-<li><strong>체스의 기초</strong> (800–1500) · 규칙을 알고 기본 메이트를 익힌 단계부터</li>
-<li><strong>체스의 상식</strong> (1000–1600) · 기본 메이트와 간단한 전술을 익힌 단계부터</li>
-<li><strong>나의 체스 인생</strong> (1200 이상) · 대국을 따라가며 배우고 싶은 단계부터</li>
-<li><strong>체스의 미들게임</strong> (1300 이상) · 오프닝 다음이 막막한 단계부터</li>
-<li><strong>엔드게임의 이론과 실제</strong> (800 이상) · 기본 메이트를 익히는 단계부터 (번역 중)</li>
-<li><strong>체스의 기술: 엔드게임 편</strong> (1000 이상) · 기본 메이트를 익힌 단계부터</li>
-<li><strong>체스의 기술: 미들게임 편</strong> (1200 이상) · 간단한 전술을 익힌 단계부터</li>
-<li><strong>라스커의 체스 교본</strong> (1300 이상) · 콤비네이션과 계획을 함께 배우고 싶은 단계부터 (번역 중)</li>
-</ul>
-</details>
+</section>
+<section id="chart" hidden>
+<h1>읽는 순서 추천</h1>
+<div class="chart">
+<div class="legend"><b>권장 시작 레이팅</b><span><i></i>추천 순서</span><span id="total"></span></div>
+<div class="scroll" role="region" tabindex="0" aria-label="권장 레이팅별 책 목록, 좌우로 스크롤">
+<div class="plot">
+<svg viewBox="0 0 700 472" preserveAspectRatio="none" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="5 5"/></svg>
+</div>
+</div>
+<div class="axis">
+<button aria-label="낮은 레이팅 보기" hidden>←</button>
+<span>Chess.com 래피드 레이팅</span>
+<button aria-label="높은 레이팅 보기" hidden>→</button>
+</div>
+</div>
+</section>
 <section id="support" class="support" aria-labelledby="support-title">
 <div>
 <h2 id="support-title">후원 및 문의</h2>
@@ -332,16 +481,245 @@ addEventListener('storage',updateRecent);
 </footer>
 </main>
 <script>
-// 주제 태그로 책 고르기. 주소 끝의 #endgame 처럼 고른 주제를 남겨 그대로 공유할 수 있게 한다.
-const bar=document.getElementById('filter'),buttons=[...bar.querySelectorAll('button')],items=[...document.querySelectorAll('.item')];
-function pick(){
- const tag=buttons.some(b=>b.dataset.tag===location.hash.slice(1))?location.hash.slice(1):'';
- buttons.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.tag===tag)));
- items.forEach(i=>{i.hidden=!!tag&&!i.dataset.tags.split(' ').includes(tag)})
+(()=>{
+const $=selector=>document.querySelector(selector);
+const store={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
+
+// ---------- reading prefs ----------
+const mobile=matchMedia('(max-width:767px), (max-width:959px) and (pointer:coarse)');
+const fontKey=()=>mobile.matches?'wb-fs-mobile':'wb-fs-desktop';
+const MIN_FONT=8,MAX_FONT=40;
+const clampFont=value=>Math.max(MIN_FONT,Math.min(MAX_FONT,value));
+function readingSize(){
+ const saved=Number(store.get(fontKey())||store.get('wb-fs'));
+ return clampFont(saved||(mobile.matches?12:18));
 }
-bar.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
- history.replaceState(null,'',b.dataset.tag?'#'+b.dataset.tag:location.pathname+location.search);pick()});
-addEventListener('hashchange',pick);bar.hidden=false;pick();
+const language=$('#language'),langKey='wb-library-language';
+// 위치 권한이나 외부 요청 없이 기기의 언어·지역과 시간대로 첫 표시 언어를 추정한다.
+function defaultLanguage(){
+ try{
+  const locale=new Intl.Locale(navigator.language);
+  if(locale.language==='ko'||locale.region==='KR')return 'ko';
+  if(Intl.DateTimeFormat().resolvedOptions().timeZone==='Asia/Seoul')return 'ko'
+ }catch{
+  if(/^ko(?:-|$)/i.test(navigator.language))return 'ko'
+ }
+ return 'en'
+}
+let preferred=store.get(langKey)||defaultLanguage();
+const languages=$('#languages'),options=[...languages.children];
+function highlightLanguage(option){
+ for(const o of options)o.classList.toggle('active',o===option);
+ if(option)language.setAttribute('aria-activedescendant',option.id);
+ else language.removeAttribute('aria-activedescendant')
+}
+function toggleLanguages(open){
+ languages.hidden=!open;
+ language.setAttribute('aria-expanded',String(open));
+ highlightLanguage(open?languages.querySelector('[aria-selected=true]'):null)
+}
+language.onclick=()=>toggleLanguages(languages.hidden);
+document.addEventListener('click',e=>{if(!e.target.closest('.language'))toggleLanguages(false)});
+document.addEventListener('focusin',e=>{if(!e.target.closest('.language'))toggleLanguages(false)});
+languages.onmousedown=e=>e.preventDefault();
+languages.onclick=e=>chooseLanguage(e.target.closest('[role=option]'));
+language.onkeydown=e=>{
+ if(e.key==='Tab'){toggleLanguages(false);return}
+ if(!['ArrowDown','ArrowUp','Home','End','Escape','Enter',' '].includes(e.key))return;
+ e.preventDefault();
+ if(e.key==='Escape'){toggleLanguages(false);return}
+ if(languages.hidden){toggleLanguages(true);return}
+ const active=languages.querySelector('.active');
+ if(e.key==='Enter'||e.key===' '){chooseLanguage(active);return}
+ const available=options.filter(o=>o.getAttribute('aria-disabled')==='false');
+ const i=available.indexOf(active),n=available.length;
+ const next=e.key==='Home'?0:e.key==='End'?n-1:(i+(e.key==='ArrowDown'?1:n-1))%n;
+ highlightLanguage(available[next])
+};
+const books=[...document.querySelectorAll('.book')];
+function displayLanguage(){
+ const choice=options.find(o=>o.dataset.value===preferred)||$('#lang-ko');
+ for(const o of options){
+  o.setAttribute('aria-disabled','false');
+  o.setAttribute('aria-selected',String(o===choice));
+ }
+ language.querySelector('use').setAttribute('href','#icon-'+choice.dataset.value);
+ language.querySelector('span').textContent=choice.textContent;
+ language.title='모든 책의 본문 언어';
+ language.setAttribute('aria-label',language.title+', '+choice.textContent);
+}
+function chooseLanguage(option){
+ if(!option)return;
+ preferred=option.dataset.value;
+ store.set(langKey,preferred);
+ for(const book of books)store.set(book.dataset.key+'-language',preferred);
+ displayLanguage();
+ toggleLanguages(false);
+ language.focus();
+}
+displayLanguage();
+
+const prefs=$('#prefs'),gear=$('#prefbtn');
+function showSettings(show){
+ prefs.classList.toggle('on',show);
+ gear.setAttribute('aria-expanded',String(show));
+ if(show){
+  toggleLanguages(false);
+  $('#fsv').textContent=readingSize();
+  $('#fsm').disabled=readingSize()<=MIN_FONT;
+  $('#fsp').disabled=readingSize()>=MAX_FONT;
+  for(const b of prefs.querySelectorAll('#segw button'))
+   b.setAttribute('aria-pressed',String((b.dataset.v==='w')===(store.get('wb-wide')==='1')));
+  $('#txt').checked=store.get('wb-text')==='1';
+ }
+}
+gear.onclick=()=>showSettings(!prefs.classList.contains('on'));
+for(const step of [-1,1]){
+ $(step<0?'#fsm':'#fsp').onclick=()=>{
+  store.set(fontKey(),clampFont(readingSize()+step));
+  showSettings(true);
+ };
+}
+$('#segw').onclick=e=>{
+ const button=e.target.closest('button');
+ if(button){store.set('wb-wide',button.dataset.v==='w'?'1':'0');showSettings(true)}
+};
+$('#txt').onchange=e=>store.set('wb-text',e.target.checked?'1':'0');
+mobile.addEventListener('change',()=>showSettings(false));
+for(const type of ['click','focusin'])document.addEventListener(type,e=>{
+ if(!e.target.closest('#prefs,#prefbtn'))showSettings(false);
+});
+
+const desktop=matchMedia('(min-width:1080px)');
+const sidebar=$('#sidebar'),menu=$('#tocbtn'),shade=$('#shade');
+function panel(open){
+ sidebar.hidden=!open;
+ shade.hidden=desktop.matches||!open;
+ document.body.classList.toggle('with-panel',open);
+ menu.setAttribute('aria-expanded',String(open));
+ $('main').inert=!shade.hidden;
+}
+function restorePanel(){panel(desktop.matches&&store.get('wb-library-fold')!=='1')}
+restorePanel();
+desktop.addEventListener('change',restorePanel);
+menu.onclick=()=>{
+ panel(sidebar.hidden);
+ if(desktop.matches)store.set('wb-library-fold',sidebar.hidden?'1':'0');
+ else if(!sidebar.hidden)sidebar.querySelector('a').focus();
+};
+shade.onclick=()=>{panel(false);menu.focus()};
+document.addEventListener('keydown',e=>{
+ if(e.key!=='Escape')return;
+ if(prefs.classList.contains('on')){showSettings(false);gear.focus()}
+ else if(!shade.hidden){panel(false);menu.focus()}
+});
+
+// 책 카드에서 제목, 초상화, 권장 레이팅과 실제 이동 주소를 가져온다.
+function drawChart(){
+ const plot=$('.plot'),svg=plot.querySelector('svg');
+ const topics=['입문·종합','미들게임','엔드게임','실전 대국'];
+ // [주제 행, 행 안에서의 세로 위치, 추천 순번(선택)]
+ const placements={
+  'chess-fundamentals':[0,42,1], 'common-sense-in-chess':[0,42,2],
+  'laskers-manual':[0,42], 'art-of-chess-middlegame':[1,32],
+  'middle-game':[1,48,3], 'my-system':[1,34,4],
+  'endgames':[2,39], 'art-of-chess-endings':[2,45], 'my-chess-career':[3,41]
+ };
+ const points=books.map(book=>{
+  const id=book.querySelector('.stat').dataset.book;
+  const level=book.querySelector('.lvl b').textContent;
+  const [row,offset,order]=placements[id]||[0,42];
+  return {book,id,level,rating:parseInt(level,10),y:row*118+offset,order};
+ });
+ const lo=Math.min(...points.map(p=>p.rating)),hi=Math.max(...points.map(p=>p.rating));
+ const x=rating=>63+574*(rating-lo)/Math.max(100,hi-lo);
+ function add(tag,cls,left,top){
+  const el=document.createElement(tag);
+  el.className=cls;
+  if(left!=null)el.style.left=left/7+'%';
+  if(top!=null)el.style.top=top/472*100+'%';
+  if(cls==='dot')plot.append(el);
+  else plot.insertBefore(el,svg);
+  return el;
+ }
+ for(let v=lo;v<=hi;v+=100){
+  const tick=add('div','v',x(v));
+  tick.appendChild(document.createElement('span')).textContent=v;
+ }
+ topics.forEach((label,i)=>add('div','topic',null,118*i).textContent=label);
+ const path=[];
+ for(const {book,id,level,rating,y,order} of points){
+  const dot=add('a','dot',x(rating),y);
+  dot.href=book.href;
+  const title=book.querySelector('h2').textContent;
+  dot.setAttribute('aria-label',(order?'추천 '+order+'번, ':'')+title+', 래피드 '+level);
+  dot.append(book.querySelector('img').cloneNode());
+  dot.appendChild(document.createElement('strong')).textContent=title.replace(': ',' · ').replace(/ 편$/,'');
+  dot.appendChild(document.createElement('small')).textContent=level.replace(' 이상','+');
+  if(id==='art-of-chess-middlegame')dot.classList.add('offset');
+  if(order){
+   dot.classList.add('path');
+   dot.appendChild(document.createElement('em')).textContent=order;
+   path[order-1]=[x(rating),y];
+  }
+ }
+ $('#total').textContent='전체 '+points.length+'권';
+ if(path.filter(Boolean).length!==4)return;
+ const [[a,b],[c,d],[e,f],[g,h]]=path;
+ svg.querySelector('path').setAttribute('d',
+  `M${a} ${b} L${c} ${d} C${c+113} ${d} ${e-62} ${d} ${e-48} ${f-59} Q${e-41} ${f-14} ${e} ${f} Q${e+82} ${f} ${g} ${h}`);
+}
+drawChart();
+const chartScroll=$('.scroll');
+const [lower,higher]=document.querySelectorAll('.axis button');
+function syncScroll(){
+ const end=chartScroll.scrollWidth-chartScroll.clientWidth;
+ lower.hidden=higher.hidden=end<=1;
+ lower.disabled=chartScroll.scrollLeft<=1;
+ higher.disabled=chartScroll.scrollLeft>=end-1;
+}
+for(const button of [lower,higher]){
+ button.onclick=()=>chartScroll.scrollBy({left:(button===lower?-1:1)*chartScroll.clientWidth*.7});
+}
+chartScroll.addEventListener('scroll',syncScroll);
+new ResizeObserver(syncScroll).observe(chartScroll);
+
+const links=[...sidebar.querySelectorAll('a')];
+function matchesTopic(book,link){
+ return book.closest('.item').dataset.tags.split(' ').includes(link.hash.slice(1));
+}
+$('.library span').textContent=books.length;
+for(const link of sidebar.querySelectorAll('[data-topic]')){
+ link.querySelector('span').textContent=books.filter(book=>matchesTopic(book,link)).length;
+}
+function route(){
+ const selected=links.find(a=>a.hash===location.hash)||links[0];
+ const chart=selected.hash==='#/reading-order';
+ const topic=selected.hasAttribute('data-topic');
+ const name=topic?selected.firstChild.textContent:'전체 도서';
+ $('#heading').textContent=name;
+ document.title=(chart?'읽는 순서 추천':name)+' — 체스 고전 웹북';
+ $('#catalog').hidden=chart;
+ $('#chart').hidden=!chart;
+ for(const link of links){
+  if(link===selected)link.setAttribute('aria-current','page');
+  else link.removeAttribute('aria-current');
+ }
+ for(const book of books){
+  const item=book.closest('.item');
+  item.hidden=topic&&!matchesTopic(book,selected);
+ }
+ if(!desktop.matches)panel(false);
+ if(selected.hash==='#support')$('#support').scrollIntoView();
+ else scrollTo(0,0);
+}
+document.addEventListener('click',e=>{
+ const a=e.target.closest('a[href^="#"]');
+ if(a&&a.hash===location.hash){e.preventDefault();route()}
+});
+addEventListener('hashchange',route);
+route();
+})();
 </script>
 </body>
 </html>
