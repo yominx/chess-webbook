@@ -1,6 +1,6 @@
 title = "엔드게임의 이론과 실제"
 description = "요한 베르거의 1890년 독일어 초판. 기본 메이트와 폰 엔드게임, 오포지션, 퀸이 싸우는 엔드게임을 체스판에서 따라갑니다."
-pages = 286
+pages = 295
 key = "berger1890"
 page_attrs = true
 site = "https://yominx.github.io/chess-webbook/"
@@ -20,5 +20,5 @@ show_pages = true
 file = "endgames.html"
 title = "엔드게임의 이론과 실제 — 베르거 (번역 중)"
 first_page = 1
-last_page = 286
-chapters = ["00-intro.md", "01-queen.md", "02-rook.md", "03-bishops.md", "04-bishop-knight.md", "05-knights.md", "06-free-pawn.md", "07-king-pawn.md", "08-two-pawns.md", "09-pawn-and-piece.md", "10-queen-and-piece.md", "11-queen-and-pawns.md", "12-queen-vs-pieces.md", "13-queen-vs-rooks.md", "14-queen-vs-rook-minor.md", "15-queen-vs-bishops.md", "16-queen-vs-knights.md", "17-queen-vs-bishop-knight.md", "18-queen-vs-rook.md", "19-queen-vs-minor.md", "20-queen-vs-pawns.md", "21-two-rooks.md", "22-rook-minor-vs-two-minors.md", "23-rook-bishop-vs-rook.md", "24-rook-knight-vs-rook.md", "25-rook-two-pawns-vs-two-minors.md", "26-rook-pawns-vs-rook.md", "27-rook-pawn-vs-bishop.md", "28-rook-pawn-vs-knight.md", "29-rook-vs-superior-force.md", "30-rook-vs-bishop.md", "31-rook-vs-knight.md", "32-rook-vs-pawns.md"]
+last_page = 295
+chapters = ["00-intro.md", "01-queen.md", "02-rook.md", "03-bishops.md", "04-bishop-knight.md", "05-knights.md", "06-free-pawn.md", "07-king-pawn.md", "08-two-pawns.md", "09-pawn-and-piece.md", "10-queen-and-piece.md", "11-queen-and-pawns.md", "12-queen-vs-pieces.md", "13-queen-vs-rooks.md", "14-queen-vs-rook-minor.md", "15-queen-vs-bishops.md", "16-queen-vs-knights.md", "17-queen-vs-bishop-knight.md", "18-queen-vs-rook.md", "19-queen-vs-minor.md", "20-queen-vs-pawns.md", "21-two-rooks.md", "22-rook-minor-vs-two-minors.md", "23-rook-bishop-vs-rook.md", "24-rook-knight-vs-rook.md", "25-rook-two-pawns-vs-two-minors.md", "26-rook-pawns-vs-rook.md", "27-rook-pawn-vs-bishop.md", "28-rook-pawn-vs-knight.md", "29-rook-vs-superior-force.md", "30-rook-vs-bishop.md", "31-rook-vs-knight.md", "32-rook-vs-pawns.md", "33-two-or-more-minors.md"]
