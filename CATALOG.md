@@ -19,7 +19,7 @@ chessage.com 사이트맵(2026년 12월 28일)에 나온 책 34종의 저작권 
 ## 번역 중
 
 - 엠마누엘 라스커(1868–1941), 『라스커의 체스 교본』. [1927년 뉴욕 더턴판](https://archive.org/details/bwb_S0-CIH-670). 두 서문과 1–129쪽 기하학적 동기 소개까지 한국어 번역. 이후 영어 원문과 재생 기보 수록. 375쪽 색인 서문(H. R. 비글로)은 제외.
-- 요한 베르거(1845–1933), 『엔드게임의 이론과 실제』. [1890년 독일어 초판 표제지](https://books.google.com/books?id=h1tAAAAAYAAJ&pg=PP11) · [하버드대 소장본](https://babel.hathitrust.org/cgi/pt?id=hvd.hn51ya) · [HathiTrust 권리 기록](https://catalog.hathitrust.org/api/volumes/full/oclc/4524921.json) (hvd.hn51ya, pd) · [바이에른 주립도서관 스캔](https://www.digitale-sammlungen.de/en/details/bsb11611555)(스캔 그림은 비상업적 이용 표시 NoC-NC). 본문 416쪽 중 서론과 제1–3부(1–286쪽) 완료. 제4부(286쪽) 이후는 미수록.
+- 요한 베르거(1845–1933), 『엔드게임의 이론과 실제』. [1890년 독일어 초판 표제지](https://books.google.com/books?id=h1tAAAAAYAAJ&pg=PP11) · [하버드대 소장본](https://babel.hathitrust.org/cgi/pt?id=hvd.hn51ya) · [HathiTrust 권리 기록](https://catalog.hathitrust.org/api/volumes/full/oclc/4524921.json) (hvd.hn51ya, pd) · [바이에른 주립도서관 스캔](https://www.digitale-sammlungen.de/en/details/bsb11611555)(스캔 그림은 비상업적 이용 표시 NoC-NC). 본문 416쪽 중 서론과 제1–4부(1–370쪽) 완료. 제5부(371쪽) 이후는 미수록.
 
 ## 다음 차례 (저자 기준으로 문제가 적어 보임)
 
