@@ -301,7 +301,11 @@ def build_book(folder):
                 k = len(chapters)
                 body = notation.modernize(body, o["lines"])
                 rows = render(body, str(meta["page"]) if cfg["page_attrs"] else None, folder)
-                edition = source_edition(folder, name, cfg, rows, body, o["lines"])
+                # 영어 원문만 실은 발췌본은 본문 자체가 원문이다.
+                if translated_through == 0 and cfg["source"].get("language") == "en":
+                    edition = {"title": meta["title"], "html": ""}
+                else:
+                    edition = source_edition(folder, name, cfg, rows, body, o["lines"])
                 if edition:
                     edition["translated"] = translated_through is None or meta["page"] <= translated_through
                     o["editions"][k] = edition

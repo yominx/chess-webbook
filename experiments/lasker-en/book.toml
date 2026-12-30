@@ -1,0 +1,25 @@
+title = "Lasker’s Manual of Chess · 33–42"
+description = "English edition, 1927 · Book I · 18 diagrams and interactive examples"
+pages = 42
+key = "lm-en-33-42"
+page_attrs = true
+site = "https://yominx.github.io/chess-webbook/"
+og_image = "og-index.png"
+og_alt = "Lasker’s Manual of Chess"
+
+[source]
+language = "en"
+translated_through = 0
+credit = "Emanuel Lasker, <i>Lasker’s Manual of Chess</i> (New York: E. P. Dutton, 1927)"
+link = "https://archive.org/details/bwb_S0-CIH-670"
+page_link = "https://archive.org/details/bwb_S0-CIH-670/page/n{n}/mode/1up"
+page_offset = 29
+label = "원서 스캔"
+show_pages = true
+
+[[output]]
+file = "lasker-en-sample.html"
+title = "Lasker’s Manual of Chess · English sample (pp. 33–42)"
+first_page = 33
+last_page = 42
+chapters = ["1.md", "2.md", "3.md"]

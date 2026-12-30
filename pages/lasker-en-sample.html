@@ -1,0 +1,997 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Lasker’s Manual of Chess · English sample (pp. 33–42)</title>
+<meta name="description" content="English edition, 1927 · Book I · 18 diagrams and interactive examples">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/noto-serif-kr@5/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/noto-serif-kr@5/700.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/noto-sans-kr@5/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/noto-sans-kr@5/700.css">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#f4f1ea,#0f1312);--paper:light-dark(#fffefb,#171c1a);--ink:light-dark(#191d1c,#e4e9e6);
+--mute:light-dark(#5f6b67,#9aa7a2);--head:light-dark(#425d57,#a9c2bb);--acc:light-dark(#214f49,#8cc7bb);
+--rule:light-dark(#8aaba3,#3d5751);--line:light-dark(#dfe3df,#2a3230);--chip:light-dark(#edf3f1,#1f2a27);
+--mv:light-dark(#214f49,#9fd6c9);--mvbg:light-dark(#e6efec,#1d2b28);--hl:light-dark(#f3e3a0,#6b5d22);
+--bar:light-dark(#214f49,#1d3a35);--btn:light-dark(#214f49,#2c6158);
+--lt:#f5ecd9;--dk:#80a49d;--hlL:#eddb8f;--hlD:#bdbd73;--warn:light-dark(#a3412a,#f08a6a);
+--serif:"Noto Serif KR","Noto Serif CJK KR","Nanum Myeongjo","AppleMyungjo",serif;
+--sans:"Noto Sans KR","Noto Sans CJK KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+--mono:Consolas,"Cascadia Mono","Malgun Gothic",monospace;
+--hb:52px;--fs:18px;--measure:36em;--cw:340px}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:calc(var(--hb) + 16px)}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--serif);-webkit-text-size-adjust:100%}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+button:disabled{cursor:default}
+
+/* ---------- top bar ---------- */
+#top{position:fixed;top:0;left:0;right:0;height:var(--hb);z-index:10;display:flex;align-items:center;gap:4px;padding:4px 8px;background:var(--bar);color:#f3f7f5;font-family:var(--sans)}
+#top h1{font:600 16px/1.2 var(--sans);margin:0 4px;flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#top button{min-width:44px;min-height:44px;border-radius:10px;font-size:17px}
+#top button:hover:not(:disabled),#top button:focus-visible{background:rgba(255,255,255,.14)}
+#top button:disabled{opacity:.35}
+#pgbtn{font:600 15px var(--sans)!important;padding:0 10px!important;background:rgba(255,255,255,.12)!important;font-variant-numeric:tabular-nums}
+
+.language{position:relative;display:flex;align-items:center;flex:none;height:44px}
+.language::after{content:"";position:absolute;right:11px;width:6px;height:6px;border:solid currentColor;border-width:0 1.6px 1.6px 0;transform:translateY(-2px) rotate(45deg);pointer-events:none}
+#top #language{display:flex;align-items:center;gap:5px;min-height:36px;width:88px;height:36px;padding:0 22px 0 9px;border-radius:18px;border:1px solid #ffffff42;background:#ffffff14;color:inherit;font:600 14px var(--sans);letter-spacing:.02em;cursor:pointer;-webkit-tap-highlight-color:transparent}
+#top #language:hover{background:#ffffff25}
+#language:focus-visible{outline:2px solid #f3e3a0;outline-offset:2px}
+#language svg,#languages svg{width:21px;height:16px;flex:none}
+#languages{position:absolute;top:calc(100% + 8px);right:0;width:148px;padding:5px;border:1px solid var(--line);border-radius:12px;background:var(--paper);color:var(--ink);box-shadow:0 6px 20px #0003;font:600 14px var(--sans)}
+#languages [role=option]{display:flex;align-items:center;gap:10px;padding:0 10px;height:44px;border-radius:8px;cursor:pointer}
+#languages [aria-selected=true]{background:var(--chip);color:var(--acc)}
+#languages [aria-selected=true]::after{content:"";margin-left:auto;width:5px;height:10px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg)}
+#languages [aria-disabled=true]{color:var(--mute);cursor:default}
+#languages [aria-disabled=true]::after{content:"준비 중";margin-left:auto;font-size:12px}
+#language:focus-visible + #languages .active,#languages [aria-disabled=false]:hover{outline:1px solid var(--rule);outline-offset:-1px}
+#book .ch[lang="en"]{word-break:normal}
+@media(max-width:480px){
+ #top{padding-inline:4px;gap:1px}
+ #top h1{margin-inline:1px}
+ #top #language{width:79px;gap:4px;padding-inline:7px 17px;font-size:13px}
+ .language::after{right:9px}
+}
+@media(max-width:375px){
+ #top h1{display:none}
+ #top{justify-content:space-between}
+ #top button,#top a#home{min-width:34px!important}
+ #pgbtn{padding-inline:5px!important}
+}
+
+/* ---------- reading column ---------- */
+#book{word-break:keep-all;overflow-wrap:anywhere;position:relative;max-width:calc(var(--measure) + 32px);margin:0 auto;padding:calc(var(--hb) + 28px) 16px 40px;font-size:var(--fs);line-height:1.8}
+body.wide{--measure:46em}
+.ch{display:none}.ch.on{display:block}
+#book table{display:block;width:fit-content;max-width:100%;overflow-x:auto}
+#book p{margin:0;text-indent:1em}
+#book p.cont,#book p.m,#book p.sm,#book p.note,#book h2+p,#book h3+p,#book figure+p,#book .pgb+p{text-indent:0}
+#book h2{font:700 1.9em/1.3 var(--serif);margin:1.2em 0 .6em}
+#book h3{font:700 1.15em/1.45 var(--sans);color:var(--acc);margin:1.6em 0 .5em}
+#book p.m{font-weight:700;margin:.6em 0 .15em}
+#book p.sm{font-size:.94em;line-height:1.7;margin:.35em 0 .35em .15em;padding-left:.75em;border-left:2px solid var(--rule)}
+#book p.note{font:.86em/1.6 var(--sans);color:var(--mute);margin:.1em 0 .6em}
+.mv{color:var(--mv);background:var(--mvbg);border-radius:.22em;padding:0 .1em;cursor:pointer;text-decoration:none;word-break:keep-all;font-weight:inherit}
+.mv:hover,.mv:focus-visible{outline:2px solid var(--mv);outline-offset:1px}
+.mv.on{background:var(--hl);color:var(--ink);box-shadow:0 0 0 2px var(--hl)}
+.mv.na{color:inherit;background:none;border-bottom:1px dotted var(--mute);border-radius:0;padding:0;cursor:help}
+.mv.bad{color:var(--warn);background:none;border-bottom:1px dotted var(--warn);border-radius:0;cursor:help}
+a.xr{color:var(--acc);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.18em;text-decoration-color:var(--rule)}
+sup.fr{font:600 .68em var(--sans);line-height:0}sup.fr a{color:var(--acc);text-decoration:none;padding:0 1px}
+.fns{border-top:1px solid var(--rule);margin:1em 0 1.2em;padding-top:.4em;font-size:.82em;line-height:1.6;color:var(--mute)}
+.fns p{margin:0 0 .25em!important;text-indent:0!important}.fns a{color:var(--acc);text-decoration:none;font-weight:600}
+
+/* page markers: in the margin on wide screens, a small divider / pill on narrow ones */
+.pg{font:600 12px/1 var(--sans);color:var(--mute);font-variant-numeric:tabular-nums;text-indent:0;white-space:nowrap}
+.pgb{display:flex;align-items:center;gap:.6em;margin:1.2em 0 .8em}
+.pgb::before,.pgb::after{content:"";flex:1;border-top:1px dashed var(--line)}
+.pgb .pg::before{content:"p. "}
+p .pg{display:inline-block;padding:1px 5px;margin:0 .15em;border:1px solid var(--line);border-radius:6px;vertical-align:.15em;font-size:11px}
+@media (min-width:900px){
+ .pgb{display:block;height:0;margin:0}.pgb::before,.pgb::after{display:none}
+ .pg,p .pg{position:absolute;left:-56px;width:44px;text-align:right;border:0;padding:0;margin:0;vertical-align:baseline;font-size:12px}
+ .pgb .pg{margin-top:.35em}.pgb .pg::before{content:""}
+}
+.flash{animation:flash 1.6s ease-out}
+@keyframes flash{0%,30%{background:var(--hl);box-shadow:0 0 0 6px var(--hl)}100%{background:transparent;box-shadow:none}}
+
+/* figures */
+figure.dg{margin:1em auto;width:min(100%,var(--w,21em));cursor:pointer;text-align:center}
+figure.dg .bd{width:100%;aspect-ratio:1}
+figure.dg:not([data-l]){cursor:default}
+figure.dg .bd svg{width:100%;display:block;border:1.2px solid #191d1c}
+.bd.ph{background:repeating-conic-gradient(var(--lt) 0 25%,var(--dk) 0 50%) 0 0/25% 25%;border:1.2px solid #191d1c}
+figure.dg figcaption{font:.84em/1.5 var(--sans);color:var(--mute);margin-top:.45em;text-align:center}
+figure.dg figcaption b{color:var(--ink);margin-right:.35em}
+figure.pair{display:inline-block;vertical-align:top;width:min(100%,var(--w));margin:.8em 0}
+figure.pair.first{margin-left:max(0px,calc((100% - 2 * var(--w) - 1.6em) / 2));margin-right:clamp(0px,100% - var(--w),1.2em)}
+figure.side{width:100%;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:1.2em}
+figure.side>.bd{width:min(100%,var(--w));flex:none}
+figure.side figcaption{text-align:left;margin:0;flex:1 1 10em}
+@media (max-width:560px){figure.pair.first{margin-right:0}figure.pair{display:block;margin:.8em auto}figure.side{flex-direction:column}figure.side figcaption{flex:auto}figure.side>.bd{width:min(100%,var(--w))}figure.side figcaption{text-align:center}}
+
+/* TextBoard */
+.tb{display:grid;grid-template-columns:repeat(8,1fr);grid-template-rows:repeat(8,1fr);aspect-ratio:1;background:#000;border-left:1px solid #4a4a4a;border-top:1px solid #4a4a4a;font-family:var(--mono);container-type:inline-size;width:100%}
+.tb>span{display:flex;align-items:center;justify-content:center;border-right:1px solid #4a4a4a;border-bottom:1px solid #4a4a4a;color:#fff;font-size:7cqw;line-height:1;position:relative}
+.tb>span.b{color:#9aa0a6}
+.tb>span.h{background:#1c2b40;outline:2px solid #4c8bf5;outline-offset:-3px}
+.tb>span.ln{border-bottom:3px solid #f3e3a0}
+.tb>span.dt::after{content:"";position:absolute;right:-5px;top:-5px;width:9px;height:9px;border-radius:50%;background:#f3e3a0;z-index:1}
+.tb>span.lab{color:#f3e3a0;font-weight:700}
+.tb>span>i{position:absolute;font-style:normal;font-size:2.4cqw;color:#9aa0a6}
+.tb>span>i.r{left:3px;top:2px}.tb>span>i.f{right:3px;bottom:2px}
+
+/* special pages */
+.sp.cover{text-align:center;margin:0 0 1em}
+.sp.cover img{max-width:100%;max-height:78vh;display:inline-block;border-radius:4px;box-shadow:0 6px 30px rgba(0,0,0,.18)}
+.sp.title{text-align:center;padding:3em 0}.sp.title p{text-indent:0!important}.sp.title h2{font-size:2.4em!important;margin:.2em 0!important}
+.sp.title h3{color:var(--ink)!important}.sp.title p.sm{border:0!important;padding:0!important;margin:0!important}
+.sp.part{text-align:center;padding:3em 0 2em}.sp.part h2{font-size:2.3em!important;margin:.2em 0!important}
+.toc{display:flex;align-items:baseline;gap:.5em;text-decoration:none;color:var(--ink);padding:.15em 0;line-height:1.5}
+.toc span{flex:1}.toc i{font-style:normal;font:600 .86em var(--serif);color:var(--acc);font-variant-numeric:tabular-nums}
+.toc.l0{font:700 1.02em/1.5 var(--serif);margin-top:.6em}.toc.l1{font:700 .92em/1.5 var(--sans);color:var(--acc);margin-top:.45em}
+.toc.l2{font-size:.88em;padding-left:1.1em}
+a.toc:hover span{text-decoration:underline;text-decoration-color:var(--rule)}
+.toc-h{margin-top:.3em!important}
+.ix-h{font:700 .95em var(--sans)!important;color:var(--acc);margin:1.1em 0 .4em!important}
+.ix{display:flex;flex-wrap:wrap;gap:.35em}
+.chip{display:inline-flex;gap:.35em;align-items:baseline;padding:.25em .55em;border-radius:.45em;background:var(--chip);color:var(--ink);text-decoration:none;font:.8em var(--sans)}
+.chip b{font-weight:600;color:var(--acc)}.chip i{font-style:normal;color:var(--mute);font-size:.92em}
+
+/* chapter footer navigation */
+.chnav{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:3em 0 1em;font-family:var(--sans)}
+.chnav button{border:1px solid var(--line);border-radius:12px;padding:12px 14px;text-align:left;background:var(--paper);min-height:64px}
+.chnav button:hover{border-color:var(--rule)}
+.chnav button.nx{text-align:right;grid-column:2}
+.chnav small{display:block;color:var(--mute);font-size:12px;margin-bottom:2px}
+.chnav b{font-weight:600;font-size:14.5px;color:var(--acc)}
+
+/* ---------- drawers & dialogs ---------- */
+#scrim{position:fixed;inset:0;background:rgba(0,0,0,.35);z-index:30;display:none}#scrim.on{display:block}
+#toc{position:fixed;top:0;bottom:0;left:0;width:min(400px,88vw);background:var(--paper);z-index:31;transform:translateX(-105%);transition:transform .2s ease;display:flex;flex-direction:column;font-family:var(--sans);box-shadow:4px 0 24px rgba(0,0,0,.2)}
+#toc.on{transform:none}
+#toc header{display:flex;align-items:center;gap:8px;padding:10px 12px;border-bottom:1px solid var(--line)}
+#toc header b{flex:1;font-size:16px}
+#toc header button{min-width:44px;min-height:44px;border-radius:10px;font-size:18px}
+#toc ol{list-style:none;margin:0;padding:6px 0 40px;overflow:auto;flex:1}
+#toc li a{display:flex;gap:10px;align-items:baseline;padding:9px 16px;color:var(--ink);text-decoration:none;font-size:14.5px;line-height:1.45}
+#toc li a span{flex:1}#toc li a i{font-style:normal;color:var(--mute);font-size:13px;font-variant-numeric:tabular-nums}
+#toc li.l0 a{font-weight:700;font-size:15px}#toc li.l1 a{padding-left:30px}#toc li.l2 a{padding-left:44px;font-size:13.5px;color:var(--mute)}
+#toc li a.cur{background:var(--chip);box-shadow:inset 3px 0 0 var(--acc)}
+#jump,#prefs{position:fixed;top:calc(var(--hb) + 8px);z-index:32;background:var(--paper);border-radius:14px;box-shadow:0 10px 40px rgba(0,0,0,.25);display:none;font-family:var(--sans)}
+#jump{left:50%;transform:translateX(-50%);padding:14px;gap:8px;align-items:center}
+#jump.on{display:flex}
+#jump input{width:96px;font:600 18px var(--sans);padding:8px 10px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);text-align:center}
+#jump button{min-height:44px;padding:0 14px;border-radius:10px;background:var(--btn);color:#fff;font-weight:600}
+#prefs{max-height:calc(100dvh - var(--hb) - 16px);overflow:auto;right:10px;padding:6px 14px;flex-direction:column;width:min(320px,calc(100vw - 20px))}
+#prefs.on{display:flex}
+.prow{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 0;font-size:14px}
+.prow+.prow{border-top:1px solid var(--line)}
+.prow small{display:block;color:var(--mute);font-size:11.5px;line-height:1.4;margin-top:2px}
+.prow input[type=checkbox]{width:20px;height:20px;flex:none;accent-color:var(--btn)}
+.step{display:flex;align-items:center;gap:6px}
+.step button{width:36px;height:36px;border-radius:9px;background:var(--chip);font-size:18px}
+.step b{min-width:2.2em;text-align:center;font-variant-numeric:tabular-nums}
+.step button:disabled{opacity:.35}
+.seg{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:4px;background:var(--chip);border-radius:10px;padding:3px}
+.seg button{min-height:34px;padding:0 10px;border-radius:8px;font:600 13px var(--sans);color:var(--ink)}
+.seg button[aria-pressed="true"]{background:var(--btn);color:#fff}
+
+/* ---------- board popup (resizable: --cw) ---------- */
+#pop{position:fixed;inset:auto 0 0 0;z-index:20;display:none;justify-content:center;pointer-events:none}
+#pop.open{display:flex}
+/* Clamp against the popup's own size as the move list and viewport change. */
+#pop.floating{inset:0 auto auto 0;transform:translate(
+ clamp(0px,var(--px),100vw - 100%),clamp(var(--hb),var(--py),var(--view-height,100vh) - 100%))}
+#pop.floating #card{border-radius:16px;animation:none}
+#ptitle,#board{cursor:grab;touch-action:none;user-select:none;-webkit-user-select:none}
+#card.dragging,#card.dragging *{cursor:grabbing}
+@supports(height:100dvh){
+ #pop{--view-height:100dvh}
+}
+#card{container-type:inline-size;pointer-events:auto;position:relative;background:var(--paper);border:1px solid var(--line);border-radius:16px 16px 0 0;box-shadow:0 -8px 30px rgba(0,0,0,.25);width:min(var(--cw),100vw);
+ padding:10px 12px calc(12px + env(safe-area-inset-bottom));font-family:var(--sans);max-height:calc(var(--view-height,100vh) - var(--hb) - 8px);display:flex;flex-direction:column;gap:8px;overflow:auto}
+@media(min-width:960px){#pop{inset:auto 24px 24px auto}#card{border-radius:16px}}
+@media(prefers-reduced-motion:no-preference){#card{animation:up .18s ease-out}@keyframes up{from{transform:translateY(20px);opacity:0}}}
+#grip{position:absolute;left:0;top:0;width:22px;height:22px;cursor:nwse-resize;touch-action:none;z-index:1;
+ background:linear-gradient(135deg,var(--rule) 0 2px,transparent 2px 5px,var(--rule) 5px 7px,transparent 7px) 5px 5px/10px 10px no-repeat;opacity:.7}
+#grip:hover{opacity:1}
+#ptop{display:flex;align-items:flex-start;gap:4px;padding-left:8px}
+#ptitle{flex:1;overflow-wrap:anywhere}
+#pmove>span,#ptop button,#ctl button{white-space:nowrap}
+#pmove{font:700 20px/1.2 var(--serif);display:flex;align-items:center;gap:3px 10px;flex-wrap:wrap}
+#pturn{font:500 13px var(--sans);color:var(--mute);display:inline-flex;align-items:center;gap:5px}
+#pturn::before{content:"";width:11px;height:11px;border-radius:50%;border:1.5px solid var(--ink);background:#fff}
+#pturn.b::before{background:var(--ink)}
+#psub{font:12.5px/1.45 var(--sans);color:var(--head);margin-top:2px}
+#ptop button{min-width:34px;min-height:34px;border-radius:9px;background:var(--chip);font-size:16px}
+#up{display:none!important}#up.show{display:inline-block!important;font-size:12.5px!important;padding:0 8px}
+#board>svg{width:100%;display:block;border-radius:3px;border:1.2px solid #191d1c}
+#fxn{display:none;font-size:13px;color:var(--warn)}#fxn.show{display:block}
+#ctl{display:grid;grid-template-columns:1fr 1.4fr 1.4fr 1fr;gap:6px}
+#ctl button{min-height:40px;border-radius:10px;background:var(--chip);border:1px solid var(--rule);color:var(--acc);font:600 14px var(--sans)}
+#ctl button:disabled{opacity:.35}
+#back{min-height:40px;border-radius:10px;background:var(--btn);color:#fff;font:600 14px var(--sans);display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1.2}
+#back small{font-weight:400;font-size:11.5px;opacity:.85}
+#back:disabled{opacity:.4}
+#list{max-height:18vh;overflow:auto;font:15px/2 var(--serif);border-top:1px solid var(--line);padding-top:6px}
+#list .lab{font:700 12.5px var(--sans);color:var(--acc);margin-right:6px}
+#list b{font-weight:400;cursor:pointer;padding:1px 4px;border-radius:4px;white-space:nowrap}
+#list b.on{background:var(--hl);font-weight:700}
+#list i{font-style:normal;color:var(--mute);margin-left:4px}
+#list b.ins{font-style:italic;opacity:.65}
+.note{font-size:13.5px;color:var(--mute);font-family:var(--sans)}
+/* Use the popup's content width, including while the grip is moving. */
+@container (max-width:390px){
+ #ptop{flex-wrap:wrap;padding-left:0}
+ #ptitle{flex:0 0 100%;padding-left:10px}
+ #pmove{font-size:18px;justify-content:space-between}
+ #psub{word-break:keep-all}
+ #ptop button{flex:1;min-width:0}
+ #up.show{flex:1.6;padding:0}
+}
+@container (max-width:230px){
+ #pmove{font-size:16px;gap:3px 5px}
+ #pturn,#psub{font-size:12px}
+ #ctl{grid-template-columns:1fr 1.7fr 1.7fr 1fr;gap:3px}
+ #ctl button{font-size:12px}
+ #ptop{gap:3px}
+}
+body.small-card #list{display:none}
+@media (max-width:440px){#top h1{font-size:15px}#top button{min-width:38px}.tot{display:none}}
+@media print{#top,#pop,#toc,#scrim,#jump,#prefs,.chnav{display:none!important}.ch{display:block!important}#book{padding-top:0}}
+
+#top a#home{min-width:44px;min-height:44px;border-radius:10px;font-size:20px;display:inline-flex;align-items:center;justify-content:center;color:inherit;text-decoration:none}
+#top a#home:hover,#top a#home:focus-visible{background:rgba(255,255,255,.14)}
+/* ---------- 장 끝의 원문 출처 ---------- */
+#book p.src{margin:2.6em 0 0;padding-top:.8em;border-top:1px solid var(--line);font:.82em/1.6 var(--sans);color:var(--mute);text-indent:0;text-align:left}
+#book p.src a{color:var(--acc)}
+
+/* 목차와 책 전체 검색 */
+#toc #pin{font-size:14px;padding:0 12px;color:var(--acc);background:var(--chip)}
+#toc #pin[aria-pressed=true]{color:white;background:var(--btn)}
+#toc ol,#hits{position:relative;overscroll-behavior:contain;min-height:0;flex:1;overflow:auto}
+#toc li:not([hidden]){display:flex;align-items:stretch}
+#toc li a{flex:1;overflow-wrap:anywhere}
+#toc .fold{width:34px;flex:none;color:var(--acc)}
+#toc .fold:before{content:"";display:inline-block;width:7px;height:7px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(-45deg)}
+#toc .fold[aria-expanded=true]:before{transform:rotate(45deg)}
+#toc li .fold+a{padding-left:4px}
+#find{margin:12px 14px 6px;padding:10px 12px;border:1px solid var(--rule);border-radius:9px;background:var(--bg);color:var(--ink);font:16px var(--sans)}
+#count:not(:empty){margin:4px 16px 10px;color:var(--mute)}
+#hits a,#hits button{display:block;padding:12px 16px;text-decoration:none;color:var(--ink);font:14px/1.6 var(--sans);border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+#hits small{display:block;color:var(--acc);font-weight:600;margin-bottom:4px}
+#hits mark{background:var(--hl);color:var(--ink)}
+#hits a:hover,#toc li a:hover,#toc .fold:hover{background:var(--chip)}
+#hits button{width:100%;color:var(--acc)}
+@media(max-width:1079px){#toc #pin{display:none}}
+@media screen and (min-width:1080px){
+ body.pinned{--rail:clamp(280px,23vw,360px);padding-left:var(--rail)}
+ .pinned #toc{top:var(--hb);width:var(--rail);border-right:1px solid var(--line);box-shadow:none;z-index:9}
+}
+#book p.ocr-note{margin:0 0 1.6em;padding:.7em .9em;border:1px solid var(--line);border-radius:8px;font:.82em/1.6 var(--sans);color:var(--mute);text-indent:0;text-align:left}
+#book .san{background:var(--chip);border-left:3px solid var(--rule);margin:.8em 0;padding:.55em .8em;line-height:1.9;font: .9em/1.9 var(--sans)}
+#book .san b{display:block;color:var(--head);font-size:.86em}
+#book .san a{display:inline-block}
+#book .ch[lang=de]{word-break:normal}
+</style>
+<!--head-meta-->
+<link rel="icon" type="image/png" sizes="32x32" href="data:image/png;base64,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">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<meta name="theme-color" content="#1d3a35">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="체스 고전 웹북">
+<meta property="og:url" content="https://yominx.github.io/chess-webbook/pages/lasker-en-sample.html">
+<meta property="og:title" content="Lasker’s Manual of Chess · English sample (pp. 33–42)">
+<meta property="og:description" content="English edition, 1927 · Book I · 18 diagrams and interactive examples">
+<meta property="og:image" content="https://yominx.github.io/chess-webbook/assets/og-index.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Lasker’s Manual of Chess">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Lasker’s Manual of Chess · English sample (pp. 33–42)">
+<meta name="twitter:description" content="English edition, 1927 · Book I · 18 diagrams and interactive examples">
+<meta name="twitter:image" content="https://yominx.github.io/chess-webbook/assets/og-index.png">
+<!--/head-meta-->
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><!-- Chess pieces by Colin M.L. Burnett (Cburnett), used under the BSD license. See LICENSES/chess-pieces-BSD.txt --><defs><symbol id="pK" viewBox="0 0 45 45"><g class="white king" fill="none" fill-rule="evenodd" stroke="#000" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22.5 11.63V6M20 8h5" stroke-linejoin="miter" /><path d="M22.5 25s4.5-7.5 3-10.5c0 0-1-2.5-3-2.5s-3 2.5-3 2.5c-1.5 3 3 10.5 3 10.5" fill="#fff" stroke-linecap="butt" stroke-linejoin="miter" /><path d="M11.5 37c5.5 3.5 15.5 3.5 21 0v-7s9-4.5 6-10.5c-4-6.5-13.5-3.5-16 4V27v-3.5c-3.5-7.5-13-10.5-16-4-3 6 5 10 5 10V37z" fill="#fff" /><path d="M11.5 30c5.5-3 15.5-3 21 0m-21 3.5c5.5-3 15.5-3 21 0m-21 3.5c5.5-3 15.5-3 21 0" /></g></symbol><symbol id="pQ" viewBox="0 0 45 45"><g class="white queen" fill="#fff" fill-rule="evenodd" stroke="#000" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 12a2 2 0 1 1-4 0 2 2 0 1 1 4 0zM24.5 7.5a2 2 0 1 1-4 0 2 2 0 1 1 4 0zM41 12a2 2 0 1 1-4 0 2 2 0 1 1 4 0zM16 8.5a2 2 0 1 1-4 0 2 2 0 1 1 4 0zM33 9a2 2 0 1 1-4 0 2 2 0 1 1 4 0z" /><path d="M9 26c8.5-1.5 21-1.5 27 0l2-12-7 11V11l-5.5 13.5-3-15-3 15-5.5-14V25L7 14l2 12zM9 26c0 2 1.5 2 2.5 4 1 1.5 1 1 .5 3.5-1.5 1-1.5 2.5-1.5 2.5-1.5 1.5.5 2.5.5 2.5 6.5 1 16.5 1 23 0 0 0 1.5-1 0-2.5 0 0 .5-1.5-1-2.5-.5-2.5-.5-2 .5-3.5 1-2 2.5-2 2.5-4-8.5-1.5-18.5-1.5-27 0z" stroke-linecap="butt" /><path d="M11.5 30c3.5-1 18.5-1 22 0M12 33.5c6-1 15-1 21 0" fill="none" /></g></symbol><symbol id="pR" viewBox="0 0 45 45"><g class="white rook" fill="#fff" fill-rule="evenodd" stroke="#000" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 39h27v-3H9v3zM12 36v-4h21v4H12zM11 14V9h4v2h5V9h5v2h5V9h4v5" stroke-linecap="butt" /><path d="M34 14l-3 3H14l-3-3" /><path d="M31 17v12.5H14V17" stroke-linecap="butt" stroke-linejoin="miter" /><path d="M31 29.5l1.5 2.5h-20l1.5-2.5" /><path d="M11 14h23" fill="none" stroke-linejoin="miter" /></g></symbol><symbol id="pB" viewBox="0 0 45 45"><g class="white bishop" fill="none" fill-rule="evenodd" stroke="#000" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><g fill="#fff" stroke-linecap="butt"><path d="M9 36c3.39-.97 10.11.43 13.5-2 3.39 2.43 10.11 1.03 13.5 2 0 0 1.65.54 3 2-.68.97-1.65.99-3 .5-3.39-.97-10.11.46-13.5-1-3.39 1.46-10.11.03-13.5 1-1.354.49-2.323.47-3-.5 1.354-1.94 3-2 3-2zM15 32c2.5 2.5 12.5 2.5 15 0 .5-1.5 0-2 0-2 0-2.5-2.5-4-2.5-4 5.5-1.5 6-11.5-5-15.5-11 4-10.5 14-5 15.5 0 0-2.5 1.5-2.5 4 0 0-.5.5 0 2zM25 8a2.5 2.5 0 1 1-5 0 2.5 2.5 0 1 1 5 0z" /></g><path d="M17.5 26h10M15 30h15m-7.5-14.5v5M20 18h5" stroke-linejoin="miter" /></g></symbol><symbol id="pN" viewBox="0 0 45 45"><g class="white knight" fill="none" fill-rule="evenodd" stroke="#000" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M 22,10 C 32.5,11 38.5,18 38,39 L 15,39 C 15,30 25,32.5 23,18" style="fill:#ffffff; stroke:#000000;" /><path d="M 24,18 C 24.38,20.91 18.45,25.37 16,27 C 13,29 13.18,31.34 11,31 C 9.958,30.06 12.41,27.96 11,28 C 10,28 11.19,29.23 10,30 C 9,30 5.997,31 6,26 C 6,24 12,14 12,14 C 12,14 13.89,12.1 14,10.5 C 13.27,9.506 13.5,8.5 13.5,7.5 C 14.5,6.5 16.5,10 16.5,10 L 18.5,10 C 18.5,10 19.28,8.008 21,7 C 22,7 22,10 22,10" style="fill:#ffffff; stroke:#000000;" /><path d="M 9.5 25.5 A 0.5 0.5 0 1 1 8.5,25.5 A 0.5 0.5 0 1 1 9.5 25.5 z" style="fill:#000000; stroke:#000000;" /><path d="M 15 15.5 A 0.5 1.5 0 1 1 14,15.5 A 0.5 1.5 0 1 1 15 15.5 z" transform="matrix(0.866,0.5,-0.5,0.866,9.693,-5.173)" style="fill:#000000; stroke:#000000;" /></g></symbol><symbol id="pP" viewBox="0 0 45 45"><g class="white pawn"><path d="M22.5 9c-2.21 0-4 1.79-4 4 0 .89.29 1.71.78 2.38C17.33 16.5 16 18.59 16 21c0 2.03.94 3.84 2.41 5.03-3 1.06-7.41 5.55-7.41 13.47h23c0-7.92-4.41-12.41-7.41-13.47 1.47-1.19 2.41-3 2.41-5.03 0-2.41-1.33-4.5-3.28-5.62.49-.67.78-1.49.78-2.38 0-2.21-1.79-4-4-4z" fill="#fff" stroke="#000" stroke-width="1.5" stroke-linecap="round" /></g></symbol><symbol id="pk" viewBox="0 0 45 45"><g class="black king" fill="none" fill-rule="evenodd" stroke="#000" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22.5 11.63V6" stroke-linejoin="miter" /><path d="M22.5 25s4.5-7.5 3-10.5c0 0-1-2.5-3-2.5s-3 2.5-3 2.5c-1.5 3 3 10.5 3 10.5" fill="#000" stroke-linecap="butt" stroke-linejoin="miter" /><path d="M11.5 37c5.5 3.5 15.5 3.5 21 0v-7s9-4.5 6-10.5c-4-6.5-13.5-3.5-16 4V27v-3.5c-3.5-7.5-13-10.5-16-4-3 6 5 10 5 10V37z" fill="#000" /><path d="M20 8h5" stroke-linejoin="miter" /><path d="M32 29.5s8.5-4 6.03-9.65C34.15 14 25 18 22.5 24.5l.01 2.1-.01-2.1C20 18 9.906 14 6.997 19.85c-2.497 5.65 4.853 9 4.853 9M11.5 30c5.5-3 15.5-3 21 0m-21 3.5c5.5-3 15.5-3 21 0m-21 3.5c5.5-3 15.5-3 21 0" stroke="#fff" /></g></symbol><symbol id="pq" viewBox="0 0 45 45"><g class="black queen" fill="#000" fill-rule="evenodd" stroke="#000" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><g fill="#000" stroke="none"><circle cx="6" cy="12" r="2.75" /><circle cx="14" cy="9" r="2.75" /><circle cx="22.5" cy="8" r="2.75" /><circle cx="31" cy="9" r="2.75" /><circle cx="39" cy="12" r="2.75" /></g><path d="M9 26c8.5-1.5 21-1.5 27 0l2.5-12.5L31 25l-.3-14.1-5.2 13.6-3-14.5-3 14.5-5.2-13.6L14 25 6.5 13.5 9 26zM9 26c0 2 1.5 2 2.5 4 1 1.5 1 1 .5 3.5-1.5 1-1.5 2.5-1.5 2.5-1.5 1.5.5 2.5.5 2.5 6.5 1 16.5 1 23 0 0 0 1.5-1 0-2.5 0 0 .5-1.5-1-2.5-.5-2.5-.5-2 .5-3.5 1-2 2.5-2 2.5-4-8.5-1.5-18.5-1.5-27 0z" stroke-linecap="butt" /><path d="M11 38.5a35 35 1 0 0 23 0" fill="none" stroke-linecap="butt" /><path d="M11 29a35 35 1 0 1 23 0M12.5 31.5h20M11.5 34.5a35 35 1 0 0 22 0M10.5 37.5a35 35 1 0 0 24 0" fill="none" stroke="#fff" /></g></symbol><symbol id="pr" viewBox="0 0 45 45"><g class="black rook" fill="#000" fill-rule="evenodd" stroke="#000" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 39h27v-3H9v3zM12.5 32l1.5-2.5h17l1.5 2.5h-20zM12 36v-4h21v4H12z" stroke-linecap="butt" /><path d="M14 29.5v-13h17v13H14z" stroke-linecap="butt" stroke-linejoin="miter" /><path d="M14 16.5L11 14h23l-3 2.5H14zM11 14V9h4v2h5V9h5v2h5V9h4v5H11z" stroke-linecap="butt" /><path d="M12 35.5h21M13 31.5h19M14 29.5h17M14 16.5h17M11 14h23" fill="none" stroke="#fff" stroke-width="1" stroke-linejoin="miter" /></g></symbol><symbol id="pb" viewBox="0 0 45 45"><g class="black bishop" fill="none" fill-rule="evenodd" stroke="#000" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 36c3.39-.97 10.11.43 13.5-2 3.39 2.43 10.11 1.03 13.5 2 0 0 1.65.54 3 2-.68.97-1.65.99-3 .5-3.39-.97-10.11.46-13.5-1-3.39 1.46-10.11.03-13.5 1-1.354.49-2.323.47-3-.5 1.354-1.94 3-2 3-2zm6-4c2.5 2.5 12.5 2.5 15 0 .5-1.5 0-2 0-2 0-2.5-2.5-4-2.5-4 5.5-1.5 6-11.5-5-15.5-11 4-10.5 14-5 15.5 0 0-2.5 1.5-2.5 4 0 0-.5.5 0 2zM25 8a2.5 2.5 0 1 1-5 0 2.5 2.5 0 1 1 5 0z" fill="#000" stroke-linecap="butt" /><path d="M17.5 26h10M15 30h15m-7.5-14.5v5M20 18h5" stroke="#fff" stroke-linejoin="miter" /></g></symbol><symbol id="pn" viewBox="0 0 45 45"><g class="black knight" fill="none" fill-rule="evenodd" stroke="#000" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M 22,10 C 32.5,11 38.5,18 38,39 L 15,39 C 15,30 25,32.5 23,18" style="fill:#000000; stroke:#000000;" /><path d="M 24,18 C 24.38,20.91 18.45,25.37 16,27 C 13,29 13.18,31.34 11,31 C 9.958,30.06 12.41,27.96 11,28 C 10,28 11.19,29.23 10,30 C 9,30 5.997,31 6,26 C 6,24 12,14 12,14 C 12,14 13.89,12.1 14,10.5 C 13.27,9.506 13.5,8.5 13.5,7.5 C 14.5,6.5 16.5,10 16.5,10 L 18.5,10 C 18.5,10 19.28,8.008 21,7 C 22,7 22,10 22,10" style="fill:#000000; stroke:#000000;" /><path d="M 9.5 25.5 A 0.5 0.5 0 1 1 8.5,25.5 A 0.5 0.5 0 1 1 9.5 25.5 z" style="fill:#ececec; stroke:#ececec;" /><path d="M 15 15.5 A 0.5 1.5 0 1 1 14,15.5 A 0.5 1.5 0 1 1 15 15.5 z" transform="matrix(0.866,0.5,-0.5,0.866,9.693,-5.173)" style="fill:#ececec; stroke:#ececec;" /><path d="M 24.55,10.4 L 24.1,11.85 L 24.6,12 C 27.75,13 30.25,14.49 32.5,18.75 C 34.75,23.01 35.75,29.06 35.25,39 L 35.2,39.5 L 37.45,39.5 L 37.5,39 C 38,28.94 36.62,22.15 34.25,17.66 C 31.88,13.17 28.46,11.02 25.06,10.5 L 24.55,10.4 z " style="fill:#ececec; stroke:none;" /></g></symbol><symbol id="pp" viewBox="0 0 45 45"><g class="black pawn"><path d="M22.5 9c-2.21 0-4 1.79-4 4 0 .89.29 1.71.78 2.38C17.33 16.5 16 18.59 16 21c0 2.03.94 3.84 2.41 5.03-3 1.06-7.41 5.55-7.41 13.47h23c0-7.92-4.41-12.41-7.41-13.47 1.47-1.19 2.41-3 2.41-5.03 0-2.41-1.33-4.5-3.28-5.62.49-.67.78-1.49.78-2.38 0-2.21-1.79-4-4-4z" fill="#000" stroke="#000" stroke-width="1.5" stroke-linecap="round" /></g></symbol></defs></svg>
+<header id="top">
+<a id="home" href="../index.html" title="책 목록" aria-label="책 목록">⌂</a>
+<button id="tocbtn" aria-label="목차">☰</button>
+<h1 id="chtitle">Lasker’s Manual of Chess · 33–42</h1>
+<button id="prev" aria-label="이전 장" title="이전 장">◀</button>
+<button id="pgbtn" aria-label="쪽 이동" title="쪽 이동"><span id="pgn">1</span><span class="tot"> / 42</span></button>
+<button id="next" aria-label="다음 장" title="다음 장">▶</button>
+<div class="language">
+<svg width="0" height="0" aria-hidden="true" style="position:absolute">
+  <symbol id="icon-original" viewBox="0 0 24 18">
+    <path d="M12 4Q8 1 1 2v13q6-1 11 2 5-3 11-2V2q-7-1-11 2v13" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="icon-ko" viewBox="-36 -24 72 48">
+    <path fill="white" d="M-36-24h72v48h-72z"/>
+    <g transform="rotate(33.69)">
+      <circle r="12" fill="#0047a0"/>
+      <path fill="#cd2e3a" d="M-12 0a12 12 0 0 1 24 0 6 6 0 0 0-12 0 6 6 0 0 1-12 0"/>
+      <path stroke="black" stroke-width="2" d="M-25-6v12m3-12v12m3-12v12M19-6v5.5m0 1v5.5M22-6v5.5m0 1v5.5M25-6v5.5m0 1v5.5"/>
+    </g>
+    <path transform="rotate(-33.69)" stroke="black" stroke-width="2" d="M-25-6v12M-22-6v5.5m0 1v5.5M-19-6v12M19-6v5.5m0 1v5.5M22-6v12M25-6v5.5m0 1v5.5"/>
+  </symbol>
+  <symbol id="icon-en" viewBox="0 0 247 130">
+    <path fill="#b31942" d="M0 0h247v130H0z"/>
+    <path stroke="white" stroke-width="10" d="M0 15h247M0 35h247M0 55h247M0 75h247M0 95h247M0 115h247"/>
+    <path fill="#0a3161" d="M0 0h99v70H0z"/>
+    <g fill="white">
+      <defs><g id="us-five">
+        <path id="us-star" d="M0-4 2.35 3.24-3.8-1.24H3.8L-2.35 3.24Z"/>
+        <use href="#us-star" x="16.5"/><use href="#us-star" x="33"/><use href="#us-star" x="49.5"/><use href="#us-star" x="66"/>
+      </g>
+      <g id="us-six"><use href="#us-five"/><use href="#us-star" x="82.5"/></g>
+      <g id="us-pair"><use href="#us-six" x="8.25" y="7"/><use href="#us-five" x="16.5" y="14"/></g>
+      </defs><use href="#us-pair"/><use href="#us-pair" y="14"/><use href="#us-pair" y="28"/><use href="#us-pair" y="42"/><use href="#us-six" x="8.25" y="63"/>
+    </g>
+  </symbol>
+</svg>
+<button id="language" role="combobox" aria-label="본문 언어" aria-controls="languages" aria-expanded="false">
+<svg aria-hidden="true"><use href="#icon-ko"/></svg><span>KO</span>
+</button>
+<div id="languages" role="listbox" aria-label="본문 언어" hidden>
+<div id="lang-original" role="option" data-value="original"><svg aria-hidden="true"><use href="#icon-original"/></svg>원문</div>
+<div id="lang-en" role="option" data-value="en"><svg aria-hidden="true"><use href="#icon-en"/></svg>EN</div>
+<div id="lang-ko" role="option" data-value="ko"><svg aria-hidden="true"><use href="#icon-ko"/></svg>KO</div>
+</div>
+</div>
+<button id="prefbtn" aria-label="보기 설정" title="보기 설정"><svg width="20" height="20" viewBox="-12 -12 24 24" aria-hidden="true" style="vertical-align:middle">
+<g stroke="currentColor" fill="none" stroke-width="3.5">
+<circle r="6.6"/><path d="M0-11v4M0 7v4M-11 0h4M7 0h4"/>
+<path transform="rotate(45)" d="M0-11v4M0 7v4M-11 0h4M7 0h4"/>
+</g></svg></button>
+</header>
+<div id="jump" role="dialog" aria-label="쪽 이동"><input id="jin" type="number" min="33" max="42" inputmode="numeric" aria-label="쪽 번호"><button id="jgo">이동</button></div>
+<div id="prefs" role="dialog" aria-label="보기 설정">
+<div class="prow"><span>글자 크기</span><div class="step"><button id="fsm" aria-label="글자 작게">−</button><b id="fsv">18</b><button id="fsp" aria-label="글자 크게">+</button></div></div>
+<div class="prow"><span>본문 폭</span><div class="seg" id="segw"><button data-v="n">보통</button><button data-v="w">넓게</button></div></div>
+<label class="prow"><span>TextBoard · 보드 기물을 문자로 표시<small>백의 기물은 알파벳 대문자로, 흑의 기물은 소문자로 표시합니다.<br>그림 로딩이 부담될 때 사용하세요.</small></span><input type="checkbox" id="txt"></label>
+</div>
+<main id="book">
+<section class="ch" id="ch0" data-k="0" data-p0="33">
+<div class="pgb"><span class="pg" id="p33" data-p="33">33</span></div>
+<h2 data-p="33" id="targets">Simultaneous Attacks</h2>
+<figure data-p="33" id="g42" style="--w:16.00em" class="dg" data-l="42" data-i="0" data-f="3q1rk1/5pb1/7p/3b4/8/4Q1R1/5PPP/5RK1"><figcaption>Diagram 42 · White to move</figcaption></figure>
+<p data-p="33">Bishop g7 is pinned by R at g3. A pinned piece obstructs but is hampered in its capacity of capture or guarding. Therefore, White with impunity captures the RP with Q (<a class="mv" data-l="42" data-i="1">Qxh6</a>). This Pawn is guarded by the Bishop only in appearance, not really. The pinned Bishop is now twice attacked, by Rook and Queen, and Black is unable to guard it the second time, except by <a class="mv" data-l="42" data-i="2">Qf6</a>, which is futile on account of <a class="mv" data-l="42" data-i="3">Qxf6</a>.</p>
+<figure data-p="33" id="g43" style="--w:16.00em" class="dg" data-l="43" data-i="0" data-f="7k/8/8/2r5/8/6Q1/8/7K"><figcaption>Diagram 43 · White to move</figcaption></figure>
+<p data-p="33">White Checks <a class="mv" data-l="43" data-i="1">Qb8+</a>, King moves on to second row, then <a class="mv" data-l="43" data-i="3">Qa7+</a> attacking the Rook simultaneously and thus winning it.</p>
+<figure data-p="33" id="g44" style="--w:16.00em" class="dg" data-l="44" data-i="0" data-f="K5k1/8/2N5/3q4/8/8/8/8"><figcaption>Diagram 44</figcaption></figure>
+<p data-p="33">Show that Ne7+ which would win the Queen is contrary to the fundamental rules of the game.</p>
+<figure data-p="33" id="g45" style="--w:16.00em" class="dg" data-l="45" data-i="0" data-f="3qk3/3p1p2/8/2b1n3/8/2P5/3P1P2/3QK3"><figcaption>Diagram 45 · White to move</figcaption></figure>
+<p data-p="33">White plays <a class="mv" data-l="45" data-i="1">d4</a> and simultaneously attacks <span class="pg" id="p34" data-p="34">34</span> Bishop and Knight. He “forks” Bishop and Knight.</p>
+<figure data-p="34" id="g46" style="--w:16.00em" class="dg" data-l="46" data-i="0" data-f="rn3r1k/ppp3R1/3p4/8/8/3P4/1BP5/1K6"><figcaption>Diagram 46 · White to move</figcaption></figure>
+<p data-p="34">White on the move “Discovers Check” by moving his Castle, preferably with <a class="mv" data-l="46" data-i="1">Rxc7+</a>. Black might now attempt <a class="mv" data-l="146" data-i="2">Rf6</a> though that would not avail him much. If he replies <a class="mv" data-l="46" data-i="2">Kg8</a> instead, the White Rook returns to <a class="mv" data-l="46" data-i="3">Rg7+</a> with Check, drives the King into the corner and “Discovers Check” thereafter by <a class="mv" data-l="46" data-i="5">Rxb7+</a>. Show that White in this fashion would finally win the QR.</p>
+<figure data-p="34" id="g47" style="--w:16.00em" class="dg" data-l="47" data-i="0" data-f="3qk3/3p4/5n2/6B1/8/5N2/3P1K2/3Q4"><figcaption>Diagram 47 · Black to move</figcaption></figure>
+<p data-p="34">The Bishop pins the Knight inasmuch as the Bishop could capture the Queen but for the obstruction of the Knight. This pin is, however, not unconditional. If the Knight moves while attacking the adverse King, the pin is wholly illusory. Hence, Black plays <a class="mv" data-l="47" data-i="1">Ne4+</a>, Checking and assailing the dangerous Bishop at the same time and thus winning it.</p>
+<figure data-p="34" id="g48" style="--w:16.00em" class="dg" data-l="48" data-i="0" data-f="r2qkbnr/2p2ppp/p1np4/1p2p2b/4P3/1BN2N1P/PPPP1PP1/R1BQK2R"><figcaption>Diagram 48 · White to move</figcaption></figure>
+<p data-p="34">Black pins the White Knight on f3 by his QB. But the pin is conditional. Can White execute a strong threat by moving the Knight? Indeed, he can. He captures the KP with the Knight (<a class="mv" data-l="48" data-i="1">Nxe5</a>), thus attacking the Bishop <span class="pg" id="p35" data-p="35">35</span> with his Queen. And if <a class="mv" data-l="48" data-i="2">Bxd1</a>, the threat of White against the King is executed: <a class="mv" data-l="48" data-i="3">Bxf7+</a>, <a class="mv" data-l="48" data-i="4">Ke7</a>; <a class="mv" data-l="48" data-i="5">Nd5#</a> Checkmate. This motive recurs often. In an opera called the “Seekadett” (“The Cadet at Sea”) a short game of Chess is played on the stage and it is this motive that is used on that occasion.</p>
+<p class="src">원문 출처: Emanuel Lasker, <i>Lasker’s Manual of Chess</i> (New York: E. P. Dutton, 1927), 33–35쪽 · <a href="https://archive.org/details/bwb_S0-CIH-670/page/n62/mode/1up" target="_blank" rel="noopener">원서 스캔 보기</a></p>
+<nav class="chnav" aria-label="장 이동"></nav>
+</section>
+<section class="ch" id="ch1" data-k="1" data-p0="35">
+<h2 data-p="35" id="superiority">On the Use of Superior Power at Decisive Points</h2>
+<p data-p="35">If a pinned piece incapable of movement or a blocked Pawn is assailed, a fight ensues on that spot, since the piece under attack under conditions as above described cannot take to flight; the only way to save the piece is by hurrying supports to it. As soon as the assailant, and were it only for a moment, obtains the superiority at the point of contest, he is at liberty to capture the piece and to hold on to the advantage thus gained. The rule by which it is determined which side has the advantage on a given spot is very simple: two pieces which dominate the spot are stronger than one and weaker than three and keep the balance to two hostile pieces on that spot. And so it is in general, even the King making no exception to this simple bit of arithmetic.</p>
+<figure data-p="35" id="g49" style="--w:16.00em" class="dg" data-l="49" data-i="0" data-f="8/8/8/r3k3/3r4/2B3N1/5K2/8"><figcaption>Diagram 49 · White to move</figcaption></figure>
+<p data-p="35">The Castle on d4 is immobile because pinned by the White Bishop. White attacks it by <a class="mv" data-l="49" data-i="1">Ne2</a>. Now it is twice attacked and guarded only once. Black keeps the balance by <a class="mv" data-l="49" data-i="2">Ra4</a>. Now White plays <a class="mv" data-l="49" data-i="3">Nxd4</a>, so as to immobilise the other Rook. Black may reply <a class="mv" data-l="49" data-i="4">Rxd4</a>, but only to lose that Rook, since White assails it anew by <a class="mv" data-l="49" data-i="5">Ke3</a>, thus gaining the superiority of two against one upon the disputed point d4.</p>
+<p data-p="35">The idea of superiority is of frequent use. I intend, for instance, to put a Pawn or a piece upon a <span class="pg" id="p36" data-p="36">36</span> point of vantage that my opponent will not let me gain and to obtain my purpose I must support that Pawn or that piece upon the point aimed at by units in number superior or at least equal to those of the defender.</p>
+<figure data-p="36" id="g50" style="--w:16.00em" class="dg" data-l="50" data-i="0" data-f="r1bqk1nr/ppp2ppp/2np4/2b1p3/2B1P3/2P2N2/PP1P1PPP/RNBQK2R"><figcaption>Diagram 50 · White to move</figcaption></figure>
+<p data-p="36">Here White intends <a class="mv" data-l="50" data-i="1">d4</a>. That point is dominated by Queen, Knight on f3 and Pawn on c3, it is defended by Bishop on c5, Knight on c6, Pawn on e5. The units being equal in number, White is safe in advancing the Pawn.</p>
+<p data-p="36">Though the rule as above stated holds unexceptionally good, it needs a corollary in that the “value” of the pieces engaged in the contest have to be taken into account. Generally it would be foolish to post a Queen, however well defended, upon an empty spot assailed by a hostile Pawn. To place a very valuable piece upon a contested point cannot be my intention, unless I obtain thereby a very valuable compensation.</p>
+<p data-p="36">The question becomes very much more complicated as soon as several points are under contention simultaneously. To obtain the superiority upon the spot A, I may attack one of the defenders of that spot situated on B, and even though my opponent have superiority on B, that attack may serve me to gain superiority on A.</p>
+<figure data-p="36" id="g51" style="--w:16.00em" class="dg" data-l="51" data-i="0" data-f="8/4k3/4n3/2q5/3r4/2Q5/4N3/6K1"><figcaption>Diagram 51 · White to move</figcaption></figure>
+<p data-p="36">The Rook is twice assailed and twice defended, hence on d4 the forces are even; in spite of this <span class="pg" id="p37" data-p="37">37</span> the Rook is lost, because the defending Queen is assailed. White plays <a class="mv" data-l="51" data-i="1">Qxc5+</a>. Now the Rook cannot save itself either by Rd1+ or by Rg4+, because Black is in Check. Black replies <a class="mv" data-l="51" data-i="2">Nxc5</a>. After this interlude, White has gained the superiority on d4 and captures the Castle gratis (<a class="mv" data-l="51" data-i="3">Nxd4</a>).</p>
+<p data-p="37">Also pins have to be taken into consideration.</p>
+<figure data-p="37" id="g52" style="--w:16.00em" class="dg" data-l="52" data-i="0" data-f="3BB1kr/5rq1/6Q1/8/8/8/8/6K1"><figcaption>Diagram 52 · White to move</figcaption></figure>
+<p data-p="37">Here the Black Queen is pinned, the White Queen also. Though the Castle on f7 seems to be defended twice and assailed no oftener than twice, it is lost. White simply captures it with Bishop (<a class="mv" data-l="52" data-i="1">Bxf7+</a>), since neither King nor Queen can recapture. Black must answer <a class="mv" data-l="52" data-i="2">Kf8</a>, White continues with <a class="mv" data-l="52" data-i="3">Be7+</a>, forces <a class="mv" data-l="52" data-i="4">Kxe7</a> and wins the Queen (<a class="mv" data-l="52" data-i="5">Qxg7</a>). All this complication arises because the squares adjacent to the spot f7, also the spot g8, where the Black King stands, enter into the turmoil.</p>
+<figure data-p="37" id="g53" style="--w:16.00em" class="dg" data-l="53" data-i="0" data-f="3r2k1/5ppp/8/3p4/8/8/1PP2PPP/3R1K2"><figcaption>Diagram 53 · White to move</figcaption></figure>
+<p data-p="37">White is under no menace. He proceeds to attack and selects the QP as his object. The first step is to block it with <a class="mv" data-l="53" data-i="1">Rd4</a>. The QP is pinned, as long as the Black Rook tries to defend it. If Black replies <a class="mv" data-l="53" data-i="2">Kf8</a>, White proceeds to assail the pinned and blocked Pawn anew by <a class="mv" data-l="53" data-i="3">c4</a>. <a class="mv" data-l="153" data-i="4">dxc4</a> is unplayable because of <a class="mv" data-l="153" data-i="5">Rxd8+</a>. So Black must abandon the Pawn and seek compensation elsewhere, preferably by <a class="mv" data-l="53" data-i="4">Rb8</a>, in counterattack upon a weak White Pawn.</p>
+<div class="pgb"><span class="pg" id="p38" data-p="38">38</span></div>
+<figure data-p="38" id="g54" style="--w:16.00em" class="dg" data-l="54" data-i="0" data-f="8/8/3k4/3p4/3Kp3/8/P4P2/8"><figcaption>Diagram 54 · White to move</figcaption></figure>
+<p data-p="38">On d5, where the Black QP stands, attack and defence are in balance. To obtain the superiority White forces the protecting piece, the Black King, from the scene of action. To this end he uses his “Passed Pawn,” the QRP. By advancing it, he threatens to Queen it within five moves. Evidently, the Black King must stop that dangerous Pawn. By the sacrifice of the Passed Pawn the White King will be enabled to gain the QP, then the KP and will finally guide his KBP to the eighth row, to victory. Therefore, the game proceeds <a class="mv" data-l="54" data-i="1">1.a4</a>, <a class="mv" data-l="54" data-i="2">Ke6</a>; <a class="mv" data-l="54" data-i="3">2.a5</a>, <a class="mv" data-l="54" data-i="4">Kd6</a>; <a class="mv" data-l="54" data-i="5">3.a6</a>, <a class="mv" data-l="54" data-i="6">Kc6</a>; <a class="mv" data-l="54" data-i="7">4.a7</a>, <a class="mv" data-l="54" data-i="8">Kb7</a>; <a class="mv" data-l="54" data-i="9">5.Kxd5</a>, <a class="mv" data-l="54" data-i="10">Kxa7</a>; <a class="mv" data-l="54" data-i="11">6.Kxe4</a> and wins by superiority.</p>
+<p class="src">원문 출처: Emanuel Lasker, <i>Lasker’s Manual of Chess</i> (New York: E. P. Dutton, 1927), 35–38쪽 · <a href="https://archive.org/details/bwb_S0-CIH-670/page/n64/mode/1up" target="_blank" rel="noopener">원서 스캔 보기</a></p>
+<nav class="chnav" aria-label="장 이동"></nav>
+</section>
+<section class="ch" id="ch2" data-k="2" data-p0="38">
+<h2 data-p="38" id="exchange">On the Exchange-Value of the Pieces</h2>
+<p data-p="38">In the course of the contests above described the aggressor may often, if he so chooses, capture hostile men at the price of sacrificing some of his own men. To capture a piece of the enemy and in compensation to give up a piece therefore is called an “exchange.” You exchange Bishop for Knight, if your Bishop captures the Knight and is recaptured. You exchange Pawn for Pawn, Queen for Queen, Rook for Rook in the same way. But if you capture Rook for Knight or Bishop, you are considered to have made a good bargain, you have “won the exchange.” Some Chess-friends prefer the Knight to Bishop, others the Bishop to Knight and they make exchanges accordingly. Who is in the right? Or is there neither right nor wrong in these proceedings; are they, maybe, under the rule of an incomprehensible hazard?</p>
+<p data-p="38">In the games of most Chess lovers such a Hazard seems to dominate; even though this law of <span class="pg" id="p39" data-p="39">39</span> chance, or whatever it might be, cannot be considered truly incomprehensible, since Psychology may assist us in deciphering it, it is sufficiently difficult of explanation as to balk the human stupidity that we proudly call “intellect.” But it is not this difficulty that we are trying to assail at the present. We rivet our attention on the games of the experienced, the thinking, the strong players, preferably the strongest of them, the masters, and among them certain regularities show very plainly. The experience derived from games played between such as deserve the title of masters, during centuries has proven these regularities. Hence, we know that <em>ceteris paribus</em> Knight and Bishop are even, either is <em>ceteris paribus</em> <b>worth three</b> Pawns, Rook <em>ceteris paribus</em> as strong as Knight or Bishop and two Pawns, Queen very nearly as strong as two Rooks or three minor pieces.</p>
+<p data-p="39">The supposition implied in the term “<em>ceteris paribus</em>” is, however, of importance. “All other circumstances being equal,” that is the meaning of <em>ceteris paribus</em>. In strict Logic, the other circumstances are never equal. The supposition is that we consider them of equal weight or import. And the “we” in no wise refers to the inexperienced player. The nearly perfect player—say the master—is he who judges. We, erring mortals, try to guess his judgment. While in this we are doing our level best, we modestly keep him in mind and seek to approach his efficiency and his methods. To leave the <em>ceteris paribus</em> out of reckoning would plunge us into the claws of Nonsense that would reduce our proud intellect to blundering romanticism akin to madness. To give an instance, here is a position where a Pawn is stronger than a Knight and a Queen and a Rook.</p>
+<p data-p="39">White with the move plays <a class="mv" data-l="55" data-i="1">exd8=N+</a>, calls for a Knight, says Check, simultaneously <b>attacks Queen</b>, then captures Queen and thereafter the immobile and helpless Rook. Mark the exceeding value of the right to move. Black to move <span class="pg" id="p40" data-p="40">40</span> would have an enormous superiority.</p>
+<figure data-p="40" id="g55" style="--w:16.00em" class="dg" data-l="55" data-i="0" data-f="3n2nr/4Pqpp/2k5/8/8/8/2B3PP/6K1"><figcaption>Diagram 55</figcaption></figure>
+<p data-p="40">The exchange-values, valid <em>ceteris paribus</em>, of which a few are set down above, are therefore always somewhat problematical. For all that, they are to the Chess-player a most needed compass. If he conscientiously follows them, his ship nearly always, even though only after many moves, runs safely into port.</p>
+<p data-p="40">We are not without a method to probe the above values and to discover others. All we have to do is to build simple positions, in which the values under discussion, say Rook against Bishop and Pawn, with due regard to the <em>ceteris paribus</em> are set to fight each other and carefully to analyze the course of that fight. Of the application of this method a few examples are here given.</p>
+<figure data-p="40" id="g56" style="--w:16.00em" class="dg" data-l="56" data-i="0" data-f="8/3k4/3p3R/2bKp3/4Pp2/5P2/8/8"><figcaption>Diagram 56 · White to move</figcaption></figure>
+<p data-p="40"><b>Rook versus Bishop and Pawn.</b> The <em>ceteris paribus</em> condition is here fairly fulfilled, both sides having besides two blocked Pawns each. True, the White King has a very advantageous position, but such an advantage can be forced by methodical play as soon as the advantage of Rook versus Bishop and Pawn is conceded. This position represents the final stages of the contest. White has all the initiative, he is the aggressor. He assails the QP twice. It is guarded twice, but by assailing the King White can drive that protection away and thus attain the superiority on d6. <a class="mv" data-l="56" data-i="1">1.Rh7+</a>, <a class="mv" data-l="56" data-i="2">Kd8</a>; <span class="pg" id="p41" data-p="41">41</span> <a class="mv" data-l="56" data-i="3">2.Ke6</a>. Thereafter Rd7 and Rxd6. The advantage of the “exchange” is abandoned, since Bishop may now capture Rook, but King recaptures and holds now advantage of position in that it attacks the Black Pawns while the hostile King is inactive and must suffer the destruction of its army of Pawns. Then White wins at his leisure.</p>
+<p data-p="41">The Queen is weaker than two Rooks if the hostile King is protected against Checks, otherwise it may be stronger. <em>Ceteris paribus</em>, it would appear, the Queen is a trifle weaker than two Rooks.</p>
+<figure data-p="41" id="g57" style="--w:16.00em" class="dg" data-l="57" data-i="0" data-f="2k5/2p5/p2q4/8/8/P6R/1P6/K6R"><figcaption>Diagram 57 · White to move</figcaption></figure>
+<p data-p="41">White plays here <a class="mv" data-l="57" data-i="1">Rc3</a>, then Rhc1, thus doubling the Rooks to assail the QBP and winning it. To win the QRP would, it is true, be difficult, because the Rooks have to protect the King against Checks. It is evident, however, that the Rooks have the initiative and that Black’s hope is merely to Draw by Perpetual Check.</p>
+<p data-p="41">Even one Rook is sufficient to make a hard fight against the Queen, provided that the Castle has not to lend its help to other pieces, for instance, to weak Pawns, but has a little protection from elsewhere to lean upon.</p>
+<figure data-p="41" id="g58" style="--w:16.00em" class="dg" data-l="58" data-i="0" data-f="8/8/8/3q4/pk6/2R5/1P6/1K6"><figcaption>Diagram 58 · White to move</figcaption></figure>
+<p data-p="41">White Draws by moving his Castle from c3 to <a class="mv" data-l="58" data-i="1">Ra3</a> and back to c3 unless forced to move the King, which clings to the vicinity of its Pawn. Thus White is never in <em>Zugzwang</em> and his pieces are never unprotected.</p>
+<p data-p="41">A Castle without any support loses against the <span class="pg" id="p42" data-p="42">42</span> Queen <em>ceteris paribus</em>. If it stays under the protection of its King it is at last driven off by <em>Zugzwang</em>. The following instance will illustrate sufficiently:</p>
+<figure data-p="42" id="g59" style="--w:16.00em" class="dg" data-l="59" data-i="0" data-f="8/8/8/8/7Q/5K2/6r1/6k1"><figcaption>Diagram 59</figcaption></figure>
+<p data-p="42">If Black to move, the Rook must move away from the King and soon gets lost by White Checking and attacking Castle simultaneously, thus <a class="mv" data-l="59" data-i="1">1...Ra2</a>; <a class="mv" data-l="59" data-i="2">2.Qg5+</a>, <a class="mv" data-l="59" data-i="3">Kh1</a>; <a class="mv" data-l="59" data-i="4">3.Qh6+</a>. The Rook can never go to h2 on account of the Checkmate by Queen on first row. <a class="mv" data-l="59" data-i="5">3...Kg1</a>; <a class="mv" data-l="59" data-i="6">4.Qg6+</a>, <a class="mv" data-l="59" data-i="7">Kh2</a>; <a class="mv" data-l="59" data-i="8">5.Qh7+</a>, <a class="mv" data-l="59" data-i="9">Kg1</a>; <a class="mv" data-l="59" data-i="10">6.Qb1+</a> or <a class="mv" data-l="159" data-i="10">6.Qg8+</a>; <b>Checks</b> and wins the Castle.</p>
+<p data-p="42">If White to move, he can easily manœuvre so as to bring about the same or a similar position with Black to move. For instance, <a class="mv" data-l="259" data-i="1">1.Qd4+</a>, <a class="mv" data-l="259" data-i="2">Kh1</a>; <a class="mv" data-l="259" data-i="3">2.Qh8+</a>, <a class="mv" data-l="259" data-i="4">Kg1</a>; <a class="mv" data-l="259" data-i="5">3.Qh4</a>.</p>
+<p data-p="42">It is not difficult to multiply researches of the above type concerning the exchange-value, and such exercises are of exceeding use to the student. What has been said is sufficient to guide him in this work, which I should recommend to him most earnestly.</p>
+<p class="src">원문 출처: Emanuel Lasker, <i>Lasker’s Manual of Chess</i> (New York: E. P. Dutton, 1927), 38–42쪽 · <a href="https://archive.org/details/bwb_S0-CIH-670/page/n67/mode/1up" target="_blank" rel="noopener">원서 스캔 보기</a></p>
+<nav class="chnav" aria-label="장 이동"></nav>
+</section>
+</main>
+<div id="scrim"></div>
+<nav id="toc" aria-label="목차"><header><b>목차</b><button id="pin" aria-pressed="false">고정</button><button id="tocx" aria-label="닫기">✕</button></header>
+<input id="find" type="search" aria-label="책 전체 검색" placeholder="책 전체 검색" autocomplete="off">
+<small id="count" role="status"></small>
+<div id="hits" hidden></div><ol></ol></nav>
+<div id="pop"><div id="card" role="dialog" aria-label="체스판">
+<div id="grip" title="끌어서 크기 조절" aria-hidden="true"></div>
+<div id="ptop"><div id="ptitle" title="제목이나 체스판을 끌어서 이동"><div id="pmove"><span></span><span id="pturn"></span></div><div id="psub"></div></div>
+<button id="zm" title="판 작게" aria-label="판 작게">−</button><button id="zp" title="판 크게" aria-label="판 크게">+</button>
+<button id="up" title="갈라진 수순에서 본선으로">↩ 본선</button><button id="flip" title="판 뒤집기" aria-label="판 뒤집기">⇅</button><button id="x" title="닫기" aria-label="닫기">✕</button></div>
+<div id="board"></div><div id="fxn"></div>
+<div id="ctl"><button id="b0" aria-label="처음">⏮</button><button id="b1">◀ 이전</button><button id="b2">다음 ▶</button><button id="b3" aria-label="끝">⏭</button></div>
+<button id="back">↩ 본문으로<small id="backp"></small></button>
+<div id="list"></div>
+</div></div>
+<script type="application/json" id="editions">{"0": {"title": "Simultaneous Attacks", "html": "", "translated": false}, "1": {"title": "On the Use of Superior Power at Decisive Points", "html": "", "translated": false}, "2": {"title": "On the Exchange-Value of the Pieces", "html": "", "translated": false}}</script>
+<script type="application/json" id="bookmeta">{"title": "Lasker’s Manual of Chess · 33–42", "np": 42, "key": "lm-en-33-42", "files": [{"f": "lasker-en-sample.html", "k": [0, 1, 2], "p0": 33, "p1": 42}], "me": 0, "xref": {}, "translatedThrough": 0, "sourceLanguage": "en"}</script>
+<script type="application/json" id="lines">{"42":{"f":"3q1rk1/5pb1/7p/3b4/8/4Q1R1/5PPP/5RK1 w - - 0 1","n":0,"t":"Diagram 42","s":["Qxh6","Qf6","Qxf6"],"m":["e3h6","d8f6","h6f6"]},"43":{"f":"7k/8/8/2r5/8/6Q1/8/7K w - - 0 1","n":0,"t":"Diagram 43","s":["Qb8+","Kh7","Qa7+"],"m":["g3b8","h8h7","b8a7"]},"44":{"f":"K5k1/8/2N5/3q4/8/8/8/8 w - - 0 1","n":0,"t":"Diagram 44","s":[],"m":[]},"45":{"f":"3qk3/3p1p2/8/2b1n3/8/2P5/3P1P2/3QK3 w - - 0 1","n":0,"t":"Diagram 45","s":["d4"],"m":["d2d4"]},"46":{"f":"rn3r1k/ppp3R1/3p4/8/8/3P4/1BP5/1K6 w - - 0 1","n":0,"t":"Diagram 46","s":["Rxc7+","Kg8","Rg7+","Kh8","Rxb7+"],"m":["g7c7","h8g8","c7g7","g8h8","g7b7"]},"146":{"f":"rn3r1k/ppp3R1/3p4/8/8/3P4/1BP5/1K6 w - - 0 1","n":0,"t":"Diagram 46","s":["Rxc7+","Rf6"],"m":["g7c7","f8f6"],"u":[46,1]},"47":{"f":"3qk3/3p4/5n2/6B1/8/5N2/3P1K2/3Q4 b - - 0 1","n":1,"t":"Diagram 47","s":["Ne4+"],"m":["f6e4"]},"48":{"f":"r2qkbnr/2p2ppp/p1np4/1p2p2b/4P3/1BN2N1P/PPPP1PP1/R1BQK2R w - - 0 1","n":0,"t":"Diagram 48","s":["Nxe5","Bxd1","Bxf7+","Ke7","Nd5#"],"m":["f3e5","h5d1","b3f7","e8e7","c3d5"]},"49":{"f":"8/8/8/r3k3/3r4/2B3N1/5K2/8 w - - 0 1","n":0,"t":"Diagram 49","s":["Ne2","Ra4","Nxd4","Rxd4","Ke3"],"m":["g3e2","a5a4","e2d4","a4d4","f2e3"]},"50":{"f":"r1bqk1nr/ppp2ppp/2np4/2b1p3/2B1P3/2P2N2/PP1P1PPP/RNBQK2R w - - 0 1","n":0,"t":"Diagram 50","s":["d4"],"m":["d2d4"]},"51":{"f":"8/4k3/4n3/2q5/3r4/2Q5/4N3/6K1 w - - 0 1","n":0,"t":"Diagram 51","s":["Qxc5+","Nxc5","Nxd4"],"m":["c3c5","e6c5","e2d4"]},"52":{"f":"3BB1kr/5rq1/6Q1/8/8/8/8/6K1 w - - 0 1","n":0,"t":"Diagram 52","s":["Bxf7+","Kf8","Be7+","Kxe7","Qxg7"],"m":["e8f7","g8f8","d8e7","f8e7","g6g7"]},"53":{"f":"3r2k1/5ppp/8/3p4/8/8/1PP2PPP/3R1K2 w - - 0 1","n":0,"t":"Diagram 53","s":["Rd4","Kf8","c4","Rb8"],"m":["d1d4","g8f8","c2c4","d8b8"]},"153":{"f":"3r2k1/5ppp/8/3p4/8/8/1PP2PPP/3R1K2 w - - 0 1","n":0,"t":"Diagram 53","s":["Rd4","Kf8","c4","dxc4","Rxd8+"],"m":["d1d4","g8f8","c2c4","d5c4","d4d8"],"u":[53,3]},"54":{"f":"8/8/3k4/3p4/3Kp3/8/P4P2/8 w - - 0 1","n":0,"t":"Diagram 54","s":["a4","Ke6","a5","Kd6","a6","Kc6","a7","Kb7","Kxd5","Kxa7","Kxe4"],"m":["a2a4","d6e6","a4a5","e6d6","a5a6","d6c6","a6a7","c6b7","d4d5","b7a7","d5e4"]},"55":{"f":"3n2nr/4Pqpp/2k5/8/8/8/2B3PP/6K1 w - - 0 1","n":0,"t":"Diagram 55","s":["exd8=N+"],"m":["e7d8n"]},"56":{"f":"8/3k4/3p3R/2bKp3/4Pp2/5P2/8/8 w - - 0 1","n":0,"t":"Diagram 56","s":["Rh7+","Kd8","Ke6"],"m":["h6h7","d7d8","d5e6"]},"57":{"f":"2k5/2p5/p2q4/8/8/P6R/1P6/K6R w - - 0 1","n":0,"t":"Diagram 57","s":["Rc3"],"m":["h3c3"]},"58":{"f":"8/8/8/3q4/pk6/2R5/1P6/1K6 w - - 0 1","n":0,"t":"Diagram 58","s":["Ra3"],"m":["c3a3"]},"59":{"f":"8/8/8/8/7Q/5K2/6r1/6k1 b - - 0 1","n":1,"t":"Diagram 59","s":["Ra2","Qg5+","Kh1","Qh6+","Kg1","Qg6+","Kh2","Qh7+","Kg1","Qb1+"],"m":["g2a2","h4g5","g1h1","g5h6","h1g1","h6g6","g1h2","g6h7","h2g1","h7b1"]},"159":{"f":"8/8/8/8/7Q/5K2/6r1/6k1 b - - 0 1","n":1,"t":"Diagram 59","s":["Ra2","Qg5+","Kh1","Qh6+","Kg1","Qg6+","Kh2","Qh7+","Kg1","Qg8+"],"m":["g2a2","h4g5","g1h1","g5h6","h1g1","h6g6","g1h2","g6h7","h2g1","h7g8"],"u":[59,9]},"259":{"f":"8/8/8/8/7Q/5K2/6r1/6k1 w - - 0 1","n":0,"t":"Diagram 59","s":["Qd4+","Kh1","Qh8+","Kg1","Qh4"],"m":["h4d4","g1h1","d4h8","h1g1","h8h4"]}}</script>
+<script type="application/json" id="outline">[{"t": "Simultaneous Attacks", "h": "targets", "l": 0, "p": 33, "f": 0}, {"t": "On the Use of Superior Power at Decisive Points", "h": "superiority", "l": 0, "p": 35, "f": 0}, {"t": "On the Exchange-Value of the Pieces", "h": "exchange", "l": 0, "p": 38, "f": 0}]</script>
+<script type="application/json" id="chapters">[{"t": "Simultaneous Attacks", "p": 33}, {"t": "On the Use of Superior Power at Decisive Points", "p": 35}, {"t": "On the Exchange-Value of the Pieces", "p": 38}]</script>
+<script>
+(()=>{
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const LINES=JSON.parse(document.getElementById('lines').textContent);
+const OUTLINE=JSON.parse(document.getElementById('outline').textContent);
+const CHAPTERS=JSON.parse(document.getElementById('chapters').textContent);
+const META=JSON.parse(document.getElementById('bookmeta').textContent);
+const NP=META.np,root=document.documentElement,PK=META.key+'-page';
+const FILES=META.files||[{f:'',k:CHAPTERS0(),p0:1,p1:META.np}],ME=META.me||0,NCH=JSON.parse(document.getElementById('chapters').textContent).length;
+function CHAPTERS0(){return JSON.parse(document.getElementById('chapters').textContent).map((c,k)=>k)}
+function fileOfCh(k){return FILES.find(F=>F.k.includes(k))}
+function fileOfPage(n){let t=FILES[0];for(const F of FILES)if(F.p0<=n)t=F;return t}
+function away(F,hash){if(!F||F===FILES[ME])return false;navigating=false;location.href=F.f+(hash?'#'+hash:'');return true}
+let cur=null,flip=false,srcEl=null;
+const store={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
+
+// ---------- reading prefs ----------
+const mobile=matchMedia('(max-width:767px), (max-width:959px) and (pointer:coarse)');
+const fontKey=()=>mobile.matches?'wb-fs-mobile':'wb-fs-desktop';
+const MIN_FONT=8,MAX_FONT=40;
+const clampFont=value=>Math.max(MIN_FONT,Math.min(MAX_FONT,value));
+function readingSize(){
+ const saved=Number(store.get(fontKey())||store.get('wb-fs'));
+ return clampFont(saved||(mobile.matches?12:18));
+}
+let fs=readingSize(),wide=store.get('wb-wide')=='1',textPref=store.get('wb-text')=='1';
+function applyPrefs(){root.style.setProperty('--fs',fs+'px');document.body.classList.toggle('wide',wide);$('#fsv').textContent=fs;
+ $('#fsm').disabled=fs<=MIN_FONT;$('#fsp').disabled=fs>=MAX_FONT;
+ document.querySelectorAll('#segw button').forEach(b=>b.setAttribute('aria-pressed',(b.dataset.v=='w')==wide));
+ $('#txt').checked=textPref}
+
+// ---------- chess ----------
+function parseFen(f){const b={};const r=f.split(' ')[0].split('/');for(let y=0;y<8;y++){let x=0;for(const c of r[y]){if(/\d/.test(c))x+=+c;else{b['abcdefgh'[x]+(8-y)]=c;x++}}}return b}
+function apply(b,u){if(u=='0000')return b;b={...b};const f=u.slice(0,2),t=u.slice(2,4),p=b[f];delete b[f];
+ if(p&&/[pP]/.test(p)&&f[0]!=t[0]&&!b[t]){delete b[t[0]+f[1]]}
+ if(p&&/[kK]/.test(p)&&Math.abs(f.charCodeAt(0)-t.charCodeAt(0))==2){const r=t[1];if(t[0]=='g'){b['f'+r]=b['h'+r];delete b['h'+r]}else{b['d'+r]=b['a'+r];delete b['a'+r]}}
+ b[t]=u.length>4?(p==p.toUpperCase()?u[4].toUpperCase():u[4]):p;return b}
+const SYM={K:'pK',Q:'pQ',R:'pR',B:'pB',N:'pN',P:'pP',k:'pk',q:'pq',r:'pr',b:'pb',n:'pn',p:'pp'};
+function svg(b,last,fl,coords,lab,draw){let s='<svg viewBox="0 0 360 360" xmlns="http://www.w3.org/2000/svg" role="img">';
+ for(let y=0;y<8;y++)for(let x=0;x<8;x++){const fx=fl?7-x:x,fy=fl?7-y:y,sq='abcdefgh'[fx]+(8-fy);const dark=(x+y)%2==1;
+  const hl=last&&(last.slice(0,2)==sq||last.slice(2,4)==sq);
+  s+=`<rect x="${x*45}" y="${y*45}" width="45" height="45" fill="${hl?(dark?'var(--hlD)':'var(--hlL)'):(dark?'var(--dk)':'var(--lt)')}"/>`;
+  if(b[sq])s+=`<use href="#${SYM[b[sq]]}" x="${x*45}" y="${y*45}" width="45" height="45"/>`;
+  if(lab&&lab[sq])s+=`<text x="${x*45+22.5}" y="${y*45+31}" text-anchor="middle" font-size="24" font-weight="700" fill="#191d1c" font-family="sans-serif">${esc(lab[sq])}</text>`;
+  if(coords){if(x==0)s+=`<text x="2.5" y="${y*45+11}" font-size="9.5" fill="${dark?'var(--lt)':'#4d6b65'}" font-family="sans-serif">${8-fy}</text>`;
+   if(y==7)s+=`<text x="${x*45+37.5}" y="356.5" font-size="9.5" fill="${dark?'var(--lt)':'#4d6b65'}" font-family="sans-serif">${'abcdefgh'[fx]}</text>`}}
+// marks drawn on otherwise empty teaching diagrams (도해 1 경계선, 도해 2 중앙): line / box / dot
+ if(draw&&draw.includes('line'))s+='<line x1="0" y1="180" x2="360" y2="180" stroke="#191d1c" stroke-width="4"/>';
+ if(draw&&draw.includes('box'))s+='<rect x="135" y="135" width="90" height="90" fill="none" stroke="#191d1c" stroke-width="4"/>';
+ if(draw&&draw.includes('dot'))s+='<circle cx="180" cy="180" r="7" fill="#191d1c"/>';
+ if(draw)s+=marks(draw,fl);
+ return s+'</svg>'}
+// general marks, square to square: l-a1-h8 line, a-d4-h8 arrow, r-c3-f6 outline, h-c3-f6 hatching, o-d4-2 circle (radius in squares)
+function marks(draw,fl){const P=q=>{const x='abcdefgh'.indexOf(q[0]),y=8-q[1];return[(fl?7-x:x)*45+22.5,(fl?7-y:y)*45+22.5]};let s='';
+ for(const d of draw){const [k,a,b]=d.split('-');if(!b)continue;const [x,y]=P(a);
+  if(k=='o'){s+=`<circle cx="${x}" cy="${y}" r="${b*45}" fill="none" stroke="#191d1c" stroke-width="2.5"/>`;continue}
+  const [u,v]=P(b);
+  if(k=='l'||k=='a')s+=`<line x1="${x}" y1="${y}" x2="${u}" y2="${v}" stroke="#191d1c" stroke-width="2.5"/>`;
+  if(k=='a'){const w=Math.atan2(v-y,u-x);s+=`<path d="M${[0,.42,-.42].map(e=>e?`${(u-13*Math.cos(w+e)).toFixed(1)} ${(v-13*Math.sin(w+e)).toFixed(1)}`:`${u} ${v}`).join('L')}Z" fill="#191d1c"/>`}
+  if(k=='r'||k=='h'){const X=Math.min(x,u)-22.5,Y=Math.min(y,v)-22.5,W=Math.abs(x-u)+45,H=Math.abs(y-v)+45;
+   if(k=='h'){let p='';for(let i=9;i<W;i+=9)p+=`M${X+i} ${Y}v${H}`;for(let i=9;i<H;i+=9)p+=`M${X} ${Y+i}h${W}`;s+=`<path d="${p}" stroke="#191d1c" stroke-width=".8" opacity=".55" fill="none"/>`}
+   else s+=`<rect x="${X}" y="${Y}" width="${W}" height="${H}" fill="none" stroke="#191d1c" stroke-width="2.5"/>`}}
+ return s}
+// Same position as a text grid: uppercase = white, lowercase = black.
+function tboard(b,last,fl,coords,lab,draw){let s='<div class="tb" role="img" aria-label="텍스트 체스판">';
+ for(let y=0;y<8;y++)for(let x=0;x<8;x++){const fx=fl?7-x:x,fy=fl?7-y:y,sq='abcdefgh'[fx]+(8-fy);
+  const hl=last&&(last.slice(0,2)==sq||last.slice(2,4)==sq);const p=b[sq],l=lab&&lab[sq];
+  const cls=[hl?'h':'',p&&p==p.toLowerCase()?'b':'',l&&!p?'lab':'',draw&&draw.includes('line')&&fy==3?'ln':'',draw&&draw.includes('dot')&&sq=='d4'?'dt':''].filter(Boolean).join(' ');
+  // one outline around d4-e5: inset edges on the outer sides of the four squares
+  let st='';if(draw&&draw.includes('box')&&'de'.includes(sq[0])&&'45'.includes(sq[1])){const e=[];if(sq[1]=='5')e.push('inset 0 3px 0 #f3e3a0');if(sq[1]=='4')e.push('inset 0 -3px 0 #f3e3a0');if(sq[0]=='d')e.push('inset 3px 0 0 #f3e3a0');if(sq[0]=='e')e.push('inset -3px 0 0 #f3e3a0');st=` style="box-shadow:${e.join(',')}"`}
+  let c=l&&!p?esc(l):(p||'');
+  if(coords){if(x==0)c+=`<i class="r">${8-fy}</i>`;if(y==7)c+=`<i class="f">${'abcdefgh'[fx]}</i>`}
+  s+=`<span${cls?` class="${cls}"`:''}${st}>${c}</span>`}
+ return s+'</div>'}
+const boardHtml=(...a)=>textPref?tboard(...a):svg(...a);
+function pos(L,i){if(!L.p)L.p=[parseFen(L.f)];while(L.p.length<=i)L.p.push(apply(L.p[L.p.length-1],L.m[L.p.length-1]));return L.p[i]}
+function numFor(L,k){const ply=L.n+k,mn=Math.floor(ply/2)+1;return ply%2?mn+'...':mn+'.'}
+
+// ---------- page of any element: the last page marker before it ----------
+let markers;
+function pageOf(el){if(!el)return null;let lo=0,hi=markers.length-1,ans=null;
+ while(lo<=hi){const mid=(lo+hi)>>1,m=markers[mid];
+  if(m===el||m.compareDocumentPosition(el)&Node.DOCUMENT_POSITION_FOLLOWING){ans=+m.dataset.p;lo=mid+1}else hi=mid-1}
+ return ans}
+
+// ---------- board popup ----------
+const HB=52;
+let cw=+store.get('wb-cw')||0;
+function defaultCw(){return Math.round(Math.max(220,Math.min(320,innerHeight*.34)))}
+function fitCw(){// keep the whole card on screen: board + ~230px of header, buttons and move list
+ const maxW=Math.min(innerWidth,Math.max(220,innerHeight-HB-230+24));
+ const w=Math.max(200,Math.min(cw||defaultCw(),maxW,640));
+ root.style.setProperty('--cw',w+'px');document.body.classList.toggle('small-card',w<250);return w}
+function showBoard(li,i,el){const L=LINES[li];if(!L)return;i=Math.max(0,Math.min(i,L.m.length));cur={li,i};if(el)srcEl=el;
+ fitCw();
+ $('#board').innerHTML=boardHtml(pos(L,i),i?L.m[i-1]:null,flip,true);
+ $('#pmove').firstChild.textContent=i?numFor(L,i-1)+L.s[i-1]:'시작 국면';
+ const t=$('#pturn');const w=(L.n+i)%2==0;t.textContent=w?'백 차례':'흑 차례';t.className=w?'':'b';
+ $('#psub').textContent=L.t||'';
+ $('#b0').disabled=$('#b1').disabled=i==0;$('#b2').disabled=$('#b3').disabled=i==L.m.length;
+ $('#up').classList.toggle('show',L.u!=null);
+ let h='<span class="lab">수순</span>';for(let k=0;k<L.m.length;k++){const ply=L.n+k;if(ply%2==0||k==0)h+=` <i>${numFor(L,k)}</i>`;const ins=L.x&&L.x.includes(k);
+  h+=`<b data-k="${k+1}" class="${k+1==i?'on':''}${ins?' ins':''}"${ins?' title="본문에 적히지 않았지만 앞뒤 수순에 맞는 수가 이것뿐이라 넣었어요"':(L.m[k]=='0000'?' title="본문이 이 수를 건너뛰고 다음 수로 넘어가요"':'')}>${esc(L.s[k])}</b> `}
+ $('#list').innerHTML=L.m.length?h:'<span class="note">이 국면에서 이어지는 수가 본문에 없어요.</span>';
+ const on=$('#list b.on');if(on)on.scrollIntoView({block:'nearest'});
+ document.querySelectorAll('.mv.on').forEach(e=>e.classList.remove('on'));
+ const m=document.querySelector(`.mv[data-l="${li}"][data-i="${i}"]`)||null;if(m)m.classList.add('on');
+ const anchor=m||srcEl;const pg=pageOf(anchor);
+ $('#back').disabled=!anchor;$('#backp').textContent=pg?`본문 ${pg}쪽`:'';
+ const fx=$('#fxn');if(m&&m.dataset.fx){fx.textContent=`본문의 ${m.textContent}는 이 국면에서 둘 수 없어서 ${m.dataset.fx}로 읽었어요.`;fx.classList.add('show')}else fx.classList.remove('show');
+ $('#pop').classList.add('open')}
+function closePop(){$('#pop').classList.remove('open');document.querySelectorAll('.mv.on').forEach(e=>e.classList.remove('on'))}
+function resizeCard(w){cw=Math.round(w);store.set('wb-cw',cw);if(cur)showBoard(cur.li,cur.i);else fitCw()}
+$('#list').addEventListener('click',e=>{const k=e.target.dataset.k;if(k)showBoard(cur.li,+k)});
+$('#b0').onclick=()=>showBoard(cur.li,0);$('#b1').onclick=()=>showBoard(cur.li,cur.i-1);$('#b2').onclick=()=>showBoard(cur.li,cur.i+1);$('#b3').onclick=()=>showBoard(cur.li,1e9);
+$('#back').onclick=()=>{const m=document.querySelector('.mv.on')||srcEl;if(m)reveal(m)};
+$('#up').onclick=()=>{const L=LINES[cur.li];if(L.u!=null)showBoard(L.u[0],L.u[1])};
+$('#flip').onclick=()=>{flip=!flip;showBoard(cur.li,cur.i)};
+$('#zm').onclick=()=>resizeCard(fitCw()-40);$('#zp').onclick=()=>resizeCard(fitCw()+40);
+$('#x').onclick=closePop;
+// The board and title move the popup. Only the corner grip changes its size.
+(()=>{
+ const pop=$('#pop'),card=$('#card'),grip=$('#grip');
+ let drag=null;
+ function position(x,y){
+  pop.style.setProperty('--px',x+'px');
+  pop.style.setProperty('--py',y+'px');
+  pop.classList.add('floating');
+ }
+ card.addEventListener('pointerdown',e=>{
+  if(drag||!e.isPrimary||e.button!==0||!e.target.closest('#grip,#ptitle,#board'))return;
+  e.preventDefault();
+  const rect=card.getBoundingClientRect();
+  drag={id:e.pointerId,x:e.clientX,y:e.clientY,rect,resize:e.target===grip};
+  card.setPointerCapture(e.pointerId);
+  if(!drag.resize)card.classList.add('dragging');
+ });
+ card.addEventListener('pointermove',e=>{
+  if(drag?.id!==e.pointerId)return;
+  const dx=e.clientX-drag.x,dy=e.clientY-drag.y,r=drag.rect;
+  if(!drag.resize){
+   position(r.left+dx,r.top+dy);
+   return;
+  }
+  // A centered popup grows on both sides. A floating one keeps its opposite corner.
+  const floating=pop.classList.contains('floating');
+  const horizontal=-dx*(floating||innerWidth>=960?1:2);
+  cw=Math.round(r.width+(Math.abs(horizontal)>Math.abs(dy)?horizontal:-dy));
+  cw=fitCw();
+  if(floating)position(r.right-card.offsetWidth,r.bottom-card.offsetHeight);
+ });
+ card.addEventListener('lostpointercapture',e=>{
+  if(drag?.id!==e.pointerId)return;
+  const resize=drag.resize;
+  drag=null;
+  card.classList.remove('dragging');
+  if(resize)resizeCard(cw);
+ });
+})();
+
+// ---------- chapters ----------
+const chs={};document.querySelectorAll('.ch').forEach(c=>chs[+c.dataset.k]=c);
+let ci=-1,page=0;
+// 원문이 있는 장만 전환한다. 쪽과 도해 ID가 문서에 한 번만 나타나도록 본문을 교체한다.
+const editions=JSON.parse($('#editions').textContent);
+const language=$('#language'),langKey=META.key+'-language';
+// 위치 권한이나 외부 요청 없이 기기의 언어·지역과 시간대로 첫 표시 언어를 추정한다.
+function defaultLanguage(){
+ try{
+  const locale=new Intl.Locale(navigator.language);
+  if(locale.language==='ko'||locale.region==='KR')return 'ko';
+  if(Intl.DateTimeFormat().resolvedOptions().timeZone==='Asia/Seoul')return 'ko'
+ }catch{
+  if(/^ko(?:-|$)/i.test(navigator.language))return 'ko'
+ }
+ return 'en'
+}
+let preferred=store.get(langKey)||defaultLanguage();
+const languages=$('#languages'),options=[...languages.children];
+function highlightLanguage(option){
+ for(const o of options)o.classList.toggle('active',o===option);
+ if(option)language.setAttribute('aria-activedescendant',option.id);
+ else language.removeAttribute('aria-activedescendant')
+}
+function toggleLanguages(open){
+ languages.hidden=!open;
+ language.setAttribute('aria-expanded',String(open));
+ highlightLanguage(open?languages.querySelector('[aria-selected=true]'):null)
+}
+language.onclick=()=>toggleLanguages(languages.hidden);
+document.addEventListener('click',e=>{if(!e.target.closest('.language'))toggleLanguages(false)});
+document.addEventListener('focusin',e=>{if(!e.target.closest('.language'))toggleLanguages(false)});
+languages.onmousedown=e=>e.preventDefault();
+languages.onclick=e=>chooseLanguage(e.target.closest('[role=option]'));
+language.onkeydown=e=>{
+ if(e.key==='Tab'){toggleLanguages(false);return}
+ if(!['ArrowDown','ArrowUp','Home','End','Escape','Enter',' '].includes(e.key))return;
+ e.preventDefault();
+ if(e.key==='Escape'){toggleLanguages(false);return}
+ if(languages.hidden){toggleLanguages(true);return}
+ const active=languages.querySelector('.active');
+ if(e.key==='Enter'||e.key===' '){chooseLanguage(active);return}
+ const available=options.filter(o=>o.getAttribute('aria-disabled')==='false');
+ const i=available.indexOf(active),n=available.length;
+ const next=e.key==='Home'?0:e.key==='End'?n-1:(i+(e.key==='ArrowDown'?1:n-1))%n;
+ highlightLanguage(available[next])
+};
+function languageFor(k){
+ const edition=editions[k];
+ if(!edition)return 'ko';
+ if(preferred==='original')return 'original';
+ if(!edition.translated||preferred==='en'&&META.sourceLanguage==='en')return 'en';
+ return 'ko'
+}
+function updateLanguage(k){
+ const edition=editions[k];
+ const translated=!edition||edition.translated&&(META.translatedThrough==null||page<=META.translatedThrough);
+ const enabled=[!!edition,!!edition&&META.sourceLanguage==='en',translated];
+ language.value=!translated&&preferred!=='original'?'en':languageFor(k);
+ options.forEach((o,i)=>{
+  o.setAttribute('aria-disabled',String(!enabled[i]));
+  o.setAttribute('aria-selected',String(o.dataset.value===language.value))
+ });
+ const selected=languages.querySelector('[aria-selected=true]');
+ language.querySelector('use').setAttribute('href','#icon-'+language.value);
+ language.querySelector('span').textContent=selected.textContent;
+ language.setAttribute('aria-label','본문 언어, '+selected.textContent);
+ if(!languages.hidden)highlightLanguage(selected);
+ language.title=!translated?'한국어 번역 준비 중 · 영어 원문 표시':'본문 언어';
+ const title=language.value==='ko'?CHAPTERS[k].t:edition.title;
+ $('#chtitle').textContent=title;document.title=title+' — '+META.title
+}
+function applyLanguage(){
+ for(const [k,edition] of Object.entries(editions)){
+  const ch=chs[k],useSource=languageFor(k)!=='ko'&&edition.translated;
+  ch.lang=languageFor(k)==='ko'?'ko':META.sourceLanguage;
+  if(useSource===!!edition.active)continue;
+  const footer=ch.querySelector(':scope > .src'),nav=ch.querySelector(':scope > .chnav');
+  if(useSource){
+   edition.saved=document.createDocumentFragment();
+   while(ch.firstChild&&ch.firstChild!==footer)edition.saved.append(ch.firstChild);
+   footer.insertAdjacentHTML('beforebegin',edition.html);
+  }else{
+   ch.replaceChildren(edition.saved,footer,nav);
+   edition.saved=null
+  }
+  edition.active=useSource
+ }
+ markers=[...document.querySelectorAll('.pg')]
+}
+function chooseLanguage(option){
+ if(!option||option.getAttribute('aria-disabled')==='true')return;
+ toggleLanguages(false);language.focus({preventScroll:true});
+ store.set(langKey,option.dataset.value);
+ if(preferred===option.dataset.value)return;
+ preferred=option.dataset.value;
+ const ch=chs[ci],pos=page;
+ const near=Array.from(ch.querySelectorAll('figure.dg')).find(f=>{
+  const r=f.getBoundingClientRect();return r.top>=HB&&r.top<innerHeight/2
+ });
+ closePop();
+ applyLanguage();updateLanguage(ci);drawFigs(ch);otherFiles.clear();scheduleSearch();
+ const m=near&&document.getElementById(near.id)||ch.querySelector('#p'+pos);
+ if(m)(m.closest('.pgb')||m).scrollIntoView({block:'start'});
+ else scrollTo(0,0)
+}
+
+function drawFig(f){const lab={};(f.dataset.x||'').split(',').forEach(p=>{const [q,v]=p.split(':');if(v)lab[q]=v});
+ let bd=f.querySelector(':scope>.bd');if(!bd){bd=document.createElement('div');f.prepend(bd)}
+ bd.className='bd';bd.innerHTML=boardHtml(parseFen(f.dataset.f),null,false,true,lab,(f.dataset.draw||'').split(','));f.dataset.mode=textPref?'t':'s'}
+function drawFigs(ch){const mode=textPref?'t':'s';ch.querySelectorAll('figure.dg').forEach(f=>{if(f.dataset.mode!=mode)drawFig(f)})}
+document.querySelectorAll('figure.dg').forEach(f=>{const ph=document.createElement('div');ph.className='bd ph';f.prepend(ph)});
+function chNav(k){const nav=chs[k].querySelector('.chnav');if(nav.dataset.done)return;nav.dataset.done=1;
+ const b=(j,cls,lab)=>j<0||j>=NCH?'':`<button class="${cls}" data-go="${j}"><small>${lab}</small><b>${esc(CHAPTERS[j].t)}</b></button>`;
+ nav.innerHTML=b(k-1,'pv','◀ 이전 장')+b(k+1,'nx','다음 장 ▶')}
+function showCh(k,top){k=Math.max(0,Math.min(NCH-1,k));if(!chs[k]){away(fileOfCh(k),'ch'+k);return}if(k!=ci){
+ Object.entries(chs).forEach(([j,c])=>c.classList.toggle('on',+j==k));ci=k;drawFigs(chs[k]);chNav(k);
+ updateLanguage(k);
+ $('#prev').disabled=k==0;$('#next').disabled=k==NCH-1}
+ if(top){scrollTo(0,0);setPage(CHAPTERS[k].p)}}
+function setPage(p){if(!p||p==page)return;page=p;if(META.translatedThrough!=null&&ci>=0)updateLanguage(ci);$('#pgn').textContent=p;recordPosition();markSection()}
+function trackPage(){const ch=chs[ci];if(!ch)return;let p=+ch.dataset.p0;
+ for(const m of ch.querySelectorAll('.pg')){if(m.getBoundingClientRect().top<HB+80)p=+m.dataset.p;else break}
+ if(innerHeight+scrollY>=document.documentElement.scrollHeight-4){const all=ch.querySelectorAll('.pg');if(all.length)p=+all[all.length-1].dataset.p}
+ setPage(p)}
+let sq=false;addEventListener('scroll',()=>{if(sq)return;sq=true;requestAnimationFrame(()=>{sq=false;trackPage();markSection()})},{passive:true});
+function flash(el){el.classList.remove('flash');void el.offsetWidth;el.classList.add('flash')}
+function go(id,center){
+ const hit=/^hit-(\d+)-(\d+)$/.exec(id);
+ if(hit&&away(fileOfCh(+hit[1]),id))return true;
+ let el=hit&&chs[hit[1]]?blocks(chs[hit[1]])[+hit[2]]:document.getElementById(id);
+ if(!el){const mp=/^p(\d+)$/.exec(id),mc=/^ch(\d+)$/.exec(id);
+  if(mp){const n=+mp[1],F=fileOfPage(n);if(away(F,id))return true;let t=null;for(const m of markers){if(+m.dataset.p<=n)t=m}el=t}
+  else if(mc){if(away(fileOfCh(+mc[1]),id))return true}
+  else{const x=(META.xref||{})[id];if(x!=null&&away(FILES[x],id))return true;const o=OUTLINE.find(o=>o.h==id);if(o&&o.f!=null&&away(FILES[o.f],id))return true;if(o&&preferred!=='ko'){
+   const entry=Object.entries(editions).find(([,e])=>e.saved?.getElementById(id));
+   if(entry){const ch=chs[entry[0]];return go(ch.querySelector('#p'+o.p)?'p'+o.p:ch.id,center)}
+  }}}
+ if(!el)return false;if(/^ch\d+$/.test(id)&&el.classList.contains('ch')){showCh(+id.slice(2),true);return true}
+ const ch=el.closest('.ch');if(!ch)return false;
+ showCh(+ch.dataset.k,false);
+ if(/^p\d+$/.test(id)&&el.classList.contains('pg')){(el.closest('.pgb')||el).scrollIntoView({block:'start'});setPage(+id.slice(1))}
+ else{el.scrollIntoView({block:center&&!hit?'center':'start'});flash(el);trackPage()}
+ return true}
+function reveal(el){const ch=el.closest('.ch');if(ch)showCh(+ch.dataset.k,false);el.scrollIntoView({block:'center'});flash(el)}
+
+// ---------- input ----------
+$('#prev').onclick=()=>navigate('ch'+(ci-1));$('#next').onclick=()=>navigate('ch'+(ci+1));
+$('#book').addEventListener('click',e=>{
+ const nb=e.target.closest('.chnav button');if(nb){navigate('ch'+nb.dataset.go);return}
+ const mv=e.target.closest('.mv:not(.bad)');if(mv){e.preventDefault();showBoard(+mv.dataset.l,+mv.dataset.i,mv);return}
+ const a=e.target.closest('a[href^="#"]');if(a){e.preventDefault();navigate(a.getAttribute('href').slice(1),true);return}
+ const f=e.target.closest('figure.dg[data-l]');if(f){showBoard(+f.dataset.l,+f.dataset.i,f);return}});
+document.addEventListener('keydown',e=>{
+ if(e.target.matches('input,select,#language')||e.altKey||e.ctrlKey||e.metaKey)return;
+ if($('#pop').classList.contains('open')){if(e.key=='ArrowRight'){showBoard(cur.li,cur.i+1);e.preventDefault();return}if(e.key=='ArrowLeft'){showBoard(cur.li,cur.i-1);e.preventDefault();return}if(e.key=='Escape'){closePop();return}}
+ if(e.key=='Escape'){if(!pinned())closeToc();$('#jump').classList.remove('on');$('#prefs').classList.remove('on');return}
+ if(e.key=='ArrowRight'&&ci<NCH-1){navigate('ch'+(ci+1));e.preventDefault()}
+ else if(e.key=='ArrowLeft'&&ci>0){navigate('ch'+(ci-1));e.preventDefault()}});
+// jump
+$('#pgbtn').onclick=()=>{$('#prefs').classList.remove('on');const j=$('#jump');j.classList.toggle('on');if(j.classList.contains('on')){const i=$('#jin');i.value=page;i.select();i.focus()}};
+$('#jgo').onclick=()=>{const n=Math.max(33,Math.min(NP,+$('#jin').value|0));navigate('p'+n);$('#jump').classList.remove('on')};
+$('#jin').addEventListener('keydown',e=>{if(e.key=='Enter')$('#jgo').onclick();if(e.key=='Escape')$('#jump').classList.remove('on')});
+// prefs
+$('#prefbtn').onclick=()=>{$('#prefs').classList.toggle('on');$('#jump').classList.remove('on')};
+function keepSpot(fn){const m=markers.find(x=>x.dataset.p==page);fn();if(m)(m.closest('.pgb')||m).scrollIntoView({block:'start'})}
+function changeFont(step){keepSpot(()=>{
+ fs=clampFont(fs+step);store.set(fontKey(),fs);applyPrefs()
+})}
+$('#fsm').onclick=()=>changeFont(-1);
+$('#fsp').onclick=()=>changeFont(1);
+mobile.addEventListener('change',()=>{fs=readingSize();applyPrefs()});
+$('#segw').onclick=e=>{const b=e.target.closest('button');if(!b)return;keepSpot(()=>{wide=b.dataset.v=='w';store.set('wb-wide',wide?'1':'0');applyPrefs()})};
+$('#txt').onchange=()=>{textPref=$('#txt').checked;store.set('wb-text',textPref?'1':'0');redrawBoards()};
+document.addEventListener('click',e=>{if(!e.target.closest('#prefs,#prefbtn'))$('#prefs').classList.remove('on');if(!e.target.closest('#jump,#pgbtn'))$('#jump').classList.remove('on')});
+addEventListener('resize',()=>{if($('#pop').classList.contains('open'))showBoard(cur.li,cur.i)});
+function redrawBoards(){applyPrefs();if(chs[ci])drawFigs(chs[ci]);if(cur&&$('#pop').classList.contains('open'))showBoard(cur.li,cur.i)}
+// 목차와 검색 결과는 같은 패널을 사용한다.
+const toc=$('#toc'),tl=$('#toc ol'),query=$('#find'),results=$('#hits');
+const desktop=matchMedia('(min-width:1080px)');
+const pinned=()=>document.body.classList.contains('pinned');
+const items=OUTLINE.map((o,k)=>{
+ const li=document.createElement('li');
+ li.className='l'+Math.min(o.l,2);
+ if(OUTLINE[k+1]?.l>o.l){
+  const b=document.createElement('button');
+  b.className='fold';b.setAttribute('aria-expanded','true');
+  b.setAttribute('aria-label',o.t+' 하위 목차');
+  b.onclick=()=>{
+   b.setAttribute('aria-expanded',String(b.getAttribute('aria-expanded')!=='true'));
+   updateFolds()
+  };
+  li.append(b)
+ }
+ const a=document.createElement('a');a.href='#'+o.h;a.dataset.k=k;
+ a.innerHTML='<span>'+esc(o.t)+'</span><i>'+o.p+'</i>';
+ li.append(a);tl.append(li);return li
+});
+function updateFolds(){
+ let hiddenBelow=Infinity;
+ items.forEach((li,i)=>{
+  const level=OUTLINE[i].l;
+  li.hidden=level>hiddenBelow;
+  if(!li.hidden)hiddenBelow=li.querySelector('[aria-expanded=false]')?level:Infinity
+ })
+}
+let current=-1;
+function markSection(center=false){
+ if(!toc.classList.contains('on'))return;
+ let k=0;
+ OUTLINE.forEach((o,i)=>{
+  if(o.p>page)return;
+  const el=document.getElementById(o.h);
+  if(o.p===page&&el&&el.closest('.ch')===chs[ci]&&el.getBoundingClientRect().top>HB+80)return;
+  k=i
+ });
+ if(k===current&&!center)return;
+ current=k;
+ tl.querySelector('.cur')?.classList.remove('cur');
+ tl.querySelector('[aria-current]')?.removeAttribute('aria-current');
+ const li=items[k];if(!li)return;
+ if(li.hidden){
+  let level=OUTLINE[k].l;
+  for(let j=k-1;j>=0&&level>0;j--)if(OUTLINE[j].l<level){
+   items[j].querySelector('button')?.setAttribute('aria-expanded','true');level=OUTLINE[j].l
+  }
+  updateFolds()
+ }
+ const a=li.querySelector('a');a.classList.add('cur');a.setAttribute('aria-current','location');
+ if(center||li.offsetTop<tl.scrollTop||li.offsetTop+li.offsetHeight>tl.scrollTop+tl.clientHeight)
+  tl.scrollTop=li.offsetTop-tl.clientHeight/2
+}
+function setPanel(open,pin=false){
+ toc.classList.toggle('on',open);toc.inert=!open;
+ document.body.classList.toggle('pinned',pin);
+ $('#pin').setAttribute('aria-pressed',String(pin));
+ $('#pin').textContent=pin?'고정 해제':'고정';
+ $('#tocbtn').setAttribute('aria-expanded',String(open));
+ $('#scrim').classList.toggle('on',open&&!pin);
+ if(open)markSection(true)
+}
+function closeToc(){
+ if(pinned())store.set('wb-pin','0');
+ setPanel(false)
+}
+function syncPin(){const on=desktop.matches&&store.get('wb-pin')==='1';setPanel(on,on)}
+desktop.addEventListener('change',syncPin);
+$('#pin').onclick=()=>keepSpot(()=>{
+ const pin=!pinned();store.set('wb-pin',pin?'1':'0');setPanel(true,pin)
+});
+$('#tocbtn').onclick=()=>toc.classList.contains('on')?closeToc():setPanel(true);
+$('#tocx').onclick=closeToc;$('#scrim').onclick=closeToc;
+tl.onclick=e=>{
+ const a=e.target.closest('a');if(!a)return;e.preventDefault();
+ if(!pinned())closeToc();navigate(a.hash.slice(1))
+};
+
+// 다른 분권은 검색을 시작할 때만 읽는다. 원격 문서의 스크립트는 실행하지 않는다.
+const otherFiles=new Map();
+async function searchVolume(file){
+ if(file===FILES[ME])return {root:document,editions};
+ if(!otherFiles.has(file)){
+  const task=fetch(file.f).then(async response=>{
+   if(!response.ok)throw Error(response.status);
+   const doc=new DOMParser().parseFromString(await response.text(),'text/html');
+   const sources=JSON.parse(doc.getElementById('editions').textContent);
+   for(const [k,ed] of Object.entries(sources)){
+    if((preferred==='original'||preferred==='en'&&META.sourceLanguage==='en')&&ed.translated)
+     doc.getElementById('ch'+k).innerHTML=ed.html
+   }
+   return {root:doc,editions:sources}
+  }).catch(error=>{otherFiles.delete(file);throw error});
+  otherFiles.set(file,task)
+ }
+ return otherFiles.get(file)
+}
+function blocks(ch){
+ return [...ch.children].filter(el=>!el.matches('.src,.chnav'))
+}
+let searchTimer,searchVersion=0;
+function scheduleSearch(){
+ const version=++searchVersion,q=query.value.trim().normalize().toLowerCase();
+ clearTimeout(searchTimer);results.replaceChildren();tl.hidden=!!q;results.hidden=!q;
+ $('#count').textContent=q?'검색 중…':'';
+ if(!q){markSection(true);return}
+ searchTimer=setTimeout(async()=>{
+  const volumes=await Promise.allSettled(FILES.map(searchVolume));
+  if(version!==searchVersion)return;
+  const hits=[];
+  for(const volume of volumes){
+   if(volume.status!=='fulfilled')continue;
+   const doc=volume.value.root;
+   for(const ch of doc.querySelectorAll('.ch')){
+    const k=ch.dataset.k;
+    let p=+ch.dataset.p0;
+    blocks(ch).forEach((el,i)=>{
+     const text=el.textContent.normalize().replace(/\s+/g,' ').trim();
+     const at=text.toLowerCase().indexOf(q);
+     if(at>=0&&!el.matches('.pgb'))hits.push({k,i,p,text,at});
+     const last=el.querySelectorAll('.pg');
+     if(last.length)p=+last[last.length-1].dataset.p
+    })
+   }
+  }
+  const partial=volumes.some(v=>v.status==='rejected');
+  $('#count').textContent=(hits.length?hits.length+'개 문단':'검색 결과 없음')+(partial?' · 일부 분권을 불러오지 못했습니다':'');
+  let start=0;
+  function appendHits(){
+   for(const hit of hits.slice(start,start+50)){
+    const {k,i,p,text,at}=hit,end=at+q.length;
+    const a=document.createElement('a');a.href='#hit-'+k+'-'+i;
+    a.innerHTML='<small>'+esc(CHAPTERS[k].t)+' · '+p+'쪽</small>'+
+     (at>28?'…':'')+esc(text.slice(Math.max(0,at-28),at))+'<mark>'+esc(text.slice(at,end))+'</mark>'+
+     esc(text.slice(end,end+48))+(text.length>end+48?'…':'');
+    results.append(a)
+   }
+   start+=50;
+   if(start<hits.length){
+    const more=document.createElement('button');more.textContent='더 보기';
+    more.onclick=()=>{more.remove();appendHits()};results.append(more)
+   }
+  }
+  appendHits();results.scrollTop=0
+ },180)
+}
+query.oninput=scheduleSearch;
+query.onkeydown=e=>{
+ if(e.key==='Escape'){e.preventDefault();query.value='';scheduleSearch()}
+ if(e.key==='Enter'&&!e.isComposing)results.querySelector('a')?.click()
+};
+results.onclick=e=>{
+ const a=e.target.closest('a');if(!a)return;e.preventDefault();
+ query.blur();if(!pinned())closeToc();navigate(a.hash.slice(1))
+};
+document.addEventListener('keydown',e=>{
+ if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='k'){
+  e.preventDefault();if(!pinned())setPanel(true);query.focus();query.select()
+ }
+});
+
+// 명시적인 이동만 방문 기록을 추가하고, 스크롤은 현재 항목을 갱신한다.
+history.scrollRestoration='manual';
+let navigating=false,restoring=false;
+function recordPosition(){
+ if(ci<0||restoring)return;
+ const state={k:ci,p:page,y:scrollY};
+ const url='#p'+page;
+ if(navigating){history.pushState(state,'',url);navigating=false}
+ else history.replaceState(state,'',url);
+ store.set(PK,page);
+ store.set('lm-en-33-42-recent',JSON.stringify({book:FILES[0].f,p:page,total:NP,chapter:CHAPTERS[ci].t}))
+}
+function navigate(id,center=false){
+ if(ci>=0)history.replaceState({k:ci,p:page,y:scrollY},'',location.href);
+ navigating=true;
+ const ok=go(id,center);
+ if(ok&&navigating)recordPosition();
+ navigating=false;markSection();return ok
+}
+function restore(state){
+ restoring=true;
+ showCh(state.k,false);setPage(state.p);scrollTo(0,state.y);
+ restoring=false;recordPosition();markSection(true)
+}
+addEventListener('popstate',e=>{
+ if(e.state&&chs[e.state.k])restore(e.state);
+ else if(location.hash)go(location.hash.slice(1),true)
+});
+addEventListener('pageshow',e=>{if(e.persisted)recordPosition()});
+// start
+applyPrefs();applyLanguage();syncPin();
+const h=location.hash.slice(1);
+const first=Math.min(...FILES[ME].k);
+const saved=+store.get(PK);
+if(history.state&&chs[history.state.k])restore(history.state);
+else if(ME===0&&!h&&saved>0&&saved<=NP&&fileOfPage(saved)!==FILES[ME]){
+ location.replace(fileOfPage(saved).f+'#p'+saved)
+}else{
+ if(!(h&&go(h,true))&&!(!h&&saved>0&&saved<=NP&&fileOfPage(saved)===FILES[ME]&&go('p'+saved)))showCh(first,true);
+ recordPosition();markSection(true)
+}
+window.__book={go,showCh,get page(){return page},get chapter(){return ci}};
+})();
+
+</script>
+</body>
+</html>
