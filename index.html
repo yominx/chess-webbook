@@ -68,10 +68,17 @@ details summary,.credits a{cursor:pointer;color:var(--acc)}
 .support h2{font:700 1.12rem/1.4 var(--serif);margin:0 0 .45em}
 .support p{font-size:.88rem;color:var(--mute);margin:0 0 .85em}
 .support-links{display:flex;flex-wrap:wrap;gap:8px}
-.support-links a{display:inline-flex;align-items:center;justify-content:center;padding:9px 14px;min-height:44px;border:1px solid var(--line);border-radius:10px;background:var(--chip);color:var(--acc);font-size:.88rem;font-weight:600;text-decoration:none}
-.support-links a:hover{border-color:var(--acc)}
-.support-links a:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
-.support[hidden],.support-links a[hidden]{display:none!important}
+.support-links a,.support-links button{display:inline-flex;align-items:center;justify-content:center;padding:9px 14px;min-height:44px;border:1px solid var(--line);border-radius:10px;background:var(--chip);color:var(--acc);font-size:.88rem;font-weight:600;text-decoration:none}
+.support-links :is(a,button):hover{border-color:var(--acc)}
+.support-links :is(a,button):focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+#support-pay{background:#fee500;color:#191919;font-family:inherit;cursor:pointer}
+#pay-dialog{background:var(--paper);color:var(--ink);width:min(340px,92vw);padding:20px;text-align:center;border:1px solid var(--line);border-radius:16px}
+#pay-dialog::backdrop{background:#0008}
+#pay-dialog img{display:block;margin:12px auto;max-width:100%;height:auto;border-radius:8px}
+#pay-dialog form{display:flex;gap:8px;justify-content:center}
+#pay-dialog :is(a,button){padding:10px 14px;background:var(--chip);color:var(--acc);border:1px solid var(--line);border-radius:9px;font:600 .9rem var(--sans);cursor:pointer;text-decoration:none}
+#pay-dialog a{background:#fee500;color:#191919}
+#support-pay[hidden],.support[hidden],.support-links a[hidden]{display:none!important}
 #recent:not([hidden]){display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:8px 12px;padding:11px 14px;margin:0 0 14px;background:var(--chip);color:var(--acc);border:1px solid var(--line);border-radius:10px;text-decoration:none;font-size:.84rem}
 #recent strong{overflow:hidden;white-space:nowrap;text-overflow:ellipsis;color:var(--ink)}
 #recent progress{grid-column:1/-1;width:100%;height:5px;accent-color:var(--acc)}
@@ -269,10 +276,41 @@ addEventListener('storage',updateRecent);
 <h2 id="support-title">후원 및 문의</h2>
 <p>이 웹북은 계속 무료로 제공됩니다. 후원은 전적으로 선택이며, 후원 여부와 관계없이 모든 책과 기능을 이용할 수 있습니다.</p>
 <div class="support-links">
+<button id="support-pay" hidden type="button" aria-haspopup="dialog" aria-controls="pay-dialog">카카오페이로 후원</button>
 <a id="support-toonation" href="https://toon.at/donate/chessbook" target="_blank" rel="noopener noreferrer">투네이션으로 후원</a>
 <a id="support-github" href="https://github.com/sponsors/yominx" target="_blank" rel="noopener noreferrer">GitHub Sponsors로 후원</a>
 <a id="contact-kakao" href="https://open.kakao.com/o/sFYSex3i" target="_blank" rel="noopener noreferrer">카카오톡으로 문의</a>
 </div>
+<dialog id="pay-dialog" aria-labelledby="pay-title">
+<h2 id="pay-title">카카오페이로 후원</h2>
+<img data-src="assets/kakaopay.png" width="246" height="246" alt="카카오페이 송금 QR 코드">
+<p>휴대폰으로 QR 코드를 스캔하거나 아래 버튼을 눌러 주세요. 송금 전 받는 분을 확인해 주세요.</p>
+<form method="dialog">
+<a data-url="" target="_blank" rel="noopener noreferrer">카카오페이 열기</a>
+<button>닫기</button>
+</form>
+</dialog>
+<script>
+(()=>{
+ const dialog=document.getElementById('pay-dialog');
+ const link=dialog.querySelector('a');
+ const button=document.getElementById('support-pay');
+ if(!link.dataset.url)return;
+ link.href=link.dataset.url;
+ const qr=dialog.querySelector('img');
+ qr.addEventListener('load',()=>{button.hidden=false});
+ qr.src=qr.dataset.src;
+ button.addEventListener('click',()=>{
+  if(matchMedia('(pointer: coarse) and (max-width: 767px)').matches || !dialog.showModal) link.click();
+  else dialog.showModal();
+ });
+ dialog.addEventListener('click',event=>{
+  if(event.target!==dialog)return;
+  const rect=dialog.getBoundingClientRect();
+  if(event.clientX<rect.left||event.clientX>rect.right||event.clientY<rect.top||event.clientY>rect.bottom)dialog.close();
+ });
+})();
+</script>
 </section>
 <footer>원문 출처는 각 장의 끝과 책 소개에 적었습니다. 기보는 대수 기보법으로 옮겼습니다.
 <details class="credits">
