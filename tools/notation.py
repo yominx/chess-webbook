@@ -48,6 +48,19 @@ def annotate(source, folder, lines, name):
     table = json.loads((folder / 'notation.json').read_text(encoding='utf-8')).get(name)
     if not table:
         return source
+    if 'san_spans' in table:
+        # Reviewed English text with modern notation. Never attach a replay to
+        # a different word after editing the manuscript.
+        parts, end = [], 0
+        for offset, label, key, ply in table['san_spans']:
+            line = lines[str(key)]
+            if (offset < end or not source.startswith(label, offset)
+                    or not 1 <= ply <= len(line['s'])
+                    or re.sub(r'^\d+\.+', '', label) != line['s'][ply - 1]):
+                raise ValueError(f'{name}: SAN 연결 확인 필요 ({key}.{ply})')
+            parts.extend([source[end:offset], f'[{label}](m:{key}.{ply})'])
+            end = offset + len(label)
+        return ''.join(parts) + source[end:]
     source = source.replace('R B 7 ch', 'R - B 7 ch').replace('P K 4 !', 'P - K 4 !')
     source = source.replace('Kt—QB8, but', 'Kt—QB3, but')
     tokens = [m[0] for m in OLD.finditer(source)]

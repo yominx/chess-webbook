@@ -404,6 +404,18 @@ addEventListener('storage',updateRecent);
 </a>
 <a class="more" href="pages/about-my-system.html" aria-label="나의 시스템 책 소개와 평가">책 소개와 평가</a>
 </div>
+<div class="item" data-tags="opening tactics strategy games">
+<a class="book" data-key="st1889" href="pages/steinitz-1889.html">
+<h2>슈타이니츠 대 치고린 · 아바나 1889</h2>
+<p class="lvl"><span class="sr">권장 chess.com </span>래피드 <b>1500 이상</b></p>
+<ul class="tags" aria-label="주제"><li>오프닝</li><li>전술</li><li>전략</li><li>실전 대국</li></ul>
+<p class="desc">세계 챔피언이 직접 돌아본 세계선수권 제1–7국. 에번스 갬빗의 공방부터 두 룩을 활용하는 엔드게임까지, 실전에서 놓친 수를 짚는다.</p>
+<p class="stat" data-book="steinitz-1889"><span>10쪽</span><span>체스판 7개</span><span><b>약 2시간</b></span></p>
+<p class="by"><span class="portrait"><img src="assets/authors/steinitz.webp" alt=""></span><span>빌헬름 슈타이니츠 · <i>The Modern Chess Instructor</i></span></p>
+<span class="go">읽기 →</span>
+</a>
+<a class="more" href="pages/about-steinitz-1889.html" aria-label="슈타이니츠 대 치고린 책 소개와 평가">책 소개와 평가</a>
+</div>
 </div>
 <p class="note">권장 레이팅은 Chess.com 래피드 기준이며 참고용입니다.</p>
 <p class="note">예상 시간은 본문의 수를 체스판으로 따라가며 읽을 때를 어림한 값입니다. 한국어는 1분에 500자, 영어는 200단어, 수는 하나에 5초, 체스판은 하나에 30초로 셌습니다. 쪽수는 이 사이트에 실린 분량만 센 것입니다.</p>
@@ -469,6 +481,7 @@ addEventListener('storage',updateRecent);
 <summary>저자 사진과 초상화 출처</summary>
 <p>위키미디어 공용에서 퍼블릭 도메인으로 표시된 자료를 사용했습니다. 저자 이름을 누르면 원본과 권리 정보를 볼 수 있습니다.</p>
 <ul>
+<li><a href="https://commons.wikimedia.org/wiki/File:Steinitz1866.jpg">빌헬름 슈타이니츠</a> · 1866년</li>
 <li><a href="https://commons.wikimedia.org/wiki/File:Aron_Nimzowitsch.jpg">아론 님조비치</a> · 촬영자·연도 미상</li>
 <li><a href="https://commons.wikimedia.org/wiki/File:Jos%C3%A9_Ra%C3%BAl_Capablanca_1920.jpg">호세 라울 카파블랑카</a> · 1920년</li>
 <li><a href="https://commons.wikimedia.org/wiki/File:Lasker%2C_Emanuel_%22-8%22_-_DPLA_-_aa442dc47950f347989fadd72f31d04c_%28cropped%29.jpg">엠마누엘 라스커</a> · 클리블랜드 공립도서관 · DPLA</li>
@@ -623,7 +636,7 @@ function drawChart(){
   'chess-fundamentals':[0,42,1], 'common-sense-in-chess':[0,42,2],
   'laskers-manual':[0,42], 'art-of-chess-middlegame':[1,32],
   'middle-game':[1,48,3], 'my-system':[1,34,4],
-  'endgames':[2,39], 'art-of-chess-endings':[2,45], 'my-chess-career':[3,41]
+  'endgames':[2,39], 'art-of-chess-endings':[2,45], 'my-chess-career':[3,41], 'steinitz-1889':[3,41]
  };
  const points=books.map(book=>{
   const id=book.querySelector('.stat').dataset.book;

@@ -1,0 +1,1794 @@
+[[page 166]]
+
+i66
+STEINITZ-TSCHIGORIN GAMES.
+Game
+1.
+Evans'
+Gambit.
+White,
+M.
+TSCHIGORIN.
+Black,
+W.
+STEINITZ.
+.P-K4
+lp-K4
+KKt-B3
+Q B-B4
+"B-B4
+B3
+P-B3
+n-
+Og_
+P-
+B3
+' KKt
+K2
+Kt-Kt5
+2
+OKt-Qsq.
+3
+PxP
+12
+13
+14
+15
+-Q4
+5
+BXP
+KtxB
+PxKt
+O
+O
+QKt
+B3
+KKt
+-K sq.
+Ct-K4
+Q-Kt3
+B-B2
+>
+QB3
+.R
+K sq.
+B
+Q2
+,Kt-B5
+8
+19
+20
+OX
+PXP
+KtxB
+KtxP
+lCt
+QB3
+PxKt
+R-Kq
+R-Qsq.
+"
+'
+-QP
+Q
+KS D* 1O
+11
+Game 1
+cont'd.
+RXKt
+OR
+R8ch.
+nQxR
+12
+KR4
+Q
+B6
+Q-K3
+'Q
+Q8 ch.
+K
+1Kt2
+33
+34o_By ch.
+35o
+B3 ch.
+K-Ktsg. 13
+ODp
+R5
+PXP
+14
+oq^x?i
+OOQ
+R8
+,Q-Kt4
+Q
+R8 ch.
+inB-Ktsq.
+WQ=&T
+Jj|Q-R3 ch.
+44K-Ktsq.
+. ..Q
+B8 ch.
+4 OK
+R2
+in
+4b
+in
+QK
+_
+6ch .
+15
+16
+4 OP
+B3
+K
+B3
+49p
+QKt4
+P
+KKt4
+OUQ
+Kt2ch.
+^5=52__
+Dip
+Kts
+Q-KBsch.
+06 K-Ktsq.
+P-Kt5
+17
+Q-K6ch.
+rr
+OOQ_QB2Ch.
+rpK-Kt4
+ODp_Kt3
+58
+Q_B Sq. ch.
+-R4
+1
+Resigns.
+* See Diagram page 168.
+Game 2.
+Irregular
+Opening.
+White,
+W. STEINITZ.
+Black,
+M.
+TSCHIGORIN.
+, KKt
+B3
+oizw
+"B
+Kti
+Kt
+jvb
+B-R4
+jQ-Q3
+18
+*Q
+B sq.
+19
+--QB4
+r
+D
+C
+P-K3
+7Kt-B3
+'
+P
+KB3
+KKt-B3
+B
+Kt3
+QQ-Qsg.
+20
+P-B
+UKt-K2
+R-Bsg.
+llKt
+02
+KKt-R4
+fiP
+KB4
+P-KKt4
+21
+3- 10Kt-B3
+P-KR3
+KBPXP
+22
+23
+BxKt
+iq KtxP_
+10B-K2
+PXP
+P
+K4
+P-Q5
+19
+20Q_Q2
+B
+B3
+2lR
+Qsq.
+R-R
+25
+26
+PXP
+Q
+O
+27
+P-Q6 Df28
+Q_K3
+29
+Q_Kt3
+flU
+KtxB
+Game 2
+cont'd.
+B-Kt4
+30
+Kt3
+33
+34
+35
+R-B8ch.
+K_B2
+R
+B7 ch.
+K-B3
+KR-B5 ch.
+K
+K3
+KR-E7
+RXQ
+ts
+KtP
+RXKKtP
+RxKKtP
+P
+KR4
+RXQRP
+___
+"'RXKt
+I" See Diagram page 168.
+nn
+JO
+R
+Kt;
+R -R6
+Resigns.
+[[page 167]]
+
+STI.INITZ-TSCHIGORIN GAMES.
+167
+Tschigorin
+v.
+Steinitz.
+1.
+Game
+I.
+See our remarks on this move in the introduction of this series of games.
+2.
+Game
+i.
+Apparently strong, but not as good as the
+line
+of play
+subsequently
+adopted
+by
+Mr.
+Tschigorin, viz.: 8 QB
+KKt$, 8 Q
+Qs; 9 P
+QS-
+3.
+Game
+i.
+We think the best plan is now to simplify matters by 8
+P
+KR3; 9 KtxP, 9 R
+B sq.
+;
+10 KtxKP, 10 KtxKt; u PxKt, u QxP; and though Pawns are even, we much
+prefer
+Black's
+game as White's QBP is weak and his QKt has little scope for action.
+4.
+Game
+i.
+If u P
+KS, n Q
+QBs;' 12 QKt
+RS, 12 Kt
+64; 13 Kt
+63, 13 Kt
+KS; with an
+ex-
+cellent game.
+B.
+Game
+i.
+Black gives up the P gained in order to break up the adverse centre and
+in
+the hope of
+gaining material after castling.
+However, the bad position of his QKt is a drawback to his game.
+6.
+Game
+I.
+This premature attack is fully neutralized by the opponent's very clever
+play.
+P
+QB3
+at once was much better.
+7.
+Game
+i.
+Defending everything indirectly.
+Of course Black dare not take both Knights on account
+of the ultimate R
+K sq.
+8.
+Game
+i.
+We believe that Q
+QR4 instead was muck stronger and would have made it very difficult
+for Black to release his pieces.
+9.
+Game
+i.
+A weak move which gets Black into trouble.
+He could still retain some advantage
+with
+hopes of winning by 25
+s>XP; 26 QxP, 26 Kt
+R4, etc.
+LO.
+Game
+I
+.
+An excellent rejoinder which gives White anyhow some attacking initiative. See Diagram,
+page
+1 66.
+LI.
+Game
+i
+.
+An extraordinary blunder.
+Black overlooked that the check at R8 was
+guarded by the
+Q.
+27
+R
+R4; 28 BxP, 28 R
+Kt4; 29 B
+B2, 29 Q
+63 left Black still with a good game in
+which he could easily effect a draw almost at any time.
+12.
+Game
+I.
+Not a good move.
+Q to either B sq. instead, followed by P
+KR3,
+and K
+R2 would
+have soon secured White's King against all danger of being hunted by
+checks,
+and would
+have
+given freedom to White's Q and B to operate in conjunction with the Pawns on the King's side.
+L3.
+Game
+i.
+At this stage the game was adjourned, and Mr. Tschigorin sealed the move in the text.
+L4.
+Game
+I .If 38 QxQ; 38 PX? ch.
+; 39 KX?, 39 ?XQ; followed by P
+KB3 and P
+KKt3 drawing
+easily.
+L5.
+Game
+I.
+Feeble.
+If anything could be hoped for, P
+QKt4 presented the best
+chance
+of
+offering
+resistance.
+16.
+Game
+I.
+An excellent move which shuts out the adverse Q and prepares White's attacking advance
+of Pawns.
+17.
+Game I.
+White's attack is now obviously irresistible.
+The latter part of the game has been played
+by Mr. Tschigorin with consummate mastery.
+Steinitz v. Tschigorin.
+Game 2.
+In the correspondence match between London
+and
+St.
+Petersburg,
+the
+former party
+played here P
+KKt4, which is inferior to the move in the text.
+Game 2.
+Best.
+If 4.
+.
+. .P
+QBs; 5 Q
+KRs, 5 KKt
+63; 6 P
+KB4 , 6 P
+KR3
+(or 6.
+.
+.
+.QKt
+Q2; 7 P-KKt4, 7 KtxKt; 8 BPxKt, 8 BxP; 9 Q
+KKt3 and wins);
+7 P
+KKt4
+with
+the supe-
+rior game.
+Game 2.
+White is still ahead in the development with one minor piece, albeit his retreats of Kt and Q.
+Game 2.
+White has now we believe some advantage in position.
+-
+*n
+Game 2.
+A grave error.
+Black evidently speculated on White's replying
+RPxP*,
+whereupon the
+the reply KtXBP would win.
+(Continued on page ibg .)
+[[page 168]]
+
+168
+STEINITZ-TSCIIIGORIN GAMES.
+GAME No.
+I.
+Move 27.
+Q
+K5.
+Page 1 66.
+BLACK
+W. STEIN1TZ.
+GAME No. 2.
+Move 24.
+P
+Q6.
+Page 166.
+BLACK
+M. TSCHIGORIN.
+WHITE
+M. TSCHIGORIN.
+WHITE
+W. STEINITZ.
+GAME No. 3.
+Move 76.
+B
+B sq.
+Page 1 66.
+BLACK
+W. STEINITZ.
+^
+GAME No. 4.
+Move
+1 6.
+Kt
+Kt5.
+Page 170.
+BLACK
+M. TSCHIGORIN.
+WHITE
+M. TSCHIGORIN.
+WHITE
+W. STEINITZ.
+[[page 169]]
+
+S
+I l.INITZ-TSCHIGORIN GAMI
+S.
+169
+(Continuedfrom page ibf.)
+Game 2.
+If 16
+QKtxQKt; the reply 17 KtxKt wins a piece, for after 17
+KtxQ; 18 KtxQ,
+Black's B remains attacked.
+Game 2.
+Simply QxP was much stronger.
+He now becomes exposed to a strong attack in turn.
+\
+Game 2.
+Perhaps good enough, but probably 21 Kt
+63, 21 B
+Kt$; 22 P
+K4, 22 BxKt; 23 RX
+B, would have won with less difficulty.
+Game 2.
+Black may now win the QP, but will lose another with the much inferior game.
+Game 2.
+Disastrous.
+But he could not hold out for long by adopting the other alternative 23.
+.
+. .Q
+XP; 24 QXQ, 24 RXQ; 25 P
+KB4, for if 25
+B
+63;
+26 PxP, and Black dare not take either
+with the Kt or the B, as White after exchanging would ultimately gain a piece by R
+B8 ch.
+Game 2.
+Decisive.
+See Diagram, page 168.
+Game 2.
+Some bystanders afterward thought that 24
+Kt
+R5; threatening Kt
+Kt 7ch., would
+have turned the game in Black's favor, and no doubt it gives the defence a strong counter-attack in
+all variations, excepting against the ingenious reply 25 K
+B sq. , pointed ont by Senor Lopez Tfith
+the probable continuation: 25
+Kt
+B6;
+26 PxB, 26 QxQ ch.
+(or
+26
+QxKtP;
+27 PxKR
+ch., 27 RXR; 28 Q
+Q5 ch., 28 K
+R sq.; 29 R
+R sq., etc.); 27 RxQ, 27 RxR ch.; 28 K
+K2>
+and wins.
+Game 2.
+White wins without much eftort.
+Tschigorin
+v. Steinitz.
+31.
+Game 3.
+It would have been better to wait with this move until White played Kt
+Q5, and
+to cas-
+tle first.
+32.
+Game 3.
+The more defensive Q
+K2 was probably better.
+33.
+Game 3.
+Threatening KtxBP.
+34.
+Game 3.
+Black could have won the Queen here temporarily
+for
+only two
+minor
+pieces,
+but
+his
+game would have been so much disorganized as to become indefensible, e. g, 17 BxKt, 17 PxB; 18
+BXP, 18 BxB (if 19 KtxP, 19 Q
+Kt3 ch, ; 20 K
+R2, 20 BxB and wins);
+19
+Kt
+65;
+20 Q
+XKt,!
+(if 20 KR2, 20 QR4 and though White may now capture the Kt, and afterward take
+the R with the B, Black will be able to make a better fight than in the
+line of play we propose),
+20
+PXQ; 21 BxR, 21 QXB; 22 KtxP, threatening Kt
+K6, 22
+Kt
+Kt3;
+23 KtxR, fol-
+lowed by R
+Q2 and doubling Rooks with an easily won game.
+35.
+Game 3.
+An error which costs
+the
+exchange.
+Black
+might have
+obtained
+a
+defensible game
+by 20
+QXQ; 21 BxQ (if 21 PxQ, 21 BxKt; 22 PxB, 22 KtxP and
+should
+win),
+21.
+1
+. .P
+B3 (not 21 ... .BxKt; for as Mr. Tschigorin rightly points out White would then obtain the
+advan-
+tage by 22 PxB, 22 KtxP; 23 R
+QB sq., etc.); 22 BxKt, 22 PxKt; 23 B
+Q5, 23 B
+QB3;
+etc.
+36.
+Game 3.
+We believe P
+R$ was better, as White had then the option of advancing the RP
+further
+and trying to get up an attack against the adverse QRP, or
+else
+he
+could
+exchange Pawns
+at a
+convenient time and open the QR file for his R.
+37.
+Game. 3.
+If P
+KKt4 White would have answered P
+KR4, followed
+soon by R KR
+sq.
+after
+removing the King.
+38.
+Game 3.
+White plays with consummate mastery.
+39.
+Game 3.
+There was nothing better.
+If P
+Kt4ch., White
+after
+retreating
+the K would
+have
+played RK sq., followed by withdrawing the other R and RK6.
+Black's R
+could
+not
+then
+oppose at K sq. on account of the rejoinder RxKt ch.
+40.
+Game 3.
+Loss of time.
+The King had to make his exit on
+the
+Queen's side later on, and
+it was
+much better to enter on that retreat at once.
+41.
+Game 3.
+A profound move.
+White perceives the exigencies of the
+position
+with
+an
+acumen that
+hardly finds its equal in any ending previously played over the board.
+It is impossible to enter
+in
+(Continued on page if i.)
+[[page 170]]
+
+STEINITZ-TSCHIGORIN GAMES.
+Game
+3.
+Ruy Lopez.
+White,
+M. Tschigorin.
+Black,
+W. Steinitz.
+jP-K4
+IP
+K4
+nKKt-B3
+"QKt
+B3
+B
+Q2
+PXP
+O-0
+7Kt-B3_
+' KKt
+K2
+pB-KKts
+OP^
+-B3
+-K
+"O
+O
+B
+QB4 ch.
+1 UK
+Rsq.
+.
+QKt-Kt5
+llKt
+QBsq.
+14
+'Q K
+sq. 32
+QR-Q sq.33
+'QB-KKt5
+B-K2
+QKt
+Q sq.
+^"B
+KR4
+B~
+w^i:
+10Q-QB3
+1Q B-QB4
+10 B-Ksq.
+JO^*
+4
+B
+K2
+34
+Q-Q5
+35
+n
+BxKt
+QXQ
+BxQ
+KtxQBP
+26
+PXB
+P-QKt3
+Game 3-confd.
+,nKR-Qsq.
+nK
+Kt2
+36
+-QR4
+Q
+-B2
+37
+33
+35
+K-B 3
+P-KR3
+39
+R-K5 ch.
+OOK-Bsq.
+40
+OOK
+K2
+R-KS ch.
+4liK:-Q2
+ch.
+irP-Kt3
+40B~^
+41
+K-Kt2
+42
+49
+B-K6
+B
+QB4
+B-Qsch.
+Kt
+KB4
+B-QB4 ch.
+B-QKts
+K
+R2
+[43
+UUB_Q3 ch.
+K-Kt2_
+/ R
+Kt5 ch.
+K-Bsq.
+dUKt
+Kt6ch.
+See Diagram page 168.
+Game 3
+cont'd.
+K-B2
+p_R5
+R
+KR6
+44
+,K
+Kt2
+}
+R -QB6 ch.
+'K
+Kt2
+R-KB sq.
+64K-B sq.
+B_Qsq
+R-KR2
+45
+Kt-Ks
+R-KK
+6/kt
+QB4
+nnQR-KR3
+B
+KB3
+R-KR7
+sq.
+79R-KtCt7
+/"K
+Ktsq.
+I7Q R(B3)-E7 46
+/OR_Q3
+J^_
+"D ^
+nf-^7
+/ OR
+07
+48
+R -B3
+K
+Kt
+7qt?i_
+/ORxBch.
+49
+PxR
+UK
+Esq.
+R1 ^55
+OlKt
+B4
+R_B6ch.
+0"K
+Ktsq.
+nn R~~R8
+u Resigns.
+5O
+f See Diagram page 168.
+Game
+4.
+Irregular
+Opening.
+White,
+W.
+Steinitz.
+Black,
+M. Tschigorin.
+K Kt
+KB3
+[[page 171]]
+
+STEINITZ-TSCHIGORIN GAMES.
+171
+( Ccntimudfrom page
+an extensive analysis, and we can only point out that if White had stuck to his KBP and
+given up
+the QKtP for it, Black could well give up ultimately the B for the advancing P, but would
+in the
+meanwhile direct the attack with R and Kt against White's sole remaining QRP with almost a
+cer-
+tain draw and even some prospects of winning.
+42.
+Game 3.
+Of course if RxB White would answer RxKt ch.
+43.
+Game 3.
+The manoeuvre that follows shuts up White's R for some time, but it
+is not satisfactory in
+the end.
+Black had more chance of a draw by 54 ____ R
+B; ch. ;
+55 K
+R3, 55 B
+Q3;
+56 R
+B
+2, 56 R
+64
+(if 56 ____ RXR; 57 R
+63 ch., etc.); 57 R
+63 ch., 57 664; and we
+believe
+Black
+ought to obtain a draw by a series of checks, or would win the KtP, which
+would, of
+course,
+also
+secure a draw at least.
+44.
+Game 3
+A beautiful move which compels Black ultimately to abandon his attack against the King
+as he is bound to protect his RP with his B.
+45.
+Game 3.
+The co-operation of his R with the other is now secured in a
+few
+moves,
+and
+White
+is
+bound to win, especially as he holds Black's King tight in the last row.
+46.
+Game 3.
+At this stage the game was adjourned
+till next
+day, White having
+sealed
+the move
+in
+the text.
+47.
+Game 3.
+See Diagram page 168.
+White threatens to bring the B
+Kt2, followed by R
+QRy.
+48.
+Game 3.
+The only correct answer.
+If R
+Kt7 ch.,
+Black
+plays KB
+sq.,
+followed
+by Kt
+B2,
+which shuts out the R and must ultimately win the exchange by K
+Kt sq.
+49.
+Game 3.
+The rest tells its own
+tale.
+50.
+Game 3.
+For if Kt
+Kt2, White answers
+Steinitz
+v. Tschigorin.
+51.
+Game 4.
+We consider this not alone quite sound, but
+probably
+the
+best answer
+against
+Black's
+early sally with the QB which is premature and altogether unadvisable on generai principles, as this
+piece is much wanted for the protection of the Q side in this opening.
+52.
+Game 4.
+The P cannot well be taken as it cannot be
+defended,
+and White
+obtains,
+therefore, a
+strong centre.
+If, for instance, 4
+PxP; 5 P
+K3, 5 P
+QKt4
+(or 5
+P
+K4; 6 BxP,
+6 Q
+Q3; 7?XP with an excellent game.
+Compare second consultation game, page 194)56 P
+QR4, 6 P
+QB3; 7 PXP, 7 PXP; 8 P
+QKt3 with much the best of the game.
+53.
+Game 4.
+Injudicious, as White gains much time in forming his centre by his reply.
+PxP was the
+only correct answer.
+54.
+Game 4.
+Under the circumstances Q
+KR4 was no doubt much better.
+55.
+Game 4.
+Mr. Tschigorin Informs us that this was the result of a miscalculation.
+He had foreseen
+all the subsequent moves on both sides up to White's I4th, but he had
+overlooked
+in
+his
+forecast
+that White's KR would then remain defended by the Q.
+56.
+Game 4.
+Of course,
+if PxB at once, Black replies QxR followed by Kt
+67 ch.
+57.
+Game 4. -If 11
+.
+.
+. .PxP;
+12 BxP, 12 Q-K4;
+13 PX B, 13 P-KB4 ;
+14 R-R5 , 14 Q_K3 (or 14
+.
+.
+. .P
+QKt4; 15 KtXP, 15 PXB;
+if 15.
+.
+.
+.KtXKt;
+16 663 and wins); 16 663, 16 KtxPch.;
+17 QXKt and wins.
+58.
+Game 4. -Better than 13 K-K2, 13 Kt-Qs ch.
+; 14 K-B sq., 14 QxP;i5 KtXP (or 15 Kt-Kt5 ),
+!5....Q-Kt6;i6B
+QB3 , i6QxQch.;
+I 7 RXQ, i7Kt K3
+and
+Black
+with two Pawns
+for
+the piece may make a long fight
+after
+the exchange
+of Queens,
+whereas
+the
+play
+in
+the
+text
+ensures White an irresistible attack against the adverse
+King,
+albeit
+Black
+has
+three Pawns
+for
+the exchange.
+59.
+Game 4.-If 16.
+.
+.
+.Q
+R7; 17 Q
+B4,
+17 R-Q2 ;
+18 R
+QB sq., 18 P-QB3 ;
+19 Kt-Q6 ch. and
+wins.
+( Continued on page 173.)
+[[page 172]]
+
+172
+STEINITZ-TSCHIGORIN GAMES.
+GAME No. 5.
+Move 21.
+R
+Q3.
+Page 170.
+BLACK
+W. STEINITZ.
+*
+,**
+GAME No. 6.
+Move 35.
+BxP.
+Page 174.
+BLACK
+M. TSCHIGORIN.
+'
+VM
+/
+r///////s,
+'"
+7.
+.
+///
+WHITE
+M. TSCHIGORIN.
+WHITE
+W. STEINITZ.
+GAME No. 7.
+Move 31.
+KtxP.
+Page 174.
+BLACK
+W. STEINITZ.
+GAME No. 8.
+Move 33.
+RxP.
+Page 174.
+BLACK
+M. TSCHIGORIN.
+WHITE
+M. TSCHIGORIN.
+WHITE
+W. STEINITZ.
+[[page 173]]
+
+STEINITZ-TSCHIGORIN GAMES.
+173
+( Continuedfrom page if i.)
+60.
+Game 4.
+The following fine termination might have occurred in reply to
+18
+P
+QB3;
+namely:
+19 QB
+KB4, 19 R
+Q2 (or 19
+Kt
+RS; 20 RxP ch., 20 PxR;
+21 KtxP ch. and wins);
+20 Q
+K8 ch., 20 R
+Q sq.; 21 KtxP ch., 21 QxKt, 22 RxP ch. and mates in two more moves.
+61.
+Game 4.
+White threatens mate in three moves, and there is no defence excepting R
+Q2, which, of
+course,
+is as much as abandoning the game.
+Tschigorin
+v. Steinitz.
+62
+Game 5.
+This is forced.
+For if 8
+Q
+Ktj; 9 BxKt, 9 KxB
+(or
+9
+KtxB;
+10 KtxP
+and
+wins)
+; 10 P
+Q5 with a fine atiack.
+63.
+Game 5.
+Black might have kept the superiority of Pawns by exchanging QP, but
+obviously White
+would then have forced a centre similar to the one usually obtained in other variations of
+this open-
+ing, and all the stronger in the present situation, as Black's Q was badly placed.
+The move in the
+text releases the defence.
+64.
+Game 5.
+Preventing the development of the adverse QP, but only for a little time.
+65.
+Game 5.
+White's position was already much inferior.
+If, for instance,
+18 B
+K2 Black
+could
+in-
+stitute a vehement attack by the answer 18.
+.
+. .P
+Q4.
+The move in the text was, however a fear-
+ful error which cost a clear piece.
+66.
+Game 5.
+Black could also answer 18
+QBxRP; and if 19 K
+R2,
+e. g. KBX?
+winning
+easily,
+but of course the play actually adopted is more than sufficient.
+67.
+Game 5.
+If Q or BxP, White could still hope for some attack by the
+reply R
+KB
+sq.,
+followed
+by Kt
+Kt5.
+68.
+Game 5.
+See Diagram page 172.
+69.
+Game 5.
+If 21 ... .QxKP; 22 BxP ch., and obviously Black dare not take the B on account of the
+winning rejoinder Kt
+Kt5 ch.
+70.
+Game 5.
+Desperate, but White's game was beyond recovery.
+71.
+Game 5.
+Black had sufficient forces to win, even after 26
+Q
+KB5;
+27 Q
+Q$
+ch.,
+27 K
+R
+sq.
+(if 27
+K
+B sq.
+;
+White might still harrass him by 28 R
+KKt sq.);
+28 Kt
+67 ch., 28 Qx
+Kt; 29 QxQ, 29 R
+KB sq.; with three pieces for the Q and an irresistible attack.
+But of course
+the move in the text was the simplest and surest.
+Steinitz
+v. Tschigorin.
+72.
+Game 6.
+This is not as good as P
+K3.
+73.
+Game 6.
+A counter gambit which already occurs in similar positions in the games between Labour-
+donnais and MacDonnell.
+74.
+Game 6.
+Black wisely
+refrains from castling on the Queen's
+side, as
+his King is wanted on the
+other wing for the protection of the KP.
+75.
+Game 6.
+A lost move, as the sequel shows.
+76.
+Game 6.
+If ii PxP,
+11 Kt
+Kt3;
+12 BxP,
+12 KKtxBP;
+13 RxBP,
+13 KtxKP;
+14 RxKt
+(if
+14 RXBP, 14 BxP with a strong attack), 14
+KtxB;
+15 K
+62, 15 KR
+KKt sq.;
+16 P
+Kt3,
+16 B
+Qs;
+17 B
+63, 17 BxB;
+18 KxB best, for if KtxB fhe reply R
+Q7 ch.
+is fatal, 18
+.
+. .Kt
+K4 and Black, though a P behind, has an irresistible attack.
+77.
+Game 6.
+This leads to a general exchange of minor
+pieces which
+releases Black from the greatest
+part of his difficulties, whereas KB
+63 instead would have kept the attack well in hand.
+If Black
+answer 16
+castles;
+then White could well proceed with 17 KtxB,
+17 RPxKt;
+17 P
+K6, with
+a strong attack.
+78.
+Game 6.
+111-conceived.
+K
+62 was far better.
+( Continued on page 175. )
+[[page 174]]
+
+174
+STEINITZ-TSCHIGORIN GAMES.
+Game 6.
+Irregular
+Opening.
+White,
+W. STEINITZ.
+Black,
+M.
+TSCHIGORIN.
+. KKt-B3
+lp_Q4
+op-Q4
+-Kt5
+-QB4
+KtPxB
+P-K4
+72
+P-K4
+73
+PXP
+KXQ
+'QKt-B3
+n p
+B4
+OR
+Q
+sq.
+ch.
+QB-Q2
+[74
+OB
+B4
+10
+R
+Kt sg. 75
+KKt-K2
+BXP
+76
+K-B sq.
+B
+Kts
+Kt-B3
+15*Kt
+KB6
+KtxB
+77
+Game 6
+cont'd.
+Game
+7,
+Evans Gambit.
+White,
+M.
+Tschigorin.
+Black,
+W. Steinitz.
+K4
+KKt-B3
+2*^1
+QKt
+B3
+l
+B4
+P-QKt4
+Castles
+Q-B3
+P-4
+KKt
+K.2
+QB-Kt5
+00
+(
+Q-Q3
+P-Q5
+OKt
+Q sq.
+inQ-^
+1 UB
+Kt3
+Kt-R3
+86
+llrKt3
+KB3
+B3
+87
+.
+fi
+P-Q6 ch.
+1 OK
+Esq.
+88
+, RXR ch.
+lOV
+Pto4___
+"
+P
+R4
+8O L
+' P
+KR3
+89
+KXR
+PXP
+9O
+-K]
+K-Q2
+78 Q< R-KB5
+82 finQR-Q sq. 91
+92
+93
+22
+t
+Kt3
+n
+""
+K-B5
+84
+Kt-B2
+,PXR
+K-K2
+R
+KKt sq.
+R
+7 ch.
+'P
+R6
+,B-R4
+a IK
+Kt2
+QKt-Q4
+*fiQ-Kt3
+nnQ-Kt4
+P-B4
+flo
+P_Kt4
+35
+P
+R
+BXP
+85D*
+Kt-B5 ch.
+e.p.
+npKtXKtP
+95UUR_R3
+PXB
+ajR-R6ch.
+2e^
+Q4
+27
+P
+R8 (Q)
+P-Kt8(Q)
+25
+K-B sq.
+QxKtP
+R
+QKt5
+3'Q
+QBSch.
+nn Resigns.
+P
+R5
+Game
+8.
+Irregular
+Opening.
+White,
+W.
+Stemitz.
+Black,
+M. Tschigorin.
+.KKt-B3
+AKKt
+B3
+nP-Q4
+nP-QB4
+"P-K3
+,QKt-B3
+Kt
+Q2
+astles
+Castles
+qP-K4
+PXKP
+lU
+KtxKt
+BxKt
+p_KR3 100
+,,2=2!_
+llR
+Ksq. 1O1
+.
+R-Ksq.
+i^Q__B3
+1O2
+B-Q2__
+lJKt
+Esq.
+B-B3
+15
+IPS
+B
+Kt sq.
+1RP-Q5
+IUQ_Q Sq. 104
+1 ' P
+OKt3
+28
+40P-QKt4
+Game 8-confd.
+R-K2
+lia
+KR-QKtgqlll
+R
+Kt2
+112
+J-B3
+on^-
+1O5 " Q
+R2
+B
+65
+106
+,
+P-QR3
+:
+2
+gR
+lO7nnQ-KKt4
+""^
+,PXBP
+'B
+R2
+33
+Kt
+65
+RXP
+'BXP
+K
+Ksq.
+,PxKt
+atKt
+K3
+nrQ~K4
+uOKt
+Esq.
+RQ-B4 ch.
+"OKt K
+0p_KKt4
+nrB
+Kt6ch.
+OK
+Esq. 114
+_R2
+--B5ch
+Kt-B5
+uu
+fl'R
+R4
+U
+1
+*
+Resigns.
+* See Diagram page 172.
+t See Diagram page 172.
+rmB-Ktl
+98 " / O
+U ' K
+Kt sq.
+109 QQP-Q7
+UOi
+Q
+Kt3
+"U Resigns,
+t See Diagram page 172.
+[[page 175]]
+
+STEINITZ-TSCIIIGORIN GAMES.
+175
+(Continuedfrom page ifj.J
+79.
+Game 6.
+A grave error.
+As pointed out by Senor Vazquez, he could
+at least draw by 25 R
+KB
+sq., 25 Kt
+K4;
+26 R
+65,
+26 R
+K6 ch., best
+(if 36
+K
+Q3;
+27 RxKt and wins;
+or
+if 26
+....Kt
+Ktsch.;
+27 K
+B3 , 27 Kt
+62;
+28 P
+KS and
+wins);
+27 K
+K2,
+27 RxB; 28 I'XK
+and White ought to draw at least.
+80.
+Game 6.
+The march of this P is well-timed and goes the shortest road to victory.
+81.
+Game 6.
+Excellent play, as it blocks oXit the R from
+his most commanding
+file and leaves Black
+the option of several winning attacks.
+82.
+Game 6.
+There was hardly anything better, for if R
+KKt5 Black would have answered R
+KKt
+6, and if then the R moved to KB5, Black would capture the KP checking and wins with ease.
+83.
+Game 6.
+As will be seen, Black has calculated to the end with great exactitude in order to counter-
+act the
+last resource which White is trying to adopt.
+84.
+Game 6.
+Just as bad was K
+K5, as Black would also exchange Rooks and ultimately his Queen
+would check at R7 winning
+the adverse Queen.
+Again, if K
+64 Black would proceed in a simi-
+lar way as actually played, and would ultimately win by Q
+Q4 ch. and exchanging Queens by Q
+Kt4 ch.
+85.
+Game 6.
+A forlorn hope.
+But, of course, White had no other resource.
+See Diagram, page 172.
+Tschigorin
+v. Steinitz.
+86.
+Game 7.
+If n
+Kt
+Kt3; 12 QKt
+Kt5, 12 Q
+B sq.;
+13 B
+KS, 13 P
+QB3;
+14 BxB, 14 PX
+Kt; 15 BxP with the much superior game.
+87.
+Game 7.
+Black
+is a P ahead, but his game is fearfully cramped.
+P
+Q3 was obviously worse as
+White would exchange Pawns followed by R K sq. ch.
+88.
+Game 7.
+An excellent move which establishes communication of the Q with
+the King's side and
+gives W
+T
+hite a powerful attack on that wing.
+89.
+Game 7.
+This is the only reply, we believe, to counteract the threatened Q
+KR4.
+90.
+Game 7.
+If KtxP White would answer QxKP with the superior game.
+91.
+Game 7.
+Splendid play.
+The R exercises a powerful influence on that square for the ending.
+Of
+course,
+if KtxP Black would answer Q
+64 effectively.
+92.
+Game 7.
+If Q
+Kt3 White would exchange Queens followed by P
+K6 with an irresistible
+attack.
+93.
+Game 7.
+White we believe missed here the opportunity of obtaining
+the
+victory by 21 P
+K6,
+21
+KtXP; 22 BxKt, 22 BPXB; 23 Kt
+K5 followed by R
+Q3 with an irresistible attack.
+94.
+Game 7.
+Feeble.
+Kt
+K3 was now the best defence.
+95.
+Game 7.
+This P is now
+entirely thrown away.
+He ought to have
+still
+played
+23.... Kt
+K3;
+and if 24 B
+B2, 24 P
+KR4; 25 Q
+Kt3, 25 P
+RS; 26 Q
+Kt4, 26 Q
+R4
+with good
+hopes
+of
+extricating himself and winning with the majority of Pawns.
+96.
+Game 7.
+There was hardly any good defence.
+If 26
+Kt
+KS; 27 KtXKt ch.,27 BPxKt 528 Kt
+K7, 28 R
+R2; 29 K
+R sq. 29 B
+Q sq.
+; 30 KtxB, 30 RxKt;
+31 P
+64,
+31 KR
+B2
+; 32 P
+B 5, 32 RXP, 33 RXR, 33 pXR; 34 R
+KB sq., with an irristible attack.
+97.
+Game 7.
+Beautiful play.
+See Diagram page 172.
+98.
+Game 7.
+The ch. of White's Kt at B6 is obviously fatal to Black's game.
+If, for instance,
+34
+B
+Q2; 35 Kt
+B6 ch., 35 K
+Q sq.; 36 Kt
+Kt8, 36 R
+R sq. ; 37 R
+B8 ch., 37 B K sq., 38 P
+Q7 and wins.
+Again if 34
+B
+Q sq.; White mates elegantly by 35 P
+Q7 ch., 35 BxP;
+36 Kt
+Q6 ch., 36 K
+K2; 37 R
+67 mate.
+Steinitz
+v. Tschigorin.
+99.
+Game 8.
+With the intention of keeping the QP twice defended and in order to make the KP avail-
+( Continued on page 177.)

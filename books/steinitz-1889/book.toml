@@ -1,0 +1,24 @@
+title = "슈타이니츠 대 치고린 · 아바나 1889"
+description = "1889년 체스 세계선수권 제1–7국. 슈타이니츠의 해설과 함께 에번스 갬빗의 공격과 수비, 룩 엔드게임을 살펴봅니다."
+pages = 175
+key = "st1889"
+page_attrs = true
+site = "https://yominx.github.io/chess-webbook/"
+og_image = "og-index.png"
+og_alt = "체스 고전 웹북"
+
+[source]
+language = "en"
+credit = "W. Steinitz, <i>The Modern Chess Instructor</i>, Part I (G. P. Putnam’s Sons, 1889), pp. 166–175"
+link = "https://archive.org/details/modernchessinstr00stei"
+page_link = "https://archive.org/details/modernchessinstr00stei/page/n{n}/mode/1up"
+page_offset = 31
+label = "원서"
+show_pages = false
+
+[[output]]
+file = "steinitz-1889.html"
+title = "슈타이니츠 대 치고린 — 1889년 세계선수권 제1–7국"
+first_page = 166
+last_page = 175
+chapters = ["01-game.md", "02-game.md", "03-game.md", "04-game.md", "05-game.md", "06-game.md", "07-game.md"]

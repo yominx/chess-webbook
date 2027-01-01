@@ -19,6 +19,8 @@ chessage.com 사이트맵(2026년 12월 28일)에 나온 책 34종의 저작권 
 
 ## 번역 중
 
+- 빌헬름 슈타이니츠(1836–1900), [The Modern Chess Instructor, Part I](https://archive.org/details/modernchessinstr00stei), G. P. Putnam’s Sons, 1889. 세계선수권 부록 제1–7국(166–175쪽 발췌, 주석 1–98) 번역. [원서 PDF](books/steinitz-1889/original/modernchessinstr00stei.pdf)
+
 - 엠마누엘 라스커(1868–1941), 『라스커의 체스 교본』. [1927년 뉴욕 더턴판](https://archive.org/details/bwb_S0-CIH-670). 두 서문과 1–129쪽 기하학적 동기 소개까지 한국어 번역. 이후 영어 원문과 재생 기보 수록. 375쪽 색인 서문(H. R. 비글로)은 제외.
 
 ## 다음 차례 (저자 기준으로 문제가 적어 보임)
@@ -27,9 +29,8 @@ chessage.com 사이트맵(2026년 12월 28일)에 나온 책 34종의 저작권 
 
 | 순서 | 책 | 저자 | 확인할 것 |
 |---|---|---|---|
-| 1 | The Modern Chess Instructor | 슈타이니츠(1900년 사망) | 스캔 확보 |
-| 2 | St. Petersburg 1909 | 엠마누엘 라스커 | 대회 기록집 |
-| 3 | Hypermodern Chess | 타르타코버(1956년 사망) | 독일어 원서에서 직접 번역 |
+| 1 | St. Petersburg 1909 | 엠마누엘 라스커 | 대회 기록집 |
+| 2 | Hypermodern Chess | 타르타코버(1956년 사망) | 독일어 원서에서 직접 번역 |
 
 ## 원서와 편집자를 더 확인할 책
 

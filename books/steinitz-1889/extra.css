@@ -1,0 +1,4 @@
+.ch a.mv,.ch a.xr {white-space:nowrap}
+.ch .m sup {vertical-align:super;font:600 .76em/1 var(--sans)}
+.ch .m sup a {padding:.18em .26em;color:var(--acc);text-decoration:underline}
+.ch .m {line-height:2.05}
