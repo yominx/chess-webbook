@@ -8,7 +8,8 @@ import numpy as np
 import pymupdf
 
 BOOK = Path(__file__).resolve().parents[2] / 'books/steinitz-1889'
-CAPTIONS = {1: 53, 2: 47, 3: 151, 4: 31, 5: 41, 6: 69, 7: 61, 8: 65, 9: 104, 10: 49, 11: 25}
+CAPTIONS = {1: 53, 2: 47, 3: 151, 4: 31, 5: 41, 6: 69, 7: 61, 8: 65, 9: 104, 10: 49, 11: 25, 12: 113,
+            13: 81, 14: 49, 15: 72, 16: 91, 17: 41, 18: 43, 19: 61, 20: 48}
 
 
 def diagrams(page):
@@ -32,7 +33,7 @@ def diagrams(page):
 def main():
     lines = json.loads((BOOK / 'lines/steinitz-1889.json').read_text())
     with pymupdf.open(BOOK / 'original/modernchessinstr00stei.pdf') as pdf:
-        for page in (168, 172, 176):
+        for page in (168, 172, 176, 180, 184):
             for game, detected in enumerate(diagrams(pdf[page + 31]), page - 167):
                 if game not in CAPTIONS:
                     continue

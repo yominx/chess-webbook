@@ -19,7 +19,7 @@ chessage.com 사이트맵(2026년 12월 28일)에 나온 책 34종의 저작권 
 
 ## 번역 중
 
-- 빌헬름 슈타이니츠(1836–1900), [The Modern Chess Instructor, Part I](https://archive.org/details/modernchessinstr00stei), G. P. Putnam’s Sons, 1889. 세계선수권 부록 제1–11국(166–181쪽 발췌, 주석 1–148) 번역. [원서 PDF](books/steinitz-1889/original/modernchessinstr00stei.pdf)
+- 빌헬름 슈타이니츠(1836–1900), [The Modern Chess Instructor, Part I](https://archive.org/details/modernchessinstr00stei), G. P. Putnam’s Sons, 1889. 세계선수권 본선 17국과 협의 대국 3국(162–192쪽 발췌, 주석 1–264) 번역. [원서 PDF](books/steinitz-1889/original/modernchessinstr00stei.pdf)
 
 - 엠마누엘 라스커(1868–1941), 『라스커의 체스 교본』. [1927년 뉴욕 더턴판](https://archive.org/details/bwb_S0-CIH-670). 두 서문과 1–129쪽 기하학적 동기 소개까지 한국어 번역. 이후 영어 원문과 재생 기보 수록. 375쪽 색인 서문(H. R. 비글로)은 제외.
 
