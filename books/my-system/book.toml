@@ -3,6 +3,7 @@ description = "포지셔널 체스의 고전을 한국어로. 본문의 수를 �
 pages = 496
 # 독자의 읽던 위치를 저장하는 이름. 공개한 뒤에는 바꾸지 않는다.
 key = "wb"
+toc_level = 1  # 목차에서 늘 보이는 장의 단계. 그 위는 부 제목
 # 문단마다 원서 쪽 번호를 기록하는지 여부
 page_attrs = true
 site = "https://yominx.github.io/chess-webbook/"

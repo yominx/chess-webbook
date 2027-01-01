@@ -1,0 +1,24 @@
+/* 색은 theme.js 가 계산해 넣는다. 여기 값은 스크립트를 쓸 수 없을 때의 기본값이다. */
+:root{color-scheme:light dark;
+--bg:light-dark(#f2f4f8,#15171d);--paper:light-dark(#fbfcfd,#202127);--ink:light-dark(#1d1e23,#e8e9ed);
+--mute:light-dark(#6a6b70,#94959a);--head:light-dark(#223660,#b1c4ed);--acc:light-dark(#2d67d9,#6794ed);
+--rule:light-dark(#9eb9ed,#405580);--line:light-dark(#dbdce1,#33343a);--chip:light-dark(#ebf1fc,#222b41);
+--mv:var(--acc);--mvbg:var(--chip);--hl:light-dark(#f6e6a0,#6b5d22);
+--bar:var(--paper);--barink:var(--ink);--btn:#2f6fed;--on:#fff;
+--lt:#e9eef6;--dk:#93a8d2;--hlL:#eddb8f;--hlD:#c9bd62;--warn:light-dark(#a3412a,#f08a6a)}
+
+/* 보기 설정: 책 목록과 책 화면이 함께 쓴다 */
+.pblock{display:grid;gap:9px;padding:12px 0;border-top:1px solid var(--line);font-size:14px}
+.pblock small{color:var(--mute);font-size:11.5px;line-height:1.4}
+.pblock em{font-style:normal;color:var(--mute);font-size:12px;margin-left:4px}
+.swatches{display:grid;grid-template-columns:repeat(8,1fr);gap:7px}
+.swatches button{aspect-ratio:1;border-radius:50%;background:var(--c);border:2px solid var(--paper);box-shadow:0 0 0 1px var(--line);cursor:pointer}
+.swatches button[aria-pressed=true]{box-shadow:0 0 0 2px var(--ink)}
+.color-field{display:flex;gap:8px}
+.color-field input{height:40px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)}
+.color-field input[type=color]{width:48px;flex:none;padding:4px;cursor:pointer}
+.color-field input[type=text]{flex:1;min-width:0;padding:0 12px;font:14px var(--sans);font-variant-numeric:tabular-nums}
+.color-field input[aria-invalid]{border-color:var(--warn)}
+.pblock .color-error{color:var(--warn)}.color-error:empty{display:none}
+.reset{min-height:36px;padding:0 12px;border-radius:9px;background:var(--chip);color:var(--acc);font:600 13px var(--sans);cursor:pointer}
+#prefs :is(button,input):focus-visible{outline:2px solid var(--acc);outline-offset:2px}

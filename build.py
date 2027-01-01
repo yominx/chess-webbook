@@ -240,6 +240,7 @@ def about_page(folder, cfg):
         "summary": esc(meta["summary"]), "level": esc(meta["level"]), "read": cfg["output"][0]["file"],
         "body": "\n".join(rows), "favicon": data_uri(VIEWER / "favicon-32.png"),
         "source": f'{s["credit"]} · <a href="{esc(s["link"])}">{s["label"]} 보기</a>',
+        "theme_css": read(VIEWER / "theme.css"), "theme_js": read(VIEWER / "theme.js"),
     }
     return {f"about-{folder.name}.html": re.sub(r"\{\{(\w+)\}\}", lambda m: values[m[1]], read(VIEWER / "about.html"))}
 
@@ -338,6 +339,8 @@ def build_book(folder):
     outline = json.loads(read(folder / "outline.json"))
     for e in outline:
         e["f"] = where.get(e["h"], 0)
+        if m := re.fullmatch(r"g(\d+\w?)|intro([IVX]+)", e["h"]):
+            e["d"] = m[1] or m[2]  # 도해는 목차에서 번호로 묶어 보여 준다
         if e["h"] not in where:
             print(f'주의: {folder.name}/outline.json 의 "{e["t"]}" 이 가리키는 id 가 본문에 없습니다: {e["h"]}', file=sys.stderr)
     if errors:
@@ -346,11 +349,12 @@ def build_book(folder):
     xref = {r: where[r] for r in sorted(cross, key=lambda r: (r[0], len(r), r))}
     dump = lambda d: json.dumps(d, ensure_ascii=False)
     extra = folder / "extra.css"
-    css = re.sub(r"/\* @book-css.*?\*/\n", lambda _: read(extra) if extra.exists() else "", read(VIEWER / "style.css"))
+    css = re.sub(r"/\* @book-css.*?\*/\n", lambda _: read(extra) if extra.exists() else "", read(VIEWER / "theme.css") + read(VIEWER / "style.css"))
     result = {}
     for fi, o in enumerate(outs):
         meta = {"title": cfg["title"], "np": cfg["pages"], "key": cfg["key"], "files": files, "me": fi, "xref": xref}
         meta["translatedThrough"] = translated_through
+        meta["tocLevel"] = cfg.get("toc_level", 0)
         meta["sourceLanguage"] = cfg["source"].get("language")
         esc = lambda s: html.escape(str(s))
         values = {
@@ -360,7 +364,7 @@ def build_book(folder):
             "favicon": data_uri(VIEWER / "favicon-32.png"), "touch_icon": data_uri(VIEWER / "apple-touch-icon.png"),
             "editions": dump(o["editions"]).replace("<", "\\u003c"),
             "body": o["body"], "bookmeta": dump(meta), "outline": dump(outline), "chapters": dump(chapters),
-            "lines": json.dumps(o["lines"], ensure_ascii=False, separators=(",", ":")), "js": read(VIEWER / "viewer.js"),
+            "lines": json.dumps(o["lines"], ensure_ascii=False, separators=(",", ":")), "js": read(VIEWER / "viewer.js"), "theme_js": read(VIEWER / "theme.js"),
         }
         result[o["file"]] = re.sub(r"\{\{(\w+)\}\}", lambda m: values[m[1]], read(VIEWER / "template.html"))
     return result
