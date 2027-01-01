@@ -8,7 +8,7 @@ import numpy as np
 import pymupdf
 
 BOOK = Path(__file__).resolve().parents[2] / 'books/steinitz-1889'
-CAPTIONS = {1: 53, 2: 47, 3: 151, 4: 31, 5: 41, 6: 69, 7: 61}
+CAPTIONS = {1: 53, 2: 47, 3: 151, 4: 31, 5: 41, 6: 69, 7: 61, 8: 65}
 
 
 def diagrams(page):
