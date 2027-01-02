@@ -7,7 +7,7 @@ page = 166
 
 ## Game 1 · Evans’ Gambit {#game1}
 
-**♔ M. Tschigorin · ♚ W. Steinitz**　1–0
+**♔ M. Tschigorin · ♚ W. Steinitz** 1–0
 
 Select a move to replay it. The small numbers lead to Steinitz’s notes. {.sm}
 
@@ -42,38 +42,38 @@ Game 1 after 27.Qe5
 
 ### Notes {#notes1}
 
-{#n1}**1. [6...Qf6](#m1)**　See our remarks on this move in the introduction of this series of games.
+{#n1}**1. [6...Qf6](#m1)** See our remarks on this move in the introduction of this series of games.
 
-{#n2}**2. [8.Ng5](#m2)**　Apparently strong, but not as good as the line of play subsequently adopted by Mr. Tschigorin, viz.: 8.Bg5 Qd6 9.d5.
+{#n2}**2. [8.Ng5](#m2)** Apparently strong, but not as good as the line of play subsequently adopted by Mr. Tschigorin, viz.: 8.Bg5 Qd6 9.d5.
 
-{#n3}**3. [8...Nd8](#m3)**　We think the best plan is now to simplify matters by 8...h6 9.Nxf7 Rf8 10.Nxe5 Nxe5 11.dxe5 Qxe5, and though Pawns are even, we much prefer Black’s game as White’s QBP is weak and his QKt has little scope for action.
+{#n3}**3. [8...Nd8](#m3)** We think the best plan is now to simplify matters by 8...h6 9.Nxf7 Rf8 10.Nxe5 Nxe5 11.dxe5 Qxe5, and though Pawns are even, we much prefer Black’s game as White’s QBP is weak and his QKt has little scope for action.
 
-{#n4}**4. [11.Be3](#m4)**　If 11.e5 Qc6 12.Na3 Nf5 13.Nf3 Ne6, with an excellent game.
+{#n4}**4. [11.Be3](#m4)** If 11.e5 Qc6 12.Na3 Nf5 13.Nf3 Ne6, with an excellent game.
 
-{#n5}**5. [11...d5](#m5)**　Black gives up the P gained in order to break up the adverse centre and in the hope of gaining material after castling. However, the bad position of his QKt is a drawback to his game.
+{#n5}**5. [11...d5](#m5)** Black gives up the P gained in order to break up the adverse centre and in the hope of gaining material after castling. However, the bad position of his QKt is a drawback to his game.
 
-{#n6}**6. [14...Re8](#m6)**　This premature attack is fully neutralized by the opponent’s very clever play. 14...c6 at once was much better.
+{#n6}**6. [14...Re8](#m6)** This premature attack is fully neutralized by the opponent’s very clever play. 14...c6 at once was much better.
 
-{#n7}**7. [16.Bf2](#m7)**　Defending everything indirectly. Of course Black dare not take both Knights on account of the ultimate Re1.
+{#n7}**7. [16.Bf2](#m7)** Defending everything indirectly. Of course Black dare not take both Knights on account of the ultimate Re1.
 
-{#n8}**8. [18.Nc5](#m8)**　We believe that 18.Qa4 instead was much stronger and would have made it very difficult for Black to release his pieces.
+{#n8}**8. [18.Nc5](#m8)** We believe that 18.Qa4 instead was much stronger and would have made it very difficult for Black to release his pieces.
 
-{#n9}**9. [25...Nb4](#m9)**　A weak move which gets Black into trouble. He could still retain some advantage with hopes of winning by 25...Qxd5 26.Qxb6 Na5, etc.
+{#n9}**9. [25...Nb4](#m9)** A weak move which gets Black into trouble. He could still retain some advantage with hopes of winning by 25...Qxd5 26.Qxb6 Na5, etc.
 
-{#n10}**10. [27.Qe5](#m10)**　An excellent rejoinder which gives White anyhow some attacking initiative. See Diagram, page 166.
+{#n10}**10. [27.Qe5](#m10)** An excellent rejoinder which gives White anyhow some attacking initiative. See Diagram, page 166.
 
-{#n11}**11. [27...Rxa2](#m11)**　An extraordinary blunder. Black overlooked that the check at a1 was guarded by the Q. 27...Ra5 28.Bxb6 Rb5 29.Bf2 Qc6 left Black still with a good game in which he could easily effect a draw almost at any time.
+{#n11}**11. [27...Rxa2](#m11)** An extraordinary blunder. Black overlooked that the check at a1 was guarded by the Q. 27...Ra5 28.Bxb6 Rb5 29.Bf2 Qc6 left Black still with a good game in which he could easily effect a draw almost at any time.
 
-{#n12}**12. [31.g3](#m12)**　Not a good move. 31.Qc1 or 31.Qf1 instead, followed by h3, and Kh2 would have secured White’s King against all danger of being hunted by checks, and would have given freedom to White’s Q and B to operate in conjunction with the Pawns on the King’s side.
+{#n12}**12. [31.g3](#m12)** Not a good move. 31.Qc1 or 31.Qf1 instead, followed by h3, and Kh2 would have secured White’s King against all danger of being hunted by checks, and would have given freedom to White’s Q and B to operate in conjunction with the Pawns on the King’s side.
 
-{#n13}**13. [36.Kg1](#m13)**　At this stage the game was adjourned, and Mr. Tschigorin sealed the move in the text.
+{#n13}**13. [36.Kg1](#m13)** At this stage the game was adjourned, and Mr. Tschigorin sealed the move in the text.
 
-{#n14}**14. [38.hxg3](#m14)**　If 38.Qxc6 gxh2+ 39.Kxh2 bxc6, followed by f6 and g6 drawing easily.
+{#n14}**14. [38.hxg3](#m14)** If 38.Qxc6 gxh2+ 39.Kxh2 bxc6, followed by f6 and g6 drawing easily.
 
-{#n15}**15. [47...Qd7](#m15)**　Feeble. If anything could be hoped for, 47...b5 presented the best chance of offering resistance.
+{#n15}**15. [47...Qd7](#m15)** Feeble. If anything could be hoped for, 47...b5 presented the best chance of offering resistance.
 
-{#n16}**16. [48.Bd4](#m16)**　An excellent move which shuts out the adverse Q and prepares White’s attacking advance of Pawns.
+{#n16}**16. [48.Bd4](#m16)** An excellent move which shuts out the adverse Q and prepares White’s attacking advance of Pawns.
 
-{#n17}**17. [53.g5](#m17)**　White’s attack is now obviously irresistible. The latter part of the game has been played by Mr. Tschigorin with consummate mastery.
+{#n17}**17. [53.g5](#m17)** White’s attack is now obviously irresistible. The latter part of the game has been played by Mr. Tschigorin with consummate mastery.
 
 Scan · <a href="https://archive.org/details/modernchessinstr00stei/page/n197/mode/1up" target="_blank" rel="noopener">166</a> · <a href="https://archive.org/details/modernchessinstr00stei/page/n198/mode/1up" target="_blank" rel="noopener">167</a> · <a href="https://archive.org/details/modernchessinstr00stei/page/n199/mode/1up" target="_blank" rel="noopener">168</a> {.sm}

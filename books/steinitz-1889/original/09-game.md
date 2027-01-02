@@ -7,7 +7,7 @@ page = 178
 
 ## Game 9 · Evans’ Gambit {#game9}
 
-**♔ M. Tschigorin · ♚ W. Steinitz**　0–1
+**♔ M. Tschigorin · ♚ W. Steinitz** 0–1
 
 1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 4.b4 Bxb4 5.c3 Ba5 6.O-O Qf6 {.m}
 
@@ -40,34 +40,34 @@ Game 9 after 52...Rd1
 
 ### Notes {#notes9}
 
-{#n115}**115. [10...b6](#m115)**　This is not a good move, for though Black ultimately wins the c-pawn against which he keeps the B directed, he exposes himself to a formidable attack.
+{#n115}**115. [10...b6](#m115)** This is not a good move, for though Black ultimately wins the c-pawn against which he keeps the B directed, he exposes himself to a formidable attack.
 
-{#n116}**116. [12.Bb3](#m116)**　The right play is here 12.Bd3 Bxc3 13.Rab1, as played by Tschigorin in the 11th game.
+{#n116}**116. [12.Bb3](#m116)** The right play is here 12.Bd3 Bxc3 13.Rab1, as played by Tschigorin in the 11th game.
 
-{#n117}**117. [14.Nb5](#m117)**　A very ingenious resource under the circumstances, that Black is two Pawns ahead, and White at any rate equalizes the material advantage by force. Any other line of play would have left Black with an easily winning superiority.
+{#n117}**117. [14.Nb5](#m117)** A very ingenious resource under the circumstances, that Black is two Pawns ahead, and White at any rate equalizes the material advantage by force. Any other line of play would have left Black with an easily winning superiority.
 
-{#n118}**118. [22...Rhb8](#m118)**　This, we believe, is the simplest and best plan. After 22...Rxa2 23.Rb7, White will obtain a strong attack either by Rd1 or Rb1.
+{#n118}**118. [22...Rhb8](#m118)** This, we believe, is the simplest and best plan. After 22...Rxa2 23.Rb7, White will obtain a strong attack either by Rd1 or Rb1.
 
 [[page 179]]
 
-{#n119}**119. [24.Rb1](#m119)**　An excellent move, which at any rate renders Black’s winning more difficult. If he allowed Black time to institute a double attack with R and B against the a-pawn, his game was gone speedily.
+{#n119}**119. [24.Rb1](#m119)** An excellent move, which at any rate renders Black’s winning more difficult. If he allowed Black time to institute a double attack with R and B against the a-pawn, his game was gone speedily.
 
-{#n120}**120. [25.Re1](#m120)**　If 25.Nd2 Rd8 26.Rb2 Bxe4, etc.
+{#n120}**120. [25.Re1](#m120)** If 25.Nd2 Rd8 26.Rb2 Bxe4, etc.
 
-{#n121}**121. [30...f5](#m121)**　Black, we believe, could have here sooner forced the victory by 30...Kc5, for if 30...Kc5 31.Nb3+ Kb4 32.Nd4+ Kc5 33.Rc2+ Kxd4 34.Rxc6 Rxa2 35.Rc7 b4 and Black will win by advancing his b-pawn and bringing his K up to a1.
+{#n121}**121. [30...f5](#m121)** Black, we believe, could have here sooner forced the victory by 30...Kc5, for if 30...Kc5 31.Nb3+ Kb4 32.Nd4+ Kc5 33.Rc2+ Kxd4 34.Rxc6 Rxa2 35.Rc7 b4 and Black will win by advancing his b-pawn and bringing his K up to a1.
 
-{#n122}**122. [38...h5](#m122)**　Black has gained time by his manœuvring with the R for this important advance.
+{#n122}**122. [38...h5](#m122)** Black has gained time by his manœuvring with the R for this important advance.
 
-{#n123}**123. [41.Nf1](#m123)**　Now, the only move, for if 41.Nb1 Rd3 42.Ke2 Rg3 43.Kf2 h4, etc.
+{#n123}**123. [41.Nf1](#m123)** Now, the only move, for if 41.Nb1 Rd3 42.Ke2 Rg3 43.Kf2 h4, etc.
 
-{#n124}**124. [43...Rxg2](#m124)**　Very weak. Black could have won with facility by 43...Kc6, which would have secured two Pawns plus.
+{#n124}**124. [43...Rxg2](#m124)** Very weak. Black could have won with facility by 43...Kc6, which would have secured two Pawns plus.
 
-{#n125}**125. [46.Ne3](#m125)**　Not good. Far better was 46.Rg5 Ra7, compelling Black to retreat with his R in order to maintain his P and giving White good hopes of a draw.
+{#n125}**125. [46.Ne3](#m125)** Not good. Far better was 46.Rg5 Ra7, compelling Black to retreat with his R in order to maintain his P and giving White good hopes of a draw.
 
 The printed references 125 and 126 are transposed. The links follow the positions described. {.sm}
 
-{#n126}**126. [52...Rd1](#m126)**　White’s K is cut off, and Black’s passed P forces the victory. See Diagram page 176.
+{#n126}**126. [52...Rd1](#m126)** White’s K is cut off, and Black’s passed P forces the victory. See Diagram page 176.
 
-{#n127}**127. [53.Rxg7](#m127)**　A little better was 53.Rg6+, but even then Black would soon win. After 53.Rg6+ Ke5 54.Rxg7 Rc1+ he drives the adverse King further off and then advances the P.
+{#n127}**127. [53.Rxg7](#m127)** A little better was 53.Rg6+, but even then Black would soon win. After 53.Rg6+ Ke5 54.Rxg7 Rc1+ he drives the adverse King further off and then advances the P.
 
 Scan · <a href="https://archive.org/details/modernchessinstr00stei/page/n207/mode/1up" target="_blank" rel="noopener">176</a> · <a href="https://archive.org/details/modernchessinstr00stei/page/n208/mode/1up" target="_blank" rel="noopener">177</a> · <a href="https://archive.org/details/modernchessinstr00stei/page/n209/mode/1up" target="_blank" rel="noopener">178</a> · <a href="https://archive.org/details/modernchessinstr00stei/page/n210/mode/1up" target="_blank" rel="noopener">179</a> {.sm}

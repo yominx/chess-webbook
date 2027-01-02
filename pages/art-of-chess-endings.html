@@ -2016,15 +2016,20 @@ function showBoard(li,i,el){const L=LINES[li];if(!L)return;i=Math.max(0,Math.min
  $('#psub').textContent=L.t||'';
  $('#b0').disabled=$('#b1').disabled=i==0;$('#b2').disabled=$('#b3').disabled=i==L.m.length;
  $('#up').classList.toggle('show',L.u!=null);
- let h='<span class="lab">수순</span>';for(let k=0;k<L.m.length;k++){const ply=L.n+k;if(ply%2==0||k==0)h+=` <i>${numFor(L,k)}</i>`;const ins=L.x&&L.x.includes(k);
-  h+=`<b data-k="${k+1}" class="${k+1==i?'on':''}${ins?' ins':''}"${ins?' title="본문에 적히지 않았지만 앞뒤 수순에 맞는 수가 이것뿐이라 넣었어요"':(L.m[k]=='0000'?' title="본문이 이 수를 건너뛰고 다음 수로 넘어가요"':'')}>${esc(L.s[k])}</b> `}
+ const exampleNote='＊는 원서에서 생략한 응수의 한 예입니다.';
+ let h='<span class="lab">수순</span>';for(let k=0;k<L.m.length;k++){const ply=L.n+k;if(ply%2==0||k==0)h+=` <i>${numFor(L,k)}</i>`;
+  const example=L.examples?.includes(k),ins=L.x?.includes(k);
+  const hint=example?exampleNote:ins?'본문에 적히지 않았지만 앞뒤 수순에 맞는 수가 이것뿐이라 넣었어요':L.m[k]=='0000'?'본문이 이 수를 건너뛰고 다음 수로 넘어가요':'';
+  h+=`<b data-k="${k+1}" class="${k+1==i?'on':''}${ins?' ins':''}"${hint?' title="'+hint+'"':''}>${esc(L.s[k])}${example?'＊':''}</b> `}
  $('#list').innerHTML=L.m.length?h:'<span class="note">이 국면에서 이어지는 수가 본문에 없어요.</span>';
  const on=$('#list b.on');if(on)on.scrollIntoView({block:'nearest'});
  document.querySelectorAll('.mv.on').forEach(e=>e.classList.remove('on'));
  const m=document.querySelector(`.mv[data-l="${li}"][data-i="${i}"]`)||null;if(m)m.classList.add('on');
  const anchor=m||srcEl;const pg=pageOf(anchor);
  $('#back').disabled=!anchor;$('#backp').textContent=pg?`본문 ${pg}쪽`:'';
- const fx=$('#fxn');if(m&&m.dataset.fx){fx.textContent=`본문의 ${m.textContent}는 이 국면에서 둘 수 없어서 ${m.dataset.fx}로 읽었어요.`;fx.classList.add('show')}else fx.classList.remove('show');
+ const fx=$('#fxn');
+ fx.textContent=m?.dataset.fx?`본문의 ${m.textContent}는 이 국면에서 둘 수 없어서 ${m.dataset.fx}로 읽었어요.`:L.examples?.length?exampleNote:'';
+ fx.classList.toggle('show',!!fx.textContent);
  $('#pop').classList.add('open')}
 function closePop(){$('#pop').classList.remove('open');document.querySelectorAll('.mv.on').forEach(e=>e.classList.remove('on'))}
 function resizeCard(w){cw=Math.round(w);store.set('wb-cw',cw);if(cur)showBoard(cur.li,cur.i);else fitCw()}

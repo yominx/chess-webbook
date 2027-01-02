@@ -7,7 +7,7 @@ page = 170
 
 ## Game 3 · Ruy Lopez {#game3}
 
-**♔ M. Tschigorin · ♚ W. Steinitz**　1–0
+**♔ M. Tschigorin · ♚ W. Steinitz** 1–0
 
 1.e4 e5 2.Nf3 Nc6 3.Bb5 d6 4.d4 Bd7 5.dxe5 dxe5 6.O-O Bd6 {.m}
 
@@ -48,46 +48,46 @@ The diagram shows the position after 76...Ne6, one ply beyond the caption in the
 
 ### Notes {#notes3}
 
-{#n31}**31. [8...f6](#m31)**　It would have been better to wait with this move until White played Nd5, and to castle first (8...O-O).
+{#n31}**31. [8...f6](#m31)** It would have been better to wait with this move until White played Nd5, and to castle first (8...O-O).
 
-{#n32}**32. [12...Qe8](#m32)**　The more defensive 12...Qe7 was probably better.
+{#n32}**32. [12...Qe8](#m32)** The more defensive 12...Qe7 was probably better.
 
-{#n33}**33. [13.Rad1](#m33)**　Threatening Nxc7.
+{#n33}**33. [13.Rad1](#m33)** Threatening Nxc7.
 
-{#n34}**34. [17...Be7](#m34)**　Black could have won the Queen here temporarily for only two minor pieces, but his game would have been so much disorganized as to become indefensible, e.g., 17...Bxf3 18.gxf3 Bxc5 19.Bxc5 Nf4 20.Qxf4 exf4 21.Bxf8 Qxf8 22.Nxc7 Nb6 23.Nxa8, threatening Ne6 after 22.Nxc7, followed by Rd2 and doubling Rooks with an easily won game. If 17...Bxf3 18.gxf3 Bxc5 19.Nxc7 Qg6+ 20.Kh2 Bxe3 and wins. If 17...Bxf3 18.gxf3 Bxc5 19.Bxc5 Nf4 20.Kh2 Qh5 and though White may now capture the Kt, and afterward take the R with the B, Black will be able to make a better fight than in the line of play we propose.
+{#n34}**34. [17...Be7](#m34)** Black could have won the Queen here temporarily for only two minor pieces, but his game would have been so much disorganized as to become indefensible, e.g., 17...Bxf3 18.gxf3 Bxc5 19.Bxc5 Nf4 20.Qxf4 exf4 21.Bxf8 Qxf8 22.Nxc7 Nb6 23.Nxa8, threatening Ne6 after 22.Nxc7, followed by Rd2 and doubling Rooks with an easily won game. If 17...Bxf3 18.gxf3 Bxc5 19.Nxc7 Qg6+ 20.Kh2 Bxe3 and wins. If 17...Bxf3 18.gxf3 Bxc5 19.Bxc5 Nf4 20.Kh2 Qh5 and though White may now capture the Kt, and afterward take the R with the B, Black will be able to make a better fight than in the line of play we propose.
 
-{#n35}**35. [20...Nxc5](#m35)**　An error which costs the exchange. Black might have obtained a defensible game by 20...Qxd5 21.Bxd5 c6 22.Bxe6 cxb5 23.Bd5 Bc6, etc. If 20...Qxd5 21.exd5 Bxb5 22.axb5 Nxc5 Black should win. Not 20...Qxd5 21.Bxd5 Bxb5 22.axb5 Nxc5 23.Rc1, for as Mr. Tschigorin rightly points out White would then obtain the advantage.
+{#n35}**35. [20...Nxc5](#m35)** An error which costs the exchange. Black might have obtained a defensible game by 20...Qxd5 21.Bxd5 c6 22.Bxe6 cxb5 23.Bd5 Bc6, etc. If 20...Qxd5 21.exd5 Bxb5 22.axb5 Nxc5 Black should win. Not 20...Qxd5 21.Bxd5 Bxb5 22.axb5 Nxc5 23.Rc1, for as Mr. Tschigorin rightly points out White would then obtain the advantage.
 
-{#n36}**36. [29.Kg2](#m36)**　We believe 29.a5 was better, as White had then the option of advancing the RP further and trying to get up an attack against the adverse QRP, or else he could exchange Pawns at a convenient time and open the QR file for his R.
+{#n36}**36. [29.Kg2](#m36)** We believe 29.a5 was better, as White had then the option of advancing the RP further and trying to get up an attack against the adverse QRP, or else he could exchange Pawns at a convenient time and open the QR file for his R.
 
-{#n37}**37. [30...g6](#m37)**　If 30...g5 31.h4, followed soon by Rh1 after removing the King.
+{#n37}**37. [30...g6](#m37)** If 30...g5 31.h4, followed soon by Rh1 after removing the King.
 
-{#n38}**38. [36.h5](#m38)**　White plays with consummate mastery.
+{#n38}**38. [36.h5](#m38)** White plays with consummate mastery.
 
-{#n39}**39. [36...gxh5](#m39)**　There was nothing better. If g5+, White after retreating the K would have played Re1, followed by withdrawing the other R and Re6. Black’s R could not then oppose at e8, on account of the rejoinder R×Kt ch.
+{#n39}**39. [36...gxh5](#m39)** There was nothing better. If g5+, White after retreating the K would have played Re1, followed by withdrawing the other R and Re6. Black’s R could not then oppose at e8, on account of the rejoinder R×Kt ch.
 
-{#n40}**40. [38...Kf8](#m40)**　Loss of time. The King had to make his exit on the Queen’s side later on, and it was much better to enter on that retreat at once.
+{#n40}**40. [38...Kf8](#m40)** Loss of time. The King had to make his exit on the Queen’s side later on, and it was much better to enter on that retreat at once.
 
-{#n41}**41. [45.b3](#m41)**　A profound move. White perceives the exigencies of the position with an acumen that hardly finds its equal in any ending previously played over the board. It is impossible to enter in [[p171]] an extensive analysis, and we can only point out that if White had stuck to his KBP and given up the QKtP for it, Black could well give up ultimately the B for the advancing P, but would in the meanwhile direct the attack with R and Kt against White’s sole remaining QRP with almost a certain draw and even some prospects of winning.
+{#n41}**41. [45.b3](#m41)** A profound move. White perceives the exigencies of the position with an acumen that hardly finds its equal in any ending previously played over the board. It is impossible to enter in [[p171]] an extensive analysis, and we can only point out that if White had stuck to his KBP and given up the QKtP for it, Black could well give up ultimately the B for the advancing P, but would in the meanwhile direct the attack with R and Kt against White’s sole remaining QRP with almost a certain draw and even some prospects of winning.
 
-{#n42}**42. [48...Rf4](#m42)**　Of course if R×B White would answer R×Kt ch.
+{#n42}**42. [48...Rf4](#m42)** Of course if R×B White would answer R×Kt ch.
 
-{#n43}**43. [55.Kh2](#m43)**　The manœuvre that follows shuts up White’s R for some time, but it is not satisfactory in the end. Black had more chance of a draw by 54...Rf2+ 55.Kh3 Bd6 56 R—B2, 56 R—B4 (if 56...R×R; 57 R—B3 ch., etc.); 57 R—B3 ch., 57 B—B4; and we believe Black ought to obtain a draw by a series of checks, or would win the KtP, which would, of course, also secure a draw at least.
+{#n43}**43. [55.Kh2](#m43)** The manœuvre that follows shuts up White’s R for some time, but it is not satisfactory in the end. Black had more chance of a draw by 54...Rf2+ 55.Kh3 Bd6 56 R—B2, 56 R—B4 (if 56...R×R; 57 R—B3 ch., etc.); 57 R—B3 ch., 57 B—B4; and we believe Black ought to obtain a draw by a series of checks, or would win the KtP, which would, of course, also secure a draw at least.
 
 The printed 56.R–B2 is impossible here. The remaining moves are left in descriptive notation. {.sm}
 
-{#n44}**44. [60.Rh6](#m44)**　A beautiful move which compels Black ultimately to abandon his attack against the King as he is bound to protect his RP with his B.
+{#n44}**44. [60.Rh6](#m44)** A beautiful move which compels Black ultimately to abandon his attack against the King as he is bound to protect his RP with his B.
 
-{#n45}**45. [66.Rh2](#m45)**　The co-operation of his R with the other is now secured in a few moves, and White is bound to win, especially as he holds Black’s King tight in the last row.
+{#n45}**45. [66.Rh2](#m45)** The co-operation of his R with the other is now secured in a few moves, and White is bound to win, especially as he holds Black’s King tight in the last row.
 
-{#n46}**46. [73.Rff7](#m46)**　At this stage the game was adjourned till next day, White having sealed the move in the text.
+{#n46}**46. [73.Rff7](#m46)** At this stage the game was adjourned till next day, White having sealed the move in the text.
 
-{#n47}**47. [76.Bf1](#m47)**　See Diagram page 168. White threatens to bring the B to g2, followed by Ra7.
+{#n47}**47. [76.Bf1](#m47)** See Diagram page 168. White threatens to bring the B to g2, followed by Ra7.
 
-{#n48}**48. [77.Rd7](#m48)**　The only correct answer. If 77.Rb7+ Kc8, followed by Nc7, which shuts out the R and must ultimately win the exchange by Kb8.
+{#n48}**48. [77.Rd7](#m48)** The only correct answer. If 77.Rb7+ Kc8, followed by Nc7, which shuts out the R and must ultimately win the exchange by Kb8.
 
-{#n49}**49. [79.Bc4](#m49)**　The rest tells its own tale.
+{#n49}**49. [79.Bc4](#m49)** The rest tells its own tale.
 
-{#n50}**50. [Resigns](#m50)**　For if Nb7, White answers R×P.
+{#n50}**50. [Resigns](#m50)** For if Nb7, White answers R×P.
 
 Scan · <a href="https://archive.org/details/modernchessinstr00stei/page/n199/mode/1up" target="_blank" rel="noopener">168</a> · <a href="https://archive.org/details/modernchessinstr00stei/page/n200/mode/1up" target="_blank" rel="noopener">169</a> · <a href="https://archive.org/details/modernchessinstr00stei/page/n201/mode/1up" target="_blank" rel="noopener">170</a> · <a href="https://archive.org/details/modernchessinstr00stei/page/n202/mode/1up" target="_blank" rel="noopener">171</a> {.sm}

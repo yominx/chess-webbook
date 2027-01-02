@@ -7,7 +7,7 @@ page = 186
 
 ## Game 14 · Irregular Opening {#game14}
 
-**♔ W. Steinitz · ♚ M. Tschigorin**　1–0
+**♔ W. Steinitz · ♚ M. Tschigorin** 1–0
 
 1.Nf3 d5 2.d4 Bg4 3.c4 Nc6 4.e3 e5 5.Qb3 Bxf3 6.gxf3 {#m183}Nge7<sup>[183](#n183)</sup> {.m}
 
@@ -32,28 +32,28 @@ Game 14 after 25.Bh3
 
 ### Notes {#notes14}
 
-{#n183}**183. [6...Nge7](#m183)**　A little improvement on the counter-attack first instituted in the 8th game of the contest, but White in our opinion still keeps the best of the game, as he can immediately neutralize the action of Black’s Kt with his own Kt.
+{#n183}**183. [6...Nge7](#m183)** A little improvement on the counter-attack first instituted in the 8th game of the contest, but White in our opinion still keeps the best of the game, as he can immediately neutralize the action of Black’s Kt with his own Kt.
 
-{#n184}**184. [8...Rb8](#m184)**　If 8...dxe3 9.Bxe3 Nxd5 10.cxd5 Nb4 11.O-O-O with a fine attack. Or 8...Nxd5 9.cxd5 Nb4 10.e4 with the superior game. After 8...Nxd5 9.cxd5 Na5 10.Qa4+ c6 11.Bd2 White should win.
+{#n184}**184. [8...Rb8](#m184)** If 8...dxe3 9.Bxe3 Nxd5 10.cxd5 Nb4 11.O-O-O with a fine attack. Or 8...Nxd5 9.cxd5 Nb4 10.e4 with the superior game. After 8...Nxd5 9.cxd5 Na5 10.Qa4+ c6 11.Bd2 White should win.
 
-{#n185}**185. [14.cxd5](#m185)**　Better than 14.fxg6. Though a pawn is temporarily gained after 14.fxg6 Nf4 15.gxf7+ Kh8 16.c5 Be5, ...Qf6 follows, recovering the pawn with the better game. The king’s retreat is best, for on 14.fxg6 Nf4 15.gxf7+ Kxf7 16.c5+ White follows up with Bc4.
+{#n185}**185. [14.cxd5](#m185)** Better than 14.fxg6. Though a pawn is temporarily gained after 14.fxg6 Nf4 15.gxf7+ Kh8 16.c5 Be5, ...Qf6 follows, recovering the pawn with the better game. The king’s retreat is best, for on 14.fxg6 Nf4 15.gxf7+ Kxf7 16.c5+ White follows up with Bc4.
 
-{#n186}**186. [15...Qh4](#m186)**　15...Qg5, stopping Rg1 and with the view of offering the exchange of Queens by ...Qh5, was no doubt better and would have probably equalized the game.
+{#n186}**186. [15...Qh4](#m186)** 15...Qg5, stopping Rg1 and with the view of offering the exchange of Queens by ...Qh5, was no doubt better and would have probably equalized the game.
 
-{#n187}**187. [16...h5](#m187)**　The only move now. If 16...Qh5 17.Rg4 g5 18.Bxf4 Bxf4+ 19.Rxf4 and wins.
+{#n187}**187. [16...h5](#m187)** The only move now. If 16...Qh5 17.Rg4 g5 18.Bxf4 Bxf4+ 19.Rxf4 and wins.
 
-{#n188}**188. [17.Kb1](#m188)**　Preparing the formidable next move which he could not adopt at once on account of 17.Qg3 Ne2+.
+{#n188}**188. [17.Kb1](#m188)** Preparing the formidable next move which he could not adopt at once on account of 17.Qg3 Ne2+.
 
-{#n189}**189. [17...c5](#m189)**　The better defensive plan was 17...g5 18.fxg6 fxg6 19.Qg3 Qf6 20.Bxf4 Bxf4 21.Qxf4 Qxf4. Though White remains a pawn ahead, Black has a good prospect of drawing on account of the bishops remaining of opposite colors. Or 17...g5 18.Qg3 Kh7 19.Qxf4 Qxf4 20.Bxf4 Kh6 followed by ...Rg8.
+{#n189}**189. [17...c5](#m189)** The better defensive plan was 17...g5 18.fxg6 fxg6 19.Qg3 Qf6 20.Bxf4 Bxf4 21.Qxf4 Qxf4. Though White remains a pawn ahead, Black has a good prospect of drawing on account of the bishops remaining of opposite colors. Or 17...g5 18.Qg3 Kh7 19.Qxf4 Qxf4 20.Bxf4 Kh6 followed by ...Rg8.
 
-{#n190}**190. [19.Qxd6](#m190)**　19.f4 Qxg3 20.hxg3 Ne7 21.e5 would also have won a piece for two pawns, but in view of the attack which White retains on the king’s side he preferred not to exchange Queens.
+{#n190}**190. [19.Qxd6](#m190)** 19.f4 Qxg3 20.hxg3 Ne7 21.e5 would also have won a piece for two pawns, but in view of the attack which White retains on the king’s side he preferred not to exchange Queens.
 
-{#n191}**191. [21.Qg3](#m191)**　Better than 21.Qxc5 Qxd5 22.Rxg6 Qf3, etc.
+{#n191}**191. [21.Qg3](#m191)** Better than 21.Qxc5 Qxd5 22.Rxg6 Qf3, etc.
 
-{#n192}**192. [24...f5](#m192)**　Preferable was 24...Rb6 25.f5 Ne5 26.Be4 g6 and Black’s game was defensible for some time, whereas now he is bound to lose two pawns.
+{#n192}**192. [24...f5](#m192)** Preferable was 24...Rb6 25.f5 Ne5 26.Be4 g6 and Black’s game was defensible for some time, whereas now he is bound to lose two pawns.
 
-{#n193}**193. [28.Qxh5](#m193)**　Much better than 28.Bd5+ Kf8, for Black would threaten to win a piece by ...Rf5 should White capture the h-pawn.
+{#n193}**193. [28.Qxh5](#m193)** Much better than 28.Bd5+ Kf8, for Black would threaten to win a piece by ...Rf5 should White capture the h-pawn.
 
-{#n194}**194. [33.f5](#m194)**　After this White wins with consummate ease.
+{#n194}**194. [33.f5](#m194)** After this White wins with consummate ease.
 
 Scan · <a href="https://archive.org/details/modernchessinstr00stei/page/n211/mode/1up" target="_blank" rel="noopener">180</a> · <a href="https://archive.org/details/modernchessinstr00stei/page/n216/mode/1up" target="_blank" rel="noopener">185</a> · <a href="https://archive.org/details/modernchessinstr00stei/page/n217/mode/1up" target="_blank" rel="noopener">186</a> {.sm}

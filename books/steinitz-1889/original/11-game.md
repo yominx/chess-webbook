@@ -5,7 +5,7 @@ page = 178
 
 ## Game 11 · Evans’ Gambit {#game11}
 
-**♔ M. Tschigorin · ♚ W. Steinitz**　1–0
+**♔ M. Tschigorin · ♚ W. Steinitz** 1–0
 
 1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 4.b4 Bxb4 5.c3 Ba5 6.O-O Qf6 {.m}
 
@@ -28,22 +28,22 @@ Game 11 after 13.Rab1
 
 ### Notes {#notes11}
 
-{#n140}**140. [12.Bd3](#m140)**　Compare our notes to the 9th game of the contest up to this point where Tschigorin there played Bb3. The move in the text is by far superior and in fact it wins.
+{#n140}**140. [12.Bd3](#m140)** Compare our notes to the 9th game of the contest up to this point where Tschigorin there played Bb3. The move in the text is by far superior and in fact it wins.
 
-{#n141}**141. [12...Bxc3](#m141)**　There seems to have been no other course open to Black, as Nc4 was always threatened.
+{#n141}**141. [12...Bxc3](#m141)** There seems to have been no other course open to Black, as Nc4 was always threatened.
 
-{#n142}**142. [13.Rab1](#m142)**　This beautiful waiting move wins by force. See Diagram page 176.
+{#n142}**142. [13.Rab1](#m142)** This beautiful waiting move wins by force. See Diagram page 176.
 
-{#n143}**143. [13...Bb7](#m143)**　If 13...Qe6 14.Bxe7 Kxe7 15.Qc4 with a winning attack.
+{#n143}**143. [13...Bb7](#m143)** If 13...Qe6 14.Bxe7 Kxe7 15.Qc4 with a winning attack.
 
-{#n144}**144. [15...b5](#m144)**　Equally bad was 15...Bd4. After 16.Nxd4 exd4 17.Bxd4, of course if the Queen takes the B White wins the Q by Nd6+, as in 15...Bd4 16.Nxd4 exd4 17.Bxd4 Qxd4 18.Nd6+.
+{#n144}**144. [15...b5](#m144)** Equally bad was 15...Bd4. After 16.Nxd4 exd4 17.Bxd4, of course if the Queen takes the B White wins the Q by Nd6+, as in 15...Bd4 16.Nxd4 exd4 17.Bxd4 Qxd4 18.Nd6+.
 
-{#n145}**145. [17.Rfc1](#m145)**　White would have made shorter work of it by d6. If Black replied by taking the Pawn, the Kt would retake checking and win a piece as in 17.d6 cxd6 18.Nxd6+, whilst wherever the king’s Kt moved the answer dxc7 would equally win.
+{#n145}**145. [17.Rfc1](#m145)** White would have made shorter work of it by d6. If Black replied by taking the Pawn, the Kt would retake checking and win a piece as in 17.d6 cxd6 18.Nxd6+, whilst wherever the king’s Kt moved the answer dxc7 would equally win.
 
-{#n146}**146. [18.Bxd6](#m146)**　Again Rxb7 followed, if Black took the B, by d6 would win most speedily, as in 18.Rxb7 dxc5 19.d6.
+{#n146}**146. [18.Bxd6](#m146)** Again Rxb7 followed, if Black took the B, by d6 would win most speedily, as in 18.Rxb7 dxc5 19.d6.
 
-{#n147}**147. [23...Kd6](#m147)**　Black had only the choice of evils. If 23...Ke8, White would double the Rooks on the seventh rank and also win with ease.
+{#n147}**147. [23...Kd6](#m147)** Black had only the choice of evils. If 23...Ke8, White would double the Rooks on the seventh rank and also win with ease.
 
-{#n148}**148. [27.f3](#m148)**　White’s victory is now practically settled.
+{#n148}**148. [27.f3](#m148)** White’s victory is now practically settled.
 
 Scan · <a href="https://archive.org/details/modernchessinstr00stei/page/n207/mode/1up" target="_blank" rel="noopener">176</a> · <a href="https://archive.org/details/modernchessinstr00stei/page/n209/mode/1up" target="_blank" rel="noopener">178</a> · <a href="https://archive.org/details/modernchessinstr00stei/page/n212/mode/1up" target="_blank" rel="noopener">181</a> {.sm}

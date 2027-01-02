@@ -5,7 +5,7 @@ page = 182
 
 ## Game 13 · Evans’ Gambit {#game13}
 
-**♔ M. Tschigorin · ♚ W. Steinitz**　1–0
+**♔ M. Tschigorin · ♚ W. Steinitz** 1–0
 
 1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 4.b4 Bxb4 5.c3 Ba5 6.O-O Qf6 {.m}
 
@@ -40,44 +40,44 @@ Game 13 after 41.Rd6
 
 ### Notes {#notes13}
 
-{#n164}**164. [9.Bg5](#m164)**　In order to bring about the usual blocking position it is better to play 9.Qa4 first.
+{#n164}**164. [9.Bg5](#m164)** In order to bring about the usual blocking position it is better to play 9.Qa4 first.
 
-{#n165}**165. [10...f6](#m165)**　This is now a good resource. White can hardly afford to take the B for the sake of gaining the g-pawn, for after castling Black will obtain a strong attack on the open f-file.
+{#n165}**165. [10...f6](#m165)** This is now a good resource. White can hardly afford to take the B for the sake of gaining the g-pawn, for after castling Black will obtain a strong attack on the open f-file.
 
-{#n166}**166. [13.Bb3](#m166)**　We do not think that White’s attack can be sustained now anyhow, but this and the next move get him into trouble, and Black ought to win after that.
+{#n166}**166. [13.Bb3](#m166)** We do not think that White’s attack can be sustained now anyhow, but this and the next move get him into trouble, and Black ought to win after that.
 
-{#n167}**167. [19...Nb7](#m167)**　The repetitions were made in order to gain time for consideration. The moves on White’s part are of course compulsory.
+{#n167}**167. [19...Nb7](#m167)** The repetitions were made in order to gain time for consideration. The moves on White’s part are of course compulsory.
 
-{#n168}**168. [22.Nxb5](#m168)**　Of course this is forced.
+{#n168}**168. [22.Nxb5](#m168)** Of course this is forced.
 
-{#n169}**169. [23...Bd7](#m169)**　The best defence, we believe. After 23...Qc6 24.Qc4 Nd6 25.Rxd6 Bxd6 26.Qf7+ Kd8 27.Qxg7 White still has a good attack left. Or 23...Qc6 24.Qc4 Nd6 25.Rxd6 Qxd6 26.Qf7+ Kd8 27.Be3 Bxe3 28.fxe3 with still a fair game.
+{#n169}**169. [23...Bd7](#m169)** The best defence, we believe. After 23...Qc6 24.Qc4 Nd6 25.Rxd6 Bxd6 26.Qf7+ Kd8 27.Qxg7 White still has a good attack left. Or 23...Qc6 24.Qc4 Nd6 25.Rxd6 Qxd6 26.Qf7+ Kd8 27.Be3 Bxe3 28.fxe3 with still a fair game.
 
-{#n170}**170. [25.Rb1](#m170)**　He could not afford to allow himself to be driven away by ...Rab8 subsequently.
+{#n170}**170. [25.Rb1](#m170)** He could not afford to allow himself to be driven away by ...Rab8 subsequently.
 
-{#n171}**171. [28...a5](#m171)**　Black could simplify matters easily here by 28...Qxe4 29.Rxd6 Qxc2 30.Rxd7+ Kxd7 31.Bxc2 Rab8 with still the exchange ahead and a splendid game.
+{#n171}**171. [28...a5](#m171)** Black could simplify matters easily here by 28...Qxe4 29.Rxd6 Qxc2 30.Rxd7+ Kxd7 31.Bxc2 Rab8 with still the exchange ahead and a splendid game.
 
-{#n172}**172. [32...Re8](#m172)**　A very feeble move. After 32...Nc4 33.Rbd1 Ra7 followed soon by ...Ke7 there was nothing left for White.
+{#n172}**172. [32...Re8](#m172)** A very feeble move. After 32...Nc4 33.Rbd1 Ra7 followed soon by ...Ke7 there was nothing left for White.
 
-{#n173}**173. [34.c4](#m173)**　An excellent move which helps to keep up White’s attack for a long time.
+{#n173}**173. [34.c4](#m173)** An excellent move which helps to keep up White’s attack for a long time.
 
-{#n174}**174. [35...Nc8](#m174)**　Better we believe than ...Rc7 whereupon White would proceed with 35...Rc7 36.Ne1, followed by Nd3 and Nb4.
+{#n174}**174. [35...Nc8](#m174)** Better we believe than ...Rc7 whereupon White would proceed with 35...Rc7 36.Ne1, followed by Nd3 and Nb4.
 
-{#n175}**175. [37...Re7](#m175)**　There was no necessity for this, and 37...Kf8 was by far better.
+{#n175}**175. [37...Re7](#m175)** There was no necessity for this, and 37...Kf8 was by far better.
 
-{#n176}**176. [38...a3](#m176)**　Black is playing recklessly. After 38...Kf8 39.Rf1 Kg8 40.Qh5 Qe6 White’s attack was again completely broken.
+{#n176}**176. [38...a3](#m176)** Black is playing recklessly. After 38...Kf8 39.Rf1 Kg8 40.Qh5 Qe6 White’s attack was again completely broken.
 
-{#n177}**177. [40...Ra4](#m177)**　An extraordinary blunder for such an important game. 40...Rf7 was the only correct move.
+{#n177}**177. [40...Ra4](#m177)** An extraordinary blunder for such an important game. 40...Rf7 was the only correct move.
 
-{#n178}**178. [41.Rd6](#m178)**　Highly ingenious. See Diagram page 180.
+{#n178}**178. [41.Rd6](#m178)** Highly ingenious. See Diagram page 180.
 
-{#n179}**179. [41...Nxd6](#m179)**　There was nothing better, for White threatened Qxf6 and afterward Qh8+ and Rf6 mate. If for instance 41...Qb5 42.Qxf6 Kd8 43.Rxd7+ and wins. Or 41...Qxc5 42.Qxf6 Nxd6 43.Nxd6+ Kd8 44.Nb7+ and wins.
+{#n179}**179. [41...Nxd6](#m179)** There was nothing better, for White threatened Qxf6 and afterward Qh8+ and Rf6 mate. If for instance 41...Qb5 42.Qxf6 Kd8 43.Rxd7+ and wins. Or 41...Qxc5 42.Qxf6 Nxd6 43.Nxd6+ Kd8 44.Nb7+ and wins.
 
-{#n180}**180. [44...Re8](#m180)**　No better was 44...Kc7 45.Qxe7 Rxc5, then 46.Kt–B6, R–B8, 47.Q×B+, Q×Q, 48.R×R+ and wins.
+{#n180}**180. [44...Re8](#m180)** No better was 44...Kc7 45.Qxe7 Rxc5, then 46.Kt–B6, R–B8, 47.Q×B+, Q×Q, 48.R×R+ and wins.
 
 Editor’s note. The printed 46.Kt–B6 is not legal in the position reached. The replay stops before this move. {.sm}
 
-{#n181}**181. [47.Nf6](#m181)**　Simple but very fine. After this White wins with the greatest ease.
+{#n181}**181. [47.Nf6](#m181)** Simple but very fine. After this White wins with the greatest ease.
 
-{#n182}**182. [57...Ke2](#m182)**　A forlorn hope. If however 57...Kc4 White wins easily by 57...Kc4 58.a5 Kb5 59.Kb3 Kxa5 60.Kc4, etc.
+{#n182}**182. [57...Ke2](#m182)** A forlorn hope. If however 57...Kc4 White wins easily by 57...Kc4 58.a5 Kb5 59.Kb3 Kxa5 60.Kc4, etc.
 
 Scan · <a href="https://archive.org/details/modernchessinstr00stei/page/n211/mode/1up" target="_blank" rel="noopener">180</a> · <a href="https://archive.org/details/modernchessinstr00stei/page/n213/mode/1up" target="_blank" rel="noopener">182</a> · <a href="https://archive.org/details/modernchessinstr00stei/page/n214/mode/1up" target="_blank" rel="noopener">183</a> {.sm}
